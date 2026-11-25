@@ -1,0 +1,2 @@
+# 2026-11-26 | ChatGPT | WP15B-V12-FORMAL-AUTHORIZATION
+输入 ae848d395b941920f52d3104eaaaab4e6183c247。核最新HEAD、治理、HANDOFF/STATUS、冻结入口、注册表/双Seed补充、同步实况和绘图合同。研究者明确批准10项Fit并手动启动；无新签发/工程修改。G08/G15闭环，G10真实图待结果及历史缺口不阻断。授权 05_decisions/2026-11-26_WP15B_V12_FORMAL_RUN_AUTHORIZATION.md；监控验收 06_workpackages/wp15b_v12/WP15B_FORMAL_RUN_MONITOR_AND_ACCEPTANCE.md。上次0/10，本次尚未取得启动回执。201400计划更新，5.32h外推/8.15h保守。Final Test SEALED；禁止新增Fit/参数改变/受限外传。Git记录为输出；后续真实结果审阅。

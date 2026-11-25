@@ -19,3 +19,7 @@ H01–H08及原日志已合并；[证据交叉表](00_governance/CHATGPT_REMOTE_
 输入 183d3f0b7f8e68127c22406737ca573637073c2a。两条 ChatGPT 提交与 39 条变更已同步。五项原件精确补证，51/51 源映射通过。[交叉表](00_governance/SYNC_EVIDENCE_CROSSWALK.csv) · [18 项验收](00_governance/WP_GITHUB_INIT_SYNC_ACCEPTANCE.md)。
 
 WP15-B 独立后处理可从现有结果重绘，[接口及合成验收](12_figures/wp15b_v12/README.md)。真实图仍待正式结果，WP9 原绘图脚本仍缺。实况核验 0/10、无活跃 Runner、无输出目录。[实况](00_governance/SYNC_RUN_STATUS.json)。现行 V1.2 机制、划分和双 Seed 未改变；本轮只做接续与绘图准备。Final Test SEALED。后续须以研究者安排及实时回执为准，继续逐轮 GitHub 归档。
+
+
+## 2026-11-26 · WP15-B V1.2 正式运行授权
+研究者已明确批准E0–E4 × 42/3407共10Fit并亲自手动启动。AUTHORIZED / MANUAL LAUNCH PENDING CONFIRMATION；上次核验0/10，本轮尚无实际启动证据。授权 05_decisions/2026-11-26_WP15B_V12_FORMAL_RUN_AUTHORIZATION.md；监控验收 06_workpackages/wp15b_v12/WP15B_FORMAL_RUN_MONITOR_AND_ACCEPTANCE.md；日志 04_journal/2026/11/2026-11-26/ChatGPT/WP15B-V12-FORMAL-AUTHORIZATION.md。冻结release SHA256 77eac1601e0c949439e587ea68aa24a3d700dc7dbbb2fa2c3ca30c68daf77282。旧准备未授权回执是历史事实，不改写；不新增签发、代码/配置/数据/选择改动。G08/G15已闭环，G10真实图及历史缺项不阻断。Final Test SEALED，其他Fit与测试未授权。

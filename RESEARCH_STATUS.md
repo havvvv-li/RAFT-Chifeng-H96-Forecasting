@@ -21,3 +21,7 @@
 - G08、G15 已闭环。H01–H08 与五项原始补证已同步，51 项映射精确；两份暂存元数据此前已关闭，无需重传。
 - G10 独立后处理工程通过，真实图件与 WP9 原绘图脚本仍 PENDING。见 [验收](00_governance/WP_GITHUB_INIT_SYNC_ACCEPTANCE.md)。
 - WP15-B V1.2 当前核验无活跃 Runner、0/10、无输出目录。Final Test SEALED；本轮无新增训练授权。
+
+
+## 2026-11-26 · WP15-B V1.2 正式运行授权
+研究者已明确批准E0–E4 × 42/3407共10Fit并亲自手动启动。AUTHORIZED / MANUAL LAUNCH PENDING CONFIRMATION；上次核验0/10，本轮尚无实际启动证据。授权 05_decisions/2026-11-26_WP15B_V12_FORMAL_RUN_AUTHORIZATION.md；监控验收 06_workpackages/wp15b_v12/WP15B_FORMAL_RUN_MONITOR_AND_ACCEPTANCE.md；日志 04_journal/2026/11/2026-11-26/ChatGPT/WP15B-V12-FORMAL-AUTHORIZATION.md。冻结release SHA256 77eac1601e0c949439e587ea68aa24a3d700dc7dbbb2fa2c3ca30c68daf77282。旧准备未授权回执是历史事实，不改写；不新增签发、代码/配置/数据/选择改动。G08/G15已闭环，G10真实图及历史缺项不阻断。Final Test SEALED，其他Fit与测试未授权。
