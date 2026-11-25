@@ -11,3 +11,7 @@
 |科研历史|H01–08、决策和证据索引已合并；5项及原ZIP元数据待补|
 |协同|首次ChatGPT提交以Git记录为准；Codex同步、G08/G10/G15待闭环|
 |图件|4条历史图索引；完整来源和独立后处理准备待核；真实新图PENDING|
+
+
+## 暂存元数据补交（同轮后继提交）
+原暂存ZIP的两个待补文件已原字节恢复：`00_governance/CHATGPT_ARCHIVE_MEMBER_INDEX.csv`（1366成员，221253字节，SHA256 `2b1ff745463d362ac62d7c2485096b66fd99b88dcd9ee10dd34e23acf9024f9c`）及 `99_archive/chatgpt-init-20261125/ORIGINAL_SHA256_MANIFEST.txt`（2910字节，SHA256 `82a8db5fa0060362f7cf80ba28429aca3e12625e0733bf9dfcaaf907571ad0b1`）。两份Git blob与本机原字节计算完全一致。原清单只认证暂存原件，不认证更新后的远端正文。此前待补两文件的记录保留为过程证据，现已关闭；G08仍有5项原始证据精确映射待确认，G10图件与G15双端同步待完成。同步任务读取同目录 `METADATA_CLOSURE.md`，无需研究者另传暂存ZIP或重复补传这两个文件。未新增实验授权；Final Test SEALED。

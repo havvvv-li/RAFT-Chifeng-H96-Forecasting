@@ -10,3 +10,7 @@
 
 ## 远端补记
 私仓/main、pull/push、1375路径及2091条迁移清单非空路径均核验。46/51源SHA登记匹配，5项待补。LFS可获取性据Codex回执，未独立下载实体。WP15-B核验时0/10。图件4条索引、部分来源空；plot_cold.py仅C五天曲线，完整绘图准备待补。暂存ZIP内独立 CHATGPT_ARCHIVE_MEMBER_INDEX.csv（1366成员元数据）无法由本连接器直接取ZIP成员，原SHA及原件待Codex补入；原SHA清单亦待原件复制。其他正文通过文件文本读取提交，可能换行或CSV序列化不同，不声称原字节一致。根草稿另存99_archive。G08/G10/G15未闭环。
+
+
+## 暂存元数据补交（同轮后继提交）
+原暂存ZIP的两个待补文件已原字节恢复：`00_governance/CHATGPT_ARCHIVE_MEMBER_INDEX.csv`（1366成员，221253字节，SHA256 `2b1ff745463d362ac62d7c2485096b66fd99b88dcd9ee10dd34e23acf9024f9c`）及 `99_archive/chatgpt-init-20261125/ORIGINAL_SHA256_MANIFEST.txt`（2910字节，SHA256 `82a8db5fa0060362f7cf80ba28429aca3e12625e0733bf9dfcaaf907571ad0b1`）。两份Git blob与本机原字节计算完全一致。原清单只认证暂存原件，不认证更新后的远端正文。此前待补两文件的记录保留为过程证据，现已关闭；G08仍有5项原始证据精确映射待确认，G10图件与G15双端同步待完成。同步任务读取同目录 `METADATA_CLOSURE.md`，无需研究者另传暂存ZIP或重复补传这两个文件。未新增实验授权；Final Test SEALED。

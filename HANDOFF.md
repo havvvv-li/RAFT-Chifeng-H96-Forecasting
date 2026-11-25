@@ -9,3 +9,7 @@
 Codex 11-25核验时R1-A48、WP11首12、WP14九项完成；WP15-A完成；WP15-B V1.2实际0项启动、无活跃Runner。上轮科研GO审阅不等于启动；此次治理不新增授权，不自动启动，不改变冻结工程。Final Test SEALED。历史受限数据、混合真值及图件按权限本机保留。
 ## 下一步
 H01–H08及原日志已合并；[证据交叉表](00_governance/CHATGPT_REMOTE_EVIDENCE_CROSSWALK.csv)46/51匹配，5待精确补证。原ZIP成员索引待原件补；G08/G10/G15待闭环。先按 [同步及独立绘图准备](06_workpackages/governance/WP_GITHUB_INIT_SYNC_V1.0/START_HERE.md) 执行并提交回执，保持冻结Runner不变；然后研究者按既定WP15-B和真实运行状态继续，WP15-C/D/第三Seed/最终测试另行决策。每轮核HEAD、提交全部科研文件与日志、更新HANDOFF、回读、不强推。
+
+
+## 暂存元数据补交（同轮后继提交）
+原暂存ZIP的两个待补文件已原字节恢复：`00_governance/CHATGPT_ARCHIVE_MEMBER_INDEX.csv`（1366成员，221253字节，SHA256 `2b1ff745463d362ac62d7c2485096b66fd99b88dcd9ee10dd34e23acf9024f9c`）及 `99_archive/chatgpt-init-20261125/ORIGINAL_SHA256_MANIFEST.txt`（2910字节，SHA256 `82a8db5fa0060362f7cf80ba28429aca3e12625e0733bf9dfcaaf907571ad0b1`）。两份Git blob与本机原字节计算完全一致。原清单只认证暂存原件，不认证更新后的远端正文。此前待补两文件的记录保留为过程证据，现已关闭；G08仍有5项原始证据精确映射待确认，G10图件与G15双端同步待完成。同步任务读取同目录 `METADATA_CLOSURE.md`，无需研究者另传暂存ZIP或重复补传这两个文件。未新增实验授权；Final Test SEALED。
