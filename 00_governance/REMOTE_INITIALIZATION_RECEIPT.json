@@ -1,0 +1,17 @@
+{
+  "task_id": "WP-GITHUB-INIT",
+  "repository": "https://github.com/havvvv-li/RAFT-Chifeng-H96-Forecasting",
+  "owner": "havvvv-li",
+  "private": true,
+  "branch": "main",
+  "input_target_commit": null,
+  "source_workpackage_commit": "e63e608aa0015eec5adb288ecc3989ed2af10f65",
+  "verified_initial_content_commit": "98307d699b99a314d2c3047b5c736ed173a6d0b8",
+  "tracked_files": 1374,
+  "lfs_objects": 215,
+  "lfs_bytes": 900213045,
+  "verified_all_remote_paths": true,
+  "verified_all_lfs_download_advertisements": true,
+  "raw_data_or_checkpoint_download_for_verification": false,
+  "final_test": "SEALED"
+}

@@ -4,7 +4,7 @@
 
 | 项 | 状态 | 证据或限制 |
 |---|---|---|
-| G01 | PENDING | 已创建 private、main，实际远端与推送另以回执核验 |
+| G01 | PASS | GitHub 回读 Private、main 和远端全文件树；ChatGPT 连接器另待核验 |
 | G02 | PASS | PROJECT_BINDINGS.md 与 SOURCE_ADAPTATION_AUDIT.md |
 | G03 | PASS | 根 README、AGENTS、HANDOFF、STATUS、CHANGELOG 和接续入口 |
 | G04 | PASS | 逐轮协议完整，由本轮日志实例化 |
@@ -15,7 +15,7 @@
 | G09 | PASS | 当前运行实况、正式许可与封存已分开核验 |
 | G10 | PARTIAL | 正式绘图制度齐全，历史图件来源和部分完整性仍待核查 |
 | G11 | PASS | 12_figures 及精选入口、历史原图清单 |
-| G12 | PENDING | Git LFS 本地对象和受限材料已登记，实传须以联网回执核实 |
+| G12 | PASS | 215 个 LFS 对象逐 OID 核验可下载，受限材料留源 |
 | G13 | PASS | 写前目标检查、禁止强推、原工作区不改 |
 | G14 | PASS | A/B 指令绑定本仓 URL，动态读 HEAD |
 | G15 | PENDING | ChatGPT 尚未完成首次提交及 Codex 同步 |
@@ -24,3 +24,5 @@
 | G18 | PASS | 迁移过程无训练、未修改冻结运行工程 |
 
 当前仅迁移与接续。历史图件缺口与 ChatGPT 双端阶段不以本地模板取代。
+
+远端验证证据：[REMOTE_INITIALIZATION_RECEIPT.json](REMOTE_INITIALIZATION_RECEIPT.json)。首个完整内容提交 98307d699b99a314d2c3047b5c736ed173a6d0b8，回执提交是其后继。
