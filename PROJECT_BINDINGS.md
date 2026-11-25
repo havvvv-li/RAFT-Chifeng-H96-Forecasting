@@ -9,3 +9,5 @@
 - 授权与实况：[CURRENT_RUN_STATUS](00_governance/CURRENT_RUN_STATUS.md)。本轮只获准初始化与合规迁移。初始化不授权任何实验、解封或新增预测。
 - 母版规则 Commit 471df2669731493979d568a3bfa6dd7b52f0db63，工作包 Commit e63e608aa0015eec5adb288ecc3989ed2af10f65。[工作包快照](06_workpackages/governance/WP_COLLABORATION_REPLICATION_V1.0/START_HERE.md)。
 - 受限或缺失证据：[登记](00_governance/UNRESOLVED_EVIDENCE_REGISTER.md)。
+
+- 历史科研：13_reports/research-history/V1.0/README.md；有效协议：03_protocols/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/01_WP15_B_PROTOCOL_V1.2.md + 13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/V1.2_DUAL_SEED_ADDENDUM.md；注册表 13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/FIT_REGISTRY.csv。治理不新增实验授权，0/10是本机核验时点状态。

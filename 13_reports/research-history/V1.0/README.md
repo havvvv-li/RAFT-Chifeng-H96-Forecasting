@@ -1,0 +1,16 @@
+# RAFT科研历史总索引 V1.0（待提交重建稿）
+范围：2026-11-22方向交接至2026-11-25 WP15-B V1.2双seed审阅与治理初始化。按真实科研阶段而非最近聊天排序。SOURCE_READ表示本轮读取附件原件，非逐项复跑；RECOVERED表示从对话恢复，待原证；PENDING_SOURCE表示原件/证据缺；PENDING_REMOTE表示远端尚未核验。所有旧版本按原身份保存。
+
+- [01_ORIGIN_LITERATURE_AND_PROTOCOL.md](01_ORIGIN_LITERATURE_AND_PROTOCOL.md)
+- [02_WP0_WP8_ENGINEERING_AND_DATA.md](02_WP0_WP8_ENGINEERING_AND_DATA.md)
+- [03_R1A_WP9_RESULTS.md](03_R1A_WP9_RESULTS.md)
+- [04_WP10_WP11_TRAINING_REPAIR.md](04_WP10_WP11_TRAINING_REPAIR.md)
+- [05_WP12_WP14_LAYER_A_AND_PHYS.md](05_WP12_WP14_LAYER_A_AND_PHYS.md)
+- [06_WP14_FORMAL_RESULTS.md](06_WP14_FORMAL_RESULTS.md)
+- [07_WP15A_ROOT_CAUSES_AND_REDESIGN.md](07_WP15A_ROOT_CAUSES_AND_REDESIGN.md)
+- [08_WP15B_V31_AND_ACTIVE_PROTOCOL.md](08_WP15B_V31_AND_ACTIVE_PROTOCOL.md)
+
+原始附件包清单见 `../../../00_governance/CHATGPT_ARCHIVE_INVENTORY.csv`，实际读取的具体成员及SHA见 `../../../00_governance/CHATGPT_SOURCE_READ_INDEX.csv`。Codex迁移后以真正仓库路径/commit补证，不把本地附件路径冒充远端。历史结果表为原CSV读取/汇总，不重训练、不解封。全部原始结果文件仍必须按权限归档。
+
+## 远端补记
+输入 b15eea4003fcef9dca3794ec17a62f4be691077d；46/51项原证据按迁移清单SHA登记及实际路径匹配，5项待补。见 [交叉表](../../../00_governance/CHATGPT_REMOTE_EVIDENCE_CROSSWALK.csv) 与 [审阅](../../../11_reviews/2026-11-25_CHATGPT_WP_GITHUB_INIT_REMOTE_REVIEW.md)。专题PENDING指暂存时点，现行状态看根HANDOFF。

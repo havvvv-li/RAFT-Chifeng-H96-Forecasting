@@ -1,0 +1,2 @@
+# 2026-11-25 | ChatGPT | WP-GITHUB-INIT-REMOTE
+用户返回目标私仓迁移回执。输入 b15eea4003fcef9dca3794ec17a62f4be691077d，目标 havvvv-li/RAFT-Chifeng-H96-Forecasting main，母版 e63e608aa0015eec5adb288ecc3989ed2af10f65。实际读取根规则、迁移清单/索引、图件、现行协议及关键历史源；1375路径、2091条非空路径无缺、18快照/8实例一致、46/51源SHA登记匹配。合并H01–08、13决策、上轮日志、根HANDOFF/STATUS/绑定/README/CHANGELOG/接续；新增审阅、交叉表、同步任务和验收更新。原ZIP成员索引及原SHA清单待原件传输，文本可能换行/CSV序列化不同。LFS实体与本机实况据Codex，不宣称独立下载或实时观测。WP15-B核验时0/10；不新增拟合或测试授权；Final Test SEALED。后续仅同步及独立绘图准备，原实验路线不变。输出Commit以Git记录，提交后回读。

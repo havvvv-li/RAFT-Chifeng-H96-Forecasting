@@ -1,11 +1,11 @@
 # RAFT 赤峰 H96 科研总 HANDOFF
-
-开始先读 [AGENTS](AGENTS.md)、[项目绑定](PROJECT_BINDINGS.md)、[研究状态](RESEARCH_STATUS.md) 与 [通用接续](RESEARCH_RESUME_PROMPT.md)。
-
-研究主线由原版 RAFT H96 复现、R1-A 诊断、WP11 stride=1 对照、WP14 天气条件化多视角检索，推进到 WP15-A 冻结干预，以及新 V3.1 口径下的 WP15-B 基础模型提升。历史评价域和目标口径不同，比较时应核验每项实验身份。
-
-[当前运行状态](00_governance/CURRENT_RUN_STATUS.md) 记录已核验的回执。[历史资产清单](00_governance/HISTORICAL_ASSET_INVENTORY.csv)、[证据索引](00_governance/HISTORICAL_EVIDENCE_INDEX.csv)、[路径映射](00_governance/LOCAL_TO_REPOSITORY_PATH_MAPPING.csv) 提供原工件入口。[迁移清单](00_governance/MIGRATION_MANIFEST.csv) 记录受限及缺失证据。现行 WP15-B V1.2 由上传原协议与双 Seed 补充条款共同定义，补充条款覆盖三 Seed 和 15 项内容。
-
-ChatGPT 接续任务为恢复从科研问题、证据到决定的逐阶段历史专题，并核对连接器真实权限，提交后将路径和 Commit 返回研究者。工程事实与研究者已批准的决定可从现有工件恢复。后续任务须同步最新 main 后推进。
-
-每轮提交工作、文字与证据，更新本 HANDOFF 与对应日志。研究者独立决定正式拟合、数据解封及外传权限。
+## 先读
+[AGENTS](AGENTS.md)、[项目绑定](PROJECT_BINDINGS.md)、[状态](RESEARCH_STATUS.md)、[接续](RESEARCH_RESUME_PROMPT.md)、[历史H01–H08](13_reports/research-history/V1.0/README.md)、[决策台账](05_decisions/2026-11-25_RAFT_DECISION_REGISTER.md)、[审阅](11_reviews/2026-11-25_CHATGPT_WP_GITHUB_INIT_REMOTE_REVIEW.md)。本轮输入 b15eea4003fcef9dca3794ec17a62f4be691077d；输出以Git记录为准。工程事实见 [CURRENT_RUN_STATUS](00_governance/CURRENT_RUN_STATUS.md)，原清单和证据索引保留。
+## 科研主线
+低温稀缺工况可信知识迁移。ICML2025 RAFT高保真复现：R1-A48项，四模式L720选优；WP9发现每日监督L720仅80步、逐epoch Train Loss缺失；WP10/11恢复stride1首12项，改善仍不足。WP12/14天气条件检索；WP14九项正式Fit，Cold C nMSE B0 .20989、B1 .21456、B2 .22357，B0胜。WP15-A只读诊断：基础动态不足、候选未选中/重复、相位、物理输出、Value失配、跨目标干扰；B2 PV内部依赖不等于总体净增益。先基础动态增强，再检索重设计，再显式低温过程；不自动组合或新增拟合。历史结果按各自域、种子和口径解释。
+## 当前有效协议
+[共同V3.1](03_protocols/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/SOURCE_SPLIT_V3_1/FINAL_DATA_SPLIT_PROTOCOL_V3_1.md)；[V1.2](03_protocols/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/01_WP15_B_PROTOCOL_V1.2.md)+[双Seed补充](13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/V1.2_DUAL_SEED_ADDENDUM.md)，[10项注册表](13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/FIT_REGISTRY.csv)。Train1/1–12/10；Context12/11–12；Val12/13–19，Cold13–17，Aux18–19；Test12/20–31，Cold20–22，30–31未知。L720/H96，15min，32209 stride1窗、96相位；固定日前336仅子集。E0从头，E1水平动态，E2 Ramp，E3振幅，E4软相位；42/3407、10Fit、200epoch、201400计划更新；2026/123未注册。V/C raw nMSE，候选C相对同Seed E0-C七天12指标1.05保护，Cold五日双Seed均值主选，允许E0胜出；PV投影另报。Oracle天气离线。V1.1停用，旧域不当新公平对照。
+## 运行及权限
+Codex 11-25核验时R1-A48、WP11首12、WP14九项完成；WP15-A完成；WP15-B V1.2实际0项启动、无活跃Runner。上轮科研GO审阅不等于启动；此次治理不新增授权，不自动启动，不改变冻结工程。Final Test SEALED。历史受限数据、混合真值及图件按权限本机保留。
+## 下一步
+H01–H08及原日志已合并；[证据交叉表](00_governance/CHATGPT_REMOTE_EVIDENCE_CROSSWALK.csv)46/51匹配，5待精确补证。原ZIP成员索引待原件补；G08/G10/G15待闭环。先按 [同步及独立绘图准备](06_workpackages/governance/WP_GITHUB_INIT_SYNC_V1.0/START_HERE.md) 执行并提交回执，保持冻结Runner不变；然后研究者按既定WP15-B和真实运行状态继续，WP15-C/D/第三Seed/最终测试另行决策。每轮核HEAD、提交全部科研文件与日志、更新HANDOFF、回读、不强推。
