@@ -1,0 +1,19 @@
+{
+  "as_of": "2026-11-26 Asia/Hong_Kong",
+  "active_runners": 0,
+  "output_directory_exists": false,
+  "completed_receipts": 0,
+  "last_checkpoints": 0,
+  "release_sha": "77eac1601e0c949439e587ea68aa24a3d700dc7dbbb2fa2c3ca30c68daf77282",
+  "new_fits_started": 0,
+  "new_true_predictions": 0,
+  "final_test": "SEALED",
+  "verified_frozen_code_and_config_sha256": {
+    "campaign.py": "11e91902d91472515cc4694f250a289d8b4b1290fa8da40f3766e7942761b9e1",
+    "campaign_base.py": "d16a23dd4ef57d8f39cbae5c329b75faeed597fbe8970f9a55fadbf027dfb40c",
+    "model.py": "552ed953de0159b84d6e871d6f7209beba47feca1d13b97bfd506adfd004f7b9",
+    "development_v31.py": "d5539225fc1ffeb221b4928cf5074f70bba7c45b38e7b472fe3a371c9631b0fe",
+    "RUN_CONFIG.json": "37c7d9522bd62ceeeeb16f12622c8a8321651feae92f73f30625d4d6e419af32",
+    "FIT_REGISTRY.csv": "8e93d6cb19baf95336c0209291580d24807455e318bcba85d3e6c052894a7f1f"
+  }
+}

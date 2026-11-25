@@ -13,3 +13,9 @@ H01–H08及原日志已合并；[证据交叉表](00_governance/CHATGPT_REMOTE_
 
 ## 暂存元数据补交（同轮后继提交）
 原暂存ZIP的两个待补文件已原字节恢复：`00_governance/CHATGPT_ARCHIVE_MEMBER_INDEX.csv`（1366成员，221253字节，SHA256 `2b1ff745463d362ac62d7c2485096b66fd99b88dcd9ee10dd34e23acf9024f9c`）及 `99_archive/chatgpt-init-20261125/ORIGINAL_SHA256_MANIFEST.txt`（2910字节，SHA256 `82a8db5fa0060362f7cf80ba28429aca3e12625e0733bf9dfcaaf907571ad0b1`）。两份Git blob与本机原字节计算完全一致。原清单只认证暂存原件，不认证更新后的远端正文。此前待补两文件的记录保留为过程证据，现已关闭；G08仍有5项原始证据精确映射待确认，G10图件与G15双端同步待完成。同步任务读取同目录 `METADATA_CLOSURE.md`，无需研究者另传暂存ZIP或重复补传这两个文件。未新增实验授权；Final Test SEALED。
+
+## WP-GITHUB-INIT-SYNC V1.0 · 2026-11-26
+
+输入 183d3f0b7f8e68127c22406737ca573637073c2a。两条 ChatGPT 提交与 39 条变更已同步。五项原件精确补证，51/51 源映射通过。[交叉表](00_governance/SYNC_EVIDENCE_CROSSWALK.csv) · [18 项验收](00_governance/WP_GITHUB_INIT_SYNC_ACCEPTANCE.md)。
+
+WP15-B 独立后处理可从现有结果重绘，[接口及合成验收](12_figures/wp15b_v12/README.md)。真实图仍待正式结果，WP9 原绘图脚本仍缺。实况核验 0/10、无活跃 Runner、无输出目录。[实况](00_governance/SYNC_RUN_STATUS.json)。现行 V1.2 机制、划分和双 Seed 未改变；本轮只做接续与绘图准备。Final Test SEALED。后续须以研究者安排及实时回执为准，继续逐轮 GitHub 归档。

@@ -1,0 +1,1 @@
+{"synthetic": true, "failures": {}, "figures": 3, "fit_count": 10, "forecasts_generated": 0, "final_test_access": 0, "validated_manifest_rows": 198, "rendered_types": ["forecast_dynamics", "E1_level_dynamic_logs", "mechanism"], "synthetic_pdf_sha256": "0f00a55fda64067aafa9d4ccc1ef9acf108b1de6824074c0207183a28864357b", "font_fallback": ["Microsoft YaHei", "SimHei", "DejaVu Sans"]}
