@@ -1,0 +1,33 @@
+{
+  "source": "C:\\Users\\fudih\\Desktop\\chifeng1.xlsx",
+  "sheet": "Sheet1",
+  "rows": 33888,
+  "last": "2022-12-19T23:45",
+  "old_asset_sha": "f8f86bbb41a4435f7343fb179db3f190520f19b9bee395ceb92401bad8d8869b",
+  "partitions": {
+    "TRAIN": "72ff9f7473be93b6deac62af096a7c58dc97745dd67687393958c08832faf10e",
+    "CONTEXT_ONLY": "f837c2a553c0be498c8f81f84ed44b823de8daf286b3d38ae37a0ac83c0dfb31",
+    "VAL": "a7847a650f56636ab532411cfd06ef6badbfa6ac0093f3bdbb186f70478798c5"
+  },
+  "development_sha": "d160ac1906707dd57b8b6f86cf0df8ece3316da7404240565846a92e9369f0ab",
+  "old_power_max_abs": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "old_weather_max_abs": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "power_weather_tolerance": {
+    "atol": 1e-08,
+    "rtol": 1e-10
+  },
+  "final_test_decoded_rows": 0
+}

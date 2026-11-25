@@ -1,0 +1,39 @@
+请在当前Codex工作窗口、当前RAFT赤峰H96工程工作区继续执行WP11。不要新建Codex窗口，不要新建工程，不要重新执行WP0-WP10已经完成的全部工作。
+
+请先阅读本工作包：
+- 01_WP11_PROTOCOL_V1.0.md
+- 02_CODEX_TASKBOOK_WP11_PREPARATION_V1.0.md
+- 03_WP11_CANDIDATE_CONFIGS.yaml
+- 04_EXPECTED_WINDOW_COUNTS.csv
+- 05_PREPARATION_ACCEPTANCE_CHECKLIST.csv
+- 07_CHANGELOG_AND_DECISION_LOG.md
+
+并核对现有WP8.2、WP8.1、R1-A、WP9、WP10真实资产。若文件未在当前工作区，报告缺失，不得猜路径或伪造身份。
+
+本次唯一工程目标：恢复RAFT原版stride=1监督训练Query，使L720 Train Query为24,433个；保持Train记忆库stride=1；训练Query索引与候选索引使用同一raw start index；严格复现固定官方Commit的训练重叠掩码。Ordinary Val和Cold-Val仍每天23:45起报一次、H96输出。Final Test继续封存。
+
+请按WP11-P0至P8完整完成：
+1. 官方固定Commit逐行源码映射；
+2. 全量训练Query索引；
+3. 每日23:45子集与R1-A交叉核验；
+4. Train-only Key-Value索引；
+5. 24,433个Query的全量官方掩码等价审计；
+6. Train/Val/Cold-Val时间合法性与训练相位差异报告；
+7. 合成单元测试；
+8. RTX 3050 4GB实际资源与运行时间Dry-run；
+9. 准备但不运行36项候选Fit注册表及Runner；
+10. 完整哈希与ZIP交付。
+
+注意：
+- 原版训练掩码不是严格历史因果截断；沿用已批准的完整Train库+重叠屏蔽，不得擅自改变。
+- 训练Query每15分钟移动一次，但每个Query仍预测未来96点；验证仍每日23:45一次。
+- 24,433是重叠窗口数量，不是独立样本/独立寒潮事件数。
+- 训练相位覆盖全天96个时刻，验证仅23:45相位；必须报告该相位差异。
+- 禁止任何正式拟合、optimizer.step、R1-B、R2、Cold-Val模型预测、Final Test读取。
+- 不得自动减少拟合矩阵，不得自动改变Batch、Epoch、LR、Top-m或架构。
+- 如资源不可行，只提交量化证据和备选方案，等待研究者决定。
+
+最终必须停止并报告：
+WP11 PREPARATION COMPLETE / FORMAL FITTING NOT AUTHORIZED / FINAL TEST SEALED
+或
+WP11 PREPARATION BLOCKED / BLOCKERS DOCUMENTED / FORMAL FITTING NOT AUTHORIZED。

@@ -1,0 +1,11 @@
+mechanism,source_path,source_lines,new_path,evidence
+periods P4 P2 P1,evidence/upstream/layers/Retrieval.py,18-34,multiscale.py,pinned class and exact periods
+query and Key pool subtract native offset,evidence/upstream/layers/Retrieval.py,60-107,multiscale.py,scores and weighted Value comparison against official implementation
+Train complete-footprint mask,evidence/upstream/layers/Retrieval.py,123-134,../WP11_20261123/wp11_runner.py,direct import and raw IDs
+independent Top20 and temperature Softmax,evidence/upstream/layers/Retrieval.py,138-150,multiscale.py,actual top IDs and weights match official synthetic fixture
+pooled Value offset and weighting,evidence/upstream/layers/Retrieval.py,60-82 and 149-157,multiscale.py,complete three-channel slice with scale aggregation checked
+per-scale H/P to H projections and sum,evidence/upstream/models/RAFT.py,42-49 and 90-105,core.py,projection formulation reproduced with target axis
+Query Offset recovery,evidence/upstream/models/RAFT.py,82-83 and 110,core.py,translation-equivalence fixture
+final forecasting branch,evidence/upstream/models/RAFT.py,84 and 107-108,core.py,authorized TCN forecast adaptation under matched arm architecture
+D4 scale-aware weather rank,WP14 Layer A and researcher taskbook,WP14-FIT-01 and 04,multiscale.py,tie-aware percentiles and equal power/weather weights
+

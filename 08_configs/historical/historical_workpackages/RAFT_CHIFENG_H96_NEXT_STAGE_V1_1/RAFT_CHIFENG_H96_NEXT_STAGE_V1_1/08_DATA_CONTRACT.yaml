@@ -1,0 +1,11 @@
+project: RAFT_Chifeng_H96_NextStage
+version: V1.1
+timezone: Asia/Shanghai
+task: {frequency: 15min, history_length: 720, horizon: 96, forecast_origin: previous_day_23_45, train_query_stride: 1}
+splits: {train: 2022-01-01_to_2022-09-20, ordinary_val: 2022-09-21_to_2022-11-27, cold_val: 2022-11-28_to_2022-11-30, final_test: 2022-12-01_to_2022-12-31, final_test_sealed: true}
+targets: {source: WP8.1_verified_Phys, channels: [wind, pv, load], modify_target_processing: false}
+model: {verified_h96: [RAFT-Uni, RAFT-Multi], verified_non_retrieval_h96: false, WP13_backbone: current_RAFT_H96, add_standalone_TCN: false, WP13_retrieval_fixed_power_only: true, I0_exogenous_contribution: exactly_zero}
+weather: {actual_fields_must_be_verified: true, native_frequency_must_be_verified: true, wind_direction_encoding: [sin, cos], nwp_archive_verified: false, oracle_weather_for_offline_upper_bound: true, oracle_is_nwp: false}
+retrieval: {memory_split: train_only, candidate_stride: 1, key_value_inside_train: true, original_pooling_scales: [1, 2, 4], new_process_spans_hours: [6, 24, 72], optional_span_hours: [168]}
+coldwave: {ECF_B2_and_GB_posthoc_only: true, labels_as_input: false, labels_as_retrieval_filter: false, cold_val_is_one_continuous_event: true}
+authorization: {WP12_PRE_read_only: allowed, WP13_preparation: allowed, WP13_fit: false, WP14_preparation: allowed, WP14_fit: false, WP15_preparation: allowed, WP15_fit: false, WP16_after_WP13_to_WP15: true, final_test_access: false}

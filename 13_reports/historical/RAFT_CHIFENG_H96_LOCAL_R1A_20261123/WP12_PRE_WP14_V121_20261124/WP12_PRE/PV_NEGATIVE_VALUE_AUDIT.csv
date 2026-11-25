@@ -1,0 +1,4 @@
+﻿split,n,neg,zero,positive,raw_min,raw_max,daytime_points,daytime_negative,daytime_negative_fraction,negative_daytime_min,negative_daytime_abs_p95,negative_daytime_alt_min,negative_daytime_alt_max,daytime_negative_runs,max_run_points
+Train,25248,95,0,25153,-1.76559,765.061707,13477,0,0.0,,,,,0,0
+Ordinary Val,6528,1221,0,5307,-2.328393,758.655762,2888,9,0.0031163434903047093,-1.817387,1.7017214,0.21850697265312596,5.915643283980773,6,3
+Cold-Val,288,0,0,288,0.382601,764.351318,109,0,0.0,,,,,0,0

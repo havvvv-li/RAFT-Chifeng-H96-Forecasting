@@ -1,0 +1,2 @@
+# 科研图件总索引
+遵循 [科研绘图规范](../00_governance/SCIENTIFIC_FIGURE_POLICY_V1.0.md)。图件按实验身份存放，实验目录回链。每批FIGURE_MANIFEST记录图ID、实验/种子/域/Checkpoint、源结果、Commit、脚本与输出状态。已有图保持原路径；缺图按合法已存结果补绘。论文/汇报精选见 [collections](collections/README.md)，不复制大量二进制。

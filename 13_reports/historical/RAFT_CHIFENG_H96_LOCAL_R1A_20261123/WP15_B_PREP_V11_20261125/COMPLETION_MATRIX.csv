@@ -1,0 +1,12 @@
+﻿workstream,status,criterion,evidence
+P0,COMPLETE,B0 发行/目标/源码/三个 Seed O/C 回放,ASSET_AUDIT.json; REAL_READ_ONLY_RECEIPT.json
+P1,COMPLETE,R1-A 255 个固定相位窗口与 WP11 的 255 条精确匹配,PHASE_EVIDENCE.md; HARD_PHASE_R1A_L720_METRICS.csv
+P2,COMPLETE,E1 平滑水平、零均值零初始化动态、独立三头预算,model.py; synthetic.log
+P3,COMPLETE,E2 目标等权、Train 差分标准化和 PV 过渡,model.py; validate.py; synthetic.log
+P4,COMPLETE,E3 目标等权、PV 日间振幅,model.py; validate.py; synthetic.log
+P5,COMPLETE,E4 全相位软损失加权,REAL_READ_ONLY_RECEIPT.json; synthetic.log
+P6,COMPLETE,12 Fit、O/C、原子事务、恢复、哈希、Windows 双进程锁,campaign.py; SYNTHETIC_AND_RESOURCE_RECEIPT.json; synthetic.log
+P7,COMPLETE,PV raw/nonnegative/night 投影，正向过渡保留,campaign.py; validate.py; dry.log
+P8,COMPLETE,Cold 主选、Ordinary 1.05 门槛、分区评价,ENGINEERING_AUDIT.md; REAL_READ_ONLY_RECEIPT.json
+P9,COMPLETE,RTX 合成资源烟测和真实只读测试,RESOURCE_BUDGET.md; dry.log
+P10,COMPLETE,审计包、绑定、唯一 PowerShell 入口,FORMAL_RUN_COMMAND.md; SHA256_MANIFEST.txt; RELEASE_BINDING.json

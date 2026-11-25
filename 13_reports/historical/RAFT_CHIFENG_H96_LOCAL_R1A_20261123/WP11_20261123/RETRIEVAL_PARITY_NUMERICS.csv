@@ -1,0 +1,5 @@
+channels,train_mask,candidates,topm_order_exact,topm_score_maxdiff,softmax_maxdiff,value_maxdiff
+1,True,2685,True,0,0,0
+1,False,2685,True,0,0,0
+3,True,2685,True,0,0,0
+3,False,2685,True,0,0,0

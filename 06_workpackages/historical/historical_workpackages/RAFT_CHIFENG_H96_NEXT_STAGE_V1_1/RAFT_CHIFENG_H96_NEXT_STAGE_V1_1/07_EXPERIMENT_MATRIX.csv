@@ -1,0 +1,11 @@
+﻿Stage,ID,Task,Model/Change,Purpose,Current authorization
+WP12-PRE,A,Weather asset/time audit,No model change,"Verify source, variables, units, native frequency, NWP and data boundary",Read-only allowed
+WP12-PRE,B,H96 and WP11 identity audit,Frozen RAFT-Uni/Multi,Verify code/weights/configs/interfaces,Read-only allowed
+WP13,I0,P,Current RAFT; exogenous branch zero,Exact frozen RAFT reference,Preparation only; fit separately approved
+WP13,I1,P+C,Same topology and fixed Power-only retrieval,Calendar information gain,Preparation only; fit separately approved
+WP13,I2,P+C+W_hist,Same topology and fixed Power-only retrieval,Historical weather information gain,Preparation only; fit separately approved
+WP13,I3,P+C+W_hist+W_future Oracle,Same topology and fixed Power-only retrieval,Oracle future weather upper-bound gain,Preparation only; fit separately approved
+WP14,W0-W4,Power / historical weather / future Oracle / combined / cold-state views,Multiview retrieval,Weather-conditioned case retrieval,Design and synthetic tests only
+WP14,S1,6h/24h/72h process spans; 168h optional,Aligned Key-Value windows,Process-span retrieval,Design and synthetic tests only
+WP15,T0-T3,Global only / fixed retrieval / reliability gate / cold-state gate,Target-specific gate,Trusted knowledge transfer and fallback,Design and synthetic tests only
+WP16,A-G,Post-adaptation retrieval audit and ablations,Frozen final adapted model,Key-to-Value-to-gain evidence chain,After WP13-WP15 completion

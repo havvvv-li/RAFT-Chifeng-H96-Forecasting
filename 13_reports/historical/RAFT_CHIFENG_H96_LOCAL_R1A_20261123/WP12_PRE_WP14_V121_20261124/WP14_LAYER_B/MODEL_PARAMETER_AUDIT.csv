@@ -1,0 +1,4 @@
+﻿config,capacity,target_heads,parameters
+D1 / power only,32,3,3794
+D4 / standard context,32,3,6897
+D7 / all views,32,3,7537

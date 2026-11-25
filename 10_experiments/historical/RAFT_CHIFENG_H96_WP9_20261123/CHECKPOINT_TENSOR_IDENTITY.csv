@@ -1,0 +1,1441 @@
+﻿fit_id,slot,parameter,dtype,shape,tensor_sha256
+Uni-Wind:96:20:0:full,O,linear_pred.bias,torch.float32,[96],f12eb6952ef2e92273f8cb9f05f83ae77f1cbf462f606065dd7eef3de2510b2b
+Uni-Wind:96:20:0:full,O,linear_pred.weight,torch.float32,"[96, 192]",f5755b4c4867bba68fe9b1d569e7d8363551acda75155e5a6ee49ef5afebec12
+Uni-Wind:96:20:0:full,O,linear_x.bias,torch.float32,[96],a19bc8dc5ad047de8ea093eb8f571a7f4a08f6ea9a8249c99003c99db509f96b
+Uni-Wind:96:20:0:full,O,linear_x.weight,torch.float32,"[96, 96]",153fcf5ee9aaee481ad57057d42a4f92114124f450d26bcb733e2f41af82d26b
+Uni-Wind:96:20:0:full,O,retrieval_pred.0.bias,torch.float32,[96],1aa940e1e6a0dc3285cb4d22191121b84eec3c823aee1572721736fb234063d2
+Uni-Wind:96:20:0:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",77fea1099f732390596b8f3f225bfc8c0e0b07682d4740ce938f2a7627cf0c39
+Uni-Wind:96:20:0:full,O,retrieval_pred.1.bias,torch.float32,[96],1e96ec814b11378c6eeccc19c3c7ea74385f12d67578773b9fe18d3e03a984eb
+Uni-Wind:96:20:0:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",5b2c81b134d1a86ff73f94c3ce58c200ed74e463c24be0f675806378472abe36
+Uni-Wind:96:20:0:full,O,retrieval_pred.2.bias,torch.float32,[96],26a26a8c526b6369b4ea088864617f84cb9e0537d166612f105bf05c9a30053d
+Uni-Wind:96:20:0:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",59968e948bfd9255382891c9fb62e90d22207424e82d365eafe70f0ba74d219b
+Uni-Wind:96:20:0:full,C,linear_pred.bias,torch.float32,[96],f12eb6952ef2e92273f8cb9f05f83ae77f1cbf462f606065dd7eef3de2510b2b
+Uni-Wind:96:20:0:full,C,linear_pred.weight,torch.float32,"[96, 192]",f5755b4c4867bba68fe9b1d569e7d8363551acda75155e5a6ee49ef5afebec12
+Uni-Wind:96:20:0:full,C,linear_x.bias,torch.float32,[96],a19bc8dc5ad047de8ea093eb8f571a7f4a08f6ea9a8249c99003c99db509f96b
+Uni-Wind:96:20:0:full,C,linear_x.weight,torch.float32,"[96, 96]",153fcf5ee9aaee481ad57057d42a4f92114124f450d26bcb733e2f41af82d26b
+Uni-Wind:96:20:0:full,C,retrieval_pred.0.bias,torch.float32,[96],1aa940e1e6a0dc3285cb4d22191121b84eec3c823aee1572721736fb234063d2
+Uni-Wind:96:20:0:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",77fea1099f732390596b8f3f225bfc8c0e0b07682d4740ce938f2a7627cf0c39
+Uni-Wind:96:20:0:full,C,retrieval_pred.1.bias,torch.float32,[96],1e96ec814b11378c6eeccc19c3c7ea74385f12d67578773b9fe18d3e03a984eb
+Uni-Wind:96:20:0:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",5b2c81b134d1a86ff73f94c3ce58c200ed74e463c24be0f675806378472abe36
+Uni-Wind:96:20:0:full,C,retrieval_pred.2.bias,torch.float32,[96],26a26a8c526b6369b4ea088864617f84cb9e0537d166612f105bf05c9a30053d
+Uni-Wind:96:20:0:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",59968e948bfd9255382891c9fb62e90d22207424e82d365eafe70f0ba74d219b
+Uni-Wind:96:20:0:full,final,linear_pred.bias,torch.float32,[96],f12eb6952ef2e92273f8cb9f05f83ae77f1cbf462f606065dd7eef3de2510b2b
+Uni-Wind:96:20:0:full,final,linear_pred.weight,torch.float32,"[96, 192]",f5755b4c4867bba68fe9b1d569e7d8363551acda75155e5a6ee49ef5afebec12
+Uni-Wind:96:20:0:full,final,linear_x.bias,torch.float32,[96],a19bc8dc5ad047de8ea093eb8f571a7f4a08f6ea9a8249c99003c99db509f96b
+Uni-Wind:96:20:0:full,final,linear_x.weight,torch.float32,"[96, 96]",153fcf5ee9aaee481ad57057d42a4f92114124f450d26bcb733e2f41af82d26b
+Uni-Wind:96:20:0:full,final,retrieval_pred.0.bias,torch.float32,[96],1aa940e1e6a0dc3285cb4d22191121b84eec3c823aee1572721736fb234063d2
+Uni-Wind:96:20:0:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",77fea1099f732390596b8f3f225bfc8c0e0b07682d4740ce938f2a7627cf0c39
+Uni-Wind:96:20:0:full,final,retrieval_pred.1.bias,torch.float32,[96],1e96ec814b11378c6eeccc19c3c7ea74385f12d67578773b9fe18d3e03a984eb
+Uni-Wind:96:20:0:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",5b2c81b134d1a86ff73f94c3ce58c200ed74e463c24be0f675806378472abe36
+Uni-Wind:96:20:0:full,final,retrieval_pred.2.bias,torch.float32,[96],26a26a8c526b6369b4ea088864617f84cb9e0537d166612f105bf05c9a30053d
+Uni-Wind:96:20:0:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",59968e948bfd9255382891c9fb62e90d22207424e82d365eafe70f0ba74d219b
+Uni-Wind:96:20:1:full,O,linear_pred.bias,torch.float32,[96],77043d9e6380f1fbdb8686478d12631ad576f4f8ee9e9038e21d90c2ce992e2a
+Uni-Wind:96:20:1:full,O,linear_pred.weight,torch.float32,"[96, 192]",33f9f6b5cda17607cef8b8d3bbb763834cfa95918eacde03b084683d627e3ab4
+Uni-Wind:96:20:1:full,O,linear_x.bias,torch.float32,[96],c3d13bc0349b8ce9370c92c71a54ef8e95898ae489c71d253aafe4b5224b301a
+Uni-Wind:96:20:1:full,O,linear_x.weight,torch.float32,"[96, 96]",cd38231f7634263c67d119bd17b1ebb4034834d3473717b50b8ed3101aea71a6
+Uni-Wind:96:20:1:full,O,retrieval_pred.0.bias,torch.float32,[96],338e2ef7763be208d4671ad18c5bab677c36abdddab1238e2a6fd223ce0165f1
+Uni-Wind:96:20:1:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",ef1bc79e8b775edd6542c6edd2c77a6bf54a248036d09f76ed10b34f3c3968f9
+Uni-Wind:96:20:1:full,O,retrieval_pred.1.bias,torch.float32,[96],feb605283e4f92cac7d4e1aee3c9e392b086d3c2bf64c6f49c8bf10556de869c
+Uni-Wind:96:20:1:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",29ecbc3731a2c71c07b56691f394b60e76424b1b8121e8c2192e8d8aefb56acd
+Uni-Wind:96:20:1:full,O,retrieval_pred.2.bias,torch.float32,[96],b39edb18cffcf9db5bf9f65d714940fa958a670d4c3ef66120f716f6cc96e211
+Uni-Wind:96:20:1:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",34c4c19d37209c35a6c043bc68de6a646d51ae1097dbd91e2d88d5c5ed2c4685
+Uni-Wind:96:20:1:full,C,linear_pred.bias,torch.float32,[96],77043d9e6380f1fbdb8686478d12631ad576f4f8ee9e9038e21d90c2ce992e2a
+Uni-Wind:96:20:1:full,C,linear_pred.weight,torch.float32,"[96, 192]",33f9f6b5cda17607cef8b8d3bbb763834cfa95918eacde03b084683d627e3ab4
+Uni-Wind:96:20:1:full,C,linear_x.bias,torch.float32,[96],c3d13bc0349b8ce9370c92c71a54ef8e95898ae489c71d253aafe4b5224b301a
+Uni-Wind:96:20:1:full,C,linear_x.weight,torch.float32,"[96, 96]",cd38231f7634263c67d119bd17b1ebb4034834d3473717b50b8ed3101aea71a6
+Uni-Wind:96:20:1:full,C,retrieval_pred.0.bias,torch.float32,[96],338e2ef7763be208d4671ad18c5bab677c36abdddab1238e2a6fd223ce0165f1
+Uni-Wind:96:20:1:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",ef1bc79e8b775edd6542c6edd2c77a6bf54a248036d09f76ed10b34f3c3968f9
+Uni-Wind:96:20:1:full,C,retrieval_pred.1.bias,torch.float32,[96],feb605283e4f92cac7d4e1aee3c9e392b086d3c2bf64c6f49c8bf10556de869c
+Uni-Wind:96:20:1:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",29ecbc3731a2c71c07b56691f394b60e76424b1b8121e8c2192e8d8aefb56acd
+Uni-Wind:96:20:1:full,C,retrieval_pred.2.bias,torch.float32,[96],b39edb18cffcf9db5bf9f65d714940fa958a670d4c3ef66120f716f6cc96e211
+Uni-Wind:96:20:1:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",34c4c19d37209c35a6c043bc68de6a646d51ae1097dbd91e2d88d5c5ed2c4685
+Uni-Wind:96:20:1:full,final,linear_pred.bias,torch.float32,[96],77043d9e6380f1fbdb8686478d12631ad576f4f8ee9e9038e21d90c2ce992e2a
+Uni-Wind:96:20:1:full,final,linear_pred.weight,torch.float32,"[96, 192]",33f9f6b5cda17607cef8b8d3bbb763834cfa95918eacde03b084683d627e3ab4
+Uni-Wind:96:20:1:full,final,linear_x.bias,torch.float32,[96],c3d13bc0349b8ce9370c92c71a54ef8e95898ae489c71d253aafe4b5224b301a
+Uni-Wind:96:20:1:full,final,linear_x.weight,torch.float32,"[96, 96]",cd38231f7634263c67d119bd17b1ebb4034834d3473717b50b8ed3101aea71a6
+Uni-Wind:96:20:1:full,final,retrieval_pred.0.bias,torch.float32,[96],338e2ef7763be208d4671ad18c5bab677c36abdddab1238e2a6fd223ce0165f1
+Uni-Wind:96:20:1:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",ef1bc79e8b775edd6542c6edd2c77a6bf54a248036d09f76ed10b34f3c3968f9
+Uni-Wind:96:20:1:full,final,retrieval_pred.1.bias,torch.float32,[96],feb605283e4f92cac7d4e1aee3c9e392b086d3c2bf64c6f49c8bf10556de869c
+Uni-Wind:96:20:1:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",29ecbc3731a2c71c07b56691f394b60e76424b1b8121e8c2192e8d8aefb56acd
+Uni-Wind:96:20:1:full,final,retrieval_pred.2.bias,torch.float32,[96],b39edb18cffcf9db5bf9f65d714940fa958a670d4c3ef66120f716f6cc96e211
+Uni-Wind:96:20:1:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",34c4c19d37209c35a6c043bc68de6a646d51ae1097dbd91e2d88d5c5ed2c4685
+Uni-Wind:96:20:2:full,O,linear_pred.bias,torch.float32,[96],86cae7ab0686034b090f939bd6ecff9c2f353e1001f2e4117537212c8e36f56c
+Uni-Wind:96:20:2:full,O,linear_pred.weight,torch.float32,"[96, 192]",507299a04ff9dbd34644c0f136bfab2666c213fd714b8e885d81a9ebeeb70a7d
+Uni-Wind:96:20:2:full,O,linear_x.bias,torch.float32,[96],7cebaeec2f828b3694e5881469fba634518de124242cd2e81fda0633534b16d1
+Uni-Wind:96:20:2:full,O,linear_x.weight,torch.float32,"[96, 96]",99673adf310ed44fb193245e3df16fcb6b826f7bed03995c823e2854421df5d5
+Uni-Wind:96:20:2:full,O,retrieval_pred.0.bias,torch.float32,[96],1038171366f7e89c1463164c9043c921a17340811b2001420f48df26fef67809
+Uni-Wind:96:20:2:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",67461b1b8923e6dce955bc5afd2eee0be63479725bb861695b0fa55aa382fd74
+Uni-Wind:96:20:2:full,O,retrieval_pred.1.bias,torch.float32,[96],473496f9c6b36a6ee6912ba39c82478b458c77abfe4ba5944dd55f40b88f83c0
+Uni-Wind:96:20:2:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",769e52bec4bbbf72f926cda4b767071a1da7d56903da4b07fdb00a76aac71f2c
+Uni-Wind:96:20:2:full,O,retrieval_pred.2.bias,torch.float32,[96],ebba3421ad1d36c413aa749f9507a7dd821170427f13ad2274cc749cd58bafea
+Uni-Wind:96:20:2:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",a94df560562eb4166645deb7033dd6ac052cb927fc1d0c0d8a7e2ae634ee2eca
+Uni-Wind:96:20:2:full,C,linear_pred.bias,torch.float32,[96],86cae7ab0686034b090f939bd6ecff9c2f353e1001f2e4117537212c8e36f56c
+Uni-Wind:96:20:2:full,C,linear_pred.weight,torch.float32,"[96, 192]",507299a04ff9dbd34644c0f136bfab2666c213fd714b8e885d81a9ebeeb70a7d
+Uni-Wind:96:20:2:full,C,linear_x.bias,torch.float32,[96],7cebaeec2f828b3694e5881469fba634518de124242cd2e81fda0633534b16d1
+Uni-Wind:96:20:2:full,C,linear_x.weight,torch.float32,"[96, 96]",99673adf310ed44fb193245e3df16fcb6b826f7bed03995c823e2854421df5d5
+Uni-Wind:96:20:2:full,C,retrieval_pred.0.bias,torch.float32,[96],1038171366f7e89c1463164c9043c921a17340811b2001420f48df26fef67809
+Uni-Wind:96:20:2:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",67461b1b8923e6dce955bc5afd2eee0be63479725bb861695b0fa55aa382fd74
+Uni-Wind:96:20:2:full,C,retrieval_pred.1.bias,torch.float32,[96],473496f9c6b36a6ee6912ba39c82478b458c77abfe4ba5944dd55f40b88f83c0
+Uni-Wind:96:20:2:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",769e52bec4bbbf72f926cda4b767071a1da7d56903da4b07fdb00a76aac71f2c
+Uni-Wind:96:20:2:full,C,retrieval_pred.2.bias,torch.float32,[96],ebba3421ad1d36c413aa749f9507a7dd821170427f13ad2274cc749cd58bafea
+Uni-Wind:96:20:2:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",a94df560562eb4166645deb7033dd6ac052cb927fc1d0c0d8a7e2ae634ee2eca
+Uni-Wind:96:20:2:full,final,linear_pred.bias,torch.float32,[96],86cae7ab0686034b090f939bd6ecff9c2f353e1001f2e4117537212c8e36f56c
+Uni-Wind:96:20:2:full,final,linear_pred.weight,torch.float32,"[96, 192]",507299a04ff9dbd34644c0f136bfab2666c213fd714b8e885d81a9ebeeb70a7d
+Uni-Wind:96:20:2:full,final,linear_x.bias,torch.float32,[96],7cebaeec2f828b3694e5881469fba634518de124242cd2e81fda0633534b16d1
+Uni-Wind:96:20:2:full,final,linear_x.weight,torch.float32,"[96, 96]",99673adf310ed44fb193245e3df16fcb6b826f7bed03995c823e2854421df5d5
+Uni-Wind:96:20:2:full,final,retrieval_pred.0.bias,torch.float32,[96],1038171366f7e89c1463164c9043c921a17340811b2001420f48df26fef67809
+Uni-Wind:96:20:2:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",67461b1b8923e6dce955bc5afd2eee0be63479725bb861695b0fa55aa382fd74
+Uni-Wind:96:20:2:full,final,retrieval_pred.1.bias,torch.float32,[96],473496f9c6b36a6ee6912ba39c82478b458c77abfe4ba5944dd55f40b88f83c0
+Uni-Wind:96:20:2:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",769e52bec4bbbf72f926cda4b767071a1da7d56903da4b07fdb00a76aac71f2c
+Uni-Wind:96:20:2:full,final,retrieval_pred.2.bias,torch.float32,[96],ebba3421ad1d36c413aa749f9507a7dd821170427f13ad2274cc749cd58bafea
+Uni-Wind:96:20:2:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",a94df560562eb4166645deb7033dd6ac052cb927fc1d0c0d8a7e2ae634ee2eca
+Uni-Wind:192:20:0:full,O,linear_pred.bias,torch.float32,[96],30daf5dc17094b17bb8f785e0410c2a24f2092da99d0cded78d809465996fbb8
+Uni-Wind:192:20:0:full,O,linear_pred.weight,torch.float32,"[96, 192]",d52850de4fcd151692948dd1c2a145707f437bcad5740d3311c66a668a4fc9a8
+Uni-Wind:192:20:0:full,O,linear_x.bias,torch.float32,[96],97585b0e428251d7275dc5b5bce1218c31fcaba9a67032d54b5d35993e1a023f
+Uni-Wind:192:20:0:full,O,linear_x.weight,torch.float32,"[96, 192]",20d1a7734672b6827cea305ef20f2951be137d7cea69b96952b813fd9fdf0fc4
+Uni-Wind:192:20:0:full,O,retrieval_pred.0.bias,torch.float32,[96],aafb3bdf2abf965c49eca7665289c70d670bbc5239277140ba6387bd8209e56f
+Uni-Wind:192:20:0:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",43b8ec7482b3e3c0390d752c3b795e32c256dd150ab011ae1ba85738a64d5c8a
+Uni-Wind:192:20:0:full,O,retrieval_pred.1.bias,torch.float32,[96],f037ffc304bdfdea0518155689953950c3c9241e6e9a7fb603e30116292b87ea
+Uni-Wind:192:20:0:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",8d34d2492724bfb6e0e81ee7a9006d3bc4c570a3e86c3236cfb4a58443bc2646
+Uni-Wind:192:20:0:full,O,retrieval_pred.2.bias,torch.float32,[96],f3bd9dcdcbb569240430b1334c27893d3ec91abc9cb762fbf84d5a6d27620e11
+Uni-Wind:192:20:0:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",230b36548787f47a19b7129fd60a468448987fddda5cfdb00573230c259da440
+Uni-Wind:192:20:0:full,C,linear_pred.bias,torch.float32,[96],30daf5dc17094b17bb8f785e0410c2a24f2092da99d0cded78d809465996fbb8
+Uni-Wind:192:20:0:full,C,linear_pred.weight,torch.float32,"[96, 192]",d52850de4fcd151692948dd1c2a145707f437bcad5740d3311c66a668a4fc9a8
+Uni-Wind:192:20:0:full,C,linear_x.bias,torch.float32,[96],97585b0e428251d7275dc5b5bce1218c31fcaba9a67032d54b5d35993e1a023f
+Uni-Wind:192:20:0:full,C,linear_x.weight,torch.float32,"[96, 192]",20d1a7734672b6827cea305ef20f2951be137d7cea69b96952b813fd9fdf0fc4
+Uni-Wind:192:20:0:full,C,retrieval_pred.0.bias,torch.float32,[96],aafb3bdf2abf965c49eca7665289c70d670bbc5239277140ba6387bd8209e56f
+Uni-Wind:192:20:0:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",43b8ec7482b3e3c0390d752c3b795e32c256dd150ab011ae1ba85738a64d5c8a
+Uni-Wind:192:20:0:full,C,retrieval_pred.1.bias,torch.float32,[96],f037ffc304bdfdea0518155689953950c3c9241e6e9a7fb603e30116292b87ea
+Uni-Wind:192:20:0:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",8d34d2492724bfb6e0e81ee7a9006d3bc4c570a3e86c3236cfb4a58443bc2646
+Uni-Wind:192:20:0:full,C,retrieval_pred.2.bias,torch.float32,[96],f3bd9dcdcbb569240430b1334c27893d3ec91abc9cb762fbf84d5a6d27620e11
+Uni-Wind:192:20:0:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",230b36548787f47a19b7129fd60a468448987fddda5cfdb00573230c259da440
+Uni-Wind:192:20:0:full,final,linear_pred.bias,torch.float32,[96],30daf5dc17094b17bb8f785e0410c2a24f2092da99d0cded78d809465996fbb8
+Uni-Wind:192:20:0:full,final,linear_pred.weight,torch.float32,"[96, 192]",d52850de4fcd151692948dd1c2a145707f437bcad5740d3311c66a668a4fc9a8
+Uni-Wind:192:20:0:full,final,linear_x.bias,torch.float32,[96],97585b0e428251d7275dc5b5bce1218c31fcaba9a67032d54b5d35993e1a023f
+Uni-Wind:192:20:0:full,final,linear_x.weight,torch.float32,"[96, 192]",20d1a7734672b6827cea305ef20f2951be137d7cea69b96952b813fd9fdf0fc4
+Uni-Wind:192:20:0:full,final,retrieval_pred.0.bias,torch.float32,[96],aafb3bdf2abf965c49eca7665289c70d670bbc5239277140ba6387bd8209e56f
+Uni-Wind:192:20:0:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",43b8ec7482b3e3c0390d752c3b795e32c256dd150ab011ae1ba85738a64d5c8a
+Uni-Wind:192:20:0:full,final,retrieval_pred.1.bias,torch.float32,[96],f037ffc304bdfdea0518155689953950c3c9241e6e9a7fb603e30116292b87ea
+Uni-Wind:192:20:0:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",8d34d2492724bfb6e0e81ee7a9006d3bc4c570a3e86c3236cfb4a58443bc2646
+Uni-Wind:192:20:0:full,final,retrieval_pred.2.bias,torch.float32,[96],f3bd9dcdcbb569240430b1334c27893d3ec91abc9cb762fbf84d5a6d27620e11
+Uni-Wind:192:20:0:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",230b36548787f47a19b7129fd60a468448987fddda5cfdb00573230c259da440
+Uni-Wind:192:20:1:full,O,linear_pred.bias,torch.float32,[96],46bed5fe3740ab1b13746920c80d45df60bf7397fb81edf5469e1b1b093a8719
+Uni-Wind:192:20:1:full,O,linear_pred.weight,torch.float32,"[96, 192]",ebb1d67cbf2ce641beec6912b96b61bd2668a25543e7172994c772f69c07bd71
+Uni-Wind:192:20:1:full,O,linear_x.bias,torch.float32,[96],7865e4014459f5e584434e8f32e51d6ddf780ae5fcca61bef82e937461e2ee3c
+Uni-Wind:192:20:1:full,O,linear_x.weight,torch.float32,"[96, 192]",0dfc1d1a45a1d39839fc0d414373a1da70f15be59d53eb6da08ff09f7c39e4b4
+Uni-Wind:192:20:1:full,O,retrieval_pred.0.bias,torch.float32,[96],a17b488ce4e97cf40605e45b56266d3185139b62cc6d0b1549e15bb7f3cb7a3a
+Uni-Wind:192:20:1:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",d0ac2c7eb335bb5b3964b8790ced25e12a79be630a0b4d8a7ad165d206ae8678
+Uni-Wind:192:20:1:full,O,retrieval_pred.1.bias,torch.float32,[96],1a0c0625c29bd6465c30b4e0cf6f7cc9e84da94f9a6b1adca3d423a9dcc2df55
+Uni-Wind:192:20:1:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",a03ff95ce487cf321f12ee70bb60e746ad9a1c6c1bd138cd4e4fbf4df4fb4084
+Uni-Wind:192:20:1:full,O,retrieval_pred.2.bias,torch.float32,[96],ab64f802c5be7c68c0203c4da1e209d8d25bcebc77afa5f63a60049fa83ab5dc
+Uni-Wind:192:20:1:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",d11fae9a7025e6ee49136e0b07b961e01b9146f0fe3d7e86f2c9c7a85f92a3f4
+Uni-Wind:192:20:1:full,C,linear_pred.bias,torch.float32,[96],46bed5fe3740ab1b13746920c80d45df60bf7397fb81edf5469e1b1b093a8719
+Uni-Wind:192:20:1:full,C,linear_pred.weight,torch.float32,"[96, 192]",ebb1d67cbf2ce641beec6912b96b61bd2668a25543e7172994c772f69c07bd71
+Uni-Wind:192:20:1:full,C,linear_x.bias,torch.float32,[96],7865e4014459f5e584434e8f32e51d6ddf780ae5fcca61bef82e937461e2ee3c
+Uni-Wind:192:20:1:full,C,linear_x.weight,torch.float32,"[96, 192]",0dfc1d1a45a1d39839fc0d414373a1da70f15be59d53eb6da08ff09f7c39e4b4
+Uni-Wind:192:20:1:full,C,retrieval_pred.0.bias,torch.float32,[96],a17b488ce4e97cf40605e45b56266d3185139b62cc6d0b1549e15bb7f3cb7a3a
+Uni-Wind:192:20:1:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",d0ac2c7eb335bb5b3964b8790ced25e12a79be630a0b4d8a7ad165d206ae8678
+Uni-Wind:192:20:1:full,C,retrieval_pred.1.bias,torch.float32,[96],1a0c0625c29bd6465c30b4e0cf6f7cc9e84da94f9a6b1adca3d423a9dcc2df55
+Uni-Wind:192:20:1:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",a03ff95ce487cf321f12ee70bb60e746ad9a1c6c1bd138cd4e4fbf4df4fb4084
+Uni-Wind:192:20:1:full,C,retrieval_pred.2.bias,torch.float32,[96],ab64f802c5be7c68c0203c4da1e209d8d25bcebc77afa5f63a60049fa83ab5dc
+Uni-Wind:192:20:1:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",d11fae9a7025e6ee49136e0b07b961e01b9146f0fe3d7e86f2c9c7a85f92a3f4
+Uni-Wind:192:20:1:full,final,linear_pred.bias,torch.float32,[96],46bed5fe3740ab1b13746920c80d45df60bf7397fb81edf5469e1b1b093a8719
+Uni-Wind:192:20:1:full,final,linear_pred.weight,torch.float32,"[96, 192]",ebb1d67cbf2ce641beec6912b96b61bd2668a25543e7172994c772f69c07bd71
+Uni-Wind:192:20:1:full,final,linear_x.bias,torch.float32,[96],7865e4014459f5e584434e8f32e51d6ddf780ae5fcca61bef82e937461e2ee3c
+Uni-Wind:192:20:1:full,final,linear_x.weight,torch.float32,"[96, 192]",0dfc1d1a45a1d39839fc0d414373a1da70f15be59d53eb6da08ff09f7c39e4b4
+Uni-Wind:192:20:1:full,final,retrieval_pred.0.bias,torch.float32,[96],a17b488ce4e97cf40605e45b56266d3185139b62cc6d0b1549e15bb7f3cb7a3a
+Uni-Wind:192:20:1:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",d0ac2c7eb335bb5b3964b8790ced25e12a79be630a0b4d8a7ad165d206ae8678
+Uni-Wind:192:20:1:full,final,retrieval_pred.1.bias,torch.float32,[96],1a0c0625c29bd6465c30b4e0cf6f7cc9e84da94f9a6b1adca3d423a9dcc2df55
+Uni-Wind:192:20:1:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",a03ff95ce487cf321f12ee70bb60e746ad9a1c6c1bd138cd4e4fbf4df4fb4084
+Uni-Wind:192:20:1:full,final,retrieval_pred.2.bias,torch.float32,[96],ab64f802c5be7c68c0203c4da1e209d8d25bcebc77afa5f63a60049fa83ab5dc
+Uni-Wind:192:20:1:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",d11fae9a7025e6ee49136e0b07b961e01b9146f0fe3d7e86f2c9c7a85f92a3f4
+Uni-Wind:192:20:2:full,O,linear_pred.bias,torch.float32,[96],23fb4fc62279bb5895f37f1752784c37a2120501187c5572ce9b585c7ba54cdb
+Uni-Wind:192:20:2:full,O,linear_pred.weight,torch.float32,"[96, 192]",4c49ea34be896e216dfb0b2cda88d8042d4dce01829f510d47c90d1a3f44a465
+Uni-Wind:192:20:2:full,O,linear_x.bias,torch.float32,[96],00572617e0bb825cd5be0af08f120da5704198e547c27cdae09ada94a14245db
+Uni-Wind:192:20:2:full,O,linear_x.weight,torch.float32,"[96, 192]",b753a8d5fee6ea7128f1b3056ea6099ce2273fb49e98dcc0aef4803a7edb18e8
+Uni-Wind:192:20:2:full,O,retrieval_pred.0.bias,torch.float32,[96],7669d0f03d1eea47ba5f5c05b9cc9d2768e427109d15c4820298838b9edaee9a
+Uni-Wind:192:20:2:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",148e2d26460e2aaa94c52b23c704caa01634a54b932c5092ecc0101434db6dca
+Uni-Wind:192:20:2:full,O,retrieval_pred.1.bias,torch.float32,[96],09c8683b0fcd3737addb4a24c47618805fd0f95767f6b3afe95340eb3ce8d3d6
+Uni-Wind:192:20:2:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",3e4348f81ce622692fa2e401e965c25c205630429c77bf13a59ed15e75867da9
+Uni-Wind:192:20:2:full,O,retrieval_pred.2.bias,torch.float32,[96],b2e064439af23d944c83e5bd99f550e9305fc60e775e9dce182e83668067fc80
+Uni-Wind:192:20:2:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",717e64199d701a56d4285b69721dd1bb3416183449f34d463ef0f77ecff27bf4
+Uni-Wind:192:20:2:full,C,linear_pred.bias,torch.float32,[96],23fb4fc62279bb5895f37f1752784c37a2120501187c5572ce9b585c7ba54cdb
+Uni-Wind:192:20:2:full,C,linear_pred.weight,torch.float32,"[96, 192]",4c49ea34be896e216dfb0b2cda88d8042d4dce01829f510d47c90d1a3f44a465
+Uni-Wind:192:20:2:full,C,linear_x.bias,torch.float32,[96],00572617e0bb825cd5be0af08f120da5704198e547c27cdae09ada94a14245db
+Uni-Wind:192:20:2:full,C,linear_x.weight,torch.float32,"[96, 192]",b753a8d5fee6ea7128f1b3056ea6099ce2273fb49e98dcc0aef4803a7edb18e8
+Uni-Wind:192:20:2:full,C,retrieval_pred.0.bias,torch.float32,[96],7669d0f03d1eea47ba5f5c05b9cc9d2768e427109d15c4820298838b9edaee9a
+Uni-Wind:192:20:2:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",148e2d26460e2aaa94c52b23c704caa01634a54b932c5092ecc0101434db6dca
+Uni-Wind:192:20:2:full,C,retrieval_pred.1.bias,torch.float32,[96],09c8683b0fcd3737addb4a24c47618805fd0f95767f6b3afe95340eb3ce8d3d6
+Uni-Wind:192:20:2:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",3e4348f81ce622692fa2e401e965c25c205630429c77bf13a59ed15e75867da9
+Uni-Wind:192:20:2:full,C,retrieval_pred.2.bias,torch.float32,[96],b2e064439af23d944c83e5bd99f550e9305fc60e775e9dce182e83668067fc80
+Uni-Wind:192:20:2:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",717e64199d701a56d4285b69721dd1bb3416183449f34d463ef0f77ecff27bf4
+Uni-Wind:192:20:2:full,final,linear_pred.bias,torch.float32,[96],23fb4fc62279bb5895f37f1752784c37a2120501187c5572ce9b585c7ba54cdb
+Uni-Wind:192:20:2:full,final,linear_pred.weight,torch.float32,"[96, 192]",4c49ea34be896e216dfb0b2cda88d8042d4dce01829f510d47c90d1a3f44a465
+Uni-Wind:192:20:2:full,final,linear_x.bias,torch.float32,[96],00572617e0bb825cd5be0af08f120da5704198e547c27cdae09ada94a14245db
+Uni-Wind:192:20:2:full,final,linear_x.weight,torch.float32,"[96, 192]",b753a8d5fee6ea7128f1b3056ea6099ce2273fb49e98dcc0aef4803a7edb18e8
+Uni-Wind:192:20:2:full,final,retrieval_pred.0.bias,torch.float32,[96],7669d0f03d1eea47ba5f5c05b9cc9d2768e427109d15c4820298838b9edaee9a
+Uni-Wind:192:20:2:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",148e2d26460e2aaa94c52b23c704caa01634a54b932c5092ecc0101434db6dca
+Uni-Wind:192:20:2:full,final,retrieval_pred.1.bias,torch.float32,[96],09c8683b0fcd3737addb4a24c47618805fd0f95767f6b3afe95340eb3ce8d3d6
+Uni-Wind:192:20:2:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",3e4348f81ce622692fa2e401e965c25c205630429c77bf13a59ed15e75867da9
+Uni-Wind:192:20:2:full,final,retrieval_pred.2.bias,torch.float32,[96],b2e064439af23d944c83e5bd99f550e9305fc60e775e9dce182e83668067fc80
+Uni-Wind:192:20:2:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",717e64199d701a56d4285b69721dd1bb3416183449f34d463ef0f77ecff27bf4
+Uni-Wind:336:20:0:full,O,linear_pred.bias,torch.float32,[96],5830041b64c98c7b00b06332d359335c8a20621e582673e3892a21fbb822d0bf
+Uni-Wind:336:20:0:full,O,linear_pred.weight,torch.float32,"[96, 192]",e6f9a3e4737964916043896368fb5771acdfa44f4117cbbd2c6060e5f0b712ad
+Uni-Wind:336:20:0:full,O,linear_x.bias,torch.float32,[96],7e7eb698451842474170e55ee0d12109df576fac6a627a21b3900cb6121b868c
+Uni-Wind:336:20:0:full,O,linear_x.weight,torch.float32,"[96, 336]",0dbd9931ff1dcf807538e60b723fd3c8072ad9ad449bf8634d1a94331ba9b691
+Uni-Wind:336:20:0:full,O,retrieval_pred.0.bias,torch.float32,[96],00f6d7899507d125117a9cbf771e59813cdeb59352b343a887adbb6703a37835
+Uni-Wind:336:20:0:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",ea4b75b90fe38cd4fa14c22a30e13491d4e6dddbaccf2127ce5f3923da64efa5
+Uni-Wind:336:20:0:full,O,retrieval_pred.1.bias,torch.float32,[96],4250c3c30153b58aa3323e4789d6e51327aa5ca14c2913107d90a7ef5c7cd68c
+Uni-Wind:336:20:0:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",851f013b886b356712d9e14a4894d16df07c14ffff7595b13c0ed26ca54d6884
+Uni-Wind:336:20:0:full,O,retrieval_pred.2.bias,torch.float32,[96],52d58126d32b9ac23edab76172ba44bf9b5fad4807de56bb658d83a185cbfaba
+Uni-Wind:336:20:0:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",23d0c778b5a5c5d58f58e419525ed96a70619b98b159f5ace2a8b2250e2a0924
+Uni-Wind:336:20:0:full,C,linear_pred.bias,torch.float32,[96],5830041b64c98c7b00b06332d359335c8a20621e582673e3892a21fbb822d0bf
+Uni-Wind:336:20:0:full,C,linear_pred.weight,torch.float32,"[96, 192]",e6f9a3e4737964916043896368fb5771acdfa44f4117cbbd2c6060e5f0b712ad
+Uni-Wind:336:20:0:full,C,linear_x.bias,torch.float32,[96],7e7eb698451842474170e55ee0d12109df576fac6a627a21b3900cb6121b868c
+Uni-Wind:336:20:0:full,C,linear_x.weight,torch.float32,"[96, 336]",0dbd9931ff1dcf807538e60b723fd3c8072ad9ad449bf8634d1a94331ba9b691
+Uni-Wind:336:20:0:full,C,retrieval_pred.0.bias,torch.float32,[96],00f6d7899507d125117a9cbf771e59813cdeb59352b343a887adbb6703a37835
+Uni-Wind:336:20:0:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",ea4b75b90fe38cd4fa14c22a30e13491d4e6dddbaccf2127ce5f3923da64efa5
+Uni-Wind:336:20:0:full,C,retrieval_pred.1.bias,torch.float32,[96],4250c3c30153b58aa3323e4789d6e51327aa5ca14c2913107d90a7ef5c7cd68c
+Uni-Wind:336:20:0:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",851f013b886b356712d9e14a4894d16df07c14ffff7595b13c0ed26ca54d6884
+Uni-Wind:336:20:0:full,C,retrieval_pred.2.bias,torch.float32,[96],52d58126d32b9ac23edab76172ba44bf9b5fad4807de56bb658d83a185cbfaba
+Uni-Wind:336:20:0:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",23d0c778b5a5c5d58f58e419525ed96a70619b98b159f5ace2a8b2250e2a0924
+Uni-Wind:336:20:0:full,final,linear_pred.bias,torch.float32,[96],5830041b64c98c7b00b06332d359335c8a20621e582673e3892a21fbb822d0bf
+Uni-Wind:336:20:0:full,final,linear_pred.weight,torch.float32,"[96, 192]",e6f9a3e4737964916043896368fb5771acdfa44f4117cbbd2c6060e5f0b712ad
+Uni-Wind:336:20:0:full,final,linear_x.bias,torch.float32,[96],7e7eb698451842474170e55ee0d12109df576fac6a627a21b3900cb6121b868c
+Uni-Wind:336:20:0:full,final,linear_x.weight,torch.float32,"[96, 336]",0dbd9931ff1dcf807538e60b723fd3c8072ad9ad449bf8634d1a94331ba9b691
+Uni-Wind:336:20:0:full,final,retrieval_pred.0.bias,torch.float32,[96],00f6d7899507d125117a9cbf771e59813cdeb59352b343a887adbb6703a37835
+Uni-Wind:336:20:0:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",ea4b75b90fe38cd4fa14c22a30e13491d4e6dddbaccf2127ce5f3923da64efa5
+Uni-Wind:336:20:0:full,final,retrieval_pred.1.bias,torch.float32,[96],4250c3c30153b58aa3323e4789d6e51327aa5ca14c2913107d90a7ef5c7cd68c
+Uni-Wind:336:20:0:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",851f013b886b356712d9e14a4894d16df07c14ffff7595b13c0ed26ca54d6884
+Uni-Wind:336:20:0:full,final,retrieval_pred.2.bias,torch.float32,[96],52d58126d32b9ac23edab76172ba44bf9b5fad4807de56bb658d83a185cbfaba
+Uni-Wind:336:20:0:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",23d0c778b5a5c5d58f58e419525ed96a70619b98b159f5ace2a8b2250e2a0924
+Uni-Wind:336:20:1:full,O,linear_pred.bias,torch.float32,[96],e3bb6a67cb644f511210b4f67a577f5a8089f156e6cddffeaceff10c08475c9b
+Uni-Wind:336:20:1:full,O,linear_pred.weight,torch.float32,"[96, 192]",c3b2f1cbafaf23e1278f3014f1df40b3fb063854bd452fb00eaeb1b9cf2379a9
+Uni-Wind:336:20:1:full,O,linear_x.bias,torch.float32,[96],9e3e07ee7d11dffc39e4155be8d1e10adc085fe018e46bb6c65320937d1b5ea6
+Uni-Wind:336:20:1:full,O,linear_x.weight,torch.float32,"[96, 336]",61cfe2eb65a33044eb2d54df61a8edc36baaf5fd6405ae92a53069cf3a2f9e9a
+Uni-Wind:336:20:1:full,O,retrieval_pred.0.bias,torch.float32,[96],ac6ec8355c2f8a1f21dc7ee65864e660c09c98133a1452940c646de8520a0c67
+Uni-Wind:336:20:1:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",69758d5b91ddab2c84d55f32e4480211eea6a920d0d45d7bb691000879277b0d
+Uni-Wind:336:20:1:full,O,retrieval_pred.1.bias,torch.float32,[96],ac5f6e71760388a0461609def799243df034f8ab39c54aaf24c0022bdfa20638
+Uni-Wind:336:20:1:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",fec0d6ad5294f81c5aa9b412fea1fc5cfa3450e02554bb2db7b34f9aa7b89135
+Uni-Wind:336:20:1:full,O,retrieval_pred.2.bias,torch.float32,[96],060b936a5c2f8f9481398d84518d8dc90b6f73baa66e20308873fe15f9cdc09b
+Uni-Wind:336:20:1:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",48bda6eb5f6075d4ab3406ee3aa2227b667535e5e223e2be1cf461c91caae115
+Uni-Wind:336:20:1:full,C,linear_pred.bias,torch.float32,[96],e3bb6a67cb644f511210b4f67a577f5a8089f156e6cddffeaceff10c08475c9b
+Uni-Wind:336:20:1:full,C,linear_pred.weight,torch.float32,"[96, 192]",c3b2f1cbafaf23e1278f3014f1df40b3fb063854bd452fb00eaeb1b9cf2379a9
+Uni-Wind:336:20:1:full,C,linear_x.bias,torch.float32,[96],9e3e07ee7d11dffc39e4155be8d1e10adc085fe018e46bb6c65320937d1b5ea6
+Uni-Wind:336:20:1:full,C,linear_x.weight,torch.float32,"[96, 336]",61cfe2eb65a33044eb2d54df61a8edc36baaf5fd6405ae92a53069cf3a2f9e9a
+Uni-Wind:336:20:1:full,C,retrieval_pred.0.bias,torch.float32,[96],ac6ec8355c2f8a1f21dc7ee65864e660c09c98133a1452940c646de8520a0c67
+Uni-Wind:336:20:1:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",69758d5b91ddab2c84d55f32e4480211eea6a920d0d45d7bb691000879277b0d
+Uni-Wind:336:20:1:full,C,retrieval_pred.1.bias,torch.float32,[96],ac5f6e71760388a0461609def799243df034f8ab39c54aaf24c0022bdfa20638
+Uni-Wind:336:20:1:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",fec0d6ad5294f81c5aa9b412fea1fc5cfa3450e02554bb2db7b34f9aa7b89135
+Uni-Wind:336:20:1:full,C,retrieval_pred.2.bias,torch.float32,[96],060b936a5c2f8f9481398d84518d8dc90b6f73baa66e20308873fe15f9cdc09b
+Uni-Wind:336:20:1:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",48bda6eb5f6075d4ab3406ee3aa2227b667535e5e223e2be1cf461c91caae115
+Uni-Wind:336:20:1:full,final,linear_pred.bias,torch.float32,[96],e3bb6a67cb644f511210b4f67a577f5a8089f156e6cddffeaceff10c08475c9b
+Uni-Wind:336:20:1:full,final,linear_pred.weight,torch.float32,"[96, 192]",c3b2f1cbafaf23e1278f3014f1df40b3fb063854bd452fb00eaeb1b9cf2379a9
+Uni-Wind:336:20:1:full,final,linear_x.bias,torch.float32,[96],9e3e07ee7d11dffc39e4155be8d1e10adc085fe018e46bb6c65320937d1b5ea6
+Uni-Wind:336:20:1:full,final,linear_x.weight,torch.float32,"[96, 336]",61cfe2eb65a33044eb2d54df61a8edc36baaf5fd6405ae92a53069cf3a2f9e9a
+Uni-Wind:336:20:1:full,final,retrieval_pred.0.bias,torch.float32,[96],ac6ec8355c2f8a1f21dc7ee65864e660c09c98133a1452940c646de8520a0c67
+Uni-Wind:336:20:1:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",69758d5b91ddab2c84d55f32e4480211eea6a920d0d45d7bb691000879277b0d
+Uni-Wind:336:20:1:full,final,retrieval_pred.1.bias,torch.float32,[96],ac5f6e71760388a0461609def799243df034f8ab39c54aaf24c0022bdfa20638
+Uni-Wind:336:20:1:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",fec0d6ad5294f81c5aa9b412fea1fc5cfa3450e02554bb2db7b34f9aa7b89135
+Uni-Wind:336:20:1:full,final,retrieval_pred.2.bias,torch.float32,[96],060b936a5c2f8f9481398d84518d8dc90b6f73baa66e20308873fe15f9cdc09b
+Uni-Wind:336:20:1:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",48bda6eb5f6075d4ab3406ee3aa2227b667535e5e223e2be1cf461c91caae115
+Uni-Wind:336:20:2:full,O,linear_pred.bias,torch.float32,[96],ff1f1da9f7f2e65a4c0b20d192e63d587c9bd6fc8de5a467d299dd324efa0689
+Uni-Wind:336:20:2:full,O,linear_pred.weight,torch.float32,"[96, 192]",1f062b9fb89e1fdef08ef10fc9f41e09d8a7a1b8aae2a292ec76b9af954a4533
+Uni-Wind:336:20:2:full,O,linear_x.bias,torch.float32,[96],66de0db39389c967e394c47cdf264621e96d9cdb478511544dd7a38235719f57
+Uni-Wind:336:20:2:full,O,linear_x.weight,torch.float32,"[96, 336]",6a75bf7698a1bc5387b22873b28de5989cfdfc6b021f543429917334e589d171
+Uni-Wind:336:20:2:full,O,retrieval_pred.0.bias,torch.float32,[96],86770def914ec8adc051c54da6bab520886f1cda860e21c32eddca9a371116dd
+Uni-Wind:336:20:2:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",cee9b57d129243390cccb5cbdfc6b350383719b7fc047161b41e6c11f873e0bb
+Uni-Wind:336:20:2:full,O,retrieval_pred.1.bias,torch.float32,[96],0b8c4ae616f13f574f821e0f0048f70c4db7bea5e7810d0f9cbd800f883b8aea
+Uni-Wind:336:20:2:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",9a574e188ea62ac401fb022b4226abd7e7ba0caae13b98ae80f6d005b3c62750
+Uni-Wind:336:20:2:full,O,retrieval_pred.2.bias,torch.float32,[96],1f07c8a246c27341174151b887cbd0c4a2fe6e77d5ea4a905e40211a972154b0
+Uni-Wind:336:20:2:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",f6250ae102b1d520507cdc5c097d118997ad6611f13c6814b71039b015064c24
+Uni-Wind:336:20:2:full,C,linear_pred.bias,torch.float32,[96],ff1f1da9f7f2e65a4c0b20d192e63d587c9bd6fc8de5a467d299dd324efa0689
+Uni-Wind:336:20:2:full,C,linear_pred.weight,torch.float32,"[96, 192]",1f062b9fb89e1fdef08ef10fc9f41e09d8a7a1b8aae2a292ec76b9af954a4533
+Uni-Wind:336:20:2:full,C,linear_x.bias,torch.float32,[96],66de0db39389c967e394c47cdf264621e96d9cdb478511544dd7a38235719f57
+Uni-Wind:336:20:2:full,C,linear_x.weight,torch.float32,"[96, 336]",6a75bf7698a1bc5387b22873b28de5989cfdfc6b021f543429917334e589d171
+Uni-Wind:336:20:2:full,C,retrieval_pred.0.bias,torch.float32,[96],86770def914ec8adc051c54da6bab520886f1cda860e21c32eddca9a371116dd
+Uni-Wind:336:20:2:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",cee9b57d129243390cccb5cbdfc6b350383719b7fc047161b41e6c11f873e0bb
+Uni-Wind:336:20:2:full,C,retrieval_pred.1.bias,torch.float32,[96],0b8c4ae616f13f574f821e0f0048f70c4db7bea5e7810d0f9cbd800f883b8aea
+Uni-Wind:336:20:2:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",9a574e188ea62ac401fb022b4226abd7e7ba0caae13b98ae80f6d005b3c62750
+Uni-Wind:336:20:2:full,C,retrieval_pred.2.bias,torch.float32,[96],1f07c8a246c27341174151b887cbd0c4a2fe6e77d5ea4a905e40211a972154b0
+Uni-Wind:336:20:2:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",f6250ae102b1d520507cdc5c097d118997ad6611f13c6814b71039b015064c24
+Uni-Wind:336:20:2:full,final,linear_pred.bias,torch.float32,[96],ff1f1da9f7f2e65a4c0b20d192e63d587c9bd6fc8de5a467d299dd324efa0689
+Uni-Wind:336:20:2:full,final,linear_pred.weight,torch.float32,"[96, 192]",1f062b9fb89e1fdef08ef10fc9f41e09d8a7a1b8aae2a292ec76b9af954a4533
+Uni-Wind:336:20:2:full,final,linear_x.bias,torch.float32,[96],66de0db39389c967e394c47cdf264621e96d9cdb478511544dd7a38235719f57
+Uni-Wind:336:20:2:full,final,linear_x.weight,torch.float32,"[96, 336]",6a75bf7698a1bc5387b22873b28de5989cfdfc6b021f543429917334e589d171
+Uni-Wind:336:20:2:full,final,retrieval_pred.0.bias,torch.float32,[96],86770def914ec8adc051c54da6bab520886f1cda860e21c32eddca9a371116dd
+Uni-Wind:336:20:2:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",cee9b57d129243390cccb5cbdfc6b350383719b7fc047161b41e6c11f873e0bb
+Uni-Wind:336:20:2:full,final,retrieval_pred.1.bias,torch.float32,[96],0b8c4ae616f13f574f821e0f0048f70c4db7bea5e7810d0f9cbd800f883b8aea
+Uni-Wind:336:20:2:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",9a574e188ea62ac401fb022b4226abd7e7ba0caae13b98ae80f6d005b3c62750
+Uni-Wind:336:20:2:full,final,retrieval_pred.2.bias,torch.float32,[96],1f07c8a246c27341174151b887cbd0c4a2fe6e77d5ea4a905e40211a972154b0
+Uni-Wind:336:20:2:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",f6250ae102b1d520507cdc5c097d118997ad6611f13c6814b71039b015064c24
+Uni-Wind:720:20:0:full,O,linear_pred.bias,torch.float32,[96],580fd4942321625a0f85b19a09c4964bf2df2bfca7019a4d4b576ccd7a0f6fe9
+Uni-Wind:720:20:0:full,O,linear_pred.weight,torch.float32,"[96, 192]",a59ea988fee02e9e887cdf4daa656de56a513bc30016e536b925fe6e161e9f55
+Uni-Wind:720:20:0:full,O,linear_x.bias,torch.float32,[96],7db34d319a0781ac3bdad11f84130f2f47a16db71033e9adfe9b06150ff30166
+Uni-Wind:720:20:0:full,O,linear_x.weight,torch.float32,"[96, 720]",5c6c6a763a78210851e91d7c8aee49ff34657da5018295213ea825e86a881e9e
+Uni-Wind:720:20:0:full,O,retrieval_pred.0.bias,torch.float32,[96],cac9e126a91dccd1172e31514fbfedbaca309d1bd4f14094c2a97c7d19406e83
+Uni-Wind:720:20:0:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",e4bf8286e8e500174f6ec02e97c8b22fb284f435ddf0b8fe375faf5eaa15a54e
+Uni-Wind:720:20:0:full,O,retrieval_pred.1.bias,torch.float32,[96],efa711686956e051d76cfe34d59be8619bb3fa16c151384c9f881c71a0b27c06
+Uni-Wind:720:20:0:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",3b115e59f692a811b25f79cd24d10264fa19386e6742441c14d3ee0e32045a22
+Uni-Wind:720:20:0:full,O,retrieval_pred.2.bias,torch.float32,[96],86f418481cca0f4b7c5a51fe231823279e311fbc1994e23429aa6ee0babb206d
+Uni-Wind:720:20:0:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",9383dd9b84e7f6043ee29ee82d448fc8f7a4e9f0589dd4b2bc56225c897e42be
+Uni-Wind:720:20:0:full,C,linear_pred.bias,torch.float32,[96],580fd4942321625a0f85b19a09c4964bf2df2bfca7019a4d4b576ccd7a0f6fe9
+Uni-Wind:720:20:0:full,C,linear_pred.weight,torch.float32,"[96, 192]",a59ea988fee02e9e887cdf4daa656de56a513bc30016e536b925fe6e161e9f55
+Uni-Wind:720:20:0:full,C,linear_x.bias,torch.float32,[96],7db34d319a0781ac3bdad11f84130f2f47a16db71033e9adfe9b06150ff30166
+Uni-Wind:720:20:0:full,C,linear_x.weight,torch.float32,"[96, 720]",5c6c6a763a78210851e91d7c8aee49ff34657da5018295213ea825e86a881e9e
+Uni-Wind:720:20:0:full,C,retrieval_pred.0.bias,torch.float32,[96],cac9e126a91dccd1172e31514fbfedbaca309d1bd4f14094c2a97c7d19406e83
+Uni-Wind:720:20:0:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",e4bf8286e8e500174f6ec02e97c8b22fb284f435ddf0b8fe375faf5eaa15a54e
+Uni-Wind:720:20:0:full,C,retrieval_pred.1.bias,torch.float32,[96],efa711686956e051d76cfe34d59be8619bb3fa16c151384c9f881c71a0b27c06
+Uni-Wind:720:20:0:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",3b115e59f692a811b25f79cd24d10264fa19386e6742441c14d3ee0e32045a22
+Uni-Wind:720:20:0:full,C,retrieval_pred.2.bias,torch.float32,[96],86f418481cca0f4b7c5a51fe231823279e311fbc1994e23429aa6ee0babb206d
+Uni-Wind:720:20:0:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",9383dd9b84e7f6043ee29ee82d448fc8f7a4e9f0589dd4b2bc56225c897e42be
+Uni-Wind:720:20:0:full,final,linear_pred.bias,torch.float32,[96],580fd4942321625a0f85b19a09c4964bf2df2bfca7019a4d4b576ccd7a0f6fe9
+Uni-Wind:720:20:0:full,final,linear_pred.weight,torch.float32,"[96, 192]",a59ea988fee02e9e887cdf4daa656de56a513bc30016e536b925fe6e161e9f55
+Uni-Wind:720:20:0:full,final,linear_x.bias,torch.float32,[96],7db34d319a0781ac3bdad11f84130f2f47a16db71033e9adfe9b06150ff30166
+Uni-Wind:720:20:0:full,final,linear_x.weight,torch.float32,"[96, 720]",5c6c6a763a78210851e91d7c8aee49ff34657da5018295213ea825e86a881e9e
+Uni-Wind:720:20:0:full,final,retrieval_pred.0.bias,torch.float32,[96],cac9e126a91dccd1172e31514fbfedbaca309d1bd4f14094c2a97c7d19406e83
+Uni-Wind:720:20:0:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",e4bf8286e8e500174f6ec02e97c8b22fb284f435ddf0b8fe375faf5eaa15a54e
+Uni-Wind:720:20:0:full,final,retrieval_pred.1.bias,torch.float32,[96],efa711686956e051d76cfe34d59be8619bb3fa16c151384c9f881c71a0b27c06
+Uni-Wind:720:20:0:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",3b115e59f692a811b25f79cd24d10264fa19386e6742441c14d3ee0e32045a22
+Uni-Wind:720:20:0:full,final,retrieval_pred.2.bias,torch.float32,[96],86f418481cca0f4b7c5a51fe231823279e311fbc1994e23429aa6ee0babb206d
+Uni-Wind:720:20:0:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",9383dd9b84e7f6043ee29ee82d448fc8f7a4e9f0589dd4b2bc56225c897e42be
+Uni-Wind:720:20:1:full,O,linear_pred.bias,torch.float32,[96],9cd768b088ebed13ad15f4504c67ab15c0327550f9305a346a917abb04b2e5fa
+Uni-Wind:720:20:1:full,O,linear_pred.weight,torch.float32,"[96, 192]",9ffe248734aab5aa577f2573e4587c2a4d994b0f079db5a83ee62ba9bcc69949
+Uni-Wind:720:20:1:full,O,linear_x.bias,torch.float32,[96],2be548abf7665af5279f13a77acf7b2dbc05c2c7145a44457bd8fa1cc1e5774d
+Uni-Wind:720:20:1:full,O,linear_x.weight,torch.float32,"[96, 720]",32cc7f826823ac411d2714f4fd0e8d4f90c12f6b7730fd7e5dc67051810e3c80
+Uni-Wind:720:20:1:full,O,retrieval_pred.0.bias,torch.float32,[96],07fcb95845055ce351d20e7fafb0fd4567baae4c738bc7b24447c6d43f26cd59
+Uni-Wind:720:20:1:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",ecabb9cd314474aa0713eb641397f938c16c7bc3ba1f4a2d6a38545fd4e5d298
+Uni-Wind:720:20:1:full,O,retrieval_pred.1.bias,torch.float32,[96],44ca38c3d211776f47973dc52ac8b47563973621884eeb77fc10c3c379f38b1a
+Uni-Wind:720:20:1:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",040ef0393e81ed96cad99c5c30fec6bf504edc9258111702f5081b1f71093b65
+Uni-Wind:720:20:1:full,O,retrieval_pred.2.bias,torch.float32,[96],4b98c289767d739d3d20ff2ab6d5ef85ef1f9a1871e55d5e1ef68560870af648
+Uni-Wind:720:20:1:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",4e7b365e2fa4d3089a542f4ffa58e1fd1e3cd27fdb139671ed51f02e12508773
+Uni-Wind:720:20:1:full,C,linear_pred.bias,torch.float32,[96],9cd768b088ebed13ad15f4504c67ab15c0327550f9305a346a917abb04b2e5fa
+Uni-Wind:720:20:1:full,C,linear_pred.weight,torch.float32,"[96, 192]",9ffe248734aab5aa577f2573e4587c2a4d994b0f079db5a83ee62ba9bcc69949
+Uni-Wind:720:20:1:full,C,linear_x.bias,torch.float32,[96],2be548abf7665af5279f13a77acf7b2dbc05c2c7145a44457bd8fa1cc1e5774d
+Uni-Wind:720:20:1:full,C,linear_x.weight,torch.float32,"[96, 720]",32cc7f826823ac411d2714f4fd0e8d4f90c12f6b7730fd7e5dc67051810e3c80
+Uni-Wind:720:20:1:full,C,retrieval_pred.0.bias,torch.float32,[96],07fcb95845055ce351d20e7fafb0fd4567baae4c738bc7b24447c6d43f26cd59
+Uni-Wind:720:20:1:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",ecabb9cd314474aa0713eb641397f938c16c7bc3ba1f4a2d6a38545fd4e5d298
+Uni-Wind:720:20:1:full,C,retrieval_pred.1.bias,torch.float32,[96],44ca38c3d211776f47973dc52ac8b47563973621884eeb77fc10c3c379f38b1a
+Uni-Wind:720:20:1:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",040ef0393e81ed96cad99c5c30fec6bf504edc9258111702f5081b1f71093b65
+Uni-Wind:720:20:1:full,C,retrieval_pred.2.bias,torch.float32,[96],4b98c289767d739d3d20ff2ab6d5ef85ef1f9a1871e55d5e1ef68560870af648
+Uni-Wind:720:20:1:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",4e7b365e2fa4d3089a542f4ffa58e1fd1e3cd27fdb139671ed51f02e12508773
+Uni-Wind:720:20:1:full,final,linear_pred.bias,torch.float32,[96],9cd768b088ebed13ad15f4504c67ab15c0327550f9305a346a917abb04b2e5fa
+Uni-Wind:720:20:1:full,final,linear_pred.weight,torch.float32,"[96, 192]",9ffe248734aab5aa577f2573e4587c2a4d994b0f079db5a83ee62ba9bcc69949
+Uni-Wind:720:20:1:full,final,linear_x.bias,torch.float32,[96],2be548abf7665af5279f13a77acf7b2dbc05c2c7145a44457bd8fa1cc1e5774d
+Uni-Wind:720:20:1:full,final,linear_x.weight,torch.float32,"[96, 720]",32cc7f826823ac411d2714f4fd0e8d4f90c12f6b7730fd7e5dc67051810e3c80
+Uni-Wind:720:20:1:full,final,retrieval_pred.0.bias,torch.float32,[96],07fcb95845055ce351d20e7fafb0fd4567baae4c738bc7b24447c6d43f26cd59
+Uni-Wind:720:20:1:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",ecabb9cd314474aa0713eb641397f938c16c7bc3ba1f4a2d6a38545fd4e5d298
+Uni-Wind:720:20:1:full,final,retrieval_pred.1.bias,torch.float32,[96],44ca38c3d211776f47973dc52ac8b47563973621884eeb77fc10c3c379f38b1a
+Uni-Wind:720:20:1:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",040ef0393e81ed96cad99c5c30fec6bf504edc9258111702f5081b1f71093b65
+Uni-Wind:720:20:1:full,final,retrieval_pred.2.bias,torch.float32,[96],4b98c289767d739d3d20ff2ab6d5ef85ef1f9a1871e55d5e1ef68560870af648
+Uni-Wind:720:20:1:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",4e7b365e2fa4d3089a542f4ffa58e1fd1e3cd27fdb139671ed51f02e12508773
+Uni-Wind:720:20:2:full,O,linear_pred.bias,torch.float32,[96],d8054510be7db71a325ddc3b6cb87e28c6a483566812c577834c937aff6a20e8
+Uni-Wind:720:20:2:full,O,linear_pred.weight,torch.float32,"[96, 192]",409cc7f349d7db82603f3af510a164bb6abcffde0337a7930882eac32d017bc7
+Uni-Wind:720:20:2:full,O,linear_x.bias,torch.float32,[96],ee06cf53951a5165463d0ad98c3e1014e78fc01e3396f145ec668a865a5c6160
+Uni-Wind:720:20:2:full,O,linear_x.weight,torch.float32,"[96, 720]",28cd673673590993498f35f4e5144cbe39edf2df43dc33a73a82d6b09c4d7167
+Uni-Wind:720:20:2:full,O,retrieval_pred.0.bias,torch.float32,[96],8dc17bd3f03937d2e270374479772e0c50cbf25f5d80fe3c7a9ed63d889cb984
+Uni-Wind:720:20:2:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",10df7349da333cc9f6a5cf11d67f1d65948dd6c0f8c06079b7342c504ed8ab86
+Uni-Wind:720:20:2:full,O,retrieval_pred.1.bias,torch.float32,[96],56f603c9f00afff81d73d76782dfe975b12a79b0ad0b694980432b1e0931d654
+Uni-Wind:720:20:2:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",f581f32e7478ff2f29520cc35a6e2792a63b8da64866251ac26211782cfef9e1
+Uni-Wind:720:20:2:full,O,retrieval_pred.2.bias,torch.float32,[96],19e985ff218cc6ba32074d0892d3af11afd0e3bd9e7df1b163df71c21fc559ea
+Uni-Wind:720:20:2:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",6633fee966ca1a1eec6a3e95543d81817dab9a251a7d37465f2dcd43f49ab8a0
+Uni-Wind:720:20:2:full,C,linear_pred.bias,torch.float32,[96],d8054510be7db71a325ddc3b6cb87e28c6a483566812c577834c937aff6a20e8
+Uni-Wind:720:20:2:full,C,linear_pred.weight,torch.float32,"[96, 192]",409cc7f349d7db82603f3af510a164bb6abcffde0337a7930882eac32d017bc7
+Uni-Wind:720:20:2:full,C,linear_x.bias,torch.float32,[96],ee06cf53951a5165463d0ad98c3e1014e78fc01e3396f145ec668a865a5c6160
+Uni-Wind:720:20:2:full,C,linear_x.weight,torch.float32,"[96, 720]",28cd673673590993498f35f4e5144cbe39edf2df43dc33a73a82d6b09c4d7167
+Uni-Wind:720:20:2:full,C,retrieval_pred.0.bias,torch.float32,[96],8dc17bd3f03937d2e270374479772e0c50cbf25f5d80fe3c7a9ed63d889cb984
+Uni-Wind:720:20:2:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",10df7349da333cc9f6a5cf11d67f1d65948dd6c0f8c06079b7342c504ed8ab86
+Uni-Wind:720:20:2:full,C,retrieval_pred.1.bias,torch.float32,[96],56f603c9f00afff81d73d76782dfe975b12a79b0ad0b694980432b1e0931d654
+Uni-Wind:720:20:2:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",f581f32e7478ff2f29520cc35a6e2792a63b8da64866251ac26211782cfef9e1
+Uni-Wind:720:20:2:full,C,retrieval_pred.2.bias,torch.float32,[96],19e985ff218cc6ba32074d0892d3af11afd0e3bd9e7df1b163df71c21fc559ea
+Uni-Wind:720:20:2:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",6633fee966ca1a1eec6a3e95543d81817dab9a251a7d37465f2dcd43f49ab8a0
+Uni-Wind:720:20:2:full,final,linear_pred.bias,torch.float32,[96],d8054510be7db71a325ddc3b6cb87e28c6a483566812c577834c937aff6a20e8
+Uni-Wind:720:20:2:full,final,linear_pred.weight,torch.float32,"[96, 192]",409cc7f349d7db82603f3af510a164bb6abcffde0337a7930882eac32d017bc7
+Uni-Wind:720:20:2:full,final,linear_x.bias,torch.float32,[96],ee06cf53951a5165463d0ad98c3e1014e78fc01e3396f145ec668a865a5c6160
+Uni-Wind:720:20:2:full,final,linear_x.weight,torch.float32,"[96, 720]",28cd673673590993498f35f4e5144cbe39edf2df43dc33a73a82d6b09c4d7167
+Uni-Wind:720:20:2:full,final,retrieval_pred.0.bias,torch.float32,[96],8dc17bd3f03937d2e270374479772e0c50cbf25f5d80fe3c7a9ed63d889cb984
+Uni-Wind:720:20:2:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",10df7349da333cc9f6a5cf11d67f1d65948dd6c0f8c06079b7342c504ed8ab86
+Uni-Wind:720:20:2:full,final,retrieval_pred.1.bias,torch.float32,[96],56f603c9f00afff81d73d76782dfe975b12a79b0ad0b694980432b1e0931d654
+Uni-Wind:720:20:2:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",f581f32e7478ff2f29520cc35a6e2792a63b8da64866251ac26211782cfef9e1
+Uni-Wind:720:20:2:full,final,retrieval_pred.2.bias,torch.float32,[96],19e985ff218cc6ba32074d0892d3af11afd0e3bd9e7df1b163df71c21fc559ea
+Uni-Wind:720:20:2:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",6633fee966ca1a1eec6a3e95543d81817dab9a251a7d37465f2dcd43f49ab8a0
+Uni-PV:96:20:0:full,O,linear_pred.bias,torch.float32,[96],e0323090abe07f2cffb796f05c9b320fa5c2af9e8be929f41a9c316d4e10e055
+Uni-PV:96:20:0:full,O,linear_pred.weight,torch.float32,"[96, 192]",4c4b30f1b4a746c1cfdba0122a6960fcf9c9f24c922e28f534905ff02d37dbae
+Uni-PV:96:20:0:full,O,linear_x.bias,torch.float32,[96],05bf1c9ab1ba497e556b1593dee926ca2b857f39bddafc092bb373d25a3e3ff5
+Uni-PV:96:20:0:full,O,linear_x.weight,torch.float32,"[96, 96]",a32492d65f0a6d0d8cc812cdb5a40a7309c089725f32252314e14d59ff08ace3
+Uni-PV:96:20:0:full,O,retrieval_pred.0.bias,torch.float32,[96],88e3b52154348666e90ed1f11300238b815219e99182d2eb32a31ba1b5de5f37
+Uni-PV:96:20:0:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",ef86327ce81ad200e5f561010919f8eb3d3ff40ed55094634cd8acf89b4255d2
+Uni-PV:96:20:0:full,O,retrieval_pred.1.bias,torch.float32,[96],108151f68eb0caa0e4638fb2a34476fd9019c25440d4014b0d70875ad435771a
+Uni-PV:96:20:0:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",d6b4a467d7270b035100c4fe22284552449244351e80bb19cec06f277222d9e4
+Uni-PV:96:20:0:full,O,retrieval_pred.2.bias,torch.float32,[96],fde73bcfc6549fa670e0fe509442af2bf44c2f5d043dd811c6eb829ec91235e7
+Uni-PV:96:20:0:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",a32db4773ca11011bed49c608fc9d2c4d50e9dc5f5466c4ecae3cdab18dfbd6e
+Uni-PV:96:20:0:full,C,linear_pred.bias,torch.float32,[96],e0323090abe07f2cffb796f05c9b320fa5c2af9e8be929f41a9c316d4e10e055
+Uni-PV:96:20:0:full,C,linear_pred.weight,torch.float32,"[96, 192]",4c4b30f1b4a746c1cfdba0122a6960fcf9c9f24c922e28f534905ff02d37dbae
+Uni-PV:96:20:0:full,C,linear_x.bias,torch.float32,[96],05bf1c9ab1ba497e556b1593dee926ca2b857f39bddafc092bb373d25a3e3ff5
+Uni-PV:96:20:0:full,C,linear_x.weight,torch.float32,"[96, 96]",a32492d65f0a6d0d8cc812cdb5a40a7309c089725f32252314e14d59ff08ace3
+Uni-PV:96:20:0:full,C,retrieval_pred.0.bias,torch.float32,[96],88e3b52154348666e90ed1f11300238b815219e99182d2eb32a31ba1b5de5f37
+Uni-PV:96:20:0:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",ef86327ce81ad200e5f561010919f8eb3d3ff40ed55094634cd8acf89b4255d2
+Uni-PV:96:20:0:full,C,retrieval_pred.1.bias,torch.float32,[96],108151f68eb0caa0e4638fb2a34476fd9019c25440d4014b0d70875ad435771a
+Uni-PV:96:20:0:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",d6b4a467d7270b035100c4fe22284552449244351e80bb19cec06f277222d9e4
+Uni-PV:96:20:0:full,C,retrieval_pred.2.bias,torch.float32,[96],fde73bcfc6549fa670e0fe509442af2bf44c2f5d043dd811c6eb829ec91235e7
+Uni-PV:96:20:0:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",a32db4773ca11011bed49c608fc9d2c4d50e9dc5f5466c4ecae3cdab18dfbd6e
+Uni-PV:96:20:0:full,final,linear_pred.bias,torch.float32,[96],e0323090abe07f2cffb796f05c9b320fa5c2af9e8be929f41a9c316d4e10e055
+Uni-PV:96:20:0:full,final,linear_pred.weight,torch.float32,"[96, 192]",4c4b30f1b4a746c1cfdba0122a6960fcf9c9f24c922e28f534905ff02d37dbae
+Uni-PV:96:20:0:full,final,linear_x.bias,torch.float32,[96],05bf1c9ab1ba497e556b1593dee926ca2b857f39bddafc092bb373d25a3e3ff5
+Uni-PV:96:20:0:full,final,linear_x.weight,torch.float32,"[96, 96]",a32492d65f0a6d0d8cc812cdb5a40a7309c089725f32252314e14d59ff08ace3
+Uni-PV:96:20:0:full,final,retrieval_pred.0.bias,torch.float32,[96],88e3b52154348666e90ed1f11300238b815219e99182d2eb32a31ba1b5de5f37
+Uni-PV:96:20:0:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",ef86327ce81ad200e5f561010919f8eb3d3ff40ed55094634cd8acf89b4255d2
+Uni-PV:96:20:0:full,final,retrieval_pred.1.bias,torch.float32,[96],108151f68eb0caa0e4638fb2a34476fd9019c25440d4014b0d70875ad435771a
+Uni-PV:96:20:0:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",d6b4a467d7270b035100c4fe22284552449244351e80bb19cec06f277222d9e4
+Uni-PV:96:20:0:full,final,retrieval_pred.2.bias,torch.float32,[96],fde73bcfc6549fa670e0fe509442af2bf44c2f5d043dd811c6eb829ec91235e7
+Uni-PV:96:20:0:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",a32db4773ca11011bed49c608fc9d2c4d50e9dc5f5466c4ecae3cdab18dfbd6e
+Uni-PV:96:20:1:full,O,linear_pred.bias,torch.float32,[96],fcb6a9c46b181ab7dda83877bc2db956606aeeafcbf66bbd95ec1211f20009e3
+Uni-PV:96:20:1:full,O,linear_pred.weight,torch.float32,"[96, 192]",3c9411fd30922c0286d28b2f6f057adb26b37bae3dceddd2912b210d9b67bbbd
+Uni-PV:96:20:1:full,O,linear_x.bias,torch.float32,[96],8d12a591672e8edeecc4bc84c0736d82340fa1ac5a449fb1a78b04b2279e504c
+Uni-PV:96:20:1:full,O,linear_x.weight,torch.float32,"[96, 96]",0cd6b328089c5149a9c9dbabb2cffc29f6c238b4e570c8adc1b0e98fec9dbe83
+Uni-PV:96:20:1:full,O,retrieval_pred.0.bias,torch.float32,[96],aa4e3ed28aee061a1f9e9c7543af9ee0c19ce9c872c070351e5daaceda833266
+Uni-PV:96:20:1:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",669818447353b8e42f990080a40b46beb8de1eb7e24ce616cbdd054951a03b9b
+Uni-PV:96:20:1:full,O,retrieval_pred.1.bias,torch.float32,[96],8071ab879630af434040b23dae897a0e60f6ff24a679d7c3e468038cccf47e9a
+Uni-PV:96:20:1:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",40c1a90f1bfe86377d929014266f2ab9509817e9ccda3681e35f6473c9bc82e6
+Uni-PV:96:20:1:full,O,retrieval_pred.2.bias,torch.float32,[96],cb0a7c24e10d73ce79c14c385fe2213ba0fc1d4e00a5549da1a25bc971af6335
+Uni-PV:96:20:1:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",cc286e6892973d9dd8043932d7459fe5d801d2e31138b1ecad5e255628af8b45
+Uni-PV:96:20:1:full,C,linear_pred.bias,torch.float32,[96],fcb6a9c46b181ab7dda83877bc2db956606aeeafcbf66bbd95ec1211f20009e3
+Uni-PV:96:20:1:full,C,linear_pred.weight,torch.float32,"[96, 192]",3c9411fd30922c0286d28b2f6f057adb26b37bae3dceddd2912b210d9b67bbbd
+Uni-PV:96:20:1:full,C,linear_x.bias,torch.float32,[96],8d12a591672e8edeecc4bc84c0736d82340fa1ac5a449fb1a78b04b2279e504c
+Uni-PV:96:20:1:full,C,linear_x.weight,torch.float32,"[96, 96]",0cd6b328089c5149a9c9dbabb2cffc29f6c238b4e570c8adc1b0e98fec9dbe83
+Uni-PV:96:20:1:full,C,retrieval_pred.0.bias,torch.float32,[96],aa4e3ed28aee061a1f9e9c7543af9ee0c19ce9c872c070351e5daaceda833266
+Uni-PV:96:20:1:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",669818447353b8e42f990080a40b46beb8de1eb7e24ce616cbdd054951a03b9b
+Uni-PV:96:20:1:full,C,retrieval_pred.1.bias,torch.float32,[96],8071ab879630af434040b23dae897a0e60f6ff24a679d7c3e468038cccf47e9a
+Uni-PV:96:20:1:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",40c1a90f1bfe86377d929014266f2ab9509817e9ccda3681e35f6473c9bc82e6
+Uni-PV:96:20:1:full,C,retrieval_pred.2.bias,torch.float32,[96],cb0a7c24e10d73ce79c14c385fe2213ba0fc1d4e00a5549da1a25bc971af6335
+Uni-PV:96:20:1:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",cc286e6892973d9dd8043932d7459fe5d801d2e31138b1ecad5e255628af8b45
+Uni-PV:96:20:1:full,final,linear_pred.bias,torch.float32,[96],fcb6a9c46b181ab7dda83877bc2db956606aeeafcbf66bbd95ec1211f20009e3
+Uni-PV:96:20:1:full,final,linear_pred.weight,torch.float32,"[96, 192]",3c9411fd30922c0286d28b2f6f057adb26b37bae3dceddd2912b210d9b67bbbd
+Uni-PV:96:20:1:full,final,linear_x.bias,torch.float32,[96],8d12a591672e8edeecc4bc84c0736d82340fa1ac5a449fb1a78b04b2279e504c
+Uni-PV:96:20:1:full,final,linear_x.weight,torch.float32,"[96, 96]",0cd6b328089c5149a9c9dbabb2cffc29f6c238b4e570c8adc1b0e98fec9dbe83
+Uni-PV:96:20:1:full,final,retrieval_pred.0.bias,torch.float32,[96],aa4e3ed28aee061a1f9e9c7543af9ee0c19ce9c872c070351e5daaceda833266
+Uni-PV:96:20:1:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",669818447353b8e42f990080a40b46beb8de1eb7e24ce616cbdd054951a03b9b
+Uni-PV:96:20:1:full,final,retrieval_pred.1.bias,torch.float32,[96],8071ab879630af434040b23dae897a0e60f6ff24a679d7c3e468038cccf47e9a
+Uni-PV:96:20:1:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",40c1a90f1bfe86377d929014266f2ab9509817e9ccda3681e35f6473c9bc82e6
+Uni-PV:96:20:1:full,final,retrieval_pred.2.bias,torch.float32,[96],cb0a7c24e10d73ce79c14c385fe2213ba0fc1d4e00a5549da1a25bc971af6335
+Uni-PV:96:20:1:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",cc286e6892973d9dd8043932d7459fe5d801d2e31138b1ecad5e255628af8b45
+Uni-PV:96:20:2:full,O,linear_pred.bias,torch.float32,[96],2d3b515d8636cee1b7777b39d89591d98a1d32afbe6711dd02962e1229041508
+Uni-PV:96:20:2:full,O,linear_pred.weight,torch.float32,"[96, 192]",da372f80e494c7f246b4553658a33cff7632a3e2adf830d8a822b17f52ed47d5
+Uni-PV:96:20:2:full,O,linear_x.bias,torch.float32,[96],9d765f61271c70fd4ff40eb36baba30136d14481f3a5caf69647a6459e12378a
+Uni-PV:96:20:2:full,O,linear_x.weight,torch.float32,"[96, 96]",bcc518a0a074d756eee91e783f2bd4373aa4e3f9100f13e3b3c89d6d61000e7d
+Uni-PV:96:20:2:full,O,retrieval_pred.0.bias,torch.float32,[96],8c9bd217133a4e1bfc8e6b564046e465a41a2db6aaadfbc4a6ee757d3eb61adf
+Uni-PV:96:20:2:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",865b487a2cfbcb4c07f46d188722553d7003ecb28b1ede413d75138c7d4a7ffb
+Uni-PV:96:20:2:full,O,retrieval_pred.1.bias,torch.float32,[96],6edfdfdeec7725bc9507aae2360ee5494a05badbae7354db1f9767d43d0d9a43
+Uni-PV:96:20:2:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",2177b2e65c98eea124e74d87a41049f061c00722ac508abb2a0449fb27bfcdfd
+Uni-PV:96:20:2:full,O,retrieval_pred.2.bias,torch.float32,[96],7cc4131f491f81c612932794e2ca56d57f06fabb28ad61c6c1906021bac55704
+Uni-PV:96:20:2:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",7b531ddeb21bfc8358d79e64619dc4a25ae481d72688bab56d1a70d00edbefe8
+Uni-PV:96:20:2:full,C,linear_pred.bias,torch.float32,[96],2d3b515d8636cee1b7777b39d89591d98a1d32afbe6711dd02962e1229041508
+Uni-PV:96:20:2:full,C,linear_pred.weight,torch.float32,"[96, 192]",da372f80e494c7f246b4553658a33cff7632a3e2adf830d8a822b17f52ed47d5
+Uni-PV:96:20:2:full,C,linear_x.bias,torch.float32,[96],9d765f61271c70fd4ff40eb36baba30136d14481f3a5caf69647a6459e12378a
+Uni-PV:96:20:2:full,C,linear_x.weight,torch.float32,"[96, 96]",bcc518a0a074d756eee91e783f2bd4373aa4e3f9100f13e3b3c89d6d61000e7d
+Uni-PV:96:20:2:full,C,retrieval_pred.0.bias,torch.float32,[96],8c9bd217133a4e1bfc8e6b564046e465a41a2db6aaadfbc4a6ee757d3eb61adf
+Uni-PV:96:20:2:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",865b487a2cfbcb4c07f46d188722553d7003ecb28b1ede413d75138c7d4a7ffb
+Uni-PV:96:20:2:full,C,retrieval_pred.1.bias,torch.float32,[96],6edfdfdeec7725bc9507aae2360ee5494a05badbae7354db1f9767d43d0d9a43
+Uni-PV:96:20:2:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",2177b2e65c98eea124e74d87a41049f061c00722ac508abb2a0449fb27bfcdfd
+Uni-PV:96:20:2:full,C,retrieval_pred.2.bias,torch.float32,[96],7cc4131f491f81c612932794e2ca56d57f06fabb28ad61c6c1906021bac55704
+Uni-PV:96:20:2:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",7b531ddeb21bfc8358d79e64619dc4a25ae481d72688bab56d1a70d00edbefe8
+Uni-PV:96:20:2:full,final,linear_pred.bias,torch.float32,[96],2d3b515d8636cee1b7777b39d89591d98a1d32afbe6711dd02962e1229041508
+Uni-PV:96:20:2:full,final,linear_pred.weight,torch.float32,"[96, 192]",da372f80e494c7f246b4553658a33cff7632a3e2adf830d8a822b17f52ed47d5
+Uni-PV:96:20:2:full,final,linear_x.bias,torch.float32,[96],9d765f61271c70fd4ff40eb36baba30136d14481f3a5caf69647a6459e12378a
+Uni-PV:96:20:2:full,final,linear_x.weight,torch.float32,"[96, 96]",bcc518a0a074d756eee91e783f2bd4373aa4e3f9100f13e3b3c89d6d61000e7d
+Uni-PV:96:20:2:full,final,retrieval_pred.0.bias,torch.float32,[96],8c9bd217133a4e1bfc8e6b564046e465a41a2db6aaadfbc4a6ee757d3eb61adf
+Uni-PV:96:20:2:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",865b487a2cfbcb4c07f46d188722553d7003ecb28b1ede413d75138c7d4a7ffb
+Uni-PV:96:20:2:full,final,retrieval_pred.1.bias,torch.float32,[96],6edfdfdeec7725bc9507aae2360ee5494a05badbae7354db1f9767d43d0d9a43
+Uni-PV:96:20:2:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",2177b2e65c98eea124e74d87a41049f061c00722ac508abb2a0449fb27bfcdfd
+Uni-PV:96:20:2:full,final,retrieval_pred.2.bias,torch.float32,[96],7cc4131f491f81c612932794e2ca56d57f06fabb28ad61c6c1906021bac55704
+Uni-PV:96:20:2:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",7b531ddeb21bfc8358d79e64619dc4a25ae481d72688bab56d1a70d00edbefe8
+Uni-PV:192:20:0:full,O,linear_pred.bias,torch.float32,[96],93730e481cf11a732808f08647a3eae5b6203d786cd1967f811d0d3a005e283f
+Uni-PV:192:20:0:full,O,linear_pred.weight,torch.float32,"[96, 192]",67a100451c7c4283706d5ce68e34db9bf347b57f37731a08029922088471c3fb
+Uni-PV:192:20:0:full,O,linear_x.bias,torch.float32,[96],425166a0cf4f7684be8f742532bd1fa044883f192a749af3a03e3215a46b6798
+Uni-PV:192:20:0:full,O,linear_x.weight,torch.float32,"[96, 192]",abb79070e0e6750f0aeafdf41e4b43f39c2951ad58407c1b91fdf1432d15db8e
+Uni-PV:192:20:0:full,O,retrieval_pred.0.bias,torch.float32,[96],f4f20f47c07c06776418b158bc4ce08c57f82df36a4f74ab69dd52e8eae9b98f
+Uni-PV:192:20:0:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",51a40280512169070a5739413685ca2fe3365aeced7c9f69e73f677f3791f1e2
+Uni-PV:192:20:0:full,O,retrieval_pred.1.bias,torch.float32,[96],84cabb4fc84208aa5c8625bb9e6070c9799d284bad3486022d4a8e62c3a712c3
+Uni-PV:192:20:0:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",6b617eac0834cc01153b4f85c1d2e3462d8e787717872663d8ad70a793a55c4d
+Uni-PV:192:20:0:full,O,retrieval_pred.2.bias,torch.float32,[96],88a1a86774540fdbdd85a15b5aebd38ed2b512801df99dbd665c58d2a10fd745
+Uni-PV:192:20:0:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",7ae3a294aefde8f3a54c2e091749e4fbd7b0d445c700bc0b8100da4bf44c67ac
+Uni-PV:192:20:0:full,C,linear_pred.bias,torch.float32,[96],93730e481cf11a732808f08647a3eae5b6203d786cd1967f811d0d3a005e283f
+Uni-PV:192:20:0:full,C,linear_pred.weight,torch.float32,"[96, 192]",67a100451c7c4283706d5ce68e34db9bf347b57f37731a08029922088471c3fb
+Uni-PV:192:20:0:full,C,linear_x.bias,torch.float32,[96],425166a0cf4f7684be8f742532bd1fa044883f192a749af3a03e3215a46b6798
+Uni-PV:192:20:0:full,C,linear_x.weight,torch.float32,"[96, 192]",abb79070e0e6750f0aeafdf41e4b43f39c2951ad58407c1b91fdf1432d15db8e
+Uni-PV:192:20:0:full,C,retrieval_pred.0.bias,torch.float32,[96],f4f20f47c07c06776418b158bc4ce08c57f82df36a4f74ab69dd52e8eae9b98f
+Uni-PV:192:20:0:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",51a40280512169070a5739413685ca2fe3365aeced7c9f69e73f677f3791f1e2
+Uni-PV:192:20:0:full,C,retrieval_pred.1.bias,torch.float32,[96],84cabb4fc84208aa5c8625bb9e6070c9799d284bad3486022d4a8e62c3a712c3
+Uni-PV:192:20:0:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",6b617eac0834cc01153b4f85c1d2e3462d8e787717872663d8ad70a793a55c4d
+Uni-PV:192:20:0:full,C,retrieval_pred.2.bias,torch.float32,[96],88a1a86774540fdbdd85a15b5aebd38ed2b512801df99dbd665c58d2a10fd745
+Uni-PV:192:20:0:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",7ae3a294aefde8f3a54c2e091749e4fbd7b0d445c700bc0b8100da4bf44c67ac
+Uni-PV:192:20:0:full,final,linear_pred.bias,torch.float32,[96],93730e481cf11a732808f08647a3eae5b6203d786cd1967f811d0d3a005e283f
+Uni-PV:192:20:0:full,final,linear_pred.weight,torch.float32,"[96, 192]",67a100451c7c4283706d5ce68e34db9bf347b57f37731a08029922088471c3fb
+Uni-PV:192:20:0:full,final,linear_x.bias,torch.float32,[96],425166a0cf4f7684be8f742532bd1fa044883f192a749af3a03e3215a46b6798
+Uni-PV:192:20:0:full,final,linear_x.weight,torch.float32,"[96, 192]",abb79070e0e6750f0aeafdf41e4b43f39c2951ad58407c1b91fdf1432d15db8e
+Uni-PV:192:20:0:full,final,retrieval_pred.0.bias,torch.float32,[96],f4f20f47c07c06776418b158bc4ce08c57f82df36a4f74ab69dd52e8eae9b98f
+Uni-PV:192:20:0:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",51a40280512169070a5739413685ca2fe3365aeced7c9f69e73f677f3791f1e2
+Uni-PV:192:20:0:full,final,retrieval_pred.1.bias,torch.float32,[96],84cabb4fc84208aa5c8625bb9e6070c9799d284bad3486022d4a8e62c3a712c3
+Uni-PV:192:20:0:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",6b617eac0834cc01153b4f85c1d2e3462d8e787717872663d8ad70a793a55c4d
+Uni-PV:192:20:0:full,final,retrieval_pred.2.bias,torch.float32,[96],88a1a86774540fdbdd85a15b5aebd38ed2b512801df99dbd665c58d2a10fd745
+Uni-PV:192:20:0:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",7ae3a294aefde8f3a54c2e091749e4fbd7b0d445c700bc0b8100da4bf44c67ac
+Uni-PV:192:20:1:full,O,linear_pred.bias,torch.float32,[96],6a7da5ebc46b35529aebce7f7057e0c9f1cba5a3617f17697256bdfe222eca66
+Uni-PV:192:20:1:full,O,linear_pred.weight,torch.float32,"[96, 192]",faa3b5b85ebdd689069dcea7d3748478633f7538f4b360cbda8975f03240376d
+Uni-PV:192:20:1:full,O,linear_x.bias,torch.float32,[96],212f6a427629e6e974ec221a0613b3c2c374f3ae604d5b1b6f9dae562ba6d541
+Uni-PV:192:20:1:full,O,linear_x.weight,torch.float32,"[96, 192]",a3d35e7d05c781c7c294903e229af7f3f104cdbba177ef69f0e61d0953156e85
+Uni-PV:192:20:1:full,O,retrieval_pred.0.bias,torch.float32,[96],964d6aad65a95ddb8eb5e0128ce5eff0b5642a11d69bc613161095d5bcddacf2
+Uni-PV:192:20:1:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",1fd38856fc43144161149720012b19a45f3297c03efeab1f79f288f4a5002a32
+Uni-PV:192:20:1:full,O,retrieval_pred.1.bias,torch.float32,[96],7230c01a0066fdf7b764aaf84b8dfc992e0437739db81604a8a55eb527b410e0
+Uni-PV:192:20:1:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",af0f6c2ac2a8f1df0c9c8e96e61a2fc50285d6fbabd4208ed6bdc65cea9a337e
+Uni-PV:192:20:1:full,O,retrieval_pred.2.bias,torch.float32,[96],bb73d7fe1dcad2d8c88c15d57e66f359c0a197af53fc4f89d7900c1fdf30027f
+Uni-PV:192:20:1:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",b6f6d4afd5b8c0e368bb7d74b1c85e4bd728b6bbc92dc13cf884c10fb3503845
+Uni-PV:192:20:1:full,C,linear_pred.bias,torch.float32,[96],6a7da5ebc46b35529aebce7f7057e0c9f1cba5a3617f17697256bdfe222eca66
+Uni-PV:192:20:1:full,C,linear_pred.weight,torch.float32,"[96, 192]",faa3b5b85ebdd689069dcea7d3748478633f7538f4b360cbda8975f03240376d
+Uni-PV:192:20:1:full,C,linear_x.bias,torch.float32,[96],212f6a427629e6e974ec221a0613b3c2c374f3ae604d5b1b6f9dae562ba6d541
+Uni-PV:192:20:1:full,C,linear_x.weight,torch.float32,"[96, 192]",a3d35e7d05c781c7c294903e229af7f3f104cdbba177ef69f0e61d0953156e85
+Uni-PV:192:20:1:full,C,retrieval_pred.0.bias,torch.float32,[96],964d6aad65a95ddb8eb5e0128ce5eff0b5642a11d69bc613161095d5bcddacf2
+Uni-PV:192:20:1:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",1fd38856fc43144161149720012b19a45f3297c03efeab1f79f288f4a5002a32
+Uni-PV:192:20:1:full,C,retrieval_pred.1.bias,torch.float32,[96],7230c01a0066fdf7b764aaf84b8dfc992e0437739db81604a8a55eb527b410e0
+Uni-PV:192:20:1:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",af0f6c2ac2a8f1df0c9c8e96e61a2fc50285d6fbabd4208ed6bdc65cea9a337e
+Uni-PV:192:20:1:full,C,retrieval_pred.2.bias,torch.float32,[96],bb73d7fe1dcad2d8c88c15d57e66f359c0a197af53fc4f89d7900c1fdf30027f
+Uni-PV:192:20:1:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",b6f6d4afd5b8c0e368bb7d74b1c85e4bd728b6bbc92dc13cf884c10fb3503845
+Uni-PV:192:20:1:full,final,linear_pred.bias,torch.float32,[96],6a7da5ebc46b35529aebce7f7057e0c9f1cba5a3617f17697256bdfe222eca66
+Uni-PV:192:20:1:full,final,linear_pred.weight,torch.float32,"[96, 192]",faa3b5b85ebdd689069dcea7d3748478633f7538f4b360cbda8975f03240376d
+Uni-PV:192:20:1:full,final,linear_x.bias,torch.float32,[96],212f6a427629e6e974ec221a0613b3c2c374f3ae604d5b1b6f9dae562ba6d541
+Uni-PV:192:20:1:full,final,linear_x.weight,torch.float32,"[96, 192]",a3d35e7d05c781c7c294903e229af7f3f104cdbba177ef69f0e61d0953156e85
+Uni-PV:192:20:1:full,final,retrieval_pred.0.bias,torch.float32,[96],964d6aad65a95ddb8eb5e0128ce5eff0b5642a11d69bc613161095d5bcddacf2
+Uni-PV:192:20:1:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",1fd38856fc43144161149720012b19a45f3297c03efeab1f79f288f4a5002a32
+Uni-PV:192:20:1:full,final,retrieval_pred.1.bias,torch.float32,[96],7230c01a0066fdf7b764aaf84b8dfc992e0437739db81604a8a55eb527b410e0
+Uni-PV:192:20:1:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",af0f6c2ac2a8f1df0c9c8e96e61a2fc50285d6fbabd4208ed6bdc65cea9a337e
+Uni-PV:192:20:1:full,final,retrieval_pred.2.bias,torch.float32,[96],bb73d7fe1dcad2d8c88c15d57e66f359c0a197af53fc4f89d7900c1fdf30027f
+Uni-PV:192:20:1:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",b6f6d4afd5b8c0e368bb7d74b1c85e4bd728b6bbc92dc13cf884c10fb3503845
+Uni-PV:192:20:2:full,O,linear_pred.bias,torch.float32,[96],013dc35c1d8e982651b73ac8402e702143647090c0c8215436b449441ef7e1be
+Uni-PV:192:20:2:full,O,linear_pred.weight,torch.float32,"[96, 192]",d13b3396bba0719848a3190930e6792bb9a85115bd69c228e207d235fae3043e
+Uni-PV:192:20:2:full,O,linear_x.bias,torch.float32,[96],c336ce26577bc9ecdea5d32174188a91768f893a4f25a7eff9d00e19c2ca91e8
+Uni-PV:192:20:2:full,O,linear_x.weight,torch.float32,"[96, 192]",c119a8b552a2b33ec9e6af2ba3dd290ae073e570f10ceb89a8c6431f302abea4
+Uni-PV:192:20:2:full,O,retrieval_pred.0.bias,torch.float32,[96],9135a57208142a90bce9565afe9fa6c9e927deed39b39b02124675da8ee8165e
+Uni-PV:192:20:2:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",94fe7dda7a86152be21abd4ace3f42d050fde5b989e1f538a32a72bad0844e16
+Uni-PV:192:20:2:full,O,retrieval_pred.1.bias,torch.float32,[96],3d8e66b5edb139be019a78680375a0fe67b2560e8bab377c0c644ca856d5b7c8
+Uni-PV:192:20:2:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",f52f12c7f7369a04ffdf70160825e8fe6a577e5ac56446ff21aa55ef5f86e909
+Uni-PV:192:20:2:full,O,retrieval_pred.2.bias,torch.float32,[96],c903c5af49f3c46fdb2ff957aa37138a330bc1b061a4d9d17213f0f1a5302074
+Uni-PV:192:20:2:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",9ce79cecbcc0857503e049721ccf0e7111615ea96cb1a5093a8eb87e9072392c
+Uni-PV:192:20:2:full,C,linear_pred.bias,torch.float32,[96],013dc35c1d8e982651b73ac8402e702143647090c0c8215436b449441ef7e1be
+Uni-PV:192:20:2:full,C,linear_pred.weight,torch.float32,"[96, 192]",d13b3396bba0719848a3190930e6792bb9a85115bd69c228e207d235fae3043e
+Uni-PV:192:20:2:full,C,linear_x.bias,torch.float32,[96],c336ce26577bc9ecdea5d32174188a91768f893a4f25a7eff9d00e19c2ca91e8
+Uni-PV:192:20:2:full,C,linear_x.weight,torch.float32,"[96, 192]",c119a8b552a2b33ec9e6af2ba3dd290ae073e570f10ceb89a8c6431f302abea4
+Uni-PV:192:20:2:full,C,retrieval_pred.0.bias,torch.float32,[96],9135a57208142a90bce9565afe9fa6c9e927deed39b39b02124675da8ee8165e
+Uni-PV:192:20:2:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",94fe7dda7a86152be21abd4ace3f42d050fde5b989e1f538a32a72bad0844e16
+Uni-PV:192:20:2:full,C,retrieval_pred.1.bias,torch.float32,[96],3d8e66b5edb139be019a78680375a0fe67b2560e8bab377c0c644ca856d5b7c8
+Uni-PV:192:20:2:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",f52f12c7f7369a04ffdf70160825e8fe6a577e5ac56446ff21aa55ef5f86e909
+Uni-PV:192:20:2:full,C,retrieval_pred.2.bias,torch.float32,[96],c903c5af49f3c46fdb2ff957aa37138a330bc1b061a4d9d17213f0f1a5302074
+Uni-PV:192:20:2:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",9ce79cecbcc0857503e049721ccf0e7111615ea96cb1a5093a8eb87e9072392c
+Uni-PV:192:20:2:full,final,linear_pred.bias,torch.float32,[96],013dc35c1d8e982651b73ac8402e702143647090c0c8215436b449441ef7e1be
+Uni-PV:192:20:2:full,final,linear_pred.weight,torch.float32,"[96, 192]",d13b3396bba0719848a3190930e6792bb9a85115bd69c228e207d235fae3043e
+Uni-PV:192:20:2:full,final,linear_x.bias,torch.float32,[96],c336ce26577bc9ecdea5d32174188a91768f893a4f25a7eff9d00e19c2ca91e8
+Uni-PV:192:20:2:full,final,linear_x.weight,torch.float32,"[96, 192]",c119a8b552a2b33ec9e6af2ba3dd290ae073e570f10ceb89a8c6431f302abea4
+Uni-PV:192:20:2:full,final,retrieval_pred.0.bias,torch.float32,[96],9135a57208142a90bce9565afe9fa6c9e927deed39b39b02124675da8ee8165e
+Uni-PV:192:20:2:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",94fe7dda7a86152be21abd4ace3f42d050fde5b989e1f538a32a72bad0844e16
+Uni-PV:192:20:2:full,final,retrieval_pred.1.bias,torch.float32,[96],3d8e66b5edb139be019a78680375a0fe67b2560e8bab377c0c644ca856d5b7c8
+Uni-PV:192:20:2:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",f52f12c7f7369a04ffdf70160825e8fe6a577e5ac56446ff21aa55ef5f86e909
+Uni-PV:192:20:2:full,final,retrieval_pred.2.bias,torch.float32,[96],c903c5af49f3c46fdb2ff957aa37138a330bc1b061a4d9d17213f0f1a5302074
+Uni-PV:192:20:2:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",9ce79cecbcc0857503e049721ccf0e7111615ea96cb1a5093a8eb87e9072392c
+Uni-PV:336:20:0:full,O,linear_pred.bias,torch.float32,[96],9fdd6be1aa4096ec5ff226bca9515a38a51c321905692bfe444eb57f4435e945
+Uni-PV:336:20:0:full,O,linear_pred.weight,torch.float32,"[96, 192]",2b5bf025c988a85ee99824ee431de325fa3307dc10e357af8e21244f5a98c458
+Uni-PV:336:20:0:full,O,linear_x.bias,torch.float32,[96],60d31abdd0f7f2b2a4a0aa4a4840f842ef420019772150ec535e0d259143bf33
+Uni-PV:336:20:0:full,O,linear_x.weight,torch.float32,"[96, 336]",0971cdddb87db07dc1e79b5037e3ce7f9d97fdbdba5575b36aed073aa461e67d
+Uni-PV:336:20:0:full,O,retrieval_pred.0.bias,torch.float32,[96],216d872f11f6fbc2c3fb8a14c1266a0b2eba99957224c73311c58b66d7f744dd
+Uni-PV:336:20:0:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",8463189915aa455ad01a23cc116a5fb168ac678d7b22ed3b6f44479690a50e1f
+Uni-PV:336:20:0:full,O,retrieval_pred.1.bias,torch.float32,[96],f3aa4ae1bb99231064dd9b634b340537e766722b9bc5cf3ac09b7f913880b036
+Uni-PV:336:20:0:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",2e768e375a5a4c871c649aab3a5d49be7f6e84e3c374b9d055ac7dd1a39c7c3f
+Uni-PV:336:20:0:full,O,retrieval_pred.2.bias,torch.float32,[96],913b3ddb9c030dc788fcef083e8f6987ebd9a8f7d1391c2304553d744d4d75b5
+Uni-PV:336:20:0:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",6edd77274d8b75152cab3a1852542a23552f379656ac0654fe757c5f1fe33518
+Uni-PV:336:20:0:full,C,linear_pred.bias,torch.float32,[96],9fdd6be1aa4096ec5ff226bca9515a38a51c321905692bfe444eb57f4435e945
+Uni-PV:336:20:0:full,C,linear_pred.weight,torch.float32,"[96, 192]",2b5bf025c988a85ee99824ee431de325fa3307dc10e357af8e21244f5a98c458
+Uni-PV:336:20:0:full,C,linear_x.bias,torch.float32,[96],60d31abdd0f7f2b2a4a0aa4a4840f842ef420019772150ec535e0d259143bf33
+Uni-PV:336:20:0:full,C,linear_x.weight,torch.float32,"[96, 336]",0971cdddb87db07dc1e79b5037e3ce7f9d97fdbdba5575b36aed073aa461e67d
+Uni-PV:336:20:0:full,C,retrieval_pred.0.bias,torch.float32,[96],216d872f11f6fbc2c3fb8a14c1266a0b2eba99957224c73311c58b66d7f744dd
+Uni-PV:336:20:0:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",8463189915aa455ad01a23cc116a5fb168ac678d7b22ed3b6f44479690a50e1f
+Uni-PV:336:20:0:full,C,retrieval_pred.1.bias,torch.float32,[96],f3aa4ae1bb99231064dd9b634b340537e766722b9bc5cf3ac09b7f913880b036
+Uni-PV:336:20:0:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",2e768e375a5a4c871c649aab3a5d49be7f6e84e3c374b9d055ac7dd1a39c7c3f
+Uni-PV:336:20:0:full,C,retrieval_pred.2.bias,torch.float32,[96],913b3ddb9c030dc788fcef083e8f6987ebd9a8f7d1391c2304553d744d4d75b5
+Uni-PV:336:20:0:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",6edd77274d8b75152cab3a1852542a23552f379656ac0654fe757c5f1fe33518
+Uni-PV:336:20:0:full,final,linear_pred.bias,torch.float32,[96],9fdd6be1aa4096ec5ff226bca9515a38a51c321905692bfe444eb57f4435e945
+Uni-PV:336:20:0:full,final,linear_pred.weight,torch.float32,"[96, 192]",2b5bf025c988a85ee99824ee431de325fa3307dc10e357af8e21244f5a98c458
+Uni-PV:336:20:0:full,final,linear_x.bias,torch.float32,[96],60d31abdd0f7f2b2a4a0aa4a4840f842ef420019772150ec535e0d259143bf33
+Uni-PV:336:20:0:full,final,linear_x.weight,torch.float32,"[96, 336]",0971cdddb87db07dc1e79b5037e3ce7f9d97fdbdba5575b36aed073aa461e67d
+Uni-PV:336:20:0:full,final,retrieval_pred.0.bias,torch.float32,[96],216d872f11f6fbc2c3fb8a14c1266a0b2eba99957224c73311c58b66d7f744dd
+Uni-PV:336:20:0:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",8463189915aa455ad01a23cc116a5fb168ac678d7b22ed3b6f44479690a50e1f
+Uni-PV:336:20:0:full,final,retrieval_pred.1.bias,torch.float32,[96],f3aa4ae1bb99231064dd9b634b340537e766722b9bc5cf3ac09b7f913880b036
+Uni-PV:336:20:0:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",2e768e375a5a4c871c649aab3a5d49be7f6e84e3c374b9d055ac7dd1a39c7c3f
+Uni-PV:336:20:0:full,final,retrieval_pred.2.bias,torch.float32,[96],913b3ddb9c030dc788fcef083e8f6987ebd9a8f7d1391c2304553d744d4d75b5
+Uni-PV:336:20:0:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",6edd77274d8b75152cab3a1852542a23552f379656ac0654fe757c5f1fe33518
+Uni-PV:336:20:1:full,O,linear_pred.bias,torch.float32,[96],fad0d1c569ab74b255f62bc1015c01bdd9226b99c07d91dd07538d534d870645
+Uni-PV:336:20:1:full,O,linear_pred.weight,torch.float32,"[96, 192]",3a8870fd679bcefe917763fd609377c38d38fe0f68a28225d65e52e9ade953e1
+Uni-PV:336:20:1:full,O,linear_x.bias,torch.float32,[96],904bde94283cac9a8e74e6b36fdeca50079ff13bc7008175fac5c6c7a072bb48
+Uni-PV:336:20:1:full,O,linear_x.weight,torch.float32,"[96, 336]",c328f0929d5eee41f174f5c8c4840cc335cf58b2d4574a4655be45b7f3c64677
+Uni-PV:336:20:1:full,O,retrieval_pred.0.bias,torch.float32,[96],2f25126733e304f2e4edf9549ad948ed48ee642883dcbfb7a4d5f42619ea409b
+Uni-PV:336:20:1:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",203baabb17864f194b7b3d1c0ac5ae9328c59931b92d516ae15a9938aa41a86c
+Uni-PV:336:20:1:full,O,retrieval_pred.1.bias,torch.float32,[96],a660dd7d5aa91ee3cacbf93e53a1eb8efb6214692531a6a8308a664f5b2af903
+Uni-PV:336:20:1:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",051edd79f2d356ffe6547292fcc4d5ccebc20f39ce236beebca12d9284d696ff
+Uni-PV:336:20:1:full,O,retrieval_pred.2.bias,torch.float32,[96],ad279953ef77300e931a968763b17255c095e2e8e174fb6c4b0139f468e874c3
+Uni-PV:336:20:1:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",c885f9734859f191aa51673fe35232e05461913a33bb04ebb9e284eeacf2c611
+Uni-PV:336:20:1:full,C,linear_pred.bias,torch.float32,[96],fad0d1c569ab74b255f62bc1015c01bdd9226b99c07d91dd07538d534d870645
+Uni-PV:336:20:1:full,C,linear_pred.weight,torch.float32,"[96, 192]",3a8870fd679bcefe917763fd609377c38d38fe0f68a28225d65e52e9ade953e1
+Uni-PV:336:20:1:full,C,linear_x.bias,torch.float32,[96],904bde94283cac9a8e74e6b36fdeca50079ff13bc7008175fac5c6c7a072bb48
+Uni-PV:336:20:1:full,C,linear_x.weight,torch.float32,"[96, 336]",c328f0929d5eee41f174f5c8c4840cc335cf58b2d4574a4655be45b7f3c64677
+Uni-PV:336:20:1:full,C,retrieval_pred.0.bias,torch.float32,[96],2f25126733e304f2e4edf9549ad948ed48ee642883dcbfb7a4d5f42619ea409b
+Uni-PV:336:20:1:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",203baabb17864f194b7b3d1c0ac5ae9328c59931b92d516ae15a9938aa41a86c
+Uni-PV:336:20:1:full,C,retrieval_pred.1.bias,torch.float32,[96],a660dd7d5aa91ee3cacbf93e53a1eb8efb6214692531a6a8308a664f5b2af903
+Uni-PV:336:20:1:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",051edd79f2d356ffe6547292fcc4d5ccebc20f39ce236beebca12d9284d696ff
+Uni-PV:336:20:1:full,C,retrieval_pred.2.bias,torch.float32,[96],ad279953ef77300e931a968763b17255c095e2e8e174fb6c4b0139f468e874c3
+Uni-PV:336:20:1:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",c885f9734859f191aa51673fe35232e05461913a33bb04ebb9e284eeacf2c611
+Uni-PV:336:20:1:full,final,linear_pred.bias,torch.float32,[96],fad0d1c569ab74b255f62bc1015c01bdd9226b99c07d91dd07538d534d870645
+Uni-PV:336:20:1:full,final,linear_pred.weight,torch.float32,"[96, 192]",3a8870fd679bcefe917763fd609377c38d38fe0f68a28225d65e52e9ade953e1
+Uni-PV:336:20:1:full,final,linear_x.bias,torch.float32,[96],904bde94283cac9a8e74e6b36fdeca50079ff13bc7008175fac5c6c7a072bb48
+Uni-PV:336:20:1:full,final,linear_x.weight,torch.float32,"[96, 336]",c328f0929d5eee41f174f5c8c4840cc335cf58b2d4574a4655be45b7f3c64677
+Uni-PV:336:20:1:full,final,retrieval_pred.0.bias,torch.float32,[96],2f25126733e304f2e4edf9549ad948ed48ee642883dcbfb7a4d5f42619ea409b
+Uni-PV:336:20:1:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",203baabb17864f194b7b3d1c0ac5ae9328c59931b92d516ae15a9938aa41a86c
+Uni-PV:336:20:1:full,final,retrieval_pred.1.bias,torch.float32,[96],a660dd7d5aa91ee3cacbf93e53a1eb8efb6214692531a6a8308a664f5b2af903
+Uni-PV:336:20:1:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",051edd79f2d356ffe6547292fcc4d5ccebc20f39ce236beebca12d9284d696ff
+Uni-PV:336:20:1:full,final,retrieval_pred.2.bias,torch.float32,[96],ad279953ef77300e931a968763b17255c095e2e8e174fb6c4b0139f468e874c3
+Uni-PV:336:20:1:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",c885f9734859f191aa51673fe35232e05461913a33bb04ebb9e284eeacf2c611
+Uni-PV:336:20:2:full,O,linear_pred.bias,torch.float32,[96],60a1e74f441b8a1f32afb1014fe6845689fbf685a26407e3d1299d72e93637a9
+Uni-PV:336:20:2:full,O,linear_pred.weight,torch.float32,"[96, 192]",effbd35310320de8e88fa9c1940677dad5b293f761c327fc66b1d3012429af67
+Uni-PV:336:20:2:full,O,linear_x.bias,torch.float32,[96],4cc633bd25591b87a0490b2ab3d21b8812d4713908f0f7987b4ec799d69522ef
+Uni-PV:336:20:2:full,O,linear_x.weight,torch.float32,"[96, 336]",1448d7c92fc6ab07ead9d6d1bae33c13bd90baa1fd14aed9e0f2765a814836e9
+Uni-PV:336:20:2:full,O,retrieval_pred.0.bias,torch.float32,[96],6a58253c46cfda2c66d71a7ddff89aec9ba94c9317da2121de759d44188ea1f5
+Uni-PV:336:20:2:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",70054c53597eb47bedef28a58c9d0d389729c0ce202a76212b71d6fb5ac13e16
+Uni-PV:336:20:2:full,O,retrieval_pred.1.bias,torch.float32,[96],2a5575bbeeb77b89b9019c987d193a99eddae95084b08657f32a9ea9e15cd9fd
+Uni-PV:336:20:2:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",5a27002539eda1f6c8b945b2847830a5bfbffdda19802f3b08ab1983b26e3e96
+Uni-PV:336:20:2:full,O,retrieval_pred.2.bias,torch.float32,[96],8f2bf3831c4d3cfccf1c9cdd2a8faf57235d819af32a35005c6e207f19553245
+Uni-PV:336:20:2:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",32480bc749b243dce14c83bd7c131f490577ef23d57139677fae176d1f57b744
+Uni-PV:336:20:2:full,C,linear_pred.bias,torch.float32,[96],60a1e74f441b8a1f32afb1014fe6845689fbf685a26407e3d1299d72e93637a9
+Uni-PV:336:20:2:full,C,linear_pred.weight,torch.float32,"[96, 192]",effbd35310320de8e88fa9c1940677dad5b293f761c327fc66b1d3012429af67
+Uni-PV:336:20:2:full,C,linear_x.bias,torch.float32,[96],4cc633bd25591b87a0490b2ab3d21b8812d4713908f0f7987b4ec799d69522ef
+Uni-PV:336:20:2:full,C,linear_x.weight,torch.float32,"[96, 336]",1448d7c92fc6ab07ead9d6d1bae33c13bd90baa1fd14aed9e0f2765a814836e9
+Uni-PV:336:20:2:full,C,retrieval_pred.0.bias,torch.float32,[96],6a58253c46cfda2c66d71a7ddff89aec9ba94c9317da2121de759d44188ea1f5
+Uni-PV:336:20:2:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",70054c53597eb47bedef28a58c9d0d389729c0ce202a76212b71d6fb5ac13e16
+Uni-PV:336:20:2:full,C,retrieval_pred.1.bias,torch.float32,[96],2a5575bbeeb77b89b9019c987d193a99eddae95084b08657f32a9ea9e15cd9fd
+Uni-PV:336:20:2:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",5a27002539eda1f6c8b945b2847830a5bfbffdda19802f3b08ab1983b26e3e96
+Uni-PV:336:20:2:full,C,retrieval_pred.2.bias,torch.float32,[96],8f2bf3831c4d3cfccf1c9cdd2a8faf57235d819af32a35005c6e207f19553245
+Uni-PV:336:20:2:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",32480bc749b243dce14c83bd7c131f490577ef23d57139677fae176d1f57b744
+Uni-PV:336:20:2:full,final,linear_pred.bias,torch.float32,[96],60a1e74f441b8a1f32afb1014fe6845689fbf685a26407e3d1299d72e93637a9
+Uni-PV:336:20:2:full,final,linear_pred.weight,torch.float32,"[96, 192]",effbd35310320de8e88fa9c1940677dad5b293f761c327fc66b1d3012429af67
+Uni-PV:336:20:2:full,final,linear_x.bias,torch.float32,[96],4cc633bd25591b87a0490b2ab3d21b8812d4713908f0f7987b4ec799d69522ef
+Uni-PV:336:20:2:full,final,linear_x.weight,torch.float32,"[96, 336]",1448d7c92fc6ab07ead9d6d1bae33c13bd90baa1fd14aed9e0f2765a814836e9
+Uni-PV:336:20:2:full,final,retrieval_pred.0.bias,torch.float32,[96],6a58253c46cfda2c66d71a7ddff89aec9ba94c9317da2121de759d44188ea1f5
+Uni-PV:336:20:2:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",70054c53597eb47bedef28a58c9d0d389729c0ce202a76212b71d6fb5ac13e16
+Uni-PV:336:20:2:full,final,retrieval_pred.1.bias,torch.float32,[96],2a5575bbeeb77b89b9019c987d193a99eddae95084b08657f32a9ea9e15cd9fd
+Uni-PV:336:20:2:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",5a27002539eda1f6c8b945b2847830a5bfbffdda19802f3b08ab1983b26e3e96
+Uni-PV:336:20:2:full,final,retrieval_pred.2.bias,torch.float32,[96],8f2bf3831c4d3cfccf1c9cdd2a8faf57235d819af32a35005c6e207f19553245
+Uni-PV:336:20:2:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",32480bc749b243dce14c83bd7c131f490577ef23d57139677fae176d1f57b744
+Uni-PV:720:20:0:full,O,linear_pred.bias,torch.float32,[96],2920961a2087fc9cf6a0b8c366321be830690e3a97b19894a39126dd89b3487b
+Uni-PV:720:20:0:full,O,linear_pred.weight,torch.float32,"[96, 192]",dfc0acd44123485c4bd594e094582aef1f93ca4df092c8f9165f88d045b00f0d
+Uni-PV:720:20:0:full,O,linear_x.bias,torch.float32,[96],fd257b2f4cacc37b55ae0265d91de58a4e095aa11e445905528c6988472454eb
+Uni-PV:720:20:0:full,O,linear_x.weight,torch.float32,"[96, 720]",585e905465309220eb19f43087d7896ccff921b7dcad38a93940f854b7893b50
+Uni-PV:720:20:0:full,O,retrieval_pred.0.bias,torch.float32,[96],acc793e7d77b163c057d8a76a949096959a75cf5cde876ae75c9e5863f1761ac
+Uni-PV:720:20:0:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",ff179f4d9141512edf65cbd8f9ecd1496f186c7ba439a33790af14ce15159653
+Uni-PV:720:20:0:full,O,retrieval_pred.1.bias,torch.float32,[96],79b4251cca0f72ec11c1c8ba99d466aaf3dcec7bbf87b40e1ebd82ada41dd751
+Uni-PV:720:20:0:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",f84f6ed2078744eba04d0f481e5eb6d3a58c39bdc385131f55ee18241e095449
+Uni-PV:720:20:0:full,O,retrieval_pred.2.bias,torch.float32,[96],d22e4342aefe8e9e0918b97d99b349cfe663c8af6d8b120f69398443a68a2f6d
+Uni-PV:720:20:0:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",21abf68c45bcc83324b23f25363c140dcc3f8ad77510559c14b1ae94fdfb1057
+Uni-PV:720:20:0:full,C,linear_pred.bias,torch.float32,[96],2920961a2087fc9cf6a0b8c366321be830690e3a97b19894a39126dd89b3487b
+Uni-PV:720:20:0:full,C,linear_pred.weight,torch.float32,"[96, 192]",dfc0acd44123485c4bd594e094582aef1f93ca4df092c8f9165f88d045b00f0d
+Uni-PV:720:20:0:full,C,linear_x.bias,torch.float32,[96],fd257b2f4cacc37b55ae0265d91de58a4e095aa11e445905528c6988472454eb
+Uni-PV:720:20:0:full,C,linear_x.weight,torch.float32,"[96, 720]",585e905465309220eb19f43087d7896ccff921b7dcad38a93940f854b7893b50
+Uni-PV:720:20:0:full,C,retrieval_pred.0.bias,torch.float32,[96],acc793e7d77b163c057d8a76a949096959a75cf5cde876ae75c9e5863f1761ac
+Uni-PV:720:20:0:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",ff179f4d9141512edf65cbd8f9ecd1496f186c7ba439a33790af14ce15159653
+Uni-PV:720:20:0:full,C,retrieval_pred.1.bias,torch.float32,[96],79b4251cca0f72ec11c1c8ba99d466aaf3dcec7bbf87b40e1ebd82ada41dd751
+Uni-PV:720:20:0:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",f84f6ed2078744eba04d0f481e5eb6d3a58c39bdc385131f55ee18241e095449
+Uni-PV:720:20:0:full,C,retrieval_pred.2.bias,torch.float32,[96],d22e4342aefe8e9e0918b97d99b349cfe663c8af6d8b120f69398443a68a2f6d
+Uni-PV:720:20:0:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",21abf68c45bcc83324b23f25363c140dcc3f8ad77510559c14b1ae94fdfb1057
+Uni-PV:720:20:0:full,final,linear_pred.bias,torch.float32,[96],2920961a2087fc9cf6a0b8c366321be830690e3a97b19894a39126dd89b3487b
+Uni-PV:720:20:0:full,final,linear_pred.weight,torch.float32,"[96, 192]",dfc0acd44123485c4bd594e094582aef1f93ca4df092c8f9165f88d045b00f0d
+Uni-PV:720:20:0:full,final,linear_x.bias,torch.float32,[96],fd257b2f4cacc37b55ae0265d91de58a4e095aa11e445905528c6988472454eb
+Uni-PV:720:20:0:full,final,linear_x.weight,torch.float32,"[96, 720]",585e905465309220eb19f43087d7896ccff921b7dcad38a93940f854b7893b50
+Uni-PV:720:20:0:full,final,retrieval_pred.0.bias,torch.float32,[96],acc793e7d77b163c057d8a76a949096959a75cf5cde876ae75c9e5863f1761ac
+Uni-PV:720:20:0:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",ff179f4d9141512edf65cbd8f9ecd1496f186c7ba439a33790af14ce15159653
+Uni-PV:720:20:0:full,final,retrieval_pred.1.bias,torch.float32,[96],79b4251cca0f72ec11c1c8ba99d466aaf3dcec7bbf87b40e1ebd82ada41dd751
+Uni-PV:720:20:0:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",f84f6ed2078744eba04d0f481e5eb6d3a58c39bdc385131f55ee18241e095449
+Uni-PV:720:20:0:full,final,retrieval_pred.2.bias,torch.float32,[96],d22e4342aefe8e9e0918b97d99b349cfe663c8af6d8b120f69398443a68a2f6d
+Uni-PV:720:20:0:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",21abf68c45bcc83324b23f25363c140dcc3f8ad77510559c14b1ae94fdfb1057
+Uni-PV:720:20:1:full,O,linear_pred.bias,torch.float32,[96],0c6d558968e139830ed1f34f4a795b39943315b5ec55c0aca5ca71e54e667701
+Uni-PV:720:20:1:full,O,linear_pred.weight,torch.float32,"[96, 192]",4b2d316eea050d51437e6f37d77d90ab7b4fcbaf53c8df903a831b2e93978935
+Uni-PV:720:20:1:full,O,linear_x.bias,torch.float32,[96],e1edd2218ead8a5c95e337c6c1db3dc140517b8bfcc59cba1bca557ec56379d0
+Uni-PV:720:20:1:full,O,linear_x.weight,torch.float32,"[96, 720]",57e0b40702a7e3e15fd70436763363b9bfb78c1588fd4a13147d68ba01165359
+Uni-PV:720:20:1:full,O,retrieval_pred.0.bias,torch.float32,[96],c3d7cdddc8b5ce6606d3628b0687f61ebe97402a1c2f0bd525b9a103a496d53e
+Uni-PV:720:20:1:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",3480bd5200063227616627995145baace63f6b731cd11d0041215f25fd334529
+Uni-PV:720:20:1:full,O,retrieval_pred.1.bias,torch.float32,[96],de2e0fe23452a0ed5d5a780e4b604c55c51298b03ad60371cc1acb012dcb5518
+Uni-PV:720:20:1:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",776f9529ba7b6a35ac1260fccbb00c5b03e28ef5e12d894fdb03ebe01da9a045
+Uni-PV:720:20:1:full,O,retrieval_pred.2.bias,torch.float32,[96],425e8d5014393102bb327fa325245b4af71a3a3a6aa3a3293442deedf90c5307
+Uni-PV:720:20:1:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",8debd639f3af27b9789d2ef7038f683f3fb99cef28fe06d2538fb2ec87ecbf6a
+Uni-PV:720:20:1:full,C,linear_pred.bias,torch.float32,[96],0c6d558968e139830ed1f34f4a795b39943315b5ec55c0aca5ca71e54e667701
+Uni-PV:720:20:1:full,C,linear_pred.weight,torch.float32,"[96, 192]",4b2d316eea050d51437e6f37d77d90ab7b4fcbaf53c8df903a831b2e93978935
+Uni-PV:720:20:1:full,C,linear_x.bias,torch.float32,[96],e1edd2218ead8a5c95e337c6c1db3dc140517b8bfcc59cba1bca557ec56379d0
+Uni-PV:720:20:1:full,C,linear_x.weight,torch.float32,"[96, 720]",57e0b40702a7e3e15fd70436763363b9bfb78c1588fd4a13147d68ba01165359
+Uni-PV:720:20:1:full,C,retrieval_pred.0.bias,torch.float32,[96],c3d7cdddc8b5ce6606d3628b0687f61ebe97402a1c2f0bd525b9a103a496d53e
+Uni-PV:720:20:1:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",3480bd5200063227616627995145baace63f6b731cd11d0041215f25fd334529
+Uni-PV:720:20:1:full,C,retrieval_pred.1.bias,torch.float32,[96],de2e0fe23452a0ed5d5a780e4b604c55c51298b03ad60371cc1acb012dcb5518
+Uni-PV:720:20:1:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",776f9529ba7b6a35ac1260fccbb00c5b03e28ef5e12d894fdb03ebe01da9a045
+Uni-PV:720:20:1:full,C,retrieval_pred.2.bias,torch.float32,[96],425e8d5014393102bb327fa325245b4af71a3a3a6aa3a3293442deedf90c5307
+Uni-PV:720:20:1:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",8debd639f3af27b9789d2ef7038f683f3fb99cef28fe06d2538fb2ec87ecbf6a
+Uni-PV:720:20:1:full,final,linear_pred.bias,torch.float32,[96],0c6d558968e139830ed1f34f4a795b39943315b5ec55c0aca5ca71e54e667701
+Uni-PV:720:20:1:full,final,linear_pred.weight,torch.float32,"[96, 192]",4b2d316eea050d51437e6f37d77d90ab7b4fcbaf53c8df903a831b2e93978935
+Uni-PV:720:20:1:full,final,linear_x.bias,torch.float32,[96],e1edd2218ead8a5c95e337c6c1db3dc140517b8bfcc59cba1bca557ec56379d0
+Uni-PV:720:20:1:full,final,linear_x.weight,torch.float32,"[96, 720]",57e0b40702a7e3e15fd70436763363b9bfb78c1588fd4a13147d68ba01165359
+Uni-PV:720:20:1:full,final,retrieval_pred.0.bias,torch.float32,[96],c3d7cdddc8b5ce6606d3628b0687f61ebe97402a1c2f0bd525b9a103a496d53e
+Uni-PV:720:20:1:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",3480bd5200063227616627995145baace63f6b731cd11d0041215f25fd334529
+Uni-PV:720:20:1:full,final,retrieval_pred.1.bias,torch.float32,[96],de2e0fe23452a0ed5d5a780e4b604c55c51298b03ad60371cc1acb012dcb5518
+Uni-PV:720:20:1:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",776f9529ba7b6a35ac1260fccbb00c5b03e28ef5e12d894fdb03ebe01da9a045
+Uni-PV:720:20:1:full,final,retrieval_pred.2.bias,torch.float32,[96],425e8d5014393102bb327fa325245b4af71a3a3a6aa3a3293442deedf90c5307
+Uni-PV:720:20:1:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",8debd639f3af27b9789d2ef7038f683f3fb99cef28fe06d2538fb2ec87ecbf6a
+Uni-PV:720:20:2:full,O,linear_pred.bias,torch.float32,[96],519b3770c15345a806d3affc568cef7fe2cb689e3307abb3adf01e81af5d15a9
+Uni-PV:720:20:2:full,O,linear_pred.weight,torch.float32,"[96, 192]",4edcc34b6fac0eeb5a156ab35cf81b95d58f7b76b8527d80d1b8abb0a16426ac
+Uni-PV:720:20:2:full,O,linear_x.bias,torch.float32,[96],5a07cc46913457ccb790e3b3e5250bd84b458f993124693c9f16edf83393b157
+Uni-PV:720:20:2:full,O,linear_x.weight,torch.float32,"[96, 720]",d4c35d2e807e381bf1b42dcc80d6d38e653314fbc8029b44e5efea8ddb8205eb
+Uni-PV:720:20:2:full,O,retrieval_pred.0.bias,torch.float32,[96],aefaafe7105c951d49c008dede132c1c29b1e8b1990debbfbf967c0b7ad81e06
+Uni-PV:720:20:2:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",2e642d136b99ca70f3fdb9fa702ae9688b50cc5ab58f420316a54a526f0be25b
+Uni-PV:720:20:2:full,O,retrieval_pred.1.bias,torch.float32,[96],53e9e5a914f45e991fe2ee7937203b2d98aefa349c55a196187fec9d1f92a985
+Uni-PV:720:20:2:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",6cd4b70dcdd5fa2191c6fef0aca1d8bc50e22bf25f3177662981a6bcfeda63fa
+Uni-PV:720:20:2:full,O,retrieval_pred.2.bias,torch.float32,[96],e4e5304972519998a0be32f62c51a55219c8394c86f840f8b55d1d09e331b671
+Uni-PV:720:20:2:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",4ec6bcc64ef4c0d622a947b4699de86db6aa930dbcaa934e6be94334b018f613
+Uni-PV:720:20:2:full,C,linear_pred.bias,torch.float32,[96],519b3770c15345a806d3affc568cef7fe2cb689e3307abb3adf01e81af5d15a9
+Uni-PV:720:20:2:full,C,linear_pred.weight,torch.float32,"[96, 192]",4edcc34b6fac0eeb5a156ab35cf81b95d58f7b76b8527d80d1b8abb0a16426ac
+Uni-PV:720:20:2:full,C,linear_x.bias,torch.float32,[96],5a07cc46913457ccb790e3b3e5250bd84b458f993124693c9f16edf83393b157
+Uni-PV:720:20:2:full,C,linear_x.weight,torch.float32,"[96, 720]",d4c35d2e807e381bf1b42dcc80d6d38e653314fbc8029b44e5efea8ddb8205eb
+Uni-PV:720:20:2:full,C,retrieval_pred.0.bias,torch.float32,[96],aefaafe7105c951d49c008dede132c1c29b1e8b1990debbfbf967c0b7ad81e06
+Uni-PV:720:20:2:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",2e642d136b99ca70f3fdb9fa702ae9688b50cc5ab58f420316a54a526f0be25b
+Uni-PV:720:20:2:full,C,retrieval_pred.1.bias,torch.float32,[96],53e9e5a914f45e991fe2ee7937203b2d98aefa349c55a196187fec9d1f92a985
+Uni-PV:720:20:2:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",6cd4b70dcdd5fa2191c6fef0aca1d8bc50e22bf25f3177662981a6bcfeda63fa
+Uni-PV:720:20:2:full,C,retrieval_pred.2.bias,torch.float32,[96],e4e5304972519998a0be32f62c51a55219c8394c86f840f8b55d1d09e331b671
+Uni-PV:720:20:2:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",4ec6bcc64ef4c0d622a947b4699de86db6aa930dbcaa934e6be94334b018f613
+Uni-PV:720:20:2:full,final,linear_pred.bias,torch.float32,[96],519b3770c15345a806d3affc568cef7fe2cb689e3307abb3adf01e81af5d15a9
+Uni-PV:720:20:2:full,final,linear_pred.weight,torch.float32,"[96, 192]",4edcc34b6fac0eeb5a156ab35cf81b95d58f7b76b8527d80d1b8abb0a16426ac
+Uni-PV:720:20:2:full,final,linear_x.bias,torch.float32,[96],5a07cc46913457ccb790e3b3e5250bd84b458f993124693c9f16edf83393b157
+Uni-PV:720:20:2:full,final,linear_x.weight,torch.float32,"[96, 720]",d4c35d2e807e381bf1b42dcc80d6d38e653314fbc8029b44e5efea8ddb8205eb
+Uni-PV:720:20:2:full,final,retrieval_pred.0.bias,torch.float32,[96],aefaafe7105c951d49c008dede132c1c29b1e8b1990debbfbf967c0b7ad81e06
+Uni-PV:720:20:2:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",2e642d136b99ca70f3fdb9fa702ae9688b50cc5ab58f420316a54a526f0be25b
+Uni-PV:720:20:2:full,final,retrieval_pred.1.bias,torch.float32,[96],53e9e5a914f45e991fe2ee7937203b2d98aefa349c55a196187fec9d1f92a985
+Uni-PV:720:20:2:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",6cd4b70dcdd5fa2191c6fef0aca1d8bc50e22bf25f3177662981a6bcfeda63fa
+Uni-PV:720:20:2:full,final,retrieval_pred.2.bias,torch.float32,[96],e4e5304972519998a0be32f62c51a55219c8394c86f840f8b55d1d09e331b671
+Uni-PV:720:20:2:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",4ec6bcc64ef4c0d622a947b4699de86db6aa930dbcaa934e6be94334b018f613
+Uni-Load:96:20:0:full,O,linear_pred.bias,torch.float32,[96],36596ad971aa1e444f3472253d58985e419d7faf49dde4ba6a8535589ed9dc88
+Uni-Load:96:20:0:full,O,linear_pred.weight,torch.float32,"[96, 192]",fcec5f85ae2aceb719c4a0e1f2315a127336b48e560058e4ba64f5e77707002d
+Uni-Load:96:20:0:full,O,linear_x.bias,torch.float32,[96],196ebe65932d9c7c7205017e7b2b40d87ba5917629bb3d4f7c05486b5b1a5758
+Uni-Load:96:20:0:full,O,linear_x.weight,torch.float32,"[96, 96]",f42bbfa61cae66c92d4f7d5c9db789565a1a3bcd526842562f5d91dd2176d049
+Uni-Load:96:20:0:full,O,retrieval_pred.0.bias,torch.float32,[96],2b648f340cb9d788433abd83bbcc176404c894bf157817f4f0fcd4ce30525935
+Uni-Load:96:20:0:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",642b03b8b2f5c69b3aca1456a56ea5be6c8a47bcbcf7c793d321274490e17391
+Uni-Load:96:20:0:full,O,retrieval_pred.1.bias,torch.float32,[96],95168cbc07f077d6d62110e5afc3281f7edd031ee6b89ea14158774838f28ae2
+Uni-Load:96:20:0:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",ff531b3c28421acdfc5fa651f4a3bc576424a86e3205e4be8d111ccf1b0c5f0b
+Uni-Load:96:20:0:full,O,retrieval_pred.2.bias,torch.float32,[96],d31cae370577f9eaddcbc5e83275a625361e42b1d88ab106ed609b6a9df3b314
+Uni-Load:96:20:0:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",2d6b3158d4a0609fc168bdb49587c0d64770b57378c556488feb7ba329cb8348
+Uni-Load:96:20:0:full,C,linear_pred.bias,torch.float32,[96],36596ad971aa1e444f3472253d58985e419d7faf49dde4ba6a8535589ed9dc88
+Uni-Load:96:20:0:full,C,linear_pred.weight,torch.float32,"[96, 192]",fcec5f85ae2aceb719c4a0e1f2315a127336b48e560058e4ba64f5e77707002d
+Uni-Load:96:20:0:full,C,linear_x.bias,torch.float32,[96],196ebe65932d9c7c7205017e7b2b40d87ba5917629bb3d4f7c05486b5b1a5758
+Uni-Load:96:20:0:full,C,linear_x.weight,torch.float32,"[96, 96]",f42bbfa61cae66c92d4f7d5c9db789565a1a3bcd526842562f5d91dd2176d049
+Uni-Load:96:20:0:full,C,retrieval_pred.0.bias,torch.float32,[96],2b648f340cb9d788433abd83bbcc176404c894bf157817f4f0fcd4ce30525935
+Uni-Load:96:20:0:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",642b03b8b2f5c69b3aca1456a56ea5be6c8a47bcbcf7c793d321274490e17391
+Uni-Load:96:20:0:full,C,retrieval_pred.1.bias,torch.float32,[96],95168cbc07f077d6d62110e5afc3281f7edd031ee6b89ea14158774838f28ae2
+Uni-Load:96:20:0:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",ff531b3c28421acdfc5fa651f4a3bc576424a86e3205e4be8d111ccf1b0c5f0b
+Uni-Load:96:20:0:full,C,retrieval_pred.2.bias,torch.float32,[96],d31cae370577f9eaddcbc5e83275a625361e42b1d88ab106ed609b6a9df3b314
+Uni-Load:96:20:0:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",2d6b3158d4a0609fc168bdb49587c0d64770b57378c556488feb7ba329cb8348
+Uni-Load:96:20:0:full,final,linear_pred.bias,torch.float32,[96],36596ad971aa1e444f3472253d58985e419d7faf49dde4ba6a8535589ed9dc88
+Uni-Load:96:20:0:full,final,linear_pred.weight,torch.float32,"[96, 192]",fcec5f85ae2aceb719c4a0e1f2315a127336b48e560058e4ba64f5e77707002d
+Uni-Load:96:20:0:full,final,linear_x.bias,torch.float32,[96],196ebe65932d9c7c7205017e7b2b40d87ba5917629bb3d4f7c05486b5b1a5758
+Uni-Load:96:20:0:full,final,linear_x.weight,torch.float32,"[96, 96]",f42bbfa61cae66c92d4f7d5c9db789565a1a3bcd526842562f5d91dd2176d049
+Uni-Load:96:20:0:full,final,retrieval_pred.0.bias,torch.float32,[96],2b648f340cb9d788433abd83bbcc176404c894bf157817f4f0fcd4ce30525935
+Uni-Load:96:20:0:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",642b03b8b2f5c69b3aca1456a56ea5be6c8a47bcbcf7c793d321274490e17391
+Uni-Load:96:20:0:full,final,retrieval_pred.1.bias,torch.float32,[96],95168cbc07f077d6d62110e5afc3281f7edd031ee6b89ea14158774838f28ae2
+Uni-Load:96:20:0:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",ff531b3c28421acdfc5fa651f4a3bc576424a86e3205e4be8d111ccf1b0c5f0b
+Uni-Load:96:20:0:full,final,retrieval_pred.2.bias,torch.float32,[96],d31cae370577f9eaddcbc5e83275a625361e42b1d88ab106ed609b6a9df3b314
+Uni-Load:96:20:0:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",2d6b3158d4a0609fc168bdb49587c0d64770b57378c556488feb7ba329cb8348
+Uni-Load:96:20:1:full,O,linear_pred.bias,torch.float32,[96],2035116d2b1adc12fbf7bcb5ba7d2548f1c1dd3e4b0e0cffcf0d323ddb852aa2
+Uni-Load:96:20:1:full,O,linear_pred.weight,torch.float32,"[96, 192]",36cc84c13cc5cced4dc17387f5764849486add122958f07c5ab5fa1e530a9d5b
+Uni-Load:96:20:1:full,O,linear_x.bias,torch.float32,[96],e8e61d44d8ab6badfa4822ed9a1cecadf2949b16a2ffc98802f6d87a3445c3ee
+Uni-Load:96:20:1:full,O,linear_x.weight,torch.float32,"[96, 96]",361c535b022dc4ed662bf2539f94e3ce895cbd517aeebb245c4371298673fb92
+Uni-Load:96:20:1:full,O,retrieval_pred.0.bias,torch.float32,[96],e54aae0dd343bc0ede16efdda8a23cd79ec651cba46dbd944470c05032177db6
+Uni-Load:96:20:1:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",b13308f635dc077db8411d53135bfe7ca8f6c93cfb145fcdbd956442e3996a0b
+Uni-Load:96:20:1:full,O,retrieval_pred.1.bias,torch.float32,[96],62474428b5750da4f2f4414a8978e444767c4fda7dfd265b0f8702f885811961
+Uni-Load:96:20:1:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",2960359065c93700995801fc1b45d3fb2773825e9f148e1e92932bed26c95ee4
+Uni-Load:96:20:1:full,O,retrieval_pred.2.bias,torch.float32,[96],c90eb064681e339552b4d295fc73a6973361dc946cd08f342b41ae3f6026686e
+Uni-Load:96:20:1:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",1ad6af9ce851cbf166f9905104bb789130bd01444186afd588eede2a50158de2
+Uni-Load:96:20:1:full,C,linear_pred.bias,torch.float32,[96],2035116d2b1adc12fbf7bcb5ba7d2548f1c1dd3e4b0e0cffcf0d323ddb852aa2
+Uni-Load:96:20:1:full,C,linear_pred.weight,torch.float32,"[96, 192]",36cc84c13cc5cced4dc17387f5764849486add122958f07c5ab5fa1e530a9d5b
+Uni-Load:96:20:1:full,C,linear_x.bias,torch.float32,[96],e8e61d44d8ab6badfa4822ed9a1cecadf2949b16a2ffc98802f6d87a3445c3ee
+Uni-Load:96:20:1:full,C,linear_x.weight,torch.float32,"[96, 96]",361c535b022dc4ed662bf2539f94e3ce895cbd517aeebb245c4371298673fb92
+Uni-Load:96:20:1:full,C,retrieval_pred.0.bias,torch.float32,[96],e54aae0dd343bc0ede16efdda8a23cd79ec651cba46dbd944470c05032177db6
+Uni-Load:96:20:1:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",b13308f635dc077db8411d53135bfe7ca8f6c93cfb145fcdbd956442e3996a0b
+Uni-Load:96:20:1:full,C,retrieval_pred.1.bias,torch.float32,[96],62474428b5750da4f2f4414a8978e444767c4fda7dfd265b0f8702f885811961
+Uni-Load:96:20:1:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",2960359065c93700995801fc1b45d3fb2773825e9f148e1e92932bed26c95ee4
+Uni-Load:96:20:1:full,C,retrieval_pred.2.bias,torch.float32,[96],c90eb064681e339552b4d295fc73a6973361dc946cd08f342b41ae3f6026686e
+Uni-Load:96:20:1:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",1ad6af9ce851cbf166f9905104bb789130bd01444186afd588eede2a50158de2
+Uni-Load:96:20:1:full,final,linear_pred.bias,torch.float32,[96],2035116d2b1adc12fbf7bcb5ba7d2548f1c1dd3e4b0e0cffcf0d323ddb852aa2
+Uni-Load:96:20:1:full,final,linear_pred.weight,torch.float32,"[96, 192]",36cc84c13cc5cced4dc17387f5764849486add122958f07c5ab5fa1e530a9d5b
+Uni-Load:96:20:1:full,final,linear_x.bias,torch.float32,[96],e8e61d44d8ab6badfa4822ed9a1cecadf2949b16a2ffc98802f6d87a3445c3ee
+Uni-Load:96:20:1:full,final,linear_x.weight,torch.float32,"[96, 96]",361c535b022dc4ed662bf2539f94e3ce895cbd517aeebb245c4371298673fb92
+Uni-Load:96:20:1:full,final,retrieval_pred.0.bias,torch.float32,[96],e54aae0dd343bc0ede16efdda8a23cd79ec651cba46dbd944470c05032177db6
+Uni-Load:96:20:1:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",b13308f635dc077db8411d53135bfe7ca8f6c93cfb145fcdbd956442e3996a0b
+Uni-Load:96:20:1:full,final,retrieval_pred.1.bias,torch.float32,[96],62474428b5750da4f2f4414a8978e444767c4fda7dfd265b0f8702f885811961
+Uni-Load:96:20:1:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",2960359065c93700995801fc1b45d3fb2773825e9f148e1e92932bed26c95ee4
+Uni-Load:96:20:1:full,final,retrieval_pred.2.bias,torch.float32,[96],c90eb064681e339552b4d295fc73a6973361dc946cd08f342b41ae3f6026686e
+Uni-Load:96:20:1:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",1ad6af9ce851cbf166f9905104bb789130bd01444186afd588eede2a50158de2
+Uni-Load:96:20:2:full,O,linear_pred.bias,torch.float32,[96],a144c32b7fe340a05c76c61ceb7c7b0474852ca14ccfd144594f3a14baa1be89
+Uni-Load:96:20:2:full,O,linear_pred.weight,torch.float32,"[96, 192]",439bf6e20e267cb0f04b736aa1e7a72a8bcb3f8c9b1521d4018dbb6960b1341a
+Uni-Load:96:20:2:full,O,linear_x.bias,torch.float32,[96],a9ef158cc6817a02ab896f3de4fa04b4146704a4917afa176547ee94c051ad24
+Uni-Load:96:20:2:full,O,linear_x.weight,torch.float32,"[96, 96]",de34b49a8cd2eeadf4664be28c0b51ece6753494d509eb5fab1498674e924718
+Uni-Load:96:20:2:full,O,retrieval_pred.0.bias,torch.float32,[96],8615d7ce88cfbaf0e0d262f0fb5c0d638ed48f89661f9885e5ca014947fdcd5e
+Uni-Load:96:20:2:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",47bd2278b9d9f0657fc6a32937ad2bd13d8c4cd716441eed165de1d2aec9c75c
+Uni-Load:96:20:2:full,O,retrieval_pred.1.bias,torch.float32,[96],4733f2c0c095f8192b12475218a040d8f8442b70ef8c95c057149ca7dae981d0
+Uni-Load:96:20:2:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",8480d8a422f5bf9211d808e81c3fd917a45aec9ce47bcf3dbcd64f2d991ef2a7
+Uni-Load:96:20:2:full,O,retrieval_pred.2.bias,torch.float32,[96],29879749417bd79515f51cc0201b0b475cef10db2c7da9011c37a28d3af11c3c
+Uni-Load:96:20:2:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",e7d7837555b09e9fc0fd7157fbb05589de9de0e0a26b180194f31a5c87f14cb7
+Uni-Load:96:20:2:full,C,linear_pred.bias,torch.float32,[96],a144c32b7fe340a05c76c61ceb7c7b0474852ca14ccfd144594f3a14baa1be89
+Uni-Load:96:20:2:full,C,linear_pred.weight,torch.float32,"[96, 192]",439bf6e20e267cb0f04b736aa1e7a72a8bcb3f8c9b1521d4018dbb6960b1341a
+Uni-Load:96:20:2:full,C,linear_x.bias,torch.float32,[96],a9ef158cc6817a02ab896f3de4fa04b4146704a4917afa176547ee94c051ad24
+Uni-Load:96:20:2:full,C,linear_x.weight,torch.float32,"[96, 96]",de34b49a8cd2eeadf4664be28c0b51ece6753494d509eb5fab1498674e924718
+Uni-Load:96:20:2:full,C,retrieval_pred.0.bias,torch.float32,[96],8615d7ce88cfbaf0e0d262f0fb5c0d638ed48f89661f9885e5ca014947fdcd5e
+Uni-Load:96:20:2:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",47bd2278b9d9f0657fc6a32937ad2bd13d8c4cd716441eed165de1d2aec9c75c
+Uni-Load:96:20:2:full,C,retrieval_pred.1.bias,torch.float32,[96],4733f2c0c095f8192b12475218a040d8f8442b70ef8c95c057149ca7dae981d0
+Uni-Load:96:20:2:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",8480d8a422f5bf9211d808e81c3fd917a45aec9ce47bcf3dbcd64f2d991ef2a7
+Uni-Load:96:20:2:full,C,retrieval_pred.2.bias,torch.float32,[96],29879749417bd79515f51cc0201b0b475cef10db2c7da9011c37a28d3af11c3c
+Uni-Load:96:20:2:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",e7d7837555b09e9fc0fd7157fbb05589de9de0e0a26b180194f31a5c87f14cb7
+Uni-Load:96:20:2:full,final,linear_pred.bias,torch.float32,[96],a144c32b7fe340a05c76c61ceb7c7b0474852ca14ccfd144594f3a14baa1be89
+Uni-Load:96:20:2:full,final,linear_pred.weight,torch.float32,"[96, 192]",439bf6e20e267cb0f04b736aa1e7a72a8bcb3f8c9b1521d4018dbb6960b1341a
+Uni-Load:96:20:2:full,final,linear_x.bias,torch.float32,[96],a9ef158cc6817a02ab896f3de4fa04b4146704a4917afa176547ee94c051ad24
+Uni-Load:96:20:2:full,final,linear_x.weight,torch.float32,"[96, 96]",de34b49a8cd2eeadf4664be28c0b51ece6753494d509eb5fab1498674e924718
+Uni-Load:96:20:2:full,final,retrieval_pred.0.bias,torch.float32,[96],8615d7ce88cfbaf0e0d262f0fb5c0d638ed48f89661f9885e5ca014947fdcd5e
+Uni-Load:96:20:2:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",47bd2278b9d9f0657fc6a32937ad2bd13d8c4cd716441eed165de1d2aec9c75c
+Uni-Load:96:20:2:full,final,retrieval_pred.1.bias,torch.float32,[96],4733f2c0c095f8192b12475218a040d8f8442b70ef8c95c057149ca7dae981d0
+Uni-Load:96:20:2:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",8480d8a422f5bf9211d808e81c3fd917a45aec9ce47bcf3dbcd64f2d991ef2a7
+Uni-Load:96:20:2:full,final,retrieval_pred.2.bias,torch.float32,[96],29879749417bd79515f51cc0201b0b475cef10db2c7da9011c37a28d3af11c3c
+Uni-Load:96:20:2:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",e7d7837555b09e9fc0fd7157fbb05589de9de0e0a26b180194f31a5c87f14cb7
+Uni-Load:192:20:0:full,O,linear_pred.bias,torch.float32,[96],765f8c190655957f5789f44ce1127b5f983e889a54a2b50aece7f3c31fa33f92
+Uni-Load:192:20:0:full,O,linear_pred.weight,torch.float32,"[96, 192]",abdbb13f6a65c335460ddb841fd5e2c567d27e2de0acf2601815f47e2ce83d7a
+Uni-Load:192:20:0:full,O,linear_x.bias,torch.float32,[96],2ecb79da0fed6eb45bb9cc023ba7100e258bd336c34bb335784d4f66c8fac78c
+Uni-Load:192:20:0:full,O,linear_x.weight,torch.float32,"[96, 192]",329c6a09d6f168c301962d281ae4b4893e9499306bff368842be552452b9779f
+Uni-Load:192:20:0:full,O,retrieval_pred.0.bias,torch.float32,[96],afe5146973bf711051675bc11fca5b25db049d586743b29c2866180fdfa97fb9
+Uni-Load:192:20:0:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",3f22466d4b23a0da1ccb0b135d5ca854e1cb5476eec9a6b4deb83b765e805c1f
+Uni-Load:192:20:0:full,O,retrieval_pred.1.bias,torch.float32,[96],701be865ffd64db3c4984c2304413f429752217b02b0c0fb02e560e310a1f96b
+Uni-Load:192:20:0:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",17b6c18e934250c42fa2cdc813e0e3789a6069dab01e5b1f8078bb77c1fe4606
+Uni-Load:192:20:0:full,O,retrieval_pred.2.bias,torch.float32,[96],b85bc7597cebdc04e6c171cd5eddaddd6e5d9c46e29c8fefcec2230049de7cf0
+Uni-Load:192:20:0:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",6516ec22b30e28a938d2a3b757accd4e4490775f780f2ad7aa7591cbc51ce9fd
+Uni-Load:192:20:0:full,C,linear_pred.bias,torch.float32,[96],765f8c190655957f5789f44ce1127b5f983e889a54a2b50aece7f3c31fa33f92
+Uni-Load:192:20:0:full,C,linear_pred.weight,torch.float32,"[96, 192]",abdbb13f6a65c335460ddb841fd5e2c567d27e2de0acf2601815f47e2ce83d7a
+Uni-Load:192:20:0:full,C,linear_x.bias,torch.float32,[96],2ecb79da0fed6eb45bb9cc023ba7100e258bd336c34bb335784d4f66c8fac78c
+Uni-Load:192:20:0:full,C,linear_x.weight,torch.float32,"[96, 192]",329c6a09d6f168c301962d281ae4b4893e9499306bff368842be552452b9779f
+Uni-Load:192:20:0:full,C,retrieval_pred.0.bias,torch.float32,[96],afe5146973bf711051675bc11fca5b25db049d586743b29c2866180fdfa97fb9
+Uni-Load:192:20:0:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",3f22466d4b23a0da1ccb0b135d5ca854e1cb5476eec9a6b4deb83b765e805c1f
+Uni-Load:192:20:0:full,C,retrieval_pred.1.bias,torch.float32,[96],701be865ffd64db3c4984c2304413f429752217b02b0c0fb02e560e310a1f96b
+Uni-Load:192:20:0:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",17b6c18e934250c42fa2cdc813e0e3789a6069dab01e5b1f8078bb77c1fe4606
+Uni-Load:192:20:0:full,C,retrieval_pred.2.bias,torch.float32,[96],b85bc7597cebdc04e6c171cd5eddaddd6e5d9c46e29c8fefcec2230049de7cf0
+Uni-Load:192:20:0:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",6516ec22b30e28a938d2a3b757accd4e4490775f780f2ad7aa7591cbc51ce9fd
+Uni-Load:192:20:0:full,final,linear_pred.bias,torch.float32,[96],765f8c190655957f5789f44ce1127b5f983e889a54a2b50aece7f3c31fa33f92
+Uni-Load:192:20:0:full,final,linear_pred.weight,torch.float32,"[96, 192]",abdbb13f6a65c335460ddb841fd5e2c567d27e2de0acf2601815f47e2ce83d7a
+Uni-Load:192:20:0:full,final,linear_x.bias,torch.float32,[96],2ecb79da0fed6eb45bb9cc023ba7100e258bd336c34bb335784d4f66c8fac78c
+Uni-Load:192:20:0:full,final,linear_x.weight,torch.float32,"[96, 192]",329c6a09d6f168c301962d281ae4b4893e9499306bff368842be552452b9779f
+Uni-Load:192:20:0:full,final,retrieval_pred.0.bias,torch.float32,[96],afe5146973bf711051675bc11fca5b25db049d586743b29c2866180fdfa97fb9
+Uni-Load:192:20:0:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",3f22466d4b23a0da1ccb0b135d5ca854e1cb5476eec9a6b4deb83b765e805c1f
+Uni-Load:192:20:0:full,final,retrieval_pred.1.bias,torch.float32,[96],701be865ffd64db3c4984c2304413f429752217b02b0c0fb02e560e310a1f96b
+Uni-Load:192:20:0:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",17b6c18e934250c42fa2cdc813e0e3789a6069dab01e5b1f8078bb77c1fe4606
+Uni-Load:192:20:0:full,final,retrieval_pred.2.bias,torch.float32,[96],b85bc7597cebdc04e6c171cd5eddaddd6e5d9c46e29c8fefcec2230049de7cf0
+Uni-Load:192:20:0:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",6516ec22b30e28a938d2a3b757accd4e4490775f780f2ad7aa7591cbc51ce9fd
+Uni-Load:192:20:1:full,O,linear_pred.bias,torch.float32,[96],f8a1c76fd29927f521ca943ffdf0993eed391f4c7dbcd0a55f758df6e342f1e0
+Uni-Load:192:20:1:full,O,linear_pred.weight,torch.float32,"[96, 192]",32e8f87550be9c1cb2f7566463bcef9877d732ff4ba031c551372e54f1b8f1cb
+Uni-Load:192:20:1:full,O,linear_x.bias,torch.float32,[96],606edc7fb0c2051371ea85c95d4ccb17c94a30bd1cecb2789090a38b24ca6fab
+Uni-Load:192:20:1:full,O,linear_x.weight,torch.float32,"[96, 192]",17559450bf271ed8828dab0ffb58393ee9e93b32660b4e63badd4ea562e3602b
+Uni-Load:192:20:1:full,O,retrieval_pred.0.bias,torch.float32,[96],d0ee8190da789586b2aac741b7a74379a5881aed618746aee05432bf92a4e77f
+Uni-Load:192:20:1:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",eabb4172eb8f4b9e59535a1df38c2ef1e3b9ff49fbc42c5ee85beb731243d329
+Uni-Load:192:20:1:full,O,retrieval_pred.1.bias,torch.float32,[96],63b67c8c83a063f56bdaff7f7af9889d1e6b7b500496ced213cc93630eeacf48
+Uni-Load:192:20:1:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",1386aaaa61da1ec4371d5b6521b7dc422ac4478ea8d002b970e1fa0d80a17ca7
+Uni-Load:192:20:1:full,O,retrieval_pred.2.bias,torch.float32,[96],2ed537805c4993c06d6d45ffddaf0ed65c0043ff80e15d4b01fcdb82914c9f92
+Uni-Load:192:20:1:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",8a5884038aee245e4408f93bc29ed8398c0905193dcb1ee94f43d5e5f7f674ed
+Uni-Load:192:20:1:full,C,linear_pred.bias,torch.float32,[96],f8a1c76fd29927f521ca943ffdf0993eed391f4c7dbcd0a55f758df6e342f1e0
+Uni-Load:192:20:1:full,C,linear_pred.weight,torch.float32,"[96, 192]",32e8f87550be9c1cb2f7566463bcef9877d732ff4ba031c551372e54f1b8f1cb
+Uni-Load:192:20:1:full,C,linear_x.bias,torch.float32,[96],606edc7fb0c2051371ea85c95d4ccb17c94a30bd1cecb2789090a38b24ca6fab
+Uni-Load:192:20:1:full,C,linear_x.weight,torch.float32,"[96, 192]",17559450bf271ed8828dab0ffb58393ee9e93b32660b4e63badd4ea562e3602b
+Uni-Load:192:20:1:full,C,retrieval_pred.0.bias,torch.float32,[96],d0ee8190da789586b2aac741b7a74379a5881aed618746aee05432bf92a4e77f
+Uni-Load:192:20:1:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",eabb4172eb8f4b9e59535a1df38c2ef1e3b9ff49fbc42c5ee85beb731243d329
+Uni-Load:192:20:1:full,C,retrieval_pred.1.bias,torch.float32,[96],63b67c8c83a063f56bdaff7f7af9889d1e6b7b500496ced213cc93630eeacf48
+Uni-Load:192:20:1:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",1386aaaa61da1ec4371d5b6521b7dc422ac4478ea8d002b970e1fa0d80a17ca7
+Uni-Load:192:20:1:full,C,retrieval_pred.2.bias,torch.float32,[96],2ed537805c4993c06d6d45ffddaf0ed65c0043ff80e15d4b01fcdb82914c9f92
+Uni-Load:192:20:1:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",8a5884038aee245e4408f93bc29ed8398c0905193dcb1ee94f43d5e5f7f674ed
+Uni-Load:192:20:1:full,final,linear_pred.bias,torch.float32,[96],f8a1c76fd29927f521ca943ffdf0993eed391f4c7dbcd0a55f758df6e342f1e0
+Uni-Load:192:20:1:full,final,linear_pred.weight,torch.float32,"[96, 192]",32e8f87550be9c1cb2f7566463bcef9877d732ff4ba031c551372e54f1b8f1cb
+Uni-Load:192:20:1:full,final,linear_x.bias,torch.float32,[96],606edc7fb0c2051371ea85c95d4ccb17c94a30bd1cecb2789090a38b24ca6fab
+Uni-Load:192:20:1:full,final,linear_x.weight,torch.float32,"[96, 192]",17559450bf271ed8828dab0ffb58393ee9e93b32660b4e63badd4ea562e3602b
+Uni-Load:192:20:1:full,final,retrieval_pred.0.bias,torch.float32,[96],d0ee8190da789586b2aac741b7a74379a5881aed618746aee05432bf92a4e77f
+Uni-Load:192:20:1:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",eabb4172eb8f4b9e59535a1df38c2ef1e3b9ff49fbc42c5ee85beb731243d329
+Uni-Load:192:20:1:full,final,retrieval_pred.1.bias,torch.float32,[96],63b67c8c83a063f56bdaff7f7af9889d1e6b7b500496ced213cc93630eeacf48
+Uni-Load:192:20:1:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",1386aaaa61da1ec4371d5b6521b7dc422ac4478ea8d002b970e1fa0d80a17ca7
+Uni-Load:192:20:1:full,final,retrieval_pred.2.bias,torch.float32,[96],2ed537805c4993c06d6d45ffddaf0ed65c0043ff80e15d4b01fcdb82914c9f92
+Uni-Load:192:20:1:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",8a5884038aee245e4408f93bc29ed8398c0905193dcb1ee94f43d5e5f7f674ed
+Uni-Load:192:20:2:full,O,linear_pred.bias,torch.float32,[96],fe3a8cb6c0a00103f4408bc42209a62efe0b124088f6692e8290d9f0a9f717d3
+Uni-Load:192:20:2:full,O,linear_pred.weight,torch.float32,"[96, 192]",155d2587590203ed3d5b43eae0170079bf4c830caacb643bdfcff5a65ba8cb83
+Uni-Load:192:20:2:full,O,linear_x.bias,torch.float32,[96],06ebd15f4ec7962e5a56e6c40cf790277ab769f12fd69be453072b78d46871c6
+Uni-Load:192:20:2:full,O,linear_x.weight,torch.float32,"[96, 192]",694bebacf40a922057b0594680bca7de0b79a645c3bc830ccd90d7f4dca85ef6
+Uni-Load:192:20:2:full,O,retrieval_pred.0.bias,torch.float32,[96],88f5b4f1fe65bbcd86608e6de1488fd4b964271011c069d9bd0e5594ce610990
+Uni-Load:192:20:2:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",fe28127e4800de6dd909c9ea0dd79fe4629def3e5d03c127e0877e6b80835dad
+Uni-Load:192:20:2:full,O,retrieval_pred.1.bias,torch.float32,[96],2fb6f45bff381ce194cedb30cd2a6ddcab0584e9c6f99803635e44ee029d8672
+Uni-Load:192:20:2:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",c7435dc1295eb1e226cf6ad16a91ef02b96f233660a736aa1f31a1e926704bab
+Uni-Load:192:20:2:full,O,retrieval_pred.2.bias,torch.float32,[96],de4349439d71ef54f61bd131f9fa6ddb9e558d9c08548a3bca4ca6e8a232e56a
+Uni-Load:192:20:2:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",f646e47811f6648e2274452cd7eb255967c2eb675e2346ce5c2cd5b096d35059
+Uni-Load:192:20:2:full,C,linear_pred.bias,torch.float32,[96],fe3a8cb6c0a00103f4408bc42209a62efe0b124088f6692e8290d9f0a9f717d3
+Uni-Load:192:20:2:full,C,linear_pred.weight,torch.float32,"[96, 192]",155d2587590203ed3d5b43eae0170079bf4c830caacb643bdfcff5a65ba8cb83
+Uni-Load:192:20:2:full,C,linear_x.bias,torch.float32,[96],06ebd15f4ec7962e5a56e6c40cf790277ab769f12fd69be453072b78d46871c6
+Uni-Load:192:20:2:full,C,linear_x.weight,torch.float32,"[96, 192]",694bebacf40a922057b0594680bca7de0b79a645c3bc830ccd90d7f4dca85ef6
+Uni-Load:192:20:2:full,C,retrieval_pred.0.bias,torch.float32,[96],88f5b4f1fe65bbcd86608e6de1488fd4b964271011c069d9bd0e5594ce610990
+Uni-Load:192:20:2:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",fe28127e4800de6dd909c9ea0dd79fe4629def3e5d03c127e0877e6b80835dad
+Uni-Load:192:20:2:full,C,retrieval_pred.1.bias,torch.float32,[96],2fb6f45bff381ce194cedb30cd2a6ddcab0584e9c6f99803635e44ee029d8672
+Uni-Load:192:20:2:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",c7435dc1295eb1e226cf6ad16a91ef02b96f233660a736aa1f31a1e926704bab
+Uni-Load:192:20:2:full,C,retrieval_pred.2.bias,torch.float32,[96],de4349439d71ef54f61bd131f9fa6ddb9e558d9c08548a3bca4ca6e8a232e56a
+Uni-Load:192:20:2:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",f646e47811f6648e2274452cd7eb255967c2eb675e2346ce5c2cd5b096d35059
+Uni-Load:192:20:2:full,final,linear_pred.bias,torch.float32,[96],fe3a8cb6c0a00103f4408bc42209a62efe0b124088f6692e8290d9f0a9f717d3
+Uni-Load:192:20:2:full,final,linear_pred.weight,torch.float32,"[96, 192]",155d2587590203ed3d5b43eae0170079bf4c830caacb643bdfcff5a65ba8cb83
+Uni-Load:192:20:2:full,final,linear_x.bias,torch.float32,[96],06ebd15f4ec7962e5a56e6c40cf790277ab769f12fd69be453072b78d46871c6
+Uni-Load:192:20:2:full,final,linear_x.weight,torch.float32,"[96, 192]",694bebacf40a922057b0594680bca7de0b79a645c3bc830ccd90d7f4dca85ef6
+Uni-Load:192:20:2:full,final,retrieval_pred.0.bias,torch.float32,[96],88f5b4f1fe65bbcd86608e6de1488fd4b964271011c069d9bd0e5594ce610990
+Uni-Load:192:20:2:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",fe28127e4800de6dd909c9ea0dd79fe4629def3e5d03c127e0877e6b80835dad
+Uni-Load:192:20:2:full,final,retrieval_pred.1.bias,torch.float32,[96],2fb6f45bff381ce194cedb30cd2a6ddcab0584e9c6f99803635e44ee029d8672
+Uni-Load:192:20:2:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",c7435dc1295eb1e226cf6ad16a91ef02b96f233660a736aa1f31a1e926704bab
+Uni-Load:192:20:2:full,final,retrieval_pred.2.bias,torch.float32,[96],de4349439d71ef54f61bd131f9fa6ddb9e558d9c08548a3bca4ca6e8a232e56a
+Uni-Load:192:20:2:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",f646e47811f6648e2274452cd7eb255967c2eb675e2346ce5c2cd5b096d35059
+Uni-Load:336:20:0:full,O,linear_pred.bias,torch.float32,[96],48583157fd210effea44d7bc840bb06eca50cbac7610c7ec1d7bb6a39682d62e
+Uni-Load:336:20:0:full,O,linear_pred.weight,torch.float32,"[96, 192]",db7da51d608d059539b98c9146b37b9d1fd7e664bf84e0a3d7a7fdaffe98e07e
+Uni-Load:336:20:0:full,O,linear_x.bias,torch.float32,[96],2ea72bc0f6819c1d95f8c72ee81f9eafc28b8c333b7afc0789f4a20bffa193d8
+Uni-Load:336:20:0:full,O,linear_x.weight,torch.float32,"[96, 336]",55f6238f2030a6a06b3c79d266ecd607a68047899ef3048a68a6faac358d63f1
+Uni-Load:336:20:0:full,O,retrieval_pred.0.bias,torch.float32,[96],80914a48c0629d0f9c0323422346821eafa0a2c92042df9ad8539f97c41946de
+Uni-Load:336:20:0:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",edd15f0251fadd2156f0b5c9ccd79009c0b7a06fd602002974c5be7407cd99f5
+Uni-Load:336:20:0:full,O,retrieval_pred.1.bias,torch.float32,[96],94a0e38e204821612b7b365aeeda22335afab82bad816e56f92bbd2394e729d8
+Uni-Load:336:20:0:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",a343222a17093be0272825089b10bf6d188ddb1b648ec68622bfb9d1313e981d
+Uni-Load:336:20:0:full,O,retrieval_pred.2.bias,torch.float32,[96],0db5621c7b4d1ccaa41b7ef6a2ccde613204e8954b2c1d5267f32b030ab85ac0
+Uni-Load:336:20:0:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",8570a03a1d9d957f7b8ca83518cfad8552d9c7ed9d4b006d972f6d43614c1d9c
+Uni-Load:336:20:0:full,C,linear_pred.bias,torch.float32,[96],48583157fd210effea44d7bc840bb06eca50cbac7610c7ec1d7bb6a39682d62e
+Uni-Load:336:20:0:full,C,linear_pred.weight,torch.float32,"[96, 192]",db7da51d608d059539b98c9146b37b9d1fd7e664bf84e0a3d7a7fdaffe98e07e
+Uni-Load:336:20:0:full,C,linear_x.bias,torch.float32,[96],2ea72bc0f6819c1d95f8c72ee81f9eafc28b8c333b7afc0789f4a20bffa193d8
+Uni-Load:336:20:0:full,C,linear_x.weight,torch.float32,"[96, 336]",55f6238f2030a6a06b3c79d266ecd607a68047899ef3048a68a6faac358d63f1
+Uni-Load:336:20:0:full,C,retrieval_pred.0.bias,torch.float32,[96],80914a48c0629d0f9c0323422346821eafa0a2c92042df9ad8539f97c41946de
+Uni-Load:336:20:0:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",edd15f0251fadd2156f0b5c9ccd79009c0b7a06fd602002974c5be7407cd99f5
+Uni-Load:336:20:0:full,C,retrieval_pred.1.bias,torch.float32,[96],94a0e38e204821612b7b365aeeda22335afab82bad816e56f92bbd2394e729d8
+Uni-Load:336:20:0:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",a343222a17093be0272825089b10bf6d188ddb1b648ec68622bfb9d1313e981d
+Uni-Load:336:20:0:full,C,retrieval_pred.2.bias,torch.float32,[96],0db5621c7b4d1ccaa41b7ef6a2ccde613204e8954b2c1d5267f32b030ab85ac0
+Uni-Load:336:20:0:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",8570a03a1d9d957f7b8ca83518cfad8552d9c7ed9d4b006d972f6d43614c1d9c
+Uni-Load:336:20:0:full,final,linear_pred.bias,torch.float32,[96],48583157fd210effea44d7bc840bb06eca50cbac7610c7ec1d7bb6a39682d62e
+Uni-Load:336:20:0:full,final,linear_pred.weight,torch.float32,"[96, 192]",db7da51d608d059539b98c9146b37b9d1fd7e664bf84e0a3d7a7fdaffe98e07e
+Uni-Load:336:20:0:full,final,linear_x.bias,torch.float32,[96],2ea72bc0f6819c1d95f8c72ee81f9eafc28b8c333b7afc0789f4a20bffa193d8
+Uni-Load:336:20:0:full,final,linear_x.weight,torch.float32,"[96, 336]",55f6238f2030a6a06b3c79d266ecd607a68047899ef3048a68a6faac358d63f1
+Uni-Load:336:20:0:full,final,retrieval_pred.0.bias,torch.float32,[96],80914a48c0629d0f9c0323422346821eafa0a2c92042df9ad8539f97c41946de
+Uni-Load:336:20:0:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",edd15f0251fadd2156f0b5c9ccd79009c0b7a06fd602002974c5be7407cd99f5
+Uni-Load:336:20:0:full,final,retrieval_pred.1.bias,torch.float32,[96],94a0e38e204821612b7b365aeeda22335afab82bad816e56f92bbd2394e729d8
+Uni-Load:336:20:0:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",a343222a17093be0272825089b10bf6d188ddb1b648ec68622bfb9d1313e981d
+Uni-Load:336:20:0:full,final,retrieval_pred.2.bias,torch.float32,[96],0db5621c7b4d1ccaa41b7ef6a2ccde613204e8954b2c1d5267f32b030ab85ac0
+Uni-Load:336:20:0:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",8570a03a1d9d957f7b8ca83518cfad8552d9c7ed9d4b006d972f6d43614c1d9c
+Uni-Load:336:20:1:full,O,linear_pred.bias,torch.float32,[96],92fe0751e3aa9875e1caa08b17f1b0ccd94c37651a56f4e657d7895c6b6c993a
+Uni-Load:336:20:1:full,O,linear_pred.weight,torch.float32,"[96, 192]",0f85ba8431b040b31776b48af0aac44cd5f2ee33391139d7f919ce96ba587c4b
+Uni-Load:336:20:1:full,O,linear_x.bias,torch.float32,[96],4952afd8a0ae50d5c68d4f88db0120454e47b4a790fa7966bbec48859b2a3b6f
+Uni-Load:336:20:1:full,O,linear_x.weight,torch.float32,"[96, 336]",fc91707f63926574fcfe6a51d157705d3ce7cc4e7f1616d3198ab6969cf0a201
+Uni-Load:336:20:1:full,O,retrieval_pred.0.bias,torch.float32,[96],5a8669c00f62c337ecf09c820f21f77ce48ffe0d3b8612542d223883fd2ed05d
+Uni-Load:336:20:1:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",0df157cdc17601c8e36c4b3ba7ad4b5e5534434ed2cb9d7c050c6ae2ac1ff90b
+Uni-Load:336:20:1:full,O,retrieval_pred.1.bias,torch.float32,[96],7149774d15ba8f2171ad4e1b052d70ff714358d3ebe3bd76a4b5ecb706f72b42
+Uni-Load:336:20:1:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",3c2fa46484e0605c899dbcf33d24262d0d23ff8d74b1316d7c514af0d61638a7
+Uni-Load:336:20:1:full,O,retrieval_pred.2.bias,torch.float32,[96],1aacf413f68b5be4474c94474443c13bb3e6126823ddcfd6e6a89d59fef5ca3b
+Uni-Load:336:20:1:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",db2dd8fc5c09b705a4a783586ebbd1c24d9e22abbeab80b631da61f77f3e3ed3
+Uni-Load:336:20:1:full,C,linear_pred.bias,torch.float32,[96],92fe0751e3aa9875e1caa08b17f1b0ccd94c37651a56f4e657d7895c6b6c993a
+Uni-Load:336:20:1:full,C,linear_pred.weight,torch.float32,"[96, 192]",0f85ba8431b040b31776b48af0aac44cd5f2ee33391139d7f919ce96ba587c4b
+Uni-Load:336:20:1:full,C,linear_x.bias,torch.float32,[96],4952afd8a0ae50d5c68d4f88db0120454e47b4a790fa7966bbec48859b2a3b6f
+Uni-Load:336:20:1:full,C,linear_x.weight,torch.float32,"[96, 336]",fc91707f63926574fcfe6a51d157705d3ce7cc4e7f1616d3198ab6969cf0a201
+Uni-Load:336:20:1:full,C,retrieval_pred.0.bias,torch.float32,[96],5a8669c00f62c337ecf09c820f21f77ce48ffe0d3b8612542d223883fd2ed05d
+Uni-Load:336:20:1:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",0df157cdc17601c8e36c4b3ba7ad4b5e5534434ed2cb9d7c050c6ae2ac1ff90b
+Uni-Load:336:20:1:full,C,retrieval_pred.1.bias,torch.float32,[96],7149774d15ba8f2171ad4e1b052d70ff714358d3ebe3bd76a4b5ecb706f72b42
+Uni-Load:336:20:1:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",3c2fa46484e0605c899dbcf33d24262d0d23ff8d74b1316d7c514af0d61638a7
+Uni-Load:336:20:1:full,C,retrieval_pred.2.bias,torch.float32,[96],1aacf413f68b5be4474c94474443c13bb3e6126823ddcfd6e6a89d59fef5ca3b
+Uni-Load:336:20:1:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",db2dd8fc5c09b705a4a783586ebbd1c24d9e22abbeab80b631da61f77f3e3ed3
+Uni-Load:336:20:1:full,final,linear_pred.bias,torch.float32,[96],92fe0751e3aa9875e1caa08b17f1b0ccd94c37651a56f4e657d7895c6b6c993a
+Uni-Load:336:20:1:full,final,linear_pred.weight,torch.float32,"[96, 192]",0f85ba8431b040b31776b48af0aac44cd5f2ee33391139d7f919ce96ba587c4b
+Uni-Load:336:20:1:full,final,linear_x.bias,torch.float32,[96],4952afd8a0ae50d5c68d4f88db0120454e47b4a790fa7966bbec48859b2a3b6f
+Uni-Load:336:20:1:full,final,linear_x.weight,torch.float32,"[96, 336]",fc91707f63926574fcfe6a51d157705d3ce7cc4e7f1616d3198ab6969cf0a201
+Uni-Load:336:20:1:full,final,retrieval_pred.0.bias,torch.float32,[96],5a8669c00f62c337ecf09c820f21f77ce48ffe0d3b8612542d223883fd2ed05d
+Uni-Load:336:20:1:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",0df157cdc17601c8e36c4b3ba7ad4b5e5534434ed2cb9d7c050c6ae2ac1ff90b
+Uni-Load:336:20:1:full,final,retrieval_pred.1.bias,torch.float32,[96],7149774d15ba8f2171ad4e1b052d70ff714358d3ebe3bd76a4b5ecb706f72b42
+Uni-Load:336:20:1:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",3c2fa46484e0605c899dbcf33d24262d0d23ff8d74b1316d7c514af0d61638a7
+Uni-Load:336:20:1:full,final,retrieval_pred.2.bias,torch.float32,[96],1aacf413f68b5be4474c94474443c13bb3e6126823ddcfd6e6a89d59fef5ca3b
+Uni-Load:336:20:1:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",db2dd8fc5c09b705a4a783586ebbd1c24d9e22abbeab80b631da61f77f3e3ed3
+Uni-Load:336:20:2:full,O,linear_pred.bias,torch.float32,[96],fd42ed00d621b55555597d9f975bbbce16a0cbe216b2720ff70d011186206dd0
+Uni-Load:336:20:2:full,O,linear_pred.weight,torch.float32,"[96, 192]",0dd0ba56b2dd8df425b6210052e78651ee9fbffe461f99d9147b2438cb91ae96
+Uni-Load:336:20:2:full,O,linear_x.bias,torch.float32,[96],59bfe69bc36468d8efcf20023223305019406e8b5c2f94d47e27bff7c5b50557
+Uni-Load:336:20:2:full,O,linear_x.weight,torch.float32,"[96, 336]",28c079320b96bbff6aa21b635cccd9734664526ef4942ba8840c15d5d8a78e52
+Uni-Load:336:20:2:full,O,retrieval_pred.0.bias,torch.float32,[96],64133b27bfd99f30ff6d4172acbf230691dc3d4dd3b13014a6796d684c58fd7a
+Uni-Load:336:20:2:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",5cbd82203efc2d99d70bceb89d267e958d3e239b87486b81d18fba3d97bb50bc
+Uni-Load:336:20:2:full,O,retrieval_pred.1.bias,torch.float32,[96],17fb846bb419c4c31ef388826bdb26d9c6ed9bfef1efc6af8695543e51cb3bce
+Uni-Load:336:20:2:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",4ad237647a7cd40d74157d848f6724a6fdb9a432316d6683eb3baed9d432b492
+Uni-Load:336:20:2:full,O,retrieval_pred.2.bias,torch.float32,[96],6adebbc5703c9d6dba7b4c479d17ed9bf2ec12380e0dc8ccdaf8385ab8c02b17
+Uni-Load:336:20:2:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",60fefc3c235f349eb6586c3ff95a35df24cfbae791b10b12a1ca4bc48f8c894e
+Uni-Load:336:20:2:full,C,linear_pred.bias,torch.float32,[96],fd42ed00d621b55555597d9f975bbbce16a0cbe216b2720ff70d011186206dd0
+Uni-Load:336:20:2:full,C,linear_pred.weight,torch.float32,"[96, 192]",0dd0ba56b2dd8df425b6210052e78651ee9fbffe461f99d9147b2438cb91ae96
+Uni-Load:336:20:2:full,C,linear_x.bias,torch.float32,[96],59bfe69bc36468d8efcf20023223305019406e8b5c2f94d47e27bff7c5b50557
+Uni-Load:336:20:2:full,C,linear_x.weight,torch.float32,"[96, 336]",28c079320b96bbff6aa21b635cccd9734664526ef4942ba8840c15d5d8a78e52
+Uni-Load:336:20:2:full,C,retrieval_pred.0.bias,torch.float32,[96],64133b27bfd99f30ff6d4172acbf230691dc3d4dd3b13014a6796d684c58fd7a
+Uni-Load:336:20:2:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",5cbd82203efc2d99d70bceb89d267e958d3e239b87486b81d18fba3d97bb50bc
+Uni-Load:336:20:2:full,C,retrieval_pred.1.bias,torch.float32,[96],17fb846bb419c4c31ef388826bdb26d9c6ed9bfef1efc6af8695543e51cb3bce
+Uni-Load:336:20:2:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",4ad237647a7cd40d74157d848f6724a6fdb9a432316d6683eb3baed9d432b492
+Uni-Load:336:20:2:full,C,retrieval_pred.2.bias,torch.float32,[96],6adebbc5703c9d6dba7b4c479d17ed9bf2ec12380e0dc8ccdaf8385ab8c02b17
+Uni-Load:336:20:2:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",60fefc3c235f349eb6586c3ff95a35df24cfbae791b10b12a1ca4bc48f8c894e
+Uni-Load:336:20:2:full,final,linear_pred.bias,torch.float32,[96],fd42ed00d621b55555597d9f975bbbce16a0cbe216b2720ff70d011186206dd0
+Uni-Load:336:20:2:full,final,linear_pred.weight,torch.float32,"[96, 192]",0dd0ba56b2dd8df425b6210052e78651ee9fbffe461f99d9147b2438cb91ae96
+Uni-Load:336:20:2:full,final,linear_x.bias,torch.float32,[96],59bfe69bc36468d8efcf20023223305019406e8b5c2f94d47e27bff7c5b50557
+Uni-Load:336:20:2:full,final,linear_x.weight,torch.float32,"[96, 336]",28c079320b96bbff6aa21b635cccd9734664526ef4942ba8840c15d5d8a78e52
+Uni-Load:336:20:2:full,final,retrieval_pred.0.bias,torch.float32,[96],64133b27bfd99f30ff6d4172acbf230691dc3d4dd3b13014a6796d684c58fd7a
+Uni-Load:336:20:2:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",5cbd82203efc2d99d70bceb89d267e958d3e239b87486b81d18fba3d97bb50bc
+Uni-Load:336:20:2:full,final,retrieval_pred.1.bias,torch.float32,[96],17fb846bb419c4c31ef388826bdb26d9c6ed9bfef1efc6af8695543e51cb3bce
+Uni-Load:336:20:2:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",4ad237647a7cd40d74157d848f6724a6fdb9a432316d6683eb3baed9d432b492
+Uni-Load:336:20:2:full,final,retrieval_pred.2.bias,torch.float32,[96],6adebbc5703c9d6dba7b4c479d17ed9bf2ec12380e0dc8ccdaf8385ab8c02b17
+Uni-Load:336:20:2:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",60fefc3c235f349eb6586c3ff95a35df24cfbae791b10b12a1ca4bc48f8c894e
+Uni-Load:720:20:0:full,O,linear_pred.bias,torch.float32,[96],d30399aeea33e9adc8617c4c2c313bc5624a96ada3134257f803caa63cb5ef37
+Uni-Load:720:20:0:full,O,linear_pred.weight,torch.float32,"[96, 192]",2a6d7b585f516bdf60c6556d1e742fb92ed915bab25a815edfd3ff517dbf6ba5
+Uni-Load:720:20:0:full,O,linear_x.bias,torch.float32,[96],cba793ae8bbe43da3c9025cd308b7c8b2d5724013ae1e42b5d92c2da7b2002fc
+Uni-Load:720:20:0:full,O,linear_x.weight,torch.float32,"[96, 720]",5797b362ec6f5042f580929a89f7562a055fd7887f2f95f377c88b11792334aa
+Uni-Load:720:20:0:full,O,retrieval_pred.0.bias,torch.float32,[96],9c16ae995055b5e7826302431d17a98b74243f08e43cd4c32093c80230933e7a
+Uni-Load:720:20:0:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",78901c77604873c28ab2d5d6734f9636278a8ea8eeae328abd5e7de6c079e513
+Uni-Load:720:20:0:full,O,retrieval_pred.1.bias,torch.float32,[96],b259e75e9b366a086e06e90b5f3693310ad9ef4bef6d5f6f0e94c25a362eb844
+Uni-Load:720:20:0:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",a501da7f0fa709623cab36ddb24ef93350705acc1548657dc092793f672e5cf4
+Uni-Load:720:20:0:full,O,retrieval_pred.2.bias,torch.float32,[96],c51829625ec65a74d482d114fd62636f476fbcdc480ae1ad57faa566b1ba5c95
+Uni-Load:720:20:0:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",af368edc01452f1e8af42ea17e9666bca4cd48066e35d9bb2c6abbcdbcc0dc43
+Uni-Load:720:20:0:full,C,linear_pred.bias,torch.float32,[96],d30399aeea33e9adc8617c4c2c313bc5624a96ada3134257f803caa63cb5ef37
+Uni-Load:720:20:0:full,C,linear_pred.weight,torch.float32,"[96, 192]",2a6d7b585f516bdf60c6556d1e742fb92ed915bab25a815edfd3ff517dbf6ba5
+Uni-Load:720:20:0:full,C,linear_x.bias,torch.float32,[96],cba793ae8bbe43da3c9025cd308b7c8b2d5724013ae1e42b5d92c2da7b2002fc
+Uni-Load:720:20:0:full,C,linear_x.weight,torch.float32,"[96, 720]",5797b362ec6f5042f580929a89f7562a055fd7887f2f95f377c88b11792334aa
+Uni-Load:720:20:0:full,C,retrieval_pred.0.bias,torch.float32,[96],9c16ae995055b5e7826302431d17a98b74243f08e43cd4c32093c80230933e7a
+Uni-Load:720:20:0:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",78901c77604873c28ab2d5d6734f9636278a8ea8eeae328abd5e7de6c079e513
+Uni-Load:720:20:0:full,C,retrieval_pred.1.bias,torch.float32,[96],b259e75e9b366a086e06e90b5f3693310ad9ef4bef6d5f6f0e94c25a362eb844
+Uni-Load:720:20:0:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",a501da7f0fa709623cab36ddb24ef93350705acc1548657dc092793f672e5cf4
+Uni-Load:720:20:0:full,C,retrieval_pred.2.bias,torch.float32,[96],c51829625ec65a74d482d114fd62636f476fbcdc480ae1ad57faa566b1ba5c95
+Uni-Load:720:20:0:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",af368edc01452f1e8af42ea17e9666bca4cd48066e35d9bb2c6abbcdbcc0dc43
+Uni-Load:720:20:0:full,final,linear_pred.bias,torch.float32,[96],d30399aeea33e9adc8617c4c2c313bc5624a96ada3134257f803caa63cb5ef37
+Uni-Load:720:20:0:full,final,linear_pred.weight,torch.float32,"[96, 192]",2a6d7b585f516bdf60c6556d1e742fb92ed915bab25a815edfd3ff517dbf6ba5
+Uni-Load:720:20:0:full,final,linear_x.bias,torch.float32,[96],cba793ae8bbe43da3c9025cd308b7c8b2d5724013ae1e42b5d92c2da7b2002fc
+Uni-Load:720:20:0:full,final,linear_x.weight,torch.float32,"[96, 720]",5797b362ec6f5042f580929a89f7562a055fd7887f2f95f377c88b11792334aa
+Uni-Load:720:20:0:full,final,retrieval_pred.0.bias,torch.float32,[96],9c16ae995055b5e7826302431d17a98b74243f08e43cd4c32093c80230933e7a
+Uni-Load:720:20:0:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",78901c77604873c28ab2d5d6734f9636278a8ea8eeae328abd5e7de6c079e513
+Uni-Load:720:20:0:full,final,retrieval_pred.1.bias,torch.float32,[96],b259e75e9b366a086e06e90b5f3693310ad9ef4bef6d5f6f0e94c25a362eb844
+Uni-Load:720:20:0:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",a501da7f0fa709623cab36ddb24ef93350705acc1548657dc092793f672e5cf4
+Uni-Load:720:20:0:full,final,retrieval_pred.2.bias,torch.float32,[96],c51829625ec65a74d482d114fd62636f476fbcdc480ae1ad57faa566b1ba5c95
+Uni-Load:720:20:0:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",af368edc01452f1e8af42ea17e9666bca4cd48066e35d9bb2c6abbcdbcc0dc43
+Uni-Load:720:20:1:full,O,linear_pred.bias,torch.float32,[96],5178cef73eaf9088ddfe318af85f8dfcaddf7e873b16a1dd0ff276febd94744b
+Uni-Load:720:20:1:full,O,linear_pred.weight,torch.float32,"[96, 192]",19f67b112920048fe088b46e90bfee9ad3134d210c2425a9a286c40e0e9e99ec
+Uni-Load:720:20:1:full,O,linear_x.bias,torch.float32,[96],05162f1b4fd089a047a750fcc4153e401ac08fe0fa85f35d386b242019b70634
+Uni-Load:720:20:1:full,O,linear_x.weight,torch.float32,"[96, 720]",b37729ab82f16ec068245ad94a63f8a43d65bf811f3465460f3a4ba8cd9e366e
+Uni-Load:720:20:1:full,O,retrieval_pred.0.bias,torch.float32,[96],71adf461b30eed3a984c54581e33d54ed1f8bf68797274dd76f76753a07e4fe3
+Uni-Load:720:20:1:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",2b9b1bfca3577c22df29c49cc979e4afcd3c5f9d1a80e713feb4afc8fa6175e9
+Uni-Load:720:20:1:full,O,retrieval_pred.1.bias,torch.float32,[96],30f6c06eea3200e2e0181249056f52f0765f3a63e2d04fca6d832835e6a0a070
+Uni-Load:720:20:1:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",786b6e3f555eb54fc9e93949a815a86eff89655407ab2a2a11390bd53ba4c6d8
+Uni-Load:720:20:1:full,O,retrieval_pred.2.bias,torch.float32,[96],003483bb436c866b2c4cc101274919a4c2cfe1d6e48ee17e63477e569c107a7d
+Uni-Load:720:20:1:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",b38eb73fe6de6eca940e540a8f03aa91998bedfb4224ad87a377f11767250f9d
+Uni-Load:720:20:1:full,C,linear_pred.bias,torch.float32,[96],5178cef73eaf9088ddfe318af85f8dfcaddf7e873b16a1dd0ff276febd94744b
+Uni-Load:720:20:1:full,C,linear_pred.weight,torch.float32,"[96, 192]",19f67b112920048fe088b46e90bfee9ad3134d210c2425a9a286c40e0e9e99ec
+Uni-Load:720:20:1:full,C,linear_x.bias,torch.float32,[96],05162f1b4fd089a047a750fcc4153e401ac08fe0fa85f35d386b242019b70634
+Uni-Load:720:20:1:full,C,linear_x.weight,torch.float32,"[96, 720]",b37729ab82f16ec068245ad94a63f8a43d65bf811f3465460f3a4ba8cd9e366e
+Uni-Load:720:20:1:full,C,retrieval_pred.0.bias,torch.float32,[96],71adf461b30eed3a984c54581e33d54ed1f8bf68797274dd76f76753a07e4fe3
+Uni-Load:720:20:1:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",2b9b1bfca3577c22df29c49cc979e4afcd3c5f9d1a80e713feb4afc8fa6175e9
+Uni-Load:720:20:1:full,C,retrieval_pred.1.bias,torch.float32,[96],30f6c06eea3200e2e0181249056f52f0765f3a63e2d04fca6d832835e6a0a070
+Uni-Load:720:20:1:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",786b6e3f555eb54fc9e93949a815a86eff89655407ab2a2a11390bd53ba4c6d8
+Uni-Load:720:20:1:full,C,retrieval_pred.2.bias,torch.float32,[96],003483bb436c866b2c4cc101274919a4c2cfe1d6e48ee17e63477e569c107a7d
+Uni-Load:720:20:1:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",b38eb73fe6de6eca940e540a8f03aa91998bedfb4224ad87a377f11767250f9d
+Uni-Load:720:20:1:full,final,linear_pred.bias,torch.float32,[96],5178cef73eaf9088ddfe318af85f8dfcaddf7e873b16a1dd0ff276febd94744b
+Uni-Load:720:20:1:full,final,linear_pred.weight,torch.float32,"[96, 192]",19f67b112920048fe088b46e90bfee9ad3134d210c2425a9a286c40e0e9e99ec
+Uni-Load:720:20:1:full,final,linear_x.bias,torch.float32,[96],05162f1b4fd089a047a750fcc4153e401ac08fe0fa85f35d386b242019b70634
+Uni-Load:720:20:1:full,final,linear_x.weight,torch.float32,"[96, 720]",b37729ab82f16ec068245ad94a63f8a43d65bf811f3465460f3a4ba8cd9e366e
+Uni-Load:720:20:1:full,final,retrieval_pred.0.bias,torch.float32,[96],71adf461b30eed3a984c54581e33d54ed1f8bf68797274dd76f76753a07e4fe3
+Uni-Load:720:20:1:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",2b9b1bfca3577c22df29c49cc979e4afcd3c5f9d1a80e713feb4afc8fa6175e9
+Uni-Load:720:20:1:full,final,retrieval_pred.1.bias,torch.float32,[96],30f6c06eea3200e2e0181249056f52f0765f3a63e2d04fca6d832835e6a0a070
+Uni-Load:720:20:1:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",786b6e3f555eb54fc9e93949a815a86eff89655407ab2a2a11390bd53ba4c6d8
+Uni-Load:720:20:1:full,final,retrieval_pred.2.bias,torch.float32,[96],003483bb436c866b2c4cc101274919a4c2cfe1d6e48ee17e63477e569c107a7d
+Uni-Load:720:20:1:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",b38eb73fe6de6eca940e540a8f03aa91998bedfb4224ad87a377f11767250f9d
+Uni-Load:720:20:2:full,O,linear_pred.bias,torch.float32,[96],4df80ebf2a5aecc172d4dc20c2321b95dddfb3584a9315597f7e9acddb034b9b
+Uni-Load:720:20:2:full,O,linear_pred.weight,torch.float32,"[96, 192]",1001b5e9bc2ba941bdcfe4d8e7d7c9e8c45f0bfd18712b4f0b72b9258fc31eb6
+Uni-Load:720:20:2:full,O,linear_x.bias,torch.float32,[96],155465c21e246d1b39fd9a3b064ac4936204ec61735331ad11905f9506c09ffa
+Uni-Load:720:20:2:full,O,linear_x.weight,torch.float32,"[96, 720]",98ac150816d14760cdcbf4811f38e5e4930c8aa25e2e26650ea77d91d9a95264
+Uni-Load:720:20:2:full,O,retrieval_pred.0.bias,torch.float32,[96],6209889842b7197e8638a4588c7e14b712044fbb307b0d73d680de3537fc2bce
+Uni-Load:720:20:2:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",9290bbfa154443c4bb0277286b702a901c29c941125f7c5d7ad8f3a5459dc1c5
+Uni-Load:720:20:2:full,O,retrieval_pred.1.bias,torch.float32,[96],eecb1176008d2ecd2fe8e1e28358d0abb1e4d86f6c9ab72d8b41f8111d545b1f
+Uni-Load:720:20:2:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",f35b165d48ec8dcfe5fb08098af94f1cea916ffa73300d9802fd429091621a04
+Uni-Load:720:20:2:full,O,retrieval_pred.2.bias,torch.float32,[96],00e70caa30afa572f5469318a6002edb41000a74ab664eb6c0207316dd13543b
+Uni-Load:720:20:2:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",1e4484ca2e4231d90f746c3d947b4cbd0a477d5a2646235c19d2ad61d298aa6a
+Uni-Load:720:20:2:full,C,linear_pred.bias,torch.float32,[96],4df80ebf2a5aecc172d4dc20c2321b95dddfb3584a9315597f7e9acddb034b9b
+Uni-Load:720:20:2:full,C,linear_pred.weight,torch.float32,"[96, 192]",1001b5e9bc2ba941bdcfe4d8e7d7c9e8c45f0bfd18712b4f0b72b9258fc31eb6
+Uni-Load:720:20:2:full,C,linear_x.bias,torch.float32,[96],155465c21e246d1b39fd9a3b064ac4936204ec61735331ad11905f9506c09ffa
+Uni-Load:720:20:2:full,C,linear_x.weight,torch.float32,"[96, 720]",98ac150816d14760cdcbf4811f38e5e4930c8aa25e2e26650ea77d91d9a95264
+Uni-Load:720:20:2:full,C,retrieval_pred.0.bias,torch.float32,[96],6209889842b7197e8638a4588c7e14b712044fbb307b0d73d680de3537fc2bce
+Uni-Load:720:20:2:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",9290bbfa154443c4bb0277286b702a901c29c941125f7c5d7ad8f3a5459dc1c5
+Uni-Load:720:20:2:full,C,retrieval_pred.1.bias,torch.float32,[96],eecb1176008d2ecd2fe8e1e28358d0abb1e4d86f6c9ab72d8b41f8111d545b1f
+Uni-Load:720:20:2:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",f35b165d48ec8dcfe5fb08098af94f1cea916ffa73300d9802fd429091621a04
+Uni-Load:720:20:2:full,C,retrieval_pred.2.bias,torch.float32,[96],00e70caa30afa572f5469318a6002edb41000a74ab664eb6c0207316dd13543b
+Uni-Load:720:20:2:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",1e4484ca2e4231d90f746c3d947b4cbd0a477d5a2646235c19d2ad61d298aa6a
+Uni-Load:720:20:2:full,final,linear_pred.bias,torch.float32,[96],4df80ebf2a5aecc172d4dc20c2321b95dddfb3584a9315597f7e9acddb034b9b
+Uni-Load:720:20:2:full,final,linear_pred.weight,torch.float32,"[96, 192]",1001b5e9bc2ba941bdcfe4d8e7d7c9e8c45f0bfd18712b4f0b72b9258fc31eb6
+Uni-Load:720:20:2:full,final,linear_x.bias,torch.float32,[96],155465c21e246d1b39fd9a3b064ac4936204ec61735331ad11905f9506c09ffa
+Uni-Load:720:20:2:full,final,linear_x.weight,torch.float32,"[96, 720]",98ac150816d14760cdcbf4811f38e5e4930c8aa25e2e26650ea77d91d9a95264
+Uni-Load:720:20:2:full,final,retrieval_pred.0.bias,torch.float32,[96],6209889842b7197e8638a4588c7e14b712044fbb307b0d73d680de3537fc2bce
+Uni-Load:720:20:2:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",9290bbfa154443c4bb0277286b702a901c29c941125f7c5d7ad8f3a5459dc1c5
+Uni-Load:720:20:2:full,final,retrieval_pred.1.bias,torch.float32,[96],eecb1176008d2ecd2fe8e1e28358d0abb1e4d86f6c9ab72d8b41f8111d545b1f
+Uni-Load:720:20:2:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",f35b165d48ec8dcfe5fb08098af94f1cea916ffa73300d9802fd429091621a04
+Uni-Load:720:20:2:full,final,retrieval_pred.2.bias,torch.float32,[96],00e70caa30afa572f5469318a6002edb41000a74ab664eb6c0207316dd13543b
+Uni-Load:720:20:2:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",1e4484ca2e4231d90f746c3d947b4cbd0a477d5a2646235c19d2ad61d298aa6a
+Multi:96:20:0:full,O,linear_pred.bias,torch.float32,[96],231ae70fe9140ce4226b3851e4d1995a5023974c4056189791d46f0715497fd5
+Multi:96:20:0:full,O,linear_pred.weight,torch.float32,"[96, 192]",aeb7b4f1a7a0b885333ff724c329ddbe36d2cd0838e73d6e385ee5320c0caffd
+Multi:96:20:0:full,O,linear_x.bias,torch.float32,[96],9f08d9e3ffc8f0d9035708322c11f3fcd8b4dd86e92b307a1d97937a911a5521
+Multi:96:20:0:full,O,linear_x.weight,torch.float32,"[96, 96]",9e6879f6c5e1bd97cc0e85dd950ae3af4cee069dd40f839a5744113b4b6400a4
+Multi:96:20:0:full,O,retrieval_pred.0.bias,torch.float32,[96],a8aa0fe69ff6aad28732621418de0e60d2c08d68cebe8bdd0550d7ec13ae4d53
+Multi:96:20:0:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",5e4f25f882b6517446e0fd18b81c38774d3188c9b94c45e672ca369e05d77800
+Multi:96:20:0:full,O,retrieval_pred.1.bias,torch.float32,[96],52a0d1ee4b88110c04169ece282eeda39b4fa839da364bd060bd03ef2aaba770
+Multi:96:20:0:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",fd9431c5c1f76d736856e0ec57da992bf41e6513ac96d8c924d432490e0f3056
+Multi:96:20:0:full,O,retrieval_pred.2.bias,torch.float32,[96],7b5d4e3aa6f02c5e36587c71c65b7c9737901a536c2361440c3ad28f8f8f1d93
+Multi:96:20:0:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",57fbe766a7fa43c451580f45ad5657b857204bb365122ce100e3a15a0779d7a0
+Multi:96:20:0:full,C,linear_pred.bias,torch.float32,[96],231ae70fe9140ce4226b3851e4d1995a5023974c4056189791d46f0715497fd5
+Multi:96:20:0:full,C,linear_pred.weight,torch.float32,"[96, 192]",aeb7b4f1a7a0b885333ff724c329ddbe36d2cd0838e73d6e385ee5320c0caffd
+Multi:96:20:0:full,C,linear_x.bias,torch.float32,[96],9f08d9e3ffc8f0d9035708322c11f3fcd8b4dd86e92b307a1d97937a911a5521
+Multi:96:20:0:full,C,linear_x.weight,torch.float32,"[96, 96]",9e6879f6c5e1bd97cc0e85dd950ae3af4cee069dd40f839a5744113b4b6400a4
+Multi:96:20:0:full,C,retrieval_pred.0.bias,torch.float32,[96],a8aa0fe69ff6aad28732621418de0e60d2c08d68cebe8bdd0550d7ec13ae4d53
+Multi:96:20:0:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",5e4f25f882b6517446e0fd18b81c38774d3188c9b94c45e672ca369e05d77800
+Multi:96:20:0:full,C,retrieval_pred.1.bias,torch.float32,[96],52a0d1ee4b88110c04169ece282eeda39b4fa839da364bd060bd03ef2aaba770
+Multi:96:20:0:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",fd9431c5c1f76d736856e0ec57da992bf41e6513ac96d8c924d432490e0f3056
+Multi:96:20:0:full,C,retrieval_pred.2.bias,torch.float32,[96],7b5d4e3aa6f02c5e36587c71c65b7c9737901a536c2361440c3ad28f8f8f1d93
+Multi:96:20:0:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",57fbe766a7fa43c451580f45ad5657b857204bb365122ce100e3a15a0779d7a0
+Multi:96:20:0:full,final,linear_pred.bias,torch.float32,[96],231ae70fe9140ce4226b3851e4d1995a5023974c4056189791d46f0715497fd5
+Multi:96:20:0:full,final,linear_pred.weight,torch.float32,"[96, 192]",aeb7b4f1a7a0b885333ff724c329ddbe36d2cd0838e73d6e385ee5320c0caffd
+Multi:96:20:0:full,final,linear_x.bias,torch.float32,[96],9f08d9e3ffc8f0d9035708322c11f3fcd8b4dd86e92b307a1d97937a911a5521
+Multi:96:20:0:full,final,linear_x.weight,torch.float32,"[96, 96]",9e6879f6c5e1bd97cc0e85dd950ae3af4cee069dd40f839a5744113b4b6400a4
+Multi:96:20:0:full,final,retrieval_pred.0.bias,torch.float32,[96],a8aa0fe69ff6aad28732621418de0e60d2c08d68cebe8bdd0550d7ec13ae4d53
+Multi:96:20:0:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",5e4f25f882b6517446e0fd18b81c38774d3188c9b94c45e672ca369e05d77800
+Multi:96:20:0:full,final,retrieval_pred.1.bias,torch.float32,[96],52a0d1ee4b88110c04169ece282eeda39b4fa839da364bd060bd03ef2aaba770
+Multi:96:20:0:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",fd9431c5c1f76d736856e0ec57da992bf41e6513ac96d8c924d432490e0f3056
+Multi:96:20:0:full,final,retrieval_pred.2.bias,torch.float32,[96],7b5d4e3aa6f02c5e36587c71c65b7c9737901a536c2361440c3ad28f8f8f1d93
+Multi:96:20:0:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",57fbe766a7fa43c451580f45ad5657b857204bb365122ce100e3a15a0779d7a0
+Multi:96:20:1:full,O,linear_pred.bias,torch.float32,[96],1f770bb3f3fcfefb4c93e657c820f221c9e788c3470d9ac2109d1bacd8cc19ae
+Multi:96:20:1:full,O,linear_pred.weight,torch.float32,"[96, 192]",509bfb1e4054a96519f176240403efc2e0cd5004bb3a2fcffc06673fffcbbad3
+Multi:96:20:1:full,O,linear_x.bias,torch.float32,[96],9eac618b630d4155d522901d452e3677214746b01857202732a1e48c083f34dd
+Multi:96:20:1:full,O,linear_x.weight,torch.float32,"[96, 96]",b6d9cce1fe01f9c7a2bcc76b6fe835c6c469ed2829ad30e06450589ada0cb765
+Multi:96:20:1:full,O,retrieval_pred.0.bias,torch.float32,[96],96c7d97477c1b554725cdc7bd7c7cf2e52b11dddbf344f4c1bfd6b3904746164
+Multi:96:20:1:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",cf842d46c250839c7507c8cc2ae0f667e25bd783496e4ad209e253483267d422
+Multi:96:20:1:full,O,retrieval_pred.1.bias,torch.float32,[96],85a55efe269921532a9151ea6bbd147478dfc69637fdbcf8e590c41af6703e8e
+Multi:96:20:1:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",f2a92e4cdf6a5d94363d183a5dbf551986249d2afa1d5808b8cba607a4f1f099
+Multi:96:20:1:full,O,retrieval_pred.2.bias,torch.float32,[96],d50c2ae51bbafe36e125813f5468c8b3f3eb951a45d4f12b544fdd0a7e06d15c
+Multi:96:20:1:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",64289231c0c67df8274956fa37827e08dc2cbd348ecce696b3fd5071b0f749d9
+Multi:96:20:1:full,C,linear_pred.bias,torch.float32,[96],1f770bb3f3fcfefb4c93e657c820f221c9e788c3470d9ac2109d1bacd8cc19ae
+Multi:96:20:1:full,C,linear_pred.weight,torch.float32,"[96, 192]",509bfb1e4054a96519f176240403efc2e0cd5004bb3a2fcffc06673fffcbbad3
+Multi:96:20:1:full,C,linear_x.bias,torch.float32,[96],9eac618b630d4155d522901d452e3677214746b01857202732a1e48c083f34dd
+Multi:96:20:1:full,C,linear_x.weight,torch.float32,"[96, 96]",b6d9cce1fe01f9c7a2bcc76b6fe835c6c469ed2829ad30e06450589ada0cb765
+Multi:96:20:1:full,C,retrieval_pred.0.bias,torch.float32,[96],96c7d97477c1b554725cdc7bd7c7cf2e52b11dddbf344f4c1bfd6b3904746164
+Multi:96:20:1:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",cf842d46c250839c7507c8cc2ae0f667e25bd783496e4ad209e253483267d422
+Multi:96:20:1:full,C,retrieval_pred.1.bias,torch.float32,[96],85a55efe269921532a9151ea6bbd147478dfc69637fdbcf8e590c41af6703e8e
+Multi:96:20:1:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",f2a92e4cdf6a5d94363d183a5dbf551986249d2afa1d5808b8cba607a4f1f099
+Multi:96:20:1:full,C,retrieval_pred.2.bias,torch.float32,[96],d50c2ae51bbafe36e125813f5468c8b3f3eb951a45d4f12b544fdd0a7e06d15c
+Multi:96:20:1:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",64289231c0c67df8274956fa37827e08dc2cbd348ecce696b3fd5071b0f749d9
+Multi:96:20:1:full,final,linear_pred.bias,torch.float32,[96],1f770bb3f3fcfefb4c93e657c820f221c9e788c3470d9ac2109d1bacd8cc19ae
+Multi:96:20:1:full,final,linear_pred.weight,torch.float32,"[96, 192]",509bfb1e4054a96519f176240403efc2e0cd5004bb3a2fcffc06673fffcbbad3
+Multi:96:20:1:full,final,linear_x.bias,torch.float32,[96],9eac618b630d4155d522901d452e3677214746b01857202732a1e48c083f34dd
+Multi:96:20:1:full,final,linear_x.weight,torch.float32,"[96, 96]",b6d9cce1fe01f9c7a2bcc76b6fe835c6c469ed2829ad30e06450589ada0cb765
+Multi:96:20:1:full,final,retrieval_pred.0.bias,torch.float32,[96],96c7d97477c1b554725cdc7bd7c7cf2e52b11dddbf344f4c1bfd6b3904746164
+Multi:96:20:1:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",cf842d46c250839c7507c8cc2ae0f667e25bd783496e4ad209e253483267d422
+Multi:96:20:1:full,final,retrieval_pred.1.bias,torch.float32,[96],85a55efe269921532a9151ea6bbd147478dfc69637fdbcf8e590c41af6703e8e
+Multi:96:20:1:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",f2a92e4cdf6a5d94363d183a5dbf551986249d2afa1d5808b8cba607a4f1f099
+Multi:96:20:1:full,final,retrieval_pred.2.bias,torch.float32,[96],d50c2ae51bbafe36e125813f5468c8b3f3eb951a45d4f12b544fdd0a7e06d15c
+Multi:96:20:1:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",64289231c0c67df8274956fa37827e08dc2cbd348ecce696b3fd5071b0f749d9
+Multi:96:20:2:full,O,linear_pred.bias,torch.float32,[96],68d590ea523a8426b6bd6a16a76bc9f861080242f55ee5de4fff80eca9123dcf
+Multi:96:20:2:full,O,linear_pred.weight,torch.float32,"[96, 192]",8dc4af15fa77391250b5e7a1c167b4ce4d4eea17afba17e53606571a92fe8712
+Multi:96:20:2:full,O,linear_x.bias,torch.float32,[96],fca0c8f28f7679c9871900a17c0ce4f69a704be31af25a586a5d5cfc2ff3c91d
+Multi:96:20:2:full,O,linear_x.weight,torch.float32,"[96, 96]",65a26531ed84f6edac0cbf26238ce49dc56c2c55446988ac2f3995fe7c51bf78
+Multi:96:20:2:full,O,retrieval_pred.0.bias,torch.float32,[96],16c1eb3336784c0fe6c95df5f0b132dc7fcd42644410dc017d3083360838d6a6
+Multi:96:20:2:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",8e0d53e152593965f55ad98d06b36bfef50052d487743e3a09ba280d9a215bfd
+Multi:96:20:2:full,O,retrieval_pred.1.bias,torch.float32,[96],3f566ecc69e4a6bfcf2eb4f0e9fa003747ef85a1dbd8cef583caf9019c282295
+Multi:96:20:2:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",68bae076442b8b2192dfbf6f5d8341d27b6004fda597264f71b8df80eebee118
+Multi:96:20:2:full,O,retrieval_pred.2.bias,torch.float32,[96],e8583f56417fbbe93b1e3ab2dff5ca2de538605daaec3cc8b40889d925af607b
+Multi:96:20:2:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",25f43a99b793f19e0279c35422690451c9e23608d960b21c814cd7fc424abf36
+Multi:96:20:2:full,C,linear_pred.bias,torch.float32,[96],68d590ea523a8426b6bd6a16a76bc9f861080242f55ee5de4fff80eca9123dcf
+Multi:96:20:2:full,C,linear_pred.weight,torch.float32,"[96, 192]",8dc4af15fa77391250b5e7a1c167b4ce4d4eea17afba17e53606571a92fe8712
+Multi:96:20:2:full,C,linear_x.bias,torch.float32,[96],fca0c8f28f7679c9871900a17c0ce4f69a704be31af25a586a5d5cfc2ff3c91d
+Multi:96:20:2:full,C,linear_x.weight,torch.float32,"[96, 96]",65a26531ed84f6edac0cbf26238ce49dc56c2c55446988ac2f3995fe7c51bf78
+Multi:96:20:2:full,C,retrieval_pred.0.bias,torch.float32,[96],16c1eb3336784c0fe6c95df5f0b132dc7fcd42644410dc017d3083360838d6a6
+Multi:96:20:2:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",8e0d53e152593965f55ad98d06b36bfef50052d487743e3a09ba280d9a215bfd
+Multi:96:20:2:full,C,retrieval_pred.1.bias,torch.float32,[96],3f566ecc69e4a6bfcf2eb4f0e9fa003747ef85a1dbd8cef583caf9019c282295
+Multi:96:20:2:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",68bae076442b8b2192dfbf6f5d8341d27b6004fda597264f71b8df80eebee118
+Multi:96:20:2:full,C,retrieval_pred.2.bias,torch.float32,[96],e8583f56417fbbe93b1e3ab2dff5ca2de538605daaec3cc8b40889d925af607b
+Multi:96:20:2:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",25f43a99b793f19e0279c35422690451c9e23608d960b21c814cd7fc424abf36
+Multi:96:20:2:full,final,linear_pred.bias,torch.float32,[96],68d590ea523a8426b6bd6a16a76bc9f861080242f55ee5de4fff80eca9123dcf
+Multi:96:20:2:full,final,linear_pred.weight,torch.float32,"[96, 192]",8dc4af15fa77391250b5e7a1c167b4ce4d4eea17afba17e53606571a92fe8712
+Multi:96:20:2:full,final,linear_x.bias,torch.float32,[96],fca0c8f28f7679c9871900a17c0ce4f69a704be31af25a586a5d5cfc2ff3c91d
+Multi:96:20:2:full,final,linear_x.weight,torch.float32,"[96, 96]",65a26531ed84f6edac0cbf26238ce49dc56c2c55446988ac2f3995fe7c51bf78
+Multi:96:20:2:full,final,retrieval_pred.0.bias,torch.float32,[96],16c1eb3336784c0fe6c95df5f0b132dc7fcd42644410dc017d3083360838d6a6
+Multi:96:20:2:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",8e0d53e152593965f55ad98d06b36bfef50052d487743e3a09ba280d9a215bfd
+Multi:96:20:2:full,final,retrieval_pred.1.bias,torch.float32,[96],3f566ecc69e4a6bfcf2eb4f0e9fa003747ef85a1dbd8cef583caf9019c282295
+Multi:96:20:2:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",68bae076442b8b2192dfbf6f5d8341d27b6004fda597264f71b8df80eebee118
+Multi:96:20:2:full,final,retrieval_pred.2.bias,torch.float32,[96],e8583f56417fbbe93b1e3ab2dff5ca2de538605daaec3cc8b40889d925af607b
+Multi:96:20:2:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",25f43a99b793f19e0279c35422690451c9e23608d960b21c814cd7fc424abf36
+Multi:192:20:0:full,O,linear_pred.bias,torch.float32,[96],f53d35cc9cb1e65e80302154f111793c20ae227681b6193c977b21a8f7d81548
+Multi:192:20:0:full,O,linear_pred.weight,torch.float32,"[96, 192]",d31b3050518fa905438bf569f358d50cd77b969cbf56adeec4ec4a5a339a57a1
+Multi:192:20:0:full,O,linear_x.bias,torch.float32,[96],7b1c12c68d09b694801ad70a171f7f3ca22fa5e58f239bd5f9378a73ddb34468
+Multi:192:20:0:full,O,linear_x.weight,torch.float32,"[96, 192]",9573a1acedcd9686565db1ff4ac9eb0cc265acf6dd2ff5eaff1aa4faa013678d
+Multi:192:20:0:full,O,retrieval_pred.0.bias,torch.float32,[96],f7f27c73ae4d4ae98debf177a64dcfbb2ed8e47c265662f02327ccfaeed3af89
+Multi:192:20:0:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",c8eae960e6005666472791904d7404c0fe9d0bb0bb48cfec883f914a0de1cdd4
+Multi:192:20:0:full,O,retrieval_pred.1.bias,torch.float32,[96],0e083855f73128e6792cd85ea95e79e9f65d437d51e6bd9c56b4ac7e59ca7965
+Multi:192:20:0:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",61b4ae7c0f2481117949d3d916684258f7fab2bbcdc98696b631c1ec1db5e139
+Multi:192:20:0:full,O,retrieval_pred.2.bias,torch.float32,[96],f06e5efc798080cee8f40231d04b18898626bf2f3c48339df769788c57f6d159
+Multi:192:20:0:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",c85fc883d5e9c311892653d164c7025e1e758b0e889c458bc88d58ac0f8a1ec9
+Multi:192:20:0:full,C,linear_pred.bias,torch.float32,[96],f53d35cc9cb1e65e80302154f111793c20ae227681b6193c977b21a8f7d81548
+Multi:192:20:0:full,C,linear_pred.weight,torch.float32,"[96, 192]",d31b3050518fa905438bf569f358d50cd77b969cbf56adeec4ec4a5a339a57a1
+Multi:192:20:0:full,C,linear_x.bias,torch.float32,[96],7b1c12c68d09b694801ad70a171f7f3ca22fa5e58f239bd5f9378a73ddb34468
+Multi:192:20:0:full,C,linear_x.weight,torch.float32,"[96, 192]",9573a1acedcd9686565db1ff4ac9eb0cc265acf6dd2ff5eaff1aa4faa013678d
+Multi:192:20:0:full,C,retrieval_pred.0.bias,torch.float32,[96],f7f27c73ae4d4ae98debf177a64dcfbb2ed8e47c265662f02327ccfaeed3af89
+Multi:192:20:0:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",c8eae960e6005666472791904d7404c0fe9d0bb0bb48cfec883f914a0de1cdd4
+Multi:192:20:0:full,C,retrieval_pred.1.bias,torch.float32,[96],0e083855f73128e6792cd85ea95e79e9f65d437d51e6bd9c56b4ac7e59ca7965
+Multi:192:20:0:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",61b4ae7c0f2481117949d3d916684258f7fab2bbcdc98696b631c1ec1db5e139
+Multi:192:20:0:full,C,retrieval_pred.2.bias,torch.float32,[96],f06e5efc798080cee8f40231d04b18898626bf2f3c48339df769788c57f6d159
+Multi:192:20:0:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",c85fc883d5e9c311892653d164c7025e1e758b0e889c458bc88d58ac0f8a1ec9
+Multi:192:20:0:full,final,linear_pred.bias,torch.float32,[96],f53d35cc9cb1e65e80302154f111793c20ae227681b6193c977b21a8f7d81548
+Multi:192:20:0:full,final,linear_pred.weight,torch.float32,"[96, 192]",d31b3050518fa905438bf569f358d50cd77b969cbf56adeec4ec4a5a339a57a1
+Multi:192:20:0:full,final,linear_x.bias,torch.float32,[96],7b1c12c68d09b694801ad70a171f7f3ca22fa5e58f239bd5f9378a73ddb34468
+Multi:192:20:0:full,final,linear_x.weight,torch.float32,"[96, 192]",9573a1acedcd9686565db1ff4ac9eb0cc265acf6dd2ff5eaff1aa4faa013678d
+Multi:192:20:0:full,final,retrieval_pred.0.bias,torch.float32,[96],f7f27c73ae4d4ae98debf177a64dcfbb2ed8e47c265662f02327ccfaeed3af89
+Multi:192:20:0:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",c8eae960e6005666472791904d7404c0fe9d0bb0bb48cfec883f914a0de1cdd4
+Multi:192:20:0:full,final,retrieval_pred.1.bias,torch.float32,[96],0e083855f73128e6792cd85ea95e79e9f65d437d51e6bd9c56b4ac7e59ca7965
+Multi:192:20:0:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",61b4ae7c0f2481117949d3d916684258f7fab2bbcdc98696b631c1ec1db5e139
+Multi:192:20:0:full,final,retrieval_pred.2.bias,torch.float32,[96],f06e5efc798080cee8f40231d04b18898626bf2f3c48339df769788c57f6d159
+Multi:192:20:0:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",c85fc883d5e9c311892653d164c7025e1e758b0e889c458bc88d58ac0f8a1ec9
+Multi:192:20:1:full,O,linear_pred.bias,torch.float32,[96],31ba8688b21b1cf53d04bd61ac2e1b61ece7cafec885d0c9ae1905e603211a73
+Multi:192:20:1:full,O,linear_pred.weight,torch.float32,"[96, 192]",68d9dbbff9ca5b14f87e14d40e009bdddcbfd5614791a08a3dfea077e057f092
+Multi:192:20:1:full,O,linear_x.bias,torch.float32,[96],c3d52124be3983b913eef0238d2a75cc62da97298bbdbcab0e5fb09bda5b528b
+Multi:192:20:1:full,O,linear_x.weight,torch.float32,"[96, 192]",2e7ec5fcd846d3da6d09788cc00589713a9c5b2087c0f3d613e8927cd96d9eb8
+Multi:192:20:1:full,O,retrieval_pred.0.bias,torch.float32,[96],713f8c1b11ce636e8448fde9acdac7851ca18360df38cea24677cf55c7270d84
+Multi:192:20:1:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",807827a3a8e55a650708dd604540d65b28d42cadb2effb40197bd77a7b0a27f5
+Multi:192:20:1:full,O,retrieval_pred.1.bias,torch.float32,[96],adb8c6442724bb13dc1a20ca8f887cf3e88917f442ba96ce835a289fac12c587
+Multi:192:20:1:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",5d62103d011ce68e29af81a940b86409e28deba5e2080b573ce1a0d867a05b85
+Multi:192:20:1:full,O,retrieval_pred.2.bias,torch.float32,[96],510861ff52b9b03306c4bf318a29779b25a2bd041f03712babe714d2f7389600
+Multi:192:20:1:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",d5bc58243b5e69276eb2f567e4116e36463f3ac104b1d1f976336b72b1a8b344
+Multi:192:20:1:full,C,linear_pred.bias,torch.float32,[96],31ba8688b21b1cf53d04bd61ac2e1b61ece7cafec885d0c9ae1905e603211a73
+Multi:192:20:1:full,C,linear_pred.weight,torch.float32,"[96, 192]",68d9dbbff9ca5b14f87e14d40e009bdddcbfd5614791a08a3dfea077e057f092
+Multi:192:20:1:full,C,linear_x.bias,torch.float32,[96],c3d52124be3983b913eef0238d2a75cc62da97298bbdbcab0e5fb09bda5b528b
+Multi:192:20:1:full,C,linear_x.weight,torch.float32,"[96, 192]",2e7ec5fcd846d3da6d09788cc00589713a9c5b2087c0f3d613e8927cd96d9eb8
+Multi:192:20:1:full,C,retrieval_pred.0.bias,torch.float32,[96],713f8c1b11ce636e8448fde9acdac7851ca18360df38cea24677cf55c7270d84
+Multi:192:20:1:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",807827a3a8e55a650708dd604540d65b28d42cadb2effb40197bd77a7b0a27f5
+Multi:192:20:1:full,C,retrieval_pred.1.bias,torch.float32,[96],adb8c6442724bb13dc1a20ca8f887cf3e88917f442ba96ce835a289fac12c587
+Multi:192:20:1:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",5d62103d011ce68e29af81a940b86409e28deba5e2080b573ce1a0d867a05b85
+Multi:192:20:1:full,C,retrieval_pred.2.bias,torch.float32,[96],510861ff52b9b03306c4bf318a29779b25a2bd041f03712babe714d2f7389600
+Multi:192:20:1:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",d5bc58243b5e69276eb2f567e4116e36463f3ac104b1d1f976336b72b1a8b344
+Multi:192:20:1:full,final,linear_pred.bias,torch.float32,[96],31ba8688b21b1cf53d04bd61ac2e1b61ece7cafec885d0c9ae1905e603211a73
+Multi:192:20:1:full,final,linear_pred.weight,torch.float32,"[96, 192]",68d9dbbff9ca5b14f87e14d40e009bdddcbfd5614791a08a3dfea077e057f092
+Multi:192:20:1:full,final,linear_x.bias,torch.float32,[96],c3d52124be3983b913eef0238d2a75cc62da97298bbdbcab0e5fb09bda5b528b
+Multi:192:20:1:full,final,linear_x.weight,torch.float32,"[96, 192]",2e7ec5fcd846d3da6d09788cc00589713a9c5b2087c0f3d613e8927cd96d9eb8
+Multi:192:20:1:full,final,retrieval_pred.0.bias,torch.float32,[96],713f8c1b11ce636e8448fde9acdac7851ca18360df38cea24677cf55c7270d84
+Multi:192:20:1:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",807827a3a8e55a650708dd604540d65b28d42cadb2effb40197bd77a7b0a27f5
+Multi:192:20:1:full,final,retrieval_pred.1.bias,torch.float32,[96],adb8c6442724bb13dc1a20ca8f887cf3e88917f442ba96ce835a289fac12c587
+Multi:192:20:1:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",5d62103d011ce68e29af81a940b86409e28deba5e2080b573ce1a0d867a05b85
+Multi:192:20:1:full,final,retrieval_pred.2.bias,torch.float32,[96],510861ff52b9b03306c4bf318a29779b25a2bd041f03712babe714d2f7389600
+Multi:192:20:1:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",d5bc58243b5e69276eb2f567e4116e36463f3ac104b1d1f976336b72b1a8b344
+Multi:192:20:2:full,O,linear_pred.bias,torch.float32,[96],d9082e504a1faeb01ac1e4554a81b4387da8717de09eef1d097a784c1ca20db8
+Multi:192:20:2:full,O,linear_pred.weight,torch.float32,"[96, 192]",a4892c1e8f5172211e847259e46598d249fd6b44f3baeaa488dc6dfa5235a66b
+Multi:192:20:2:full,O,linear_x.bias,torch.float32,[96],29ae1e6621191178850b65f5431253ea91c94b8e7584e46f385c9afba0c591de
+Multi:192:20:2:full,O,linear_x.weight,torch.float32,"[96, 192]",2f7b6d8b279acb16ff1ced2ae189391e5aaae91336712f1a053eb6bb506a0ba2
+Multi:192:20:2:full,O,retrieval_pred.0.bias,torch.float32,[96],699147569096ae368a671d3b3153694cdfcdf5ce9e0d24faad874fb1b3cb6193
+Multi:192:20:2:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",350297568bc6464abca81d6831973b5be68c53d11dcd31391761630af4a3f6c1
+Multi:192:20:2:full,O,retrieval_pred.1.bias,torch.float32,[96],3026af21a7d56ee4b21857191eaed4223b2f416348b814dc061e97aad2f8e15f
+Multi:192:20:2:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",b9b9d83e1605e5c5d77d8fe49597584b9ed1fe4f0645877b9fdd5780eea2d5b8
+Multi:192:20:2:full,O,retrieval_pred.2.bias,torch.float32,[96],c9645a2c3b49c09a31def322fc7b2216ba16471f451769c45cc5abdf39070d62
+Multi:192:20:2:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",60cb21e6a0575dfc070ce971bfa5010ce90e3f1b1598baec0401c0ec97b9fbd1
+Multi:192:20:2:full,C,linear_pred.bias,torch.float32,[96],d9082e504a1faeb01ac1e4554a81b4387da8717de09eef1d097a784c1ca20db8
+Multi:192:20:2:full,C,linear_pred.weight,torch.float32,"[96, 192]",a4892c1e8f5172211e847259e46598d249fd6b44f3baeaa488dc6dfa5235a66b
+Multi:192:20:2:full,C,linear_x.bias,torch.float32,[96],29ae1e6621191178850b65f5431253ea91c94b8e7584e46f385c9afba0c591de
+Multi:192:20:2:full,C,linear_x.weight,torch.float32,"[96, 192]",2f7b6d8b279acb16ff1ced2ae189391e5aaae91336712f1a053eb6bb506a0ba2
+Multi:192:20:2:full,C,retrieval_pred.0.bias,torch.float32,[96],699147569096ae368a671d3b3153694cdfcdf5ce9e0d24faad874fb1b3cb6193
+Multi:192:20:2:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",350297568bc6464abca81d6831973b5be68c53d11dcd31391761630af4a3f6c1
+Multi:192:20:2:full,C,retrieval_pred.1.bias,torch.float32,[96],3026af21a7d56ee4b21857191eaed4223b2f416348b814dc061e97aad2f8e15f
+Multi:192:20:2:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",b9b9d83e1605e5c5d77d8fe49597584b9ed1fe4f0645877b9fdd5780eea2d5b8
+Multi:192:20:2:full,C,retrieval_pred.2.bias,torch.float32,[96],c9645a2c3b49c09a31def322fc7b2216ba16471f451769c45cc5abdf39070d62
+Multi:192:20:2:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",60cb21e6a0575dfc070ce971bfa5010ce90e3f1b1598baec0401c0ec97b9fbd1
+Multi:192:20:2:full,final,linear_pred.bias,torch.float32,[96],d9082e504a1faeb01ac1e4554a81b4387da8717de09eef1d097a784c1ca20db8
+Multi:192:20:2:full,final,linear_pred.weight,torch.float32,"[96, 192]",a4892c1e8f5172211e847259e46598d249fd6b44f3baeaa488dc6dfa5235a66b
+Multi:192:20:2:full,final,linear_x.bias,torch.float32,[96],29ae1e6621191178850b65f5431253ea91c94b8e7584e46f385c9afba0c591de
+Multi:192:20:2:full,final,linear_x.weight,torch.float32,"[96, 192]",2f7b6d8b279acb16ff1ced2ae189391e5aaae91336712f1a053eb6bb506a0ba2
+Multi:192:20:2:full,final,retrieval_pred.0.bias,torch.float32,[96],699147569096ae368a671d3b3153694cdfcdf5ce9e0d24faad874fb1b3cb6193
+Multi:192:20:2:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",350297568bc6464abca81d6831973b5be68c53d11dcd31391761630af4a3f6c1
+Multi:192:20:2:full,final,retrieval_pred.1.bias,torch.float32,[96],3026af21a7d56ee4b21857191eaed4223b2f416348b814dc061e97aad2f8e15f
+Multi:192:20:2:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",b9b9d83e1605e5c5d77d8fe49597584b9ed1fe4f0645877b9fdd5780eea2d5b8
+Multi:192:20:2:full,final,retrieval_pred.2.bias,torch.float32,[96],c9645a2c3b49c09a31def322fc7b2216ba16471f451769c45cc5abdf39070d62
+Multi:192:20:2:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",60cb21e6a0575dfc070ce971bfa5010ce90e3f1b1598baec0401c0ec97b9fbd1
+Multi:336:20:0:full,O,linear_pred.bias,torch.float32,[96],b944353728c9560a0c9e7a1aeca460c7aefbc9c3ad467c8aef5b22fd741c8fc4
+Multi:336:20:0:full,O,linear_pred.weight,torch.float32,"[96, 192]",b093414575c70e873ed5d93ea45fc55faff20071c46695ebaa8cb6020aa7cf62
+Multi:336:20:0:full,O,linear_x.bias,torch.float32,[96],d48f8d6f21953eddcd453085f2f181e09b8babfd9fff6a51533d48eaa89c0cdd
+Multi:336:20:0:full,O,linear_x.weight,torch.float32,"[96, 336]",992bea908a3f62e3a9acb88113096a45d335dea281f3344da414573c42b63816
+Multi:336:20:0:full,O,retrieval_pred.0.bias,torch.float32,[96],c5a0f8722c5416bec4542510cb355f2d6550b3b1d190e230debc76001808c90b
+Multi:336:20:0:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",ed02dbaa74db33201e5c76394bb55a09e59291d3c8fbabe25440da585c173545
+Multi:336:20:0:full,O,retrieval_pred.1.bias,torch.float32,[96],eb054c12182d3761d9662db105909aebaa69b336acf483dc9d41f6a0df99a017
+Multi:336:20:0:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",2364959ca7f75dc90b13f1ea0be2af052860e45a52fbd1bb0021dfccf2d5932c
+Multi:336:20:0:full,O,retrieval_pred.2.bias,torch.float32,[96],bb3ecf71289ddcea1ee016aacfac3d3da8c334d09b673770c717c6e9114e3e48
+Multi:336:20:0:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",d1b957853f360fa229addd33fed47bcc9fd648a39dc4cd15fc6b297696c31283
+Multi:336:20:0:full,C,linear_pred.bias,torch.float32,[96],b944353728c9560a0c9e7a1aeca460c7aefbc9c3ad467c8aef5b22fd741c8fc4
+Multi:336:20:0:full,C,linear_pred.weight,torch.float32,"[96, 192]",b093414575c70e873ed5d93ea45fc55faff20071c46695ebaa8cb6020aa7cf62
+Multi:336:20:0:full,C,linear_x.bias,torch.float32,[96],d48f8d6f21953eddcd453085f2f181e09b8babfd9fff6a51533d48eaa89c0cdd
+Multi:336:20:0:full,C,linear_x.weight,torch.float32,"[96, 336]",992bea908a3f62e3a9acb88113096a45d335dea281f3344da414573c42b63816
+Multi:336:20:0:full,C,retrieval_pred.0.bias,torch.float32,[96],c5a0f8722c5416bec4542510cb355f2d6550b3b1d190e230debc76001808c90b
+Multi:336:20:0:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",ed02dbaa74db33201e5c76394bb55a09e59291d3c8fbabe25440da585c173545
+Multi:336:20:0:full,C,retrieval_pred.1.bias,torch.float32,[96],eb054c12182d3761d9662db105909aebaa69b336acf483dc9d41f6a0df99a017
+Multi:336:20:0:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",2364959ca7f75dc90b13f1ea0be2af052860e45a52fbd1bb0021dfccf2d5932c
+Multi:336:20:0:full,C,retrieval_pred.2.bias,torch.float32,[96],bb3ecf71289ddcea1ee016aacfac3d3da8c334d09b673770c717c6e9114e3e48
+Multi:336:20:0:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",d1b957853f360fa229addd33fed47bcc9fd648a39dc4cd15fc6b297696c31283
+Multi:336:20:0:full,final,linear_pred.bias,torch.float32,[96],b944353728c9560a0c9e7a1aeca460c7aefbc9c3ad467c8aef5b22fd741c8fc4
+Multi:336:20:0:full,final,linear_pred.weight,torch.float32,"[96, 192]",b093414575c70e873ed5d93ea45fc55faff20071c46695ebaa8cb6020aa7cf62
+Multi:336:20:0:full,final,linear_x.bias,torch.float32,[96],d48f8d6f21953eddcd453085f2f181e09b8babfd9fff6a51533d48eaa89c0cdd
+Multi:336:20:0:full,final,linear_x.weight,torch.float32,"[96, 336]",992bea908a3f62e3a9acb88113096a45d335dea281f3344da414573c42b63816
+Multi:336:20:0:full,final,retrieval_pred.0.bias,torch.float32,[96],c5a0f8722c5416bec4542510cb355f2d6550b3b1d190e230debc76001808c90b
+Multi:336:20:0:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",ed02dbaa74db33201e5c76394bb55a09e59291d3c8fbabe25440da585c173545
+Multi:336:20:0:full,final,retrieval_pred.1.bias,torch.float32,[96],eb054c12182d3761d9662db105909aebaa69b336acf483dc9d41f6a0df99a017
+Multi:336:20:0:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",2364959ca7f75dc90b13f1ea0be2af052860e45a52fbd1bb0021dfccf2d5932c
+Multi:336:20:0:full,final,retrieval_pred.2.bias,torch.float32,[96],bb3ecf71289ddcea1ee016aacfac3d3da8c334d09b673770c717c6e9114e3e48
+Multi:336:20:0:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",d1b957853f360fa229addd33fed47bcc9fd648a39dc4cd15fc6b297696c31283
+Multi:336:20:1:full,O,linear_pred.bias,torch.float32,[96],03b9695da94c7ac57dfe05719bb4a939a16f66e2d39cc59f09c12ce6f4d6ee1f
+Multi:336:20:1:full,O,linear_pred.weight,torch.float32,"[96, 192]",1a0d0dec30f46bcaf21be3fa5a0d8a940a94477f766e30b0d269e326dc5541a3
+Multi:336:20:1:full,O,linear_x.bias,torch.float32,[96],aec93d3859ddbe61be4cad65a58133f9d3adc1bd54fa9b51596e4c8b46caa77b
+Multi:336:20:1:full,O,linear_x.weight,torch.float32,"[96, 336]",79eefd4d66264a50fba71c839f82b80d209687373978c2026b68ba48327d76fc
+Multi:336:20:1:full,O,retrieval_pred.0.bias,torch.float32,[96],57c12d1a571f340d5979ee0cd5a57824ce7c760340abef8268729becde02a87a
+Multi:336:20:1:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",a47713424d7c3ae7cc5b9fbb871812ae503265988d536c329f6a89a979f9fb31
+Multi:336:20:1:full,O,retrieval_pred.1.bias,torch.float32,[96],c1335b35936fbfce6eb7a49b9d6bd8f50bb97c989a5c550bd1b566ae18926177
+Multi:336:20:1:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",6d841dbba9d8432feea212ab17fda4aca34667d10884806d2f45c2eea08bbc51
+Multi:336:20:1:full,O,retrieval_pred.2.bias,torch.float32,[96],0c64e3ea89e31b02ae7b76b79d38a2d83d4d8a1dfcc96b032dc64ac62363baf4
+Multi:336:20:1:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",c445c34e808d9f726504bdab1fea47fd8f91c369a56fa90a6f73a92130b753b7
+Multi:336:20:1:full,C,linear_pred.bias,torch.float32,[96],03b9695da94c7ac57dfe05719bb4a939a16f66e2d39cc59f09c12ce6f4d6ee1f
+Multi:336:20:1:full,C,linear_pred.weight,torch.float32,"[96, 192]",1a0d0dec30f46bcaf21be3fa5a0d8a940a94477f766e30b0d269e326dc5541a3
+Multi:336:20:1:full,C,linear_x.bias,torch.float32,[96],aec93d3859ddbe61be4cad65a58133f9d3adc1bd54fa9b51596e4c8b46caa77b
+Multi:336:20:1:full,C,linear_x.weight,torch.float32,"[96, 336]",79eefd4d66264a50fba71c839f82b80d209687373978c2026b68ba48327d76fc
+Multi:336:20:1:full,C,retrieval_pred.0.bias,torch.float32,[96],57c12d1a571f340d5979ee0cd5a57824ce7c760340abef8268729becde02a87a
+Multi:336:20:1:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",a47713424d7c3ae7cc5b9fbb871812ae503265988d536c329f6a89a979f9fb31
+Multi:336:20:1:full,C,retrieval_pred.1.bias,torch.float32,[96],c1335b35936fbfce6eb7a49b9d6bd8f50bb97c989a5c550bd1b566ae18926177
+Multi:336:20:1:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",6d841dbba9d8432feea212ab17fda4aca34667d10884806d2f45c2eea08bbc51
+Multi:336:20:1:full,C,retrieval_pred.2.bias,torch.float32,[96],0c64e3ea89e31b02ae7b76b79d38a2d83d4d8a1dfcc96b032dc64ac62363baf4
+Multi:336:20:1:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",c445c34e808d9f726504bdab1fea47fd8f91c369a56fa90a6f73a92130b753b7
+Multi:336:20:1:full,final,linear_pred.bias,torch.float32,[96],03b9695da94c7ac57dfe05719bb4a939a16f66e2d39cc59f09c12ce6f4d6ee1f
+Multi:336:20:1:full,final,linear_pred.weight,torch.float32,"[96, 192]",1a0d0dec30f46bcaf21be3fa5a0d8a940a94477f766e30b0d269e326dc5541a3
+Multi:336:20:1:full,final,linear_x.bias,torch.float32,[96],aec93d3859ddbe61be4cad65a58133f9d3adc1bd54fa9b51596e4c8b46caa77b
+Multi:336:20:1:full,final,linear_x.weight,torch.float32,"[96, 336]",79eefd4d66264a50fba71c839f82b80d209687373978c2026b68ba48327d76fc
+Multi:336:20:1:full,final,retrieval_pred.0.bias,torch.float32,[96],57c12d1a571f340d5979ee0cd5a57824ce7c760340abef8268729becde02a87a
+Multi:336:20:1:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",a47713424d7c3ae7cc5b9fbb871812ae503265988d536c329f6a89a979f9fb31
+Multi:336:20:1:full,final,retrieval_pred.1.bias,torch.float32,[96],c1335b35936fbfce6eb7a49b9d6bd8f50bb97c989a5c550bd1b566ae18926177
+Multi:336:20:1:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",6d841dbba9d8432feea212ab17fda4aca34667d10884806d2f45c2eea08bbc51
+Multi:336:20:1:full,final,retrieval_pred.2.bias,torch.float32,[96],0c64e3ea89e31b02ae7b76b79d38a2d83d4d8a1dfcc96b032dc64ac62363baf4
+Multi:336:20:1:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",c445c34e808d9f726504bdab1fea47fd8f91c369a56fa90a6f73a92130b753b7
+Multi:336:20:2:full,O,linear_pred.bias,torch.float32,[96],3872a4efae263d3a46b2f957e268c92bed93d37944a7a2afb4eae95ddc2ba83a
+Multi:336:20:2:full,O,linear_pred.weight,torch.float32,"[96, 192]",dbfc4f8d6bc5e813da363a238dd7f9d8eaea376b1c6246dfee07a1e6b3c4d684
+Multi:336:20:2:full,O,linear_x.bias,torch.float32,[96],2d59beaa9d7dcac2f2f94100221621624ba391c5723dfa0c2d859cb036fbd5e0
+Multi:336:20:2:full,O,linear_x.weight,torch.float32,"[96, 336]",f0a145f514c4fab816b83832497e2c16c75448bc17b8e66de17db9824b322e8e
+Multi:336:20:2:full,O,retrieval_pred.0.bias,torch.float32,[96],cc4b17364fde0c5b0ea708838aa5658952eceb58c669dfd15f3b86adadb8ea4e
+Multi:336:20:2:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",3ad203a45e8858b562c8e5bae588d6d58ebd35fe04c61d28679df2579c46f8ba
+Multi:336:20:2:full,O,retrieval_pred.1.bias,torch.float32,[96],3ed6a9df9d545b9e1f2aa326d88e29614663d810b2937ebf5916eeff1bc1b3d7
+Multi:336:20:2:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",684a7bb037fcd9dad47fdc35a6a21370857eb03aeefb63ea5d8ce8d7592a89ef
+Multi:336:20:2:full,O,retrieval_pred.2.bias,torch.float32,[96],9111325a3990ca55b9a695987cd2cf21542009b46e11f6ec9f49ca2bab51bf7c
+Multi:336:20:2:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",09c8835171d6b9e0800d09e7eca96bacebf7537ccc3f10be782bfb1033da7858
+Multi:336:20:2:full,C,linear_pred.bias,torch.float32,[96],3872a4efae263d3a46b2f957e268c92bed93d37944a7a2afb4eae95ddc2ba83a
+Multi:336:20:2:full,C,linear_pred.weight,torch.float32,"[96, 192]",dbfc4f8d6bc5e813da363a238dd7f9d8eaea376b1c6246dfee07a1e6b3c4d684
+Multi:336:20:2:full,C,linear_x.bias,torch.float32,[96],2d59beaa9d7dcac2f2f94100221621624ba391c5723dfa0c2d859cb036fbd5e0
+Multi:336:20:2:full,C,linear_x.weight,torch.float32,"[96, 336]",f0a145f514c4fab816b83832497e2c16c75448bc17b8e66de17db9824b322e8e
+Multi:336:20:2:full,C,retrieval_pred.0.bias,torch.float32,[96],cc4b17364fde0c5b0ea708838aa5658952eceb58c669dfd15f3b86adadb8ea4e
+Multi:336:20:2:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",3ad203a45e8858b562c8e5bae588d6d58ebd35fe04c61d28679df2579c46f8ba
+Multi:336:20:2:full,C,retrieval_pred.1.bias,torch.float32,[96],3ed6a9df9d545b9e1f2aa326d88e29614663d810b2937ebf5916eeff1bc1b3d7
+Multi:336:20:2:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",684a7bb037fcd9dad47fdc35a6a21370857eb03aeefb63ea5d8ce8d7592a89ef
+Multi:336:20:2:full,C,retrieval_pred.2.bias,torch.float32,[96],9111325a3990ca55b9a695987cd2cf21542009b46e11f6ec9f49ca2bab51bf7c
+Multi:336:20:2:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",09c8835171d6b9e0800d09e7eca96bacebf7537ccc3f10be782bfb1033da7858
+Multi:336:20:2:full,final,linear_pred.bias,torch.float32,[96],3872a4efae263d3a46b2f957e268c92bed93d37944a7a2afb4eae95ddc2ba83a
+Multi:336:20:2:full,final,linear_pred.weight,torch.float32,"[96, 192]",dbfc4f8d6bc5e813da363a238dd7f9d8eaea376b1c6246dfee07a1e6b3c4d684
+Multi:336:20:2:full,final,linear_x.bias,torch.float32,[96],2d59beaa9d7dcac2f2f94100221621624ba391c5723dfa0c2d859cb036fbd5e0
+Multi:336:20:2:full,final,linear_x.weight,torch.float32,"[96, 336]",f0a145f514c4fab816b83832497e2c16c75448bc17b8e66de17db9824b322e8e
+Multi:336:20:2:full,final,retrieval_pred.0.bias,torch.float32,[96],cc4b17364fde0c5b0ea708838aa5658952eceb58c669dfd15f3b86adadb8ea4e
+Multi:336:20:2:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",3ad203a45e8858b562c8e5bae588d6d58ebd35fe04c61d28679df2579c46f8ba
+Multi:336:20:2:full,final,retrieval_pred.1.bias,torch.float32,[96],3ed6a9df9d545b9e1f2aa326d88e29614663d810b2937ebf5916eeff1bc1b3d7
+Multi:336:20:2:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",684a7bb037fcd9dad47fdc35a6a21370857eb03aeefb63ea5d8ce8d7592a89ef
+Multi:336:20:2:full,final,retrieval_pred.2.bias,torch.float32,[96],9111325a3990ca55b9a695987cd2cf21542009b46e11f6ec9f49ca2bab51bf7c
+Multi:336:20:2:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",09c8835171d6b9e0800d09e7eca96bacebf7537ccc3f10be782bfb1033da7858
+Multi:720:20:0:full,O,linear_pred.bias,torch.float32,[96],35d04216c9b53abe39f5a317df626335c9d95c08eef13067539bcc71776c0167
+Multi:720:20:0:full,O,linear_pred.weight,torch.float32,"[96, 192]",e8d0946443a6b0feb4d2780756fe44659fd033874f166f8f94fa73990063ca8a
+Multi:720:20:0:full,O,linear_x.bias,torch.float32,[96],e95417e0d988a04c6270435a44271e775a283b399cc4f3545cc6f99d7990af13
+Multi:720:20:0:full,O,linear_x.weight,torch.float32,"[96, 720]",e9d2a77990f632721203966ac45b218f5f88045f2224bcdc3468442cc6f81f8a
+Multi:720:20:0:full,O,retrieval_pred.0.bias,torch.float32,[96],0c5eaaf752e2cb0846eda91a5fa7e3082ed76a1f8006915d4727cc363365e734
+Multi:720:20:0:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",a034c9e3c7fbe689784012afcdd3adf87715ddee3b373e3c3c6c00804d21e02a
+Multi:720:20:0:full,O,retrieval_pred.1.bias,torch.float32,[96],38409c21bc167ccee94490e95d328e48271b600809ae9bb93aea2d2913496de2
+Multi:720:20:0:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",1d90dc60d7d48bbd1f0e3f28f8a240d31f5a46050fcd1efd7056c154f970e246
+Multi:720:20:0:full,O,retrieval_pred.2.bias,torch.float32,[96],9788fdeacc1038ca58400bab4a340d529d484925b2a977febf6742e6fd62448d
+Multi:720:20:0:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",e02d358bc16b6a7e5d49568e31356e2162705d2527290ad09d999fff2459f702
+Multi:720:20:0:full,C,linear_pred.bias,torch.float32,[96],35d04216c9b53abe39f5a317df626335c9d95c08eef13067539bcc71776c0167
+Multi:720:20:0:full,C,linear_pred.weight,torch.float32,"[96, 192]",e8d0946443a6b0feb4d2780756fe44659fd033874f166f8f94fa73990063ca8a
+Multi:720:20:0:full,C,linear_x.bias,torch.float32,[96],e95417e0d988a04c6270435a44271e775a283b399cc4f3545cc6f99d7990af13
+Multi:720:20:0:full,C,linear_x.weight,torch.float32,"[96, 720]",e9d2a77990f632721203966ac45b218f5f88045f2224bcdc3468442cc6f81f8a
+Multi:720:20:0:full,C,retrieval_pred.0.bias,torch.float32,[96],0c5eaaf752e2cb0846eda91a5fa7e3082ed76a1f8006915d4727cc363365e734
+Multi:720:20:0:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",a034c9e3c7fbe689784012afcdd3adf87715ddee3b373e3c3c6c00804d21e02a
+Multi:720:20:0:full,C,retrieval_pred.1.bias,torch.float32,[96],38409c21bc167ccee94490e95d328e48271b600809ae9bb93aea2d2913496de2
+Multi:720:20:0:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",1d90dc60d7d48bbd1f0e3f28f8a240d31f5a46050fcd1efd7056c154f970e246
+Multi:720:20:0:full,C,retrieval_pred.2.bias,torch.float32,[96],9788fdeacc1038ca58400bab4a340d529d484925b2a977febf6742e6fd62448d
+Multi:720:20:0:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",e02d358bc16b6a7e5d49568e31356e2162705d2527290ad09d999fff2459f702
+Multi:720:20:0:full,final,linear_pred.bias,torch.float32,[96],35d04216c9b53abe39f5a317df626335c9d95c08eef13067539bcc71776c0167
+Multi:720:20:0:full,final,linear_pred.weight,torch.float32,"[96, 192]",e8d0946443a6b0feb4d2780756fe44659fd033874f166f8f94fa73990063ca8a
+Multi:720:20:0:full,final,linear_x.bias,torch.float32,[96],e95417e0d988a04c6270435a44271e775a283b399cc4f3545cc6f99d7990af13
+Multi:720:20:0:full,final,linear_x.weight,torch.float32,"[96, 720]",e9d2a77990f632721203966ac45b218f5f88045f2224bcdc3468442cc6f81f8a
+Multi:720:20:0:full,final,retrieval_pred.0.bias,torch.float32,[96],0c5eaaf752e2cb0846eda91a5fa7e3082ed76a1f8006915d4727cc363365e734
+Multi:720:20:0:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",a034c9e3c7fbe689784012afcdd3adf87715ddee3b373e3c3c6c00804d21e02a
+Multi:720:20:0:full,final,retrieval_pred.1.bias,torch.float32,[96],38409c21bc167ccee94490e95d328e48271b600809ae9bb93aea2d2913496de2
+Multi:720:20:0:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",1d90dc60d7d48bbd1f0e3f28f8a240d31f5a46050fcd1efd7056c154f970e246
+Multi:720:20:0:full,final,retrieval_pred.2.bias,torch.float32,[96],9788fdeacc1038ca58400bab4a340d529d484925b2a977febf6742e6fd62448d
+Multi:720:20:0:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",e02d358bc16b6a7e5d49568e31356e2162705d2527290ad09d999fff2459f702
+Multi:720:20:1:full,O,linear_pred.bias,torch.float32,[96],23b1886342cb69cc3fea06da734db85c224c04a8111cbdc866d04dec02f4e150
+Multi:720:20:1:full,O,linear_pred.weight,torch.float32,"[96, 192]",0afb690798d1a39fb3ab37ea141e2a26486833c63a8ae8ccd6254c8798f224da
+Multi:720:20:1:full,O,linear_x.bias,torch.float32,[96],0063370bcf681554a6b777125112c4cd6f6205fe23b6eace3384a0354b9e40f6
+Multi:720:20:1:full,O,linear_x.weight,torch.float32,"[96, 720]",2ff3a8a1442c2e9b26d66a01a78db2e334c3a1910c292e891574a46b8d5e21ee
+Multi:720:20:1:full,O,retrieval_pred.0.bias,torch.float32,[96],8c1590ed429e774cf2e2e82817dc4b204c62381a2a290dba6e204a7c841768ae
+Multi:720:20:1:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",6eaa6d01b0b08460c961e048adbc25719c297b3f757e1a2b9daf81113648cd21
+Multi:720:20:1:full,O,retrieval_pred.1.bias,torch.float32,[96],be9296ad5ab5c56f8612c107a02b3a96d9aad71b95137341816ad86ace0af96c
+Multi:720:20:1:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",41ff4210460739118b5ddcd10d5e208d9c05c933e520b9bf06f9ac6d0502c6b1
+Multi:720:20:1:full,O,retrieval_pred.2.bias,torch.float32,[96],b5a5b463204e0334ba5ab7482f1f420ae0a413fffd378baaa2c61c5d7371d9c6
+Multi:720:20:1:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",0b02de92a43bfe606c1cbc0ca58c5766a680836dee655e664b57d65fa7dadf59
+Multi:720:20:1:full,C,linear_pred.bias,torch.float32,[96],23b1886342cb69cc3fea06da734db85c224c04a8111cbdc866d04dec02f4e150
+Multi:720:20:1:full,C,linear_pred.weight,torch.float32,"[96, 192]",0afb690798d1a39fb3ab37ea141e2a26486833c63a8ae8ccd6254c8798f224da
+Multi:720:20:1:full,C,linear_x.bias,torch.float32,[96],0063370bcf681554a6b777125112c4cd6f6205fe23b6eace3384a0354b9e40f6
+Multi:720:20:1:full,C,linear_x.weight,torch.float32,"[96, 720]",2ff3a8a1442c2e9b26d66a01a78db2e334c3a1910c292e891574a46b8d5e21ee
+Multi:720:20:1:full,C,retrieval_pred.0.bias,torch.float32,[96],8c1590ed429e774cf2e2e82817dc4b204c62381a2a290dba6e204a7c841768ae
+Multi:720:20:1:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",6eaa6d01b0b08460c961e048adbc25719c297b3f757e1a2b9daf81113648cd21
+Multi:720:20:1:full,C,retrieval_pred.1.bias,torch.float32,[96],be9296ad5ab5c56f8612c107a02b3a96d9aad71b95137341816ad86ace0af96c
+Multi:720:20:1:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",41ff4210460739118b5ddcd10d5e208d9c05c933e520b9bf06f9ac6d0502c6b1
+Multi:720:20:1:full,C,retrieval_pred.2.bias,torch.float32,[96],b5a5b463204e0334ba5ab7482f1f420ae0a413fffd378baaa2c61c5d7371d9c6
+Multi:720:20:1:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",0b02de92a43bfe606c1cbc0ca58c5766a680836dee655e664b57d65fa7dadf59
+Multi:720:20:1:full,final,linear_pred.bias,torch.float32,[96],23b1886342cb69cc3fea06da734db85c224c04a8111cbdc866d04dec02f4e150
+Multi:720:20:1:full,final,linear_pred.weight,torch.float32,"[96, 192]",0afb690798d1a39fb3ab37ea141e2a26486833c63a8ae8ccd6254c8798f224da
+Multi:720:20:1:full,final,linear_x.bias,torch.float32,[96],0063370bcf681554a6b777125112c4cd6f6205fe23b6eace3384a0354b9e40f6
+Multi:720:20:1:full,final,linear_x.weight,torch.float32,"[96, 720]",2ff3a8a1442c2e9b26d66a01a78db2e334c3a1910c292e891574a46b8d5e21ee
+Multi:720:20:1:full,final,retrieval_pred.0.bias,torch.float32,[96],8c1590ed429e774cf2e2e82817dc4b204c62381a2a290dba6e204a7c841768ae
+Multi:720:20:1:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",6eaa6d01b0b08460c961e048adbc25719c297b3f757e1a2b9daf81113648cd21
+Multi:720:20:1:full,final,retrieval_pred.1.bias,torch.float32,[96],be9296ad5ab5c56f8612c107a02b3a96d9aad71b95137341816ad86ace0af96c
+Multi:720:20:1:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",41ff4210460739118b5ddcd10d5e208d9c05c933e520b9bf06f9ac6d0502c6b1
+Multi:720:20:1:full,final,retrieval_pred.2.bias,torch.float32,[96],b5a5b463204e0334ba5ab7482f1f420ae0a413fffd378baaa2c61c5d7371d9c6
+Multi:720:20:1:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",0b02de92a43bfe606c1cbc0ca58c5766a680836dee655e664b57d65fa7dadf59
+Multi:720:20:2:full,O,linear_pred.bias,torch.float32,[96],829787cff3f831b6b1f58bd6da978ace60d3c37efa9fee0aa0aa1809aca44fd3
+Multi:720:20:2:full,O,linear_pred.weight,torch.float32,"[96, 192]",c8d06677e634bebd7af1af95cfb0227dd468fa15628ab7ae6ffc7528a5aecca5
+Multi:720:20:2:full,O,linear_x.bias,torch.float32,[96],301df532c6dfa154ab3b43f6be2b1b570da2abd46461d74f47ed3e7d14393f41
+Multi:720:20:2:full,O,linear_x.weight,torch.float32,"[96, 720]",98440fe32d649b2a0283b127bf5d2959726ed7e830ef9e0d1080677a7b918a63
+Multi:720:20:2:full,O,retrieval_pred.0.bias,torch.float32,[96],fc9fa02325df3cafd4bea1138c064444fbb89a372f0df7358fcb261cb84c3eba
+Multi:720:20:2:full,O,retrieval_pred.0.weight,torch.float32,"[96, 24]",9da6b74d99270b25729d6d64f511cc0fad0c39aede1ab6d917dd3c2a2791a628
+Multi:720:20:2:full,O,retrieval_pred.1.bias,torch.float32,[96],a83c45a440164488979cb2e0642cb87b7779f0681f05839b9227938ed497bf0d
+Multi:720:20:2:full,O,retrieval_pred.1.weight,torch.float32,"[96, 48]",160a1e21edcdb222f0bc73301da62007e5ad7268b7066fe211f07e80295a1a52
+Multi:720:20:2:full,O,retrieval_pred.2.bias,torch.float32,[96],865ffa7c50853b75d1fe1fa70cc0a826e0748a758ce9f759271b534becdba2bd
+Multi:720:20:2:full,O,retrieval_pred.2.weight,torch.float32,"[96, 96]",96d52bb7a4aeae3680496bd4694742b3757c1544d52950c1d0e1d54a0f4a7cf4
+Multi:720:20:2:full,C,linear_pred.bias,torch.float32,[96],829787cff3f831b6b1f58bd6da978ace60d3c37efa9fee0aa0aa1809aca44fd3
+Multi:720:20:2:full,C,linear_pred.weight,torch.float32,"[96, 192]",c8d06677e634bebd7af1af95cfb0227dd468fa15628ab7ae6ffc7528a5aecca5
+Multi:720:20:2:full,C,linear_x.bias,torch.float32,[96],301df532c6dfa154ab3b43f6be2b1b570da2abd46461d74f47ed3e7d14393f41
+Multi:720:20:2:full,C,linear_x.weight,torch.float32,"[96, 720]",98440fe32d649b2a0283b127bf5d2959726ed7e830ef9e0d1080677a7b918a63
+Multi:720:20:2:full,C,retrieval_pred.0.bias,torch.float32,[96],fc9fa02325df3cafd4bea1138c064444fbb89a372f0df7358fcb261cb84c3eba
+Multi:720:20:2:full,C,retrieval_pred.0.weight,torch.float32,"[96, 24]",9da6b74d99270b25729d6d64f511cc0fad0c39aede1ab6d917dd3c2a2791a628
+Multi:720:20:2:full,C,retrieval_pred.1.bias,torch.float32,[96],a83c45a440164488979cb2e0642cb87b7779f0681f05839b9227938ed497bf0d
+Multi:720:20:2:full,C,retrieval_pred.1.weight,torch.float32,"[96, 48]",160a1e21edcdb222f0bc73301da62007e5ad7268b7066fe211f07e80295a1a52
+Multi:720:20:2:full,C,retrieval_pred.2.bias,torch.float32,[96],865ffa7c50853b75d1fe1fa70cc0a826e0748a758ce9f759271b534becdba2bd
+Multi:720:20:2:full,C,retrieval_pred.2.weight,torch.float32,"[96, 96]",96d52bb7a4aeae3680496bd4694742b3757c1544d52950c1d0e1d54a0f4a7cf4
+Multi:720:20:2:full,final,linear_pred.bias,torch.float32,[96],829787cff3f831b6b1f58bd6da978ace60d3c37efa9fee0aa0aa1809aca44fd3
+Multi:720:20:2:full,final,linear_pred.weight,torch.float32,"[96, 192]",c8d06677e634bebd7af1af95cfb0227dd468fa15628ab7ae6ffc7528a5aecca5
+Multi:720:20:2:full,final,linear_x.bias,torch.float32,[96],301df532c6dfa154ab3b43f6be2b1b570da2abd46461d74f47ed3e7d14393f41
+Multi:720:20:2:full,final,linear_x.weight,torch.float32,"[96, 720]",98440fe32d649b2a0283b127bf5d2959726ed7e830ef9e0d1080677a7b918a63
+Multi:720:20:2:full,final,retrieval_pred.0.bias,torch.float32,[96],fc9fa02325df3cafd4bea1138c064444fbb89a372f0df7358fcb261cb84c3eba
+Multi:720:20:2:full,final,retrieval_pred.0.weight,torch.float32,"[96, 24]",9da6b74d99270b25729d6d64f511cc0fad0c39aede1ab6d917dd3c2a2791a628
+Multi:720:20:2:full,final,retrieval_pred.1.bias,torch.float32,[96],a83c45a440164488979cb2e0642cb87b7779f0681f05839b9227938ed497bf0d
+Multi:720:20:2:full,final,retrieval_pred.1.weight,torch.float32,"[96, 48]",160a1e21edcdb222f0bc73301da62007e5ad7268b7066fe211f07e80295a1a52
+Multi:720:20:2:full,final,retrieval_pred.2.bias,torch.float32,[96],865ffa7c50853b75d1fe1fa70cc0a826e0748a758ce9f759271b534becdba2bd
+Multi:720:20:2:full,final,retrieval_pred.2.weight,torch.float32,"[96, 96]",96d52bb7a4aeae3680496bd4694742b3757c1544d52950c1d0e1d54a0f4a7cf4

@@ -1,0 +1,8 @@
+{
+  "target": "Phys-v1.1-PVday0",
+  "days": 68,
+  "cold_evaluations": 0,
+  "baseline_fits": 12,
+  "ranking_rows": 117504,
+  "optimizer_updates": 0
+}

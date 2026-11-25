@@ -1,0 +1,26 @@
+{
+  "chosen": {
+    "Wind": {
+      "group": "D4",
+      "k": 20,
+      "rmse": 662.7854157849113,
+      "segment": "all"
+    },
+    "PV": {
+      "group": "D4",
+      "k": 20,
+      "rmse": 125.31342274531609,
+      "segment": "daylight"
+    },
+    "Load": {
+      "group": "D0",
+      "k": 20,
+      "rmse": 279.0630377180225,
+      "segment": "all"
+    }
+  },
+  "mape_floor_native_pv": 6.147963131999999,
+  "rule": "min Ordinary pooled RMSE; PV daylight; then Ramp MAE; D/K tie break",
+  "preregistration_sha256": "0600196ae9cfdd4d38ef98e95a2ec9e41236aa440e94af38f09ec5950391a1d3",
+  "once_cold": true
+}

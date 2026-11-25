@@ -1,0 +1,148 @@
+project:
+  name: RAFT_Chifeng_H96
+  protocol: V1.4
+  taskbook: WP0-WP7_V1.3
+  preparation_stage: ENGINEERING_PREPARATION_ONLY
+  formal_training_authorized: false
+  final_test_access_authorized: false
+
+task:
+  frequency: 15min
+  forecast_horizon: 96
+  forecast_origin: previous_day_23_45
+  query_last_observation: previous_day_23_45
+  query_includes_origin_observation: true
+  timestamp_semantics: instantaneous_observation_at_timestamp
+  origin_observation_available_at_origin: true
+  forecast_target: next_day_00_00_to_23_45
+  query_frequency: one_per_day
+
+data:
+  train: "2022-01-01/2022-09-20"
+  ordinary_val: "2022-09-21/2022-11-27"
+  cold_val: "2022-11-28/2022-11-30"
+  final_test: "2022-12-01/2022-12-31"
+  final_test_sealed: true
+  modify_split: false
+  recompute_ECF_GB_labels: false
+
+models: [RAFT-Uni-Wind, RAFT-Uni-PV, RAFT-Uni-Load, RAFT-Multi]
+history_lengths: [96, 192, 336, 720]
+forecast_length: 96
+
+retrieval:
+  candidate_stride: 1
+  key_length: history_length
+  value_length: 96
+  similarity: pearson
+  topm_candidates: [1, 5, 10, 20]
+  temperature: 0.1
+  periods: [1, 2, 4]
+  downsampling: average_pooling
+  offset: true
+  train_memory: full_train
+  validation_memory: train_only
+  final_test_memory_after_separate_authorization: train_only
+  original_train_overlap_mask: true
+  strict_online_train_query_truncation: false
+
+selection:
+  dual_tracks: [ordinary_O, cold_C]
+  O_track:
+    history_length_metric: checkpoint_o_ordinary_val_mse
+    topm_metric: checkpoint_o_ordinary_val_mse
+  C_track:
+    history_length_metric: checkpoint_c_cold_val_mse
+    topm_metric: checkpoint_c_cold_val_mse
+  candidate_search_pre_registered: true
+  cold_val_single_contiguous_event: true
+  cold_val_selection_bias_must_be_reported: true
+  architecture_search_on_cold_val: false
+
+r1:
+  stage_a:
+    fixed_topm: 20
+    model_modes: [Uni-Wind, Uni-PV, Uni-Load, Multi]
+    history_lengths: [96, 192, 336, 720]
+    seeds: [0, 1, 2]
+    planned_fits: 48
+    outputs: [checkpoint_o, checkpoint_c, final_epoch]
+  stage_b:
+    reference_histories: union_of_per_mode_L_O_and_L_C_deduplicated
+    topm_candidates: [1, 5, 10, 20]
+    m20_reuse_stage_a: true
+    independently_fit_m_values: [1, 5, 10]
+    seeds: [0, 1, 2]
+    additional_planned_fits_min: 36
+    additional_planned_fits_max: 72
+  total_unique_planned_fits_min: 84
+  total_unique_planned_fits_max: 120
+
+training:
+  batch_size: 32
+  epoch_cap: 10
+  optimizer: Adam
+  learning_rate: 0.0001
+  loss: MSE
+  lr_schedule: type1
+  early_stopping_patience: 10
+  early_stopping_monitor: ordinary_val_only
+  cold_val_controls_early_stopping: false
+  cold_val_controls_lr_schedule: false
+  automatic_epoch_extension: false
+  seeds: [0, 1, 2]
+
+checkpoint:
+  save_checkpoint_o: true
+  checkpoint_o_metric: ordinary_val_mse
+  save_checkpoint_c: true
+  checkpoint_c_metric: cold_val_mse
+  save_final_epoch: true
+  checkpoint_c_is_used_for_c_track_selection: true
+  checkpoint_c_selection_bias: true
+
+r2:
+  tracks: [ordinary_O, cold_C]
+  reference_configs: per_mode_selected_L_and_m
+  deduplicate_if_same_L_and_m: true
+  variants:
+    - full_raft_reuse_r1
+    - no_retrieval
+    - retrieval_only
+    - single_scale_period_1
+    - offset_off
+    - original_concat_linear_head_reuse_r1
+    - additive_prediction_head
+  trained_ablation_variants: [no_retrieval, single_scale_period_1, offset_off, additive_prediction_head]
+  additional_planned_fits_min: 48
+  additional_planned_fits_max: 96
+  negative_controls_prepared_only:
+    - random_retrieval
+    - key_value_mismatch
+  negative_control_execution: requires_separate_formal_approval
+
+coldwave_evaluation:
+  primary_label: ECF_B2
+  secondary_label: GB_T_20484_2017
+  independent_label_specific_training: false
+  label_union: false
+  labels_as_model_inputs: false
+  labels_as_retrieval_filters: false
+  labels_as_sample_weights: false
+  unknown_labels_remain_unknown: true
+
+evaluation:
+  metrics: [MAE, RMSE, MSE, R2]
+  supplementary: [daily_error, ramp_error, retrieval_similarity, retrieved_value_similarity, parameter_count, inference_time, training_time, peak_memory]
+  report_O_and_C_tracks_separately: true
+
+engineering_gate:
+  default_mode: PREPARATION_ONLY
+  real_data_model_fitting: forbidden
+  formal_r1: NO_GO
+  formal_r2: NO_GO
+  cold_val_prediction: forbidden_during_preparation
+  final_test_read: forbidden
+  final_test: SEALED
+  github_remote_modification: forbidden
+  require_external_authorization_file_for_training: true

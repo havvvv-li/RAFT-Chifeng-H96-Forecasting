@@ -1,0 +1,28 @@
+﻿id,WP,audit_item,evidence_required,status
+C01,WP0,Workspace/Git inventory,"root, branch, commit, dirty state",PENDING
+C02,WP0,Train/Val/Cold manifests,"exact files, date ranges, hashes",PENDING
+C03,WP0,Final Test sealed,no file read/load/hash/decode,PENDING
+C04,WP1,Full RAFT paper and Appendix A-G,reading log and structured notes,PENDING
+C05,WP1,Official repository commit,fixed SHA and clone verification,PENDING
+C06,WP1,MIT license,local LICENSE text and hash,PENDING
+C07,WP1,Retrieval.py traceability,code line mapping for every retrieval component,PENDING
+C08,WP1,RAFT.py traceability,prediction head and channel flow,PENDING
+C09,WP1,Test access audit,all code paths loading/monitoring test,PENDING
+C10,WP2,RAFT-Uni,three separate single-target models,PENDING
+C11,WP2,RAFT-Multi,C=3 shared retrieval verified,PENDING
+C12,WP2,Full method retained,"multiscale, offset, Pearson, Top-m, projections, head",PENDING
+C13,WP3,Daily H96 query,one query per target day at 23:45 origin,PENDING
+C14,WP3,Stride-1 candidates,15min absolute time index,PENDING
+C15,WP3,Candidate boundary,Key+Value fully within Train,PENDING
+C16,WP3,L-specific sample counts,L=96/192/336/720 audited,PENDING
+C17,WP3,Train overlap mask,official index range reproduced with tests,PENDING
+C18,WP4,No weather in R1/R2,input audit proves power-only baseline,PENDING
+C19,WP4,Normalization Train-only,scaler fit provenance,PENDING
+C20,WP5,Batch32/Epoch10 baseline,config and diagnostics defined,PENDING
+C21,WP5,Test paths removed,"no test loading, precompute, per-epoch loss, auto-test",PENDING
+C22,WP6,Synthetic forward/backward,"shape, gradients, numeric stability",PENDING
+C23,WP6,Retrieval math tests,"Pearson, topm, softmax, weighted value",PENDING
+C24,WP6,Final Test guard,test access path blocked by unit test,PENDING
+C25,WP7,Resource estimate,"candidate count, compute, memory",PENDING
+C26,WP7,No-training attestation,no real fit/predict/cold selection/test access,PENDING
+C27,WP7,Final package,"reports, diffs, tests, SHA256, ZIP",PENDING

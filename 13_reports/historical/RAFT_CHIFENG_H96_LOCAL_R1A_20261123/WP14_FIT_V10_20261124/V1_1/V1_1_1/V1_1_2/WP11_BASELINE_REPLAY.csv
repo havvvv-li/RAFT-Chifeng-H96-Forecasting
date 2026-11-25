@@ -1,0 +1,13 @@
+﻿mode,seed,checkpoint_sha256,parent_prediction_max_abs_delta,normalizer
+Uni-Wind,0,b7abdc57bcaf72616c11543fe60bc1a870a0fe58b077e9f9f64bc30c95b0e367,0.0,frozen WP11 checkpoint Train-only scaler
+Uni-Wind,1,ba7427f9b2696b7fa0b516ac71d8bb316240ffdb06ac34384747840a0bb829f2,0.0,frozen WP11 checkpoint Train-only scaler
+Uni-Wind,2,a87e04db74da8d04224c0996749e4d978aa7287b361c61deffb508395297ca5f,0.0,frozen WP11 checkpoint Train-only scaler
+Uni-PV,0,a15c576e2dad34a95ae098d733a4c67b7b903094051f261ceaf53aae784dab7e,0.0,frozen WP11 checkpoint Train-only scaler
+Uni-PV,1,6c97e9eabb4510a899d28839fca6892634cce92b9f866c708766be30b87f2f8e,0.0,frozen WP11 checkpoint Train-only scaler
+Uni-PV,2,2832b07eda3bbb74c30ad85a8161a4a715c8b49d15c6bb659f9c7b6f703867e8,0.0,frozen WP11 checkpoint Train-only scaler
+Uni-Load,0,a61030963b204872b3293e9e95c4ee6d4902368c5e5e71ef20bb9a0d8b1fc1a6,0.0,frozen WP11 checkpoint Train-only scaler
+Uni-Load,1,60ba27614fbe3061f9fcb56acf6ddf48de79a3dc20f99f10a7b8da54ea4e5cc7,0.0,frozen WP11 checkpoint Train-only scaler
+Uni-Load,2,9c5fd257d56245e00f816bcc386c11178173b2828077d4b3ceeb1e4abfd56b7b,0.0,frozen WP11 checkpoint Train-only scaler
+Multi,0,4dc71eb7776ab91ea4f84d1446de93dd1b2031adc047a6bb6efc753c61d06832,0.0007947267081362952,frozen WP11 checkpoint Train-only scaler
+Multi,1,44af1e7b943e2558f1a5ddd6851c323727283a5994b4f9832871a810e2e8d158,0.0007947267081362952,frozen WP11 checkpoint Train-only scaler
+Multi,2,ed9e012787d78150586029cf931492b7039dc7875639c0517b6c5b720c9be8c7,0.0010430788045141526,frozen WP11 checkpoint Train-only scaler

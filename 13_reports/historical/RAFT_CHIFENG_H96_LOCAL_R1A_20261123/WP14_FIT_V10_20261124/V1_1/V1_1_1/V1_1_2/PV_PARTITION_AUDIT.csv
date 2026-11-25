@@ -1,0 +1,4 @@
+﻿split,rows,changed,positive_preserved,night_mask_slots,night_mask_changes,positive_removed,negative_remaining,changed_ramp_pairs,changed_ramp_pairs_within_1h_proxy_crossing,max_abs_near_crossing_change
+Train,25248,11,15168,10069,0,0,0,15,15,1.528913
+Ordinary Val,6528,129,3134,3256,0,0,0,179,179,2.280882
+Cold-Val,288,0,129,159,0,0,0,0,0,0

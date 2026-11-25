@@ -1,0 +1,16 @@
+{
+  "status": "FROZEN",
+  "version": "Phys-v1.1-PVnonneg",
+  "sha256": "f8f86bbb41a4435f7343fb179db3f190520f19b9bee395ceb92401bad8d8869b",
+  "parent_sha256": "11cc2bbac0ae86f027a9734f2f32896d395a86dfcee3a4c0d2898f580b159de7",
+  "policy": "clip strictly negative parent PV only; no new solar mask",
+  "changed": [
+    11,
+    129,
+    0
+  ],
+  "night_mask_sha256": "16d0f06388b62915bba82f126b6e51e4e695dc5c8732881d5703750a3f97eb4c",
+  "queries_sha256": "88c1033121fc8cfe876fda7539e85af5944827c1a201c72fedaacf3c6c89cfba",
+  "train_rows": 25248,
+  "train_power_sha256": "71086f626d15b345b179980e699479af225c41ff543028a41ecfad9b0ccd4420"
+}

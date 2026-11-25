@@ -1,0 +1,13 @@
+PASS E1 through E4 shape/loss/constraints, PV projections, registry and Cold/Ordinary selection
+Traceback (most recent call last):
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP15_B_PREP_V11_20261125\validate.py", line 230, in <module>
+    globals()[args.parse_args().stage]()
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP15_B_PREP_V11_20261125\validate.py", line 143, in synthetic
+    for k,v in c.snapshot(model).items():torch.testing.assert_close(v,expected[k],rtol=0,atol=0)
+  File "D:\ProgramData\anaconda\envs\pytorch\lib\site-packages\torch\testing\_comparison.py", line 1520, in assert_close
+    raise error_metas[0].to_error(msg)
+AssertionError: Tensor-likes are not equal!
+
+Mismatched elements: 2 / 36 (5.6%)
+Greatest absolute difference: 9.313225746154785e-10 at index (2, 0, 0)
+Greatest relative difference: 6.562751053706961e-08 at index (0, 0, 0)

@@ -1,0 +1,17 @@
+{
+  "status": "CANDIDATE_ONLY",
+  "filename": "PVNONNEG_CENTRAL_PROXY_MINUS6_CANDIDATE_ONLY.npz",
+  "sha256": "1bf831e0f07a9371bb8231111b6b273bceb652cb89cf663c5f54ba65d833ef3a",
+  "parent_sha256": "11cc2bbac0ae86f027a9734f2f32896d395a86dfcee3a4c0d2898f580b159de7",
+  "phys_v1_sha256": "7dce433e2634cfb5a9c3a27fd71970f78f4c17cda83bd7cc720005dd44d3668c",
+  "phys_v2_provisional_sha256": "7ca0459e671142dc0e3e8a91684feebd20acd823b4ecbe75dc019d26dc691671",
+  "clock": "Asia/Shanghai UTC+08:00",
+  "coordinate": [
+    42.19,
+    119.00833333333334
+  ],
+  "coordinate_role": "Hongshan city proxy, not PV plant",
+  "threshold_deg": -6,
+  "central_replay_verified": true,
+  "guard_replay_max_abs": 7.105427357601002e-15
+}

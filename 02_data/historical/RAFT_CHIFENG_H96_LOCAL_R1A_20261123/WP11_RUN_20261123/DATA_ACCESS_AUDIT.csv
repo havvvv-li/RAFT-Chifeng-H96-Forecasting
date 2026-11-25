@@ -1,0 +1,5 @@
+﻿asset,operation,decoded_rows,target_fields,note
+historical_label_phys 334-day development NPZ,SHA256 on archive bytes; decode Train prefix only,25248,"Wind,PV,Load",Archive also contains Ordinary/Cold; those targets were not decoded or used.
+334-day development label CSV,SHA256 bytes only,0,,No label parsed in Dry-run.
+Real Ordinary Val / Cold-Val targets,none,0,,No evaluation or inference.
+Final Test,none,0,,SEALED.

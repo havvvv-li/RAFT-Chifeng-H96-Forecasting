@@ -1,0 +1,18 @@
+test_cache_index_reuse (__main__.Runner) ... ok
+test_identity_scope (__main__.Runner) ... ok
+test_prefix_only (__main__.Runner) ... ok
+test_shuffle_retrieval_index_and_updates (__main__.Runner) ... ok
+test_synthetic_all_modes_checkpoints_cross_and_resume (__main__.Runner) ... D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 53.537s
+
+OK

@@ -1,0 +1,6 @@
+experiment_id,purpose,model_mode,history_length,top_m,seeds,planned_fit_count,data_access_rule,notes,added_fit_coverage_O,added_fit_coverage_C,shared_added_fits,unique_added_fits,m20_reuse_references_per_track
+R1-A,History length,All four modes,96/192/336/720,20,0/1/2,48,Train fit; Ordinary Val O checkpoint; Cold-Val C checkpoint after authorization,Select L_O and L_C separately per mode,,,,,
+R1-B-O,Top-m ordinary track,Each mode at L_O,L_O per mode,1/5/10/20,0/1/2,36 route coverage; union count in R1-B-TOTAL,Ordinary Val selects m_O using Checkpoint-O,"Match across tracks on (mode, L, m, seed); see R1-B-TOTAL",36,,,,12
+R1-B-C,Top-m cold track,Each mode at L_C,L_C per mode,1/5/10/20,0/1/2,36 route coverage; union count in R1-B-TOTAL,Cold-Val selects m_C using Checkpoint-C,"Match across tracks on (mode, L, m, seed); see R1-B-TOTAL",,36,,,12
+R1-B-TOTAL,Unique new Top-m fit union,All four modes,Per-mode union of L_O and L_C,1/5/10,0/1/2,36-72 unique new fits,No training authorized in preparation stage,"k = modes with L_O=L_C; full fit identity (mode, L, m, seed); m20 reused from R1-A",36,36,9*k (0-36),72-9*k (36-72),12
+R1-TOTAL,R1 total,Four modes,O/C selected Ls,O/C selected m,0/1/2,84-120 unique fits,No training authorized in preparation stage,48 R1-A + 36-72 R1-B,,,,,

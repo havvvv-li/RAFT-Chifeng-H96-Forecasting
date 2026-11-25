@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP15_B_PREP_V12_SPLIT_V31_20261125\derive.py", line 140, in <module>
+    if __name__=='__main__':derive()
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP15_B_PREP_V12_SPLIT_V31_20261125\derive.py", line 74, in derive
+    d=a.date() if isinstance(a,datetime) else date.fromisoformat(str(a))
+ValueError: Invalid isoformat string: '20220101'

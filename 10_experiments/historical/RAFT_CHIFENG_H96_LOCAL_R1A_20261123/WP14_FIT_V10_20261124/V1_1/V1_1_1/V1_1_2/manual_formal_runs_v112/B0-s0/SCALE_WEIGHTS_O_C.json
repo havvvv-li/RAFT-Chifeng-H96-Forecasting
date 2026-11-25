@@ -1,0 +1,42 @@
+[
+  {
+    "fit": "B0-s0",
+    "seed": 0,
+    "slot": "O",
+    "epoch": 18,
+    "targets": [
+      "Wind",
+      "PV",
+      "Load"
+    ],
+    "periods": [
+      "P4",
+      "P2",
+      "P1"
+    ],
+    "alpha": null,
+    "sum": null,
+    "finite": null,
+    "last_batch_gradient": null
+  },
+  {
+    "fit": "B0-s0",
+    "seed": 0,
+    "slot": "C",
+    "epoch": 18,
+    "targets": [
+      "Wind",
+      "PV",
+      "Load"
+    ],
+    "periods": [
+      "P4",
+      "P2",
+      "P1"
+    ],
+    "alpha": null,
+    "sum": null,
+    "finite": null,
+    "last_batch_gradient": null
+  }
+]

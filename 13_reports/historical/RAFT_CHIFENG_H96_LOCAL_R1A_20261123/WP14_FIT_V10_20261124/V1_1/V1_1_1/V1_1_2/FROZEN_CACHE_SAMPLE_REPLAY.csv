@@ -1,0 +1,3 @@
+﻿domain,offset,query_count,ids_exact,weights_verified
+Train,32,32,True,True
+Ordinary Val,0,32,True,True

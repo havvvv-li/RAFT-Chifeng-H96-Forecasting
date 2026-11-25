@@ -1,0 +1,11 @@
+﻿epoch,full_batches,tail_batch_rows,queries,batches,expected_total,test,formal_updates,status
+1,763,17,24433,764,764,synthetic coverage and count invariant,0,PASS
+2,763,17,24433,764,1528,synthetic coverage and count invariant,0,PASS
+3,763,17,24433,764,2292,synthetic coverage and count invariant,0,PASS
+4,763,17,24433,764,3056,synthetic coverage and count invariant,0,PASS
+5,763,17,24433,764,3820,synthetic coverage and count invariant,0,PASS
+6,763,17,24433,764,4584,synthetic coverage and count invariant,0,PASS
+7,763,17,24433,764,5348,synthetic coverage and count invariant,0,PASS
+8,763,17,24433,764,6112,synthetic coverage and count invariant,0,PASS
+9,763,17,24433,764,6876,synthetic coverage and count invariant,0,PASS
+10,763,17,24433,764,7640,synthetic coverage and count invariant,0,PASS

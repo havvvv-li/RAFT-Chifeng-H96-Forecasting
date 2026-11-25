@@ -1,0 +1,29 @@
+{
+  "time": "2026-11-23T09:03:40.299962+00:00",
+  "mode_list": [
+    "Uni-Wind",
+    "Uni-PV",
+    "Uni-Load",
+    "Multi"
+  ],
+  "env": {
+    "python": "3.10.18",
+    "executable": "D:\\ProgramData\\anaconda\\envs\\pytorch\\python.exe",
+    "torch": "2.2.2+cu121",
+    "cuda": "12.1",
+    "cudnn": 8801,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "total_gpu_bytes": 4294443008,
+    "runner_sha256": "55eebf1fb14e6e77b6f6a3d16f260054383bf84858212b90bc38c1c2fc941c00",
+    "wp11_zip_sha256": "ecf9c87e396ae30db2c881c8d3658109605e9d91e7f9e57a9d234f2598ab1786",
+    "phys_sha256": "7dce433e2634cfb5a9c3a27fd71970f78f4c17cda83bd7cc720005dd44d3668c",
+    "label_sha256": "8075bfa0d79cb6a31a2ec6d9d598b4430056b0b77610f2bb996851de204bd8a5",
+    "v1_1_manifest_sha256": "b5b42ca9306f089a8b10307b7b06a5d049a0097964a74aa9000fdcc27d48a137"
+  },
+  "optimizer_updates": 0,
+  "train_target_rows": 25248,
+  "ordinary_rows": 0,
+  "cold_rows": 0,
+  "final_test_access_count": 0,
+  "dryrun_results_sha256": "a5cce0f5bfb3bb3d892c3d3d2e8931b19f31e4fd0d4c02e385b924b9543027f5"
+}

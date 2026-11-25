@@ -1,0 +1,8 @@
+﻿test,status,log
+test_development_and_sealed_scope,pass,WP11_TEST_LOG.txt
+test_full_mask_artifact,pass,WP11_TEST_LOG.txt
+test_mask_boundaries_and_frozen_runner,pass,WP11_TEST_LOG.txt
+test_matrix_and_gate,pass,WP11_TEST_LOG.txt
+test_pinned_retrieval_parity_and_backward,pass,WP11_TEST_LOG.txt
+test_shuffle_coverage_and_tail,pass,WP11_TEST_LOG.txt
+test_windows_and_count,pass,WP11_TEST_LOG.txt

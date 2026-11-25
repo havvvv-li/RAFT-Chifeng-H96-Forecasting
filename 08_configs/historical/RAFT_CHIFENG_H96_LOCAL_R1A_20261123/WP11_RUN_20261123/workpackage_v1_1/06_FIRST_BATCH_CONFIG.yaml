@@ -1,0 +1,103 @@
+project:
+  name: RAFT_Chifeng_H96_WP11_RUN
+  protocol: WP11_RUN_V1.1
+  source_workpackage: WP11_20261123.zip
+  source_workpackage_sha256: ecf9c87e396ae30db2c881c8d3658109605e9d91e7f9e57a9d234f2598ab1786
+
+authorization:
+  type: conditional_researcher_authorization
+  authorized_stage: runner_implementation_and_real_train_only_dryrun
+  launch_mode: MANUAL_LAUNCH_REQUIRED
+  authorized_fit_ids_file: 04_FIRST_BATCH_12_FIT_IDS.csv
+  authorized_fit_count: 12
+  additional_signature_infrastructure_required: false
+  second_lr_batch_authorized: false
+  third_lr_batch_authorized: false
+  r1b_authorized: false
+  r2_authorized: false
+  final_test_access: false
+
+source:
+  repository: archon159/RAFT
+  commit: bfe2320f5d719d1e2a024330de3410b370bbb2a9
+
+environment:
+  python: "D:/ProgramData/anaconda/envs/pytorch/python.exe"
+  expected_python: "3.10.18"
+  expected_torch: "2.2.2+cu121"
+  expected_cuda: "12.1"
+  expected_gpu: "NVIDIA GeForce RTX 3050 Laptop GPU"
+  require_cuda: true
+  cpu_threads: 2
+  parallel_fits: false
+
+data:
+  asset: WP8.1_verified_Phys
+  scaler_fit_scope: Train_only
+  train_range: "2022-01-01 00:00 to 2022-09-20 23:45"
+  train_points: 25248
+  ordinary_val_days: 68
+  cold_val_days: 3
+  cold_val_event_count: 1
+  final_test: SEALED
+  modify_phys_or_pv_night_processing: false
+  recompute_ecf_gb_labels: false
+
+task:
+  L: 720
+  H: 96
+  frequency: 15min
+  train_query_stride: 1
+  train_query_count: 24433
+  raw_index_preserved: true
+  validation_queries: one_per_day_at_previous_day_23_45
+  validation_target: next_day_00_00_to_23_45
+
+retrieval:
+  memory_candidate_stride: 1
+  memory_candidates: 24433
+  key_length: 720
+  value_length: 96
+  similarity: pearson
+  topm: 20
+  temperature: 0.1
+  periods: [1, 2, 4]
+  train_mask: pinned_official_overlap_mask
+  validation_memory: Train_only
+  cold_val_memory: Train_only
+  train_retrieval_precompute: once_per_fit_then_reuse_10_epochs
+  cross_fit_cache_reuse: false
+  approximate_retrieval: false
+
+training:
+  modes: [Uni-Wind, Uni-PV, Uni-Load, Multi]
+  learning_rate: 0.0001
+  seeds: [0, 1, 2]
+  fit_count: 12
+  optimizer: Adam
+  loss: MSE
+  scheduler: official_type1
+  batch_size: 32
+  drop_last: false
+  batches_per_epoch: 764
+  epochs: 10
+  updates_per_epoch: 764
+  updates_per_fit: 7640
+  total_updates: 91680
+  early_stopping: false
+  automatic_epoch_extension: false
+  amp: false
+  gradient_clipping: false
+  weight_decay_override: false
+
+checkpoint:
+  O: best_ordinary_val_normalized_mse
+  C: best_cold_val_normalized_mse
+  final: epoch_10
+  evaluate_each_checkpoint_on: [Ordinary_Val, Cold_Val]
+  cold_val_controls_gradient_lr_or_stopping: false
+
+stop_after:
+  completed_fit_count: 12
+  next_learning_rate_batch: NO_GO
+  final_test: SEALED

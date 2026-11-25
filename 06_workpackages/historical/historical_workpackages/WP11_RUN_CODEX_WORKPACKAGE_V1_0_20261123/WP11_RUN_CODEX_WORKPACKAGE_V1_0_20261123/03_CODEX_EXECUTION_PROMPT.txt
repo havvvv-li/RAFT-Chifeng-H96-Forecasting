@@ -1,0 +1,33 @@
+请在当前 Codex 工作窗口、当前 RAFT 工程工作区继续，不要新开 Codex 窗口或新建仓库。
+
+先完整阅读本工作包：
+- 00_START_HERE.md
+- 01_WP11_RUN_PROTOCOL_V1.0.md
+- 02_CODEX_TASKBOOK_WP11_RUN_V1.0.md
+- 04_FIRST_BATCH_12_FIT_IDS.csv
+- 05_RUN_ACCEPTANCE_CHECKLIST.csv
+- 06_FIRST_BATCH_CONFIG.yaml
+- 07_EPOCH_LOG_SCHEMA.csv
+- 08_OUTPUT_SCHEMA.md
+- 09_DECISION_LOG.md
+
+并读取、核验已经完成的 WP11 原始包：
+D:\\codex code\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\WP11_20261123.zip
+
+本轮目标是 WP11-RUN：补齐正式训练 Runner，完成四种模式的真实 Train-only Dry-run；所有门槛通过后，按本轮研究者条件授权自动执行第一批 12 项正式拟合（仅 lr=0.0001，Uni-Wind/Uni-PV/Uni-Load/Multi × seed 0/1/2）。
+
+重要：
+1. WP11 的 24,433 stride=1 Query、记忆库索引和全量官方掩码审计已验收，不要重做或改写。
+2. Train retrieval 每 Fit 预计算一次，在 10 Epoch 内复用；不能每 Epoch 重算。
+3. 使用原始 raw index 对齐 retrieval 输出，shuffle 后不能重新编号。
+4. Dry-run 只读取真实 Train Phys，做完整 Train 检索预计算及真实 Batch forward/backward；绝不调用 optimizer.step()，不读取真实 Val/Cold 目标。
+5. Dry-run 四种模式全部通过后，自动执行白名单 CSV 的 12 个 Fit；不再要求重复签发同一批次。
+6. 第一批严格为 lr=0.0001 的 12 项，不是注册表前 12 行。
+7. 12 项串行执行，每项 10 Epoch、764 Batch/Epoch、7,640 更新；O/C/Final Checkpoint 和交叉评价按协议执行。
+8. 第一批完成即停止；lr=0.001、lr=0.01、R2、R1-B 均未授权。
+9. Final Test 永远 SEALED；不得读取、索引、检索或评价。
+10. 不新增 Ed25519、Windows账号、TrustedWriterSid 或复杂 ACL 流程；使用本轮明确授权和 Fit ID 白名单留痕。
+11. 指定 Python：D:\\ProgramData\\anaconda\\envs\\pytorch\\python.exe。不要依赖 conda activate；CUDA 不可用时停止，不得静默转 CPU。
+12. 不修改 R1-A/WP8.2/WP9/WP10/WP11 历史资产，不修改 GitHub 远端、分支、Tag。
+
+先完成 P0–P3。若任一 Dry-run 门槛失败，停止并提交证据，正式 Fit=0。若全部通过，按 P4 自动执行 12 个 Fit。完成后提交完整审计 ZIP 和实际运行命令、日志、哈希清单。

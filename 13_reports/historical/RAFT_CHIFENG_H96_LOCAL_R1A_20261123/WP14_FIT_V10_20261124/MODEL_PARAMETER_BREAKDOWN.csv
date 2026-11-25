@@ -1,0 +1,18 @@
+module,target,parameters,usage
+power,shared,1884,active all arms
+weather,shared,1944,active all arms
+oracle,shared,924,active all arms
+calendar,shared,576,active all arms
+global_mix,shared,612,active all arms
+local,Wind,156,active all arms
+decoder,Wind,1848,active all arms
+heads,Wind,13,active all arms
+local,PV,156,active all arms
+decoder,PV,1848,active all arms
+heads,PV,13,active all arms
+local,Load,156,active all arms
+decoder,Load,1848,active all arms
+heads,Load,13,active all arms
+retrieval_P4,shared,2400,registered all; used B1/B2 only
+retrieval_P2,shared,4704,registered all; used B1/B2 only
+retrieval_P1,shared,9312,registered all; used B1/B2 only

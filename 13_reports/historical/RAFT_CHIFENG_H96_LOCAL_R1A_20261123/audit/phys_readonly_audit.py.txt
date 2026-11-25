@@ -1,0 +1,97 @@
+"""One explicitly approved development audit; emits only the authorized aggregates."""
+from collections import Counter
+from datetime import date, timedelta
+from hashlib import sha256
+from io import BytesIO, StringIO
+from pathlib import Path
+from zipfile import ZipFile
+import csv
+import json
+
+import numpy as np
+
+from src.data import CHANNELS, DOMAINS, H, NATIVE_SHA, load_frozen_development, timestamp
+from src.phys import LABEL_SHA, PHYS_SHA, decode_phys
+
+BASE = Path("D:/codex code")
+SOURCE = BASE / "ECF_GITHUB_REPOSITORY/repository/runs/CHIFENG_H96_DAYAHEAD_PILOT_PRODUCTION_READY/data"
+PHYS = SOURCE / "REAL_PV_PHYS_DEVELOPMENT.npz"
+LABELS = BASE / "ECF_DATA_ROOT/12_CHIFENG_COLDWAVE_DEFINITION_SENSITIVITY_20261111/DAILY_CROSS_LABELS.csv"
+
+
+def differences(left, right):
+    delta = np.abs(left - right)
+    return {"count": np.count_nonzero(delta, axis=0).tolist(), "max_abs": delta.max(axis=0).tolist()}
+
+
+def aggregate(values, mask):
+    return {"points": len(values), "mean": values.mean(0).tolist(), "std_population": values.std(0).tolist(),
+            "min": values.min(0).tolist(), "max": values.max(0).tolist(),
+            "night_points": int(mask.sum()), "night_PV_nonzero": int(np.count_nonzero(values[mask, 1])),
+            "day_PV_negative": int(np.count_nonzero(values[~mask, 1] < 0))}
+
+
+def labels_cold():
+    payload = LABELS.read_bytes()
+    if sha256(payload).hexdigest() != LABEL_SHA:
+        raise ValueError("Development cross-label identity differs")
+    rows = list(csv.DictReader(StringIO(payload.decode("utf-8-sig"))))
+    dates = [(date(2022, 1, 1) + timedelta(days=i)).isoformat() for i in range(334)]
+    if [r["date"] for r in rows] != dates:
+        raise ValueError("Unexpected development label range")
+    result = []
+    for row in rows[331:334]:
+        ecf = row["cold_label"]
+        ecf_known = ecf != "UNDETERMINED"
+        gb_known = {"True": True, "False": False}[row["gb_valid"]]
+        gb = {"0": False, "1": True}[row["gb_trigger_history"]]
+        result.append({"date": row["date"], "ECF_B2": ecf, "ECF_valid": ecf_known,
+                       "ECF_unknown": not ecf_known, "GB": ("trigger" if gb else "no_trigger") if gb_known else "unknown",
+                       "GB_valid": gb_known, "GB_unknown": not gb_known})
+    return result
+
+
+def read_headers(payload):
+    headers = {}
+    with ZipFile(BytesIO(payload)) as archive:
+        for member in archive.namelist():
+            with archive.open(member) as stream:
+                version = np.lib.format.read_magic(stream)
+                shape, _, dtype = np.lib.format._read_array_header(stream, version)
+                headers[Path(member).stem] = {"shape": shape, "dtype": str(dtype)}
+    return headers
+
+
+def main():
+    payload = PHYS.read_bytes()
+    power, mask, _ = decode_phys(payload, PHYS_SHA)
+    native, _ = load_frozen_development(SOURCE)
+    n = len(native)
+    head = power[:n]
+    expected = native.copy()
+    expected[mask[:n], 1] = 0
+    transformed = differences(head, expected)
+    day = ~mask[:n]
+    if any(transformed["count"]):
+        raise ValueError("Historical label_phys transform did not reproduce Phys")
+    cold = {timestamp(d * H).date().isoformat(): aggregate(power[d*H:(d+1)*H], mask[d*H:(d+1)*H])
+            for d in range(*DOMAINS["Cold-Val"])}
+    cold["overall"] = aggregate(power[n:], mask[n:])
+    out = {"sha256": PHYS_SHA, "native_reference_sha256": NATIVE_SHA, "cross_labels_sha256": LABEL_SHA,
+           "first": timestamp(0).isoformat(timespec="minutes"), "last": timestamp(len(power)-1).isoformat(timespec="minutes"),
+           "step_minutes": 15, "days": len(power)//H, "points": len(power), "channels": CHANNELS,
+           "arrays": read_headers(payload), "target_shape": list(power.shape), "raw_overlap": differences(head, native),
+           "label_phys_overlap": transformed,
+           "daytime_PV_overlap": differences(head[day, 1:2], native[day, 1:2]),
+           "nighttime_PV_overlap": differences(head[~day, 1:2], native[~day, 1:2]),
+           "daytime_negative_PV_retained_overlap": int(np.count_nonzero(head[day, 1] < 0)),
+           "mask_altitude_threshold_mismatch": 0, "night_PV_nonzero_total": int(np.count_nonzero(power[mask, 1])),
+           "cold_native_counterpart_verified": False, "cold_summary": cold, "cold_labels": labels_cold()}
+    path = Path(__file__).parent / "WP8_1_PHYS_AUDIT.json"
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(out, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()
+

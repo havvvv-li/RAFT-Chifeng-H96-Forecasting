@@ -1,0 +1,94 @@
+project:
+  name: RAFT_Chifeng_H96_WP11
+  protocol: WP11_V1.0
+  status: ENGINEERING_PREPARATION_ONLY
+  formal_fitting_authorized: false
+  final_test_access: false
+
+source:
+  repository: https://github.com/archon159/RAFT
+  commit: bfe2320f5d719d1e2a024330de3410b370bbb2a9
+
+data:
+  split:
+    train: "2022-01-01 00:00/2022-09-20 23:45"
+    ordinary_val: "2022-09-21/2022-11-27"
+    cold_val: "2022-11-28/2022-11-30"
+    final_test: "2022-12-01/2022-12-31"
+  final_test_sealed: true
+  phys_target: "WP8.1 verified Phys"
+  train_only_normalization: true
+
+task:
+  frequency: 15min
+  history_length: 720
+  forecast_horizon: 96
+  train_query_stride: 1
+  memory_candidate_stride: 1
+  validation_query_frequency: one_per_day
+  validation_origin: previous_day_23_45
+  validation_target: next_day_00_00_to_23_45
+  training_query_index: raw_train_window_start_index
+  candidate_index: raw_train_window_start_index
+
+retrieval:
+  key_length: 720
+  value_length: 96
+  similarity: pearson
+  topm: 20
+  temperature: 0.1
+  periods: [1, 2, 4]
+  train_memory: full_train_stride1
+  train_overlap_mask: official_exact
+  validation_memory: train_only
+  cold_val_memory: train_only
+  strict_online_causal_train_retrieval: false
+  mask:
+    span: 1631
+    candidate_start_min_offset: -815
+    candidate_start_max_offset: 815
+    boundary_clipping: "official torch.where semantics"
+
+training_candidates:
+  status: PROPOSED_NOT_AUTHORIZED
+  model_modes:
+    - Uni-Wind
+    - Uni-PV
+    - Uni-Load
+    - Multi
+  seeds: [0, 1, 2]
+  learning_rate_candidates: [0.0001, 0.001, 0.01]
+  optimizer: Adam
+  loss: MSE
+  scheduler: type1
+  batch_size: 32
+  drop_last: false
+  epochs: 10
+  expected_train_queries: 24433
+  batches_per_epoch: 764
+  optimizer_updates_per_fit: 7640
+  planned_fits: 36
+  planned_total_optimizer_updates: 275040
+  topm_sensitivity: "not in WP11"
+  batch_sensitivity: "not in WP11"
+  automatic_epoch_extension: false
+
+checkpoint:
+  O: "best Ordinary Val MSE; used for configuration selection"
+  C: "best Cold-Val MSE; diagnostic cold-specialized state only"
+  final: "epoch 10"
+  cold_val_controls_learning_rate: false
+  final_test_checkpoint_or_evaluation: false
+
+authorization:
+  WP11_P0_P8: allowed
+  train_index_build: allowed
+  train_memory_build: allowed
+  mask_full_audit: allowed
+  synthetic_tests: allowed
+  read_only_resource_dry_run: allowed
+  optimizer_step: forbidden
+  real_fitting: forbidden
+  R1B: NO_GO
+  R2: NO_GO
+  final_test: SEALED

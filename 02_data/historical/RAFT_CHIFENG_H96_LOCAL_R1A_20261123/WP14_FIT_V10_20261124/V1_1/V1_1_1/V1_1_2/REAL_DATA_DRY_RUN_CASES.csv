@@ -1,0 +1,7 @@
+﻿arm,domain,query_count,starts,output,finite_normalized_mse,target
+B0,Train,3,0|12216|24432,"(3, 96, 3)",True,Phys-v1.1-PVnonneg
+B0,Ordinary Val,3,24528|27792|30960,"(3, 96, 3)",True,Phys-v1.1-PVnonneg
+B1,Train,3,0|12216|24432,"(3, 96, 3)",True,Phys-v1.1-PVnonneg
+B1,Ordinary Val,3,24528|27792|30960,"(3, 96, 3)",True,Phys-v1.1-PVnonneg
+B2,Train,3,0|12216|24432,"(3, 96, 3)",True,Phys-v1.1-PVnonneg
+B2,Ordinary Val,3,24528|27792|30960,"(3, 96, 3)",True,Phys-v1.1-PVnonneg

@@ -1,0 +1,1 @@
+{"ordinary_sha256": "a9520ad542c65348b73a596129964d1e10f0d1a40ccaab8b86885b6f5196fe8f", "config": {"Wind": {"group": "D4", "k": 20, "rmse": 662.7854157849113, "segment": "all"}, "PV": {"group": "D4", "k": 20, "rmse": 125.38177584364847, "segment": "daylight"}, "Load": {"group": "D0", "k": 20, "rmse": 279.0928576912449, "segment": "all"}}}

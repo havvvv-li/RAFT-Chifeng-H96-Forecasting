@@ -1,0 +1,67 @@
+{
+  "arms": {
+    "E0": {
+      "full_step_seconds": 0.09312725000199862,
+      "tail_step_seconds": 0.18873090000124648,
+      "validation_seconds": 0.02457252499880269,
+      "io_seconds": 0.18671949999406934,
+      "allocated": 236122112,
+      "reserved": 476053504,
+      "checkpoint_bytes": 766425
+    },
+    "E1": {
+      "full_step_seconds": 0.09617043750040466,
+      "tail_step_seconds": 0.09617970004910603,
+      "validation_seconds": 0.029387925002083648,
+      "io_seconds": 0.16095749998930842,
+      "allocated": 236021760,
+      "reserved": 476053504,
+      "checkpoint_bytes": 785205
+    },
+    "E2": {
+      "full_step_seconds": 0.08551748750323895,
+      "tail_step_seconds": 0.07615460001397878,
+      "validation_seconds": 0.0262314125066041,
+      "io_seconds": 0.12623709999024868,
+      "allocated": 235915776,
+      "reserved": 476053504,
+      "checkpoint_bytes": 766425
+    },
+    "E3": {
+      "full_step_seconds": 0.07541605000005802,
+      "tail_step_seconds": 0.09340359998168424,
+      "validation_seconds": 0.024967862496851012,
+      "io_seconds": 0.13938100001541898,
+      "allocated": 235915776,
+      "reserved": 476053504,
+      "checkpoint_bytes": 766425
+    },
+    "E4": {
+      "full_step_seconds": 0.07837822500005132,
+      "tail_step_seconds": 0.08904480002820492,
+      "validation_seconds": 0.02427595000335714,
+      "io_seconds": 0.15336759999627247,
+      "allocated": 235952128,
+      "reserved": 476053504,
+      "checkpoint_bytes": 766425
+    }
+  },
+  "fit_count": 10,
+  "seeds": [
+    42,
+    3407
+  ],
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "checks": [
+    "V1.1 E1-E4 forward/loss equivalent",
+    "E0 B0 point equivalent",
+    "gate and zero reference",
+    "two seeds required",
+    "E0 tie/fallback",
+    "V/C exact-earliest",
+    "old identity rejected",
+    "CUDA RNG and loss resume",
+    "Windows process lock",
+    "receipt corruption rejected"
+  ]
+}

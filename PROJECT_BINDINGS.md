@@ -1,0 +1,11 @@
+# 项目绑定表
+
+- 项目：RAFT 赤峰 2022 风电、光伏、负荷 H96 日前预测。
+- 私人仓库：[havvvv-li/RAFT-Chifeng-H96-Forecasting](https://github.com/havvvv-li/RAFT-Chifeng-H96-Forecasting)，默认分支 main。
+- 原冻结工程：D:/codex code/RAFT_CHIFENG_H96_LOCAL_R1A_20261123。独立归档：D:/codex code/RAFT-Chifeng-H96-Forecasting。
+- 当前协议：WP15-B-PREP V1.2 与 V1.2 双 Seed 正式补充条款，统一 SPLIT V3.1。历史 R1、WP11、WP14、WP15-A 口径按版本保留，详见 [证据索引](00_governance/HISTORICAL_EVIDENCE_INDEX.csv)。
+- V3.1：Train 01-01～12-10，Context 12-11～12-12，Val 12-13～12-19，Cold-Val 12-13～12-17，Final Test 12-20～12-31 封存。H96、L720、15 分钟，验证前一日 23:45 起报，训练 32,209 个 stride=1 窗口、96 个相位。开发 Oracle 天气只用于离线研究。
+- 当前矩阵：E0–E4 × 42/3407 共十项，E0 从头拟合；Batch 32，20 Epoch。V/C 分别按全 7 日 / 冷 5 日 raw normalized MSE；同 Seed E0 C 在 7 日 Val 上作 1.05 保护，允许 E0 胜出。2026 与 123 留待未来另行任务。
+- 授权与实况：[CURRENT_RUN_STATUS](00_governance/CURRENT_RUN_STATUS.md)。本轮只获准初始化与合规迁移。初始化不授权任何实验、解封或新增预测。
+- 母版规则 Commit 471df2669731493979d568a3bfa6dd7b52f0db63，工作包 Commit e63e608aa0015eec5adb288ecc3989ed2af10f65。[工作包快照](06_workpackages/governance/WP_COLLABORATION_REPLICATION_V1.0/START_HERE.md)。
+- 受限或缺失证据：[登记](00_governance/UNRESOLVED_EVIDENCE_REGISTER.md)。

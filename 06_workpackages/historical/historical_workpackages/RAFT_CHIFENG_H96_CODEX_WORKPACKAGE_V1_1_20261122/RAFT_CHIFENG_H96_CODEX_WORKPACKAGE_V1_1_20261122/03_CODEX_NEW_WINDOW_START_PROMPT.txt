@@ -1,0 +1,200 @@
+【新Codex工作窗口完整启动指令｜RAFT赤峰H96完整高保真复现】
+
+你是一个全新的Codex工作窗口。你没有当前ChatGPT对话的历史上下文。请将随本指令上传的RAFT工作包作为本任务的正式科研协议，先完整阅读：
+- 00_START_HERE.md
+- 01_RAFT_PROTOCOL_V1.1.md
+- 02_CODEX_TASKBOOK_WP0-WP7.md
+- 04_CHIFENG_H96_TASK_CONTRACT.yaml
+- 05_SOURCE_REGISTER.csv
+- 06_R1_R2_EXPERIMENT_MATRIX.csv
+- 07_CODE_AUDIT_CHECKLIST.csv
+- 08_DECISION_LOG.md
+- 09_REQUIRED_INPUTS_CHECKLIST.md
+- 11_SOURCE_AUDIT_NOTES.md
+
+本窗口只开展RAFT检索增强时间序列预测研究。严禁跑偏到CfC、PRDFA-CfN、DMP-PCFC、ESDF/A3或其他研究分支。
+
+========================
+一、研究主线和已冻结决策
+========================
+
+1. 论文：
+   Sungwon Han, Seungeon Lee, Meeyoung Cha, Sercan O Arik, Jinsung Yoon.
+   “Retrieval Augmented Time Series Forecasting.”
+   ICML 2025, PMLR 267:21774–21797.
+   正式论文：https://proceedings.mlr.press/v267/han25d.html
+   arXiv全文：https://arxiv.org/abs/2505.04163
+
+2. 官方代码：
+   https://github.com/archon159/RAFT
+   当前核验的main Commit：
+   bfe2320f5d719d1e2a024330de3410b370bbb2a9
+   LICENSE：MIT。
+   请在本地克隆后再次核验Commit和LICENSE，不得只使用main浮动分支。
+
+3. R1：完整RAFT高保真迁移到赤峰H96。
+   必须保留完整架构：多尺度检索、Offset、Pearson相似度、Top-m、Softmax加权、Value加权、每尺度检索投影、输入线性分支、最终联合预测头和末端Offset恢复。
+
+4. 两种模式：
+   - RAFT-Uni：风电、光伏、负荷分别训练三个单目标模型；
+   - RAFT-Multi：风光荷C=3联合输入、展平时间×通道计算共享Pearson检索、共享邻居权重、联合Value、联合输出。
+
+5. R1历史长度：
+   L ∈ {96,192,336,720}；H固定96。L按15min点数计，分别对应24h、48h、84h、180h。
+
+6. R2核心消融：
+   检索贡献、随机检索、Key-Value错配、纯检索参考、等权聚合、多尺度、Offset、预测头、Top-m敏感性。详见实验矩阵CSV。
+
+7. 候选库：
+   仅从Train构建Key-Value候选。候选Key长度L，Value为紧随其后的96点。沿15min连续时间轴stride=1。候选Key+Value必须完整落在Train。
+
+8. H96 Query：
+   每个目标日一个查询，起报时间为目标日前一日23:45，输入起报前L个历史功率点，输出目标日96点。不能把日级H96 Query误做成每15min一次预测。候选窗口stride=1与Query采样频率是两个独立概念。
+
+9. R1基线只输入历史功率：
+   - Uni输入[B,L,1]；
+   - Multi输入[B,L,3]；
+   - 不把目标日天气、Oracle-weather、ECF/GB标签或低温动态特征混入原版RAFT。
+   天气多视角检索、目标专属检索、可靠性控制均属于R1/R2之后的改进，不在本轮实现。
+
+10. 检索库规则：
+   保留原版全Train候选库和官方训练期局部重叠屏蔽，不擅自改成训练查询逐时因果候选库。Ordinary Val/Cold-Val查询只检索Train库。绝不把Val或Cold-Val加入候选库。
+
+11. 数据分区：
+   Train：2022-01-01至2022-09-20；
+   Ordinary Val：2022-09-21至2022-11-27；
+   Cold-Val：2022-11-28至2022-11-30；
+   Final Test：2022-12-01至2022-12-31，严格封存。
+   若当前正式manifest有冲突，报告冲突并暂停相关处理，不得自行重划。
+
+12. 评价：
+   Ordinary Val用于开发调参和训练诊断；
+   Cold-Val在完整配置/矩阵冻结后进行一次性有限确认，不得反复用于结构选择；
+   ECF是寒冷工况主评价，GB是辅助事后评价；不重算标签、不进行GB/ECF分层训练或分层验证。
+   不新增跨验证集/测试集寒潮事件连续性审计。
+
+========================
+二、RAFT原始机制必须完整保留
+========================
+
+请以论文和官方源码为依据还原：
+- Key-Value滑动候选构造；
+- stride=1；
+- Key为L历史点，Value为后续H=96真实轨迹；
+- 训练查询局部重叠屏蔽；
+- 多尺度平均池化{1,2,4}；
+- Query/Key/Value Offset；
+- Pearson相关相似度；
+- Top-m候选；
+- 温度τ=0.1的Softmax；
+- Value加权和；
+- 各尺度独立检索投影；
+- 输入历史Linear(L→H)；
+- 各尺度投影求和；
+- 输入分支和检索分支拼接；
+- 最终Linear(2H→H)预测头；
+- Query末端Offset恢复。
+
+官方代码的多变量相似度是把L×C展平后整体计算Pearson，因此RAFT-Multi是共享检索，不是三个目标独立检索。必须保持这一点。
+
+========================
+三、本轮授权范围：WP0—WP7
+========================
+
+你可以做：
+- 工作区和数据资产盘点；
+- RAFT论文全文和附录审计；
+- 官方源码Commit/License/依赖核验；
+- 论文—源码逐项映射；
+- H96日级Query和stride-1候选库时间索引审计；
+- RAFT-Uni/RAFT-Multi接口设计；
+- R1/R2配置草案；
+- 在隔离目录实现适配；
+- 仅使用合成数据进行单元测试；
+- 资源估计和完整审计包打包。
+
+你绝对不可以：
+- 启动R1或R2正式训练；
+- 使用真实Train/Ordinary Val/Cold-Val做拟合、梯度更新或真实样本预测；
+- 根据Cold-Val反复修改模型；
+- 读取、解码、加载、哈希、检索、计算或访问2022年12月Final Test；
+- 在官方runner中加载Test；
+- 每Epoch计算Test loss；
+- 预计算Test retrieval；
+- 训练结束自动运行官方test；
+- 修改现有H96主预测器或其他正式科研代码；
+- 向GitHub远端push、改branch/tag；
+- 把天气、低温特征、目标专属检索或可靠性门控提前加到R1/R2基线。
+
+========================
+四、特别重要的工程约束
+========================
+
+1. 官方代码存在Test访问路径：
+   - `Exp_Long_Term_Forecast._build_model()`加载train/val/test并调用`model.prepare_dataset(train,val,test)`；
+   - `RAFT.Model.prepare_dataset()`预计算train/valid/test retrieval；
+   - `train()`每Epoch执行`self.vali(test_data,test_loader,criterion)`；
+   - 训练后`run.py`还调用`exp.test(setting)`。
+   本项目Final Test封存，因此必须从赤峰执行器中移除这些Test读取路径。该改动仅是评价执行器合规改造，不得修改RAFT核心算法。将每个改动记录在偏差表。
+
+2. 候选窗口索引：
+   H96日级查询每目标日一个，但候选窗口仍沿原始15min序列stride=1。候选起点用原始绝对15min索引。不得将日级Query index直接当作候选index。
+
+3. 对每个L，重新审计可用历史范围。数据开始于2022-01-01时，L越长，前期合法H96目标日越少。不能把L=96的样本数直接套给L=720。
+
+4. 候选Key+Value必须完整位于Train，不能跨分区。训练Query的局部重叠屏蔽应逐项复现官方源码，记录确切索引区间。
+
+5. `batch_size=32`、`train_epochs=10`为当前官方代码复现基线。必须提供逐Epoch Train/Ordinary Val损失、学习率、梯度/数值、耗时和Checkpoint诊断。若10Epoch未收敛，只提交扩展建议，等待批准，不得自动增加Epoch。
+
+6. 原文设置：尺度{1,2,4}、τ=0.1、batch=32；论文对L、学习率、m进行了Validation grid search，L∈{96,192,336,720}、m∈{1,5,10,20}。所有适配参数都要登记来源，不可将代码默认值和论文选优值混为一谈。
+
+========================
+五、执行顺序
+========================
+
+WP0：先做工作区盘点，报告根目录、Git状态、数据/manifest/标签/环境/缺失文件。不要立刻写代码。
+
+WP1：完整阅读RAFT论文及附录A—G，完整审计官方源码，提交论文—代码映射、Commit、LICENSE、Test访问路径和偏差报告。
+
+WP2：还原完整RAFT结构，绘制Uni/Multi数据流，确认共享检索的真实实现。
+
+WP3：审计H96日级查询与stride-1候选库时间索引，分别核算L=96/192/336/720的合法样本和候选数量。
+
+WP4：设计Uni/Multi输入、归一化、候选库、检索和评价接口。
+
+WP5：生成R1/R2机器可读配置草案；将官方Test访问路径从本地执行器中移除；不运行训练。
+
+WP6：在隔离目录实现适配，只用合成数据测试，不用真实数据训练/预测。
+
+WP7：汇总证据、资源预算、偏差、待审批项、NO-GO声明、SHA256及完整ZIP。
+
+若关键论文、H96 manifest、源荷时间索引或特征/功率通道顺序缺失，输出精确缺失清单并暂停依赖该文件的WP，不得猜测。
+
+========================
+六、最终交付
+========================
+
+建立独立目录：
+`RAFT_CHIFENG_H96_PREPARATION_<DATE>/`
+
+至少交付：
+1. START_HERE.md
+2. FINAL_RAFT_METHOD_AUDIT.md
+3. RAFT_PAPER_CODE_TRACEABILITY.csv
+4. OFFICIAL_SOURCE_COMMIT_LICENSE.md
+5. H96_QUERY_CANDIDATE_TIME_AUDIT.md
+6. UNI_MULTI_INTERFACE.md
+7. R1_R2_MATRIX.csv
+8. FINAL_TEST_ACCESS_REMOVAL.md
+9. IMPLEMENTATION_DEVIATIONS.csv
+10. SYNTHETIC_TEST_REPORT.md
+11. RESOURCE_ESTIMATION.md
+12. RESEARCHER_APPROVAL_ITEMS.md
+13. NO_TRAINING_ATTESTATION.md
+14. SHA256_MANIFEST.txt
+15. 完整ZIP。
+
+最终状态只能是：
+PREPARATION COMPLETE / R1-R2 TRAINING NOT AUTHORIZED / DECEMBER FINAL TEST SEALED
+
+现在从WP0开始。先报告工作区资产盘点和缺失资料，再按WP0—WP7推进。不要启动训练。

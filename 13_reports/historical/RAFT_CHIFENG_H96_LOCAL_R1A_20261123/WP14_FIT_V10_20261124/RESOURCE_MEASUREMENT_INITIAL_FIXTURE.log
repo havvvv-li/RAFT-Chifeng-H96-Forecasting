@@ -1,0 +1,16 @@
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+Traceback (most recent call last):
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP14_FIT_V10_20261124\bench_fit.py", line 71, in <module>
+    if __name__=='__main__': main()
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP14_FIT_V10_20261124\bench_fit.py", line 32, in main
+    train=build(d,bank,{'Train':q+j})
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP14_FIT_V10_20261124\cache.py", line 39, in build
+    result=bank.retrieve(p,u,ids[x],train=domain=='Train')
+  File "D:\ProgramData\anaconda\envs\pytorch\lib\site-packages\torch\utils\_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP14_FIT_V10_20261124\multiscale.py", line 85, in retrieve
+    legal=self.masks(ids,train)
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP14_FIT_V10_20261124\multiscale.py", line 74, in masks
+    if (ix<0).any() or (ix>=self.size).any():raise ValueError('Train raw index out of range')
+ValueError: Train raw index out of range

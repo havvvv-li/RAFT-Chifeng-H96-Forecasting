@@ -1,0 +1,55 @@
+{
+  "status": "complete",
+  "fit_id": "WP11__Uni-Load__L720__m20__lr0.0001__s2",
+  "binding": {
+    "python": "3.10.18",
+    "executable": "D:\\ProgramData\\anaconda\\envs\\pytorch\\python.exe",
+    "torch": "2.2.2+cu121",
+    "cuda": "12.1",
+    "cudnn": 8801,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "total_gpu_bytes": 4294443008,
+    "runner_sha256": "55eebf1fb14e6e77b6f6a3d16f260054383bf84858212b90bc38c1c2fc941c00",
+    "wp11_zip_sha256": "ecf9c87e396ae30db2c881c8d3658109605e9d91e7f9e57a9d234f2598ab1786",
+    "phys_sha256": "7dce433e2634cfb5a9c3a27fd71970f78f4c17cda83bd7cc720005dd44d3668c",
+    "label_sha256": "8075bfa0d79cb6a31a2ec6d9d598b4430056b0b77610f2bb996851de204bd8a5",
+    "v1_1_manifest_sha256": "b5b42ca9306f089a8b10307b7b06a5d049a0097964a74aa9000fdcc27d48a137",
+    "manual_batch": "WP11-LR1E4-FIRST12",
+    "dryrun_receipt_sha256": "f0e1a97cee79fbbf5336e80268a912d6f6ee21c63edf1958af8e0eddbd07ad23",
+    "frozen_hashes": {
+      "WP11_CANDIDATE_CONFIGS.yaml": "6a4a97880cf46eccc3c933dbe810f6fbe16d7bc838e5585629e7084485289c31",
+      "WP11_CANDIDATE_TASK_REGISTRY.csv": "b5fddb07937aefaf15ed64e378bdc9a7834ecb3dc38e0844e96bed6704369d0e",
+      "TRAIN_QUERY_STRIDE1_INDEX_L720.csv": "a6ed5b5118eab61175e56e84a8bbf0935c6df311a8b1732e7af8358bf1d39f22",
+      "MEMORY_BANK_STRIDE1_INDEX.csv": "882669ad769e7a911cef7aba5489940d4173ddf2db96d371e1789325adc448ce",
+      "wp11_runner.py": "38be7b954673cffd0e3d40ab3e2b32c1c7aebb9a1448bbd2c48b982a20960bd0"
+    }
+  },
+  "summary": {
+    "fit_id": "WP11__Uni-Load__L720__m20__lr0.0001__s2",
+    "mode": "Uni-Load",
+    "lr": 0.0001,
+    "seed": 2,
+    "epochs": 10,
+    "updates": 7640,
+    "O_epoch": 3,
+    "C_epoch": 3,
+    "train_search_seconds": 104.36027400000603,
+    "fit_seconds": 219.2941972000117,
+    "rss_bytes": 489254912,
+    "process_peak_bytes": 4065800192,
+    "allocated": 19150848,
+    "reserved": 96468992
+  },
+  "outputs_sha256": {
+    "CHECKPOINT_METRICS.csv": "7de11ac9c73c33914004ee490e5abba6152516853d2cc1f0de27748e2af1f2c4",
+    "CHECKPOINT_SHA256.csv": "3355d618e1abe84ad78bf8c0dfc646736b62b93677a7d91c5e2074b2aaf48390",
+    "DAILY_METRICS.csv": "0770035c3dfd9ac8ffde363ca5dd7330c2b39bf87dfd9b158daa5a1ea9c9b85c",
+    "DEVELOPMENT_PREDICTIONS.npz": "d0d0b32a996b3a8f1f3c69536f4f580157471e34bc894e8e3193934f4260bbe4",
+    "ECF_GB_STRATIFIED_RESULTS.csv": "79a54857626bc3b3ab93fdac575c8732c218bfddc4cb40374b83184e10d36e64",
+    "epoch_log.csv": "b31282d0b0a0a6bc257b9f5b342826f63230a4b10e654c7c924fe824661027fa",
+    "step_log.csv": "85ca43b1cd3181aef7d12c4533c65aa049ee087cbc4da9b1e55c2d9da35dcd1b",
+    "checkpoint/C.pt": "c5734a99ed92028321610f95ec7838020aff32cd030deeddbf62e9ef3259c1f6",
+    "checkpoint/final.pt": "a3195e222b8dc08d5b098341e6b5a8a63bd24b1f1fdbc96530b51690c5c42ebb",
+    "checkpoint/O.pt": "9c5fd257d56245e00f816bcc386c11178173b2828077d4b3ceeb1e4abfd56b7b"
+  }
+}

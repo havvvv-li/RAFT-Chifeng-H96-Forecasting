@@ -1,0 +1,28 @@
+test_c_route_mean_and_rule (__main__.Acceptance) ... ok
+test_equal_targets_and_validation (__main__.Acceptance) ... ok
+test_independent_min_mse_and_ties (__main__.Acceptance) ... ok
+test_launch_stops_before_data_and_outputs (__main__.Acceptance) ... ok
+test_mse_not_mae_or_ramp (__main__.Acceptance) ... ok
+test_mse_not_max_rmse (__main__.Acceptance) ... ok
+test_ordinary_105_gate (__main__.Acceptance) ... ok
+test_pv_masks_and_twilight (__main__.Acceptance) ... ok
+test_resume_duplicate_and_four_cross_evaluations (__main__.Acceptance) ... ERROR
+
+======================================================================
+ERROR: test_resume_duplicate_and_four_cross_evaluations (__main__.Acceptance)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP14_FIT_V10_20261124\V1_1\V1_1_1\test_v111.py", line 95, in test_resume_duplicate_and_four_cross_evaluations
+    expected=r.run_fit(*args(base))
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP14_FIT_V10_20261124\V1_1\V1_1_1\runner.py", line 240, in run_fit
+    scope=SCOPE,target=TARGET,checkpoint_metric='normalized_mse',release_sha256=digest(HERE/'RELEASE_INPUTS_SHA256.json'))
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP12_PRE_WP14_V121_20261124\assets.py", line 34, in digest
+    with path.open('rb') as f:
+  File "D:\ProgramData\anaconda\envs\pytorch\lib\pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\codex code\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\WP14_FIT_V10_20261124\\V1_1\\V1_1_1\\RELEASE_INPUTS_SHA256.json'
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.165s
+
+FAILED (errors=1)

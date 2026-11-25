@@ -1,0 +1,6 @@
+{
+  "version": "Phys-v1.1-PVnonneg",
+  "status": "BLOCKED",
+  "reason": "PV plant coordinates and spatial measurement representation were not certified",
+  "candidate_sha256": "1bf831e0f07a9371bb8231111b6b273bceb652cb89cf663c5f54ba65d833ef3a"
+}

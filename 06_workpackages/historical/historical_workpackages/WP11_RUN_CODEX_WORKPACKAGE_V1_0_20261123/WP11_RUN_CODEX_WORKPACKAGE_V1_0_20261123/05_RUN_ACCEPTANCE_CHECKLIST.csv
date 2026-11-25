@@ -1,0 +1,25 @@
+﻿stage,check_id,acceptance_condition,required_evidence,fail_action
+P0,A01,WP11 ZIP SHA256 matches frozen identity,WP11_ASSET_REUSE_AUDIT.md,STOP
+P0,A02,All frozen config registry index and memory hashes match,WP11_INPUT_HASH_RECHECK.csv,STOP
+P0,A03,Official commit and Retrieval source hash unchanged,OFFICIAL_SOURCE_IDENTITY.md,STOP
+P0,A04,Phys and Train-only scaler identities match WP8.1/WP11,DATA_IDENTITY_RECHECK.md,STOP
+P1,B01,Runner uses exact pinned RAFT architecture and retrieval,WP11_RUNNER_IMPLEMENTATION_AUDIT.md,STOP
+P1,B02,Train Query raw indices survive shuffle and map to retrieval cache,RAW_INDEX_ALIGNMENT_TEST.csv,STOP
+P1,B03,Train retrieval precomputed once per Fit and reused for all 10 Epochs,RETRIEVAL_CACHE_LIFECYCLE_TEST.md,STOP
+P1,B04,Val and Cold retrieval use Train-only memory and history-only queries,VALIDATION_RETRIEVAL_BOUNDARY_TEST.md,STOP
+P1,B05,No Test split object/path/call is created or passed,FINAL_TEST_GATE_TEST.md,STOP
+P2,C01,All synthetic Uni/Multi forward backward checkpoint and resume tests pass,WP11_RUNNER_TEST_REPORT.md,STOP
+P2,C02,Exactly 764 batches and 7640 updates per Fit are enforced,UPDATE_COUNT_TEST.csv,STOP
+P2,C03,Only 12 whitelisted Fit IDs can be dispatched,FIT_ID_WHITELIST_TEST.csv,STOP
+P3,D01,Real Train Phys only is loaded for Dry-run,REAL_TRAIN_DRYRUN_REPORT.md,STOP
+P3,D02,All 24433 real Train retrievals computed for each of four modes,TRAIN_RETRIEVAL_PRECOMPUTE_PROFILE.csv,STOP
+P3,D03,Real-data forward/backward finite and gradients finite nonzero,DRYRUN_MODE_RESULTS.csv,STOP
+P3,D04,No optimizer.step and parameter tensors unchanged,DRYRUN_WEIGHT_IDENTITY.csv,STOP
+P3,D05,No real Ordinary/Cold targets or Final Test accessed,DATA_ACCESS_AUDIT.csv,STOP
+P4,E01,Exactly 12 Fit IDs from CSV are executed,WP11_FIRST_BATCH_12_FIT_RESULTS.csv,STOP
+P4,E02,Each Fit runs 10 Epochs and 7640 optimizer updates,UPDATE_COUNT_BY_FIT.csv,STOP
+P4,E03,O C Final checkpoints saved and identity verified,CHECKPOINT_METRICS.csv,STOP
+P4,E04,Ordinary and Cold evaluation and cross-evaluation completed,DAILY_METRICS.csv,STOP
+P4,E05,No LR 0.001 or 0.01 task dispatched,DISPATCH_AUDIT.csv,STOP
+P4,E06,Final Test access count remains zero,FINAL_TEST_ZERO_ACCESS_ATTESTATION.md,STOP
+P5,F01,Full result package and SHA256 manifest created,START_HERE.md and SHA256_MANIFEST.txt,DELIVER

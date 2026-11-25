@@ -1,0 +1,14 @@
+{
+  "B0_B1_B2_CONFIG.yaml": "bb645e2c5fbd4b3bbc6278886ae60dc748afb6a4da628411fc6d6b5cf8ce7e50",
+  "B0_B1_B2_TASK_REGISTRY.csv": "401926c781c474e12d9774768482a9af8898b73d8f6bc538f0e804de248265c6",
+  "core.py": "b046d4381a4fbf30b7bcc93bb0fc4f1ee75e7e0822a35398fc49842f1bf5dc5b",
+  "cache.py": "ff684bf2cb618ac3bbb24aa7050a5c6528cc9c581c31f5de7b5b9a7839b89aba",
+  "multiscale.py": "77f0c937c766f4391aa53458aa2ee493c37b117099d387e3ff84a827dee6e6c0",
+  "runner.py": "469cda74db41d1442df69da3406a71a3707faf491ef2b0689c697d00fa3f9633",
+  "diagnostic.py": "8d6087c0147fcb0f5de5b7253f69792413c935d92eb3759f43ff011d0b7d53d6",
+  "D4_MULTISCALE_ORDINARY_DIAGNOSTIC.csv": "8748cd4736483d0e73f4bf9fc017011cd70a45e46fff08cf51d755669856deb2",
+  "D4_DIAGNOSTIC_RECEIPT.json": "e3b632073bfc615eb098bf4d4c8496f16ec58b70de18b01e2ba6577d8f111f97",
+  "official_reference/Retrieval.py": "cd5b4c7d269a3682aaa630cef7ed5bbb8aa6dac7c812687655b227ff33b60434",
+  "official_reference/RAFT.py": "3aa04a02132f41d27345448ee4af1e0eabdb77560b331354992fe676224819f8",
+  "official_adapter.py": "68dbe725bb378df394a6cad13a6400b9871c438e56824890624b7a2597ac10bf"
+}

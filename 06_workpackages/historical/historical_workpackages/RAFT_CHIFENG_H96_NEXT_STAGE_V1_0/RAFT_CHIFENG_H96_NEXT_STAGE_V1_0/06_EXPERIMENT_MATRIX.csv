@@ -1,0 +1,13 @@
+﻿WP,Unit,Condition/Method,Data/Scope,Fit Authorized Now,Purpose
+WP12,A,Weather asset identity/time audit,Train+Ordinary Val+Cold-Val only,No,"Verify source, fields, units, timestamps, native frequency"
+WP12,B,Power-only original RAFT retrieval audit,Train memory; Ordinary Val 68; Cold-Val 3,Read-only retrieval only,Assess original neighbor support and Value transfer
+WP12,C,Historical weather view,Train-only candidate keys; dev queries,Read-only retrieval only,Assess past weather matching
+WP12,D,Future weather Oracle view,Train candidate future weather; dev query actual future weather,Read-only Oracle only,Offline upper-bound condition matching
+WP12,E,Continuous cold-state view,Only verified continuous descriptors,Read-only,Assess low-temperature process support
+WP12,F,Retrieved Value vs lag96/random,Ordinary Val primary; Cold-Val descriptive,No fitting,Test predictive value of retrieved trajectories
+WP13,I0,P: history power only,Train stride1; dev daily queries,NO-GO,Reference information condition
+WP13,I1,P + known calendar C,Same as I0,NO-GO,Calendar incremental gain
+WP13,I2,P + C + historical weather,Same as I0,NO-GO,Historical weather incremental gain
+WP13,I3,P + C + W_hist + Oracle future weather,Same as I0; Oracle-only,NO-GO,Future weather upper-bound gain
+WP14,W0-W4,Power-only / history weather / Oracle future / combined / cold-state,After WP12+WP13 evidence,NO-GO,Weather-conditioned RAFT design
+WP15,T0-T4,Global only / retrieval only / fixed fusion / reliability gate / random retrieval,After WP14 architecture frozen,NO-GO,Trusted transfer and fallback

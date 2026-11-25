@@ -1,0 +1,20 @@
+{
+  "ordinary_days": 68,
+  "cold_decoded_rows": 0,
+  "optimizer_updates": 0,
+  "elapsed": 7.999087300006067,
+  "checks": [
+    {
+      "target": "Wind",
+      "rmse_ratio": 1.001009961651563,
+      "mae_ratio": 1.0006536381121818,
+      "ramp_ratio": 1.0456905509080794
+    },
+    {
+      "target": "PV",
+      "rmse_ratio": 1.0075173904504156,
+      "mae_ratio": 1.0111225388259157,
+      "ramp_ratio": 1.4016499008639403
+    }
+  ]
+}

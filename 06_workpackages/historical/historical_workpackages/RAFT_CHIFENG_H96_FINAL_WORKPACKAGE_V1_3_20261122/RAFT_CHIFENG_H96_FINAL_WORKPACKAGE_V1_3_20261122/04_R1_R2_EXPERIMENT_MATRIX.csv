@@ -1,0 +1,12 @@
+experiment_id,purpose,model_mode,history_length,top_m,seeds,planned_fit_count,data_access_rule,notes
+R1-A,History-length baseline,Uni-Wind/Uni-PV/Uni-Load/Multi,96/192/336/720,20,0/1/2,48,Train/Ordinary Val; Cold-Val only for Checkpoint-C after separate training authorization,Ordinary Val selects reference L; save O and C
+R1-B,Top-m selection,Each mode at its own R1-A reference L,Per-mode selected L,1/5/10/20,0/1/2,36 additional; m=20 reused,Train/Ordinary Val; Cold-Val only for Checkpoint-C after separate training authorization,Ordinary Val selects m; m=1/5/10 separately fit
+R2-A,Full RAFT reference,All four modes,Each mode's selected L,Each mode's selected m,0/1/2,0 additional,Reuse R1 selected configuration/checkpoints,No duplicate fitting
+R2-B,No retrieval branch,All four modes,Each mode's selected L,N/A,0/1/2,12 planned fits,Same split and budget,Keep local historical prediction branch
+R2-C,Retrieval-only reference,All four modes,Each mode's selected L,Each mode's selected m,N/A,No model fit; deterministic evaluation path,Train memory only,Use weighted Value trajectory directly
+R2-D,Single-scale retrieval,All four modes,Each mode's selected L,Each mode's selected m,0/1/2,12 planned fits,Same split and budget,Periods={1}
+R2-F,Offset off,All four modes,Each mode's selected L,Each mode's selected m,0/1/2,12 planned fits,Same split and budget,Only Offset changed
+R2-H,Original concat-linear head,All four modes,Each mode's selected L,Each mode's selected m,0/1/2,0 additional,Reuse R1 full RAFT,Original head reference
+R2-I,Additive prediction head,All four modes,Each mode's selected L,Each mode's selected m,0/1/2,12 planned fits,Same split and budget,Only prediction-head fusion changed
+NEG-1,Random retrieval negative control,All four modes,Each mode's selected L,Each mode's selected m,TBD,0 in current authorization,Prepared only,Requires separate approval
+NEG-2,Key-Value mismatch negative control,All four modes,Each mode's selected L,Each mode's selected m,TBD,0 in current authorization,Prepared only,Requires separate approval

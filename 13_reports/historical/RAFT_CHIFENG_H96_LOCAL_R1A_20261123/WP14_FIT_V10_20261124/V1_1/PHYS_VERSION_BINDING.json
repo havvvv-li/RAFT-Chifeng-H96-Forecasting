@@ -1,0 +1,12 @@
+{
+  "version": "Phys-v1.1-PVday0",
+  "sha256": "11cc2bbac0ae86f027a9734f2f32896d395a86dfcee3a4c0d2898f580b159de7",
+  "parent_phys_v1_sha256": "7dce433e2634cfb5a9c3a27fd71970f78f4c17cda83bd7cc720005dd44d3668c",
+  "preserved_provisional_v2_sha256": "7ca0459e671142dc0e3e8a91684feebd20acd823b4ecbe75dc019d26dc691671",
+  "point_changes": [
+    0,
+    9,
+    0
+  ],
+  "query_manifest_sha256": "88954396c3f4f3d12e5cf7bec770f9406c39a71d3542597cd3c25d7ad0373b3a"
+}

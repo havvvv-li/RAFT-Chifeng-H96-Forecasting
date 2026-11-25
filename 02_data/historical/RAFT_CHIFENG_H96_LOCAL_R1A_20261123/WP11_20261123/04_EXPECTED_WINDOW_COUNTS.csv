@@ -1,0 +1,5 @@
+history_length,forecast_horizon,train_raw_points,stride1_train_queries,batch_size,drop_last,batches_per_epoch,tail_batch_size,updates_10_epochs,daily_aligned_queries_r1a
+96,96,25248,25057,32,false,784,1,7840,262
+192,96,25248,24961,32,false,781,1,7810,261
+336,96,25248,24817,32,false,776,17,7760,259
+720,96,25248,24433,32,false,764,17,7640,255

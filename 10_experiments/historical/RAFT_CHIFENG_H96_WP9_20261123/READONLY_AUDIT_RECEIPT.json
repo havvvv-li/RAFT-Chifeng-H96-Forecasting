@@ -1,0 +1,18 @@
+{
+  "source_log_sha256": "ff723058e3f661811d100631d807929bf3534c737464652022e4d138b101ec35",
+  "source_selection_sha256": "9b3e63d8231c5bbbc06762a5ff061ad042ce62457476491a54b49a267321dbeb",
+  "phys_sha256": "7dce433e2634cfb5a9c3a27fd71970f78f4c17cda83bd7cc720005dd44d3668c",
+  "labels_sha256": "8075bfa0d79cb6a31a2ec6d9d598b4430056b0b77610f2bb996851de204bd8a5",
+  "fits": 48,
+  "checkpoints": 144,
+  "checkpoint_parameter_tensors": 1440,
+  "roundtrip_phys_max_abs_by_mode": {
+    "Uni-Wind": 4.965791032418565e-05,
+    "Uni-PV": 2.5001468657137593e-05,
+    "Uni-Load": 4.563704237625643e-05,
+    "Multi": 4.9657906117772654e-05
+  },
+  "prediction_executed": false,
+  "retrieval_executed": false,
+  "fit_executed": false
+}

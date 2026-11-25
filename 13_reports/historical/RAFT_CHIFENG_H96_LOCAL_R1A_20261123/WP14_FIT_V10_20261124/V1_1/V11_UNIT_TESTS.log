@@ -1,0 +1,22 @@
+test_alignment_and_target_free (test_fit.Checks) ... ok
+test_cache_reused (test_fit.Checks) ... ok
+test_checkpoints_rng_and_inversion (test_fit.Checks) ... ok
+B0-s0 1 train=5.07416
+B0-s0 2 train=5.09341
+B0-s0 2 train=5.09341
+test_end_to_end_fit_resume_on_synthetic (test_fit.Checks) ... ok
+test_heads_offset_and_receptive_fields (test_fit.Checks) ... ok
+test_training_stays_no_go (test_fit.Checks) ... ok
+test_upstream_three_scales (test_fit.Checks) ... D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+ok
+test_dependency_and_checkpoint_tamper (__main__.V11) ... ok
+test_faults_and_lock (__main__.V11) ... ok
+test_ordinary_gate (__main__.V11) ... ok
+test_original_d4_p1 (__main__.V11) ... ok
+test_scale (__main__.V11) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 49.367s
+
+OK

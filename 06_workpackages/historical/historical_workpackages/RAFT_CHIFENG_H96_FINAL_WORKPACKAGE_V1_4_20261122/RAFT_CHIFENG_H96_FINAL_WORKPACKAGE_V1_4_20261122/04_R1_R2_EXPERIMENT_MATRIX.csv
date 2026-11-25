@@ -1,0 +1,16 @@
+experiment_id,purpose,model_mode,history_length,top_m,seeds,planned_fit_count,data_access_rule,notes
+R1-A,History length,All four modes,96/192/336/720,20,0/1/2,48,Train fit; Ordinary Val O checkpoint; Cold-Val C checkpoint after authorization,Select L_O and L_C separately per mode
+R1-B-O,Top-m ordinary track,Each mode at L_O,L_O per mode,1/5/10/20,0/1/2,18-36 new fits; m20 reused,Ordinary Val selects m_O using Checkpoint-O,Deduplicate if L_O=L_C
+R1-B-C,Top-m cold track,Each mode at L_C,L_C per mode,1/5/10/20,0/1/2,18-36 new fits; m20 reused; shared fits reused when L overlaps,Cold-Val selects m_C using Checkpoint-C,R1-B total additional 36-72
+R1-TOTAL,R1 total,Four modes,O/C selected Ls,O/C selected m,0/1/2,84-120 unique fits,No training authorized in preparation stage,48 R1-A + 36-72 R1-B
+R2-A,Full RAFT reference,Per mode O and C config,Selected O/C L,Selected O/C m,0/1/2,0 additional,Reuse R1,"Deduplicate if O/C (L,m) same"
+R2-B,No retrieval branch,Per mode O and C config,Selected O/C L,N/A,0/1/2,12-24 fits,"Same split, seeds, budget",Retain local historical predictor
+R2-C,Retrieval-only reference,Per mode O and C config,Selected O/C L,Selected O/C m,N/A,No fit,Train memory only,Weighted Value trajectory directly
+R2-D,Single-scale retrieval,Per mode O and C config,Selected O/C L,Selected O/C m,0/1/2,12-24 fits,"Same split, seeds, budget",Periods={1}
+R2-F,Offset off,Per mode O and C config,Selected O/C L,Selected O/C m,0/1/2,12-24 fits,"Same split, seeds, budget",Only Offset changed
+R2-H,Original concat-linear head,Per mode O and C config,Selected O/C L,Selected O/C m,0/1/2,0 additional,Reuse R1,Original head reference
+R2-I,Additive prediction head,Per mode O and C config,Selected O/C L,Selected O/C m,0/1/2,12-24 fits,"Same split, seeds, budget",Only head fusion changed
+R2-TOTAL,R2 total,Four modes O/C configs,Selected O/C L,Selected O/C m,0/1/2,48-96 additional fits,No training authorized in preparation stage,Four trained ablations; O/C config dedup
+TOTAL,R1+R2,All modes and tracks,As selected,As selected,0/1/2,132-216 unique fits,Planning estimate only,Negative controls excluded
+NEG-1,Random retrieval,Per mode O/C config,Selected O/C L,Selected O/C m,TBD,0 currently authorized,Prepared only,Separate approval required
+NEG-2,Key-Value mismatch,Per mode O/C config,Selected O/C L,Selected O/C m,TBD,0 currently authorized,Prepared only,Separate approval required

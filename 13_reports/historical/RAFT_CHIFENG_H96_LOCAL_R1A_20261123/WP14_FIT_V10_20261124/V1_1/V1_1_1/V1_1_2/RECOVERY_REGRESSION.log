@@ -1,0 +1,16 @@
+test_c_route_mean_and_rule (__main__.Acceptance) ... ok
+test_default_entry_and_sealed (__main__.Acceptance) ... ok
+test_equal_targets_and_validation (__main__.Acceptance) ... ok
+test_independent_min_mse_and_ties (__main__.Acceptance) ... ok
+test_mse_not_mae_or_ramp (__main__.Acceptance) ... ok
+test_mse_not_max_rmse (__main__.Acceptance) ... ok
+test_ordinary_105_gate (__main__.Acceptance) ... ok
+B0-s0 1 train=4.16441
+B0-s0 2 train=4.13478
+B0-s0 2 train=4.13478
+test_resume_duplicate_and_four_cross_evaluations (__main__.Acceptance) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 14.016s
+
+OK

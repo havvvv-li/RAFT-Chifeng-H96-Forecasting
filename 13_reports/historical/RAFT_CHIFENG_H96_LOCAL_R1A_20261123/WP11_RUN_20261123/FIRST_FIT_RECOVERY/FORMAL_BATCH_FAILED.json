@@ -1,0 +1,6 @@
+{
+  "fit_id": "WP11__Uni-Wind__L720__m20__lr0.0001__s0",
+  "time": "2026-11-23T09:14:44.386297+00:00",
+  "error": "Weights only load failed. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution.Do it only if you get the file from a trusted source. WeightsUnpickler error: Unsupported class torch.torch_version.TorchVersion",
+  "completed": 0
+}

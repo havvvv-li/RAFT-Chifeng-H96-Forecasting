@@ -1,0 +1,72 @@
+{
+  "views": {
+    "D0": [
+      "shared_power"
+    ],
+    "D1": [
+      "power"
+    ],
+    "D2": [
+      "power",
+      "calendar"
+    ],
+    "D3": [
+      "power",
+      "weather_history"
+    ],
+    "D4": [
+      "power",
+      "weather_future"
+    ],
+    "D5": [
+      "power",
+      "weather_history",
+      "weather_future"
+    ],
+    "D6": [
+      "power",
+      "weather_history",
+      "weather_future",
+      "calendar"
+    ],
+    "D7": [
+      "power",
+      "weather_history",
+      "weather_future",
+      "calendar",
+      "cold_state"
+    ]
+  },
+  "single_views": [
+    "calendar",
+    "weather_history",
+    "weather_future",
+    "cold_state",
+    "shared_power_p2",
+    "shared_power_p4"
+  ],
+  "k": [
+    1,
+    5,
+    10,
+    20
+  ],
+  "temperature": 0.1,
+  "spans": [
+    24,
+    96,
+    288
+  ],
+  "source_target": "Phys-v1",
+  "normalization": "Train only",
+  "daylight": "NOAA city proxy altitude >0",
+  "mape_floor": "0.01 * Train daytime positive PV p95",
+  "nrmse": "Train target population sd",
+  "fusion": "average tie percentile then equal group mean; native Pearson D0/D1",
+  "random": "seed 20261124 + target_start*3 + target index; nested uniform sample",
+  "mismatch": "rotate by floor(eligible_count/2), keep D0 key score and weights",
+  "availability": "strictly earlier recorded Value end; weather release latency outside scope",
+  "prescribed_researcher_scope": "D0-D7 and controls; no training or threshold selection on Cold",
+  "wp11_reference": "Checkpoint O, three seeds each for matching Uni and Multi",
+  "d0_transfer": "native Value with each scale ranking separately; original forecast reference loaded from WP11"
+}

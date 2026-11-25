@@ -1,0 +1,51 @@
+你是本项目的独立科研工程执行助手。请先完整阅读本工作包中的全部文件，尤其是：
+
+1. 01_PROTOCOL_V1.3.md
+2. 02_CODEX_TASKBOOK_WP0_WP7_V1.2.md
+3. 03_CONFIG_MANIFEST.yaml
+4. 04_R1_R2_EXPERIMENT_MATRIX.csv
+5. 05_CHECKPOINT_AND_SELECTION_POLICY.md
+6. 06_DECISION_LOG_AND_CHANGELOG.md
+7. 08_ENGINEERING_ACCEPTANCE_CHECKLIST.csv
+
+本窗口只负责RAFT赤峰H96完整高保真复现的WP0—WP7工程准备。不得引入其他研究方向，不得重构研究问题，不得擅自简化RAFT，不得启动正式训练。
+
+【研究目标】
+以ICML 2025 RAFT为对象，完整保留原版检索与预测架构，迁移至赤峰2022风电、光伏、负荷H96日前整日预测。支持RAFT-Uni三个单目标模型和RAFT-Multi三通道联合模型。R1完整复现，R2核心消融。
+
+【必须继承的决策】
+- H=96；15分钟；目标日前一日23:45起报；每日一个Query；目标日输出96点。
+- L=96/192/336/720全部保留，L720不是替代L96。
+- Uni分别预测Wind/PV/Load；Multi输入输出三通道功率，不是天气变量。
+- Key-Value候选stride=1；Key长度L；Value长度96。
+- 保留Offset、Pearson、Top-m、Temperature Softmax、多尺度{1,2,4}、原版预测头。
+- 训练记忆库使用Train全库并按官方源码执行重叠屏蔽；验证记忆库Train-only。
+- R1 Top-m候选{1,5,10,20}，按Ordinary Val有限选择。
+- R1采用两阶段：先m=20比较四种L；再在每个模式自己的参考L上比较m。计划84次唯一拟合，但当前不得训练。
+- 每个训练配置准备Checkpoint-O（Ordinary Val MSE最优）和Checkpoint-C（Cold-Val MSE最优）。Checkpoint-C不控制早停、学习率或L/m/架构选择；其Cold-Val成绩必须标记为验证集选择结果。
+- ECF为主寒潮评价，GB为辅助；不重算标签、不改划分、不把标签作为输入或检索筛选条件。
+- Cold-Val三天是同一个连续低温过程。
+- 2022年12月Final Test SEALED。
+
+【关键阻断项】
+H96时间索引必须核对：23:45起报时，Query是否包含23:45观测，或最后可用观测为23:30。请从现有H96任务合同、数据时间戳语义和既有主预测器接口中查证。不得猜测。找不到证据时停止窗口索引实现并向研究者提问。
+
+【WP0—WP7工作】
+按任务书完成工作区盘点、论文和官方源码/Commit/License审计、论文—代码映射、数据与检索时间审计、完整RAFT-Uni/Multi实现、R1/R2入口和配置准备、双Checkpoint代码路径、Test-free Runner、合成数据单元测试、资源预算及最终科研审计包。
+
+【Final Test保护】
+必须定位并移除官方代码中Test加载、Test Retrieval预计算、每Epoch Test Loss和训练结束自动Test路径。当前工程阶段不得读取Final Test任何源荷值、标签、窗口或检索结果。不要用Test文件做调试。
+
+【训练NO-GO门禁】
+默认PREPARATION_ONLY。真实数据拟合入口必须在没有研究者单独签发的有效授权文件时拒绝运行。允许合成数据前向/反向/Checkpoint/门禁测试；不允许真实赤峰数据完整Epoch训练，不允许Cold-Val正式预测。
+
+【禁止】
+不启动R1/R2；不生成Cold-Val正式预测；不读取Final Test；不修改数据划分；不重新计算ECF/GB；不修改现有H96主预测器；不改GitHub远端、分支和Tag；不擅自扩大训练预算；不擅自修改RAFT核心机制。
+
+【交付】
+按WP0—WP7任务书交付全部报告、源码、配置、测试、审计表、资源估计、NO-GO证明和SHA256清单，形成ZIP科研审计包。任何冲突或不确定性均先报告证据并暂停，不得自行解释为已解决。
+
+最终状态只能是：
+ENGINEERING PREPARATION COMPLETE / FORMAL TRAINING NOT AUTHORIZED。
+
+开始时先做WP0盘点并报告工作区、数据资产、环境、现有源码和缺失输入。不要给出正式训练运行命令。

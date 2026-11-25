@@ -1,0 +1,98 @@
+{"time_utc": "2026-11-23T03:20:42.647113+00:00", "event": "campaign_start", "execution_mode": "LOCAL_RESEARCH_R1A", "approval_id": "researcher-local-r1a-20261123", "approval_sha256": "a608b3a609f05381c103802b74da898aa1afc1510ab34acedd720518c5c18cc5", "executor": {"account": "zaoli\\fudih", "sid": "S-1-5-21-3037486414-865036435-489220888-1001"}, "preflight_utc": "2026-11-23T03:20:42.644114+00:00", "fit_count": 48}
+{"time_utc": "2026-11-23T03:20:42.649351+00:00", "event": "fit_start", "fit_id": "Uni-Wind:96:20:0:full"}
+{"time_utc": "2026-11-23T03:21:00.401793+00:00", "event": "fit_complete", "fit_id": "Uni-Wind:96:20:0:full", "receipt_sha256": "a4927641b527903e4fe86a6ec483276f165d98cc791713581313b4b88a732402"}
+{"time_utc": "2026-11-23T03:21:00.409557+00:00", "event": "fit_start", "fit_id": "Uni-Wind:96:20:1:full"}
+{"time_utc": "2026-11-23T03:21:04.543729+00:00", "event": "fit_complete", "fit_id": "Uni-Wind:96:20:1:full", "receipt_sha256": "2809260f05c5fdf441851bc45349e0398b0e20b3322bbd365a414a7cfab3e52c"}
+{"time_utc": "2026-11-23T03:21:04.546528+00:00", "event": "fit_start", "fit_id": "Uni-Wind:96:20:2:full"}
+{"time_utc": "2026-11-23T03:21:07.887888+00:00", "event": "fit_complete", "fit_id": "Uni-Wind:96:20:2:full", "receipt_sha256": "e574ab4fb49d1bc18e206ecc608617c85ad0e6a190dfbfd4a7154ef5e65f1fa3"}
+{"time_utc": "2026-11-23T03:21:07.889893+00:00", "event": "fit_start", "fit_id": "Uni-Wind:192:20:0:full"}
+{"time_utc": "2026-11-23T03:21:10.899670+00:00", "event": "fit_complete", "fit_id": "Uni-Wind:192:20:0:full", "receipt_sha256": "0efebc60deabd99cd970dfa4227af3400e87e3b5a0ce6f73ba8fbd3ce7e1cf7e"}
+{"time_utc": "2026-11-23T03:21:10.901830+00:00", "event": "fit_start", "fit_id": "Uni-Wind:192:20:1:full"}
+{"time_utc": "2026-11-23T03:21:13.904019+00:00", "event": "fit_complete", "fit_id": "Uni-Wind:192:20:1:full", "receipt_sha256": "60f58fe13fef301ceca79a21c1c24d29701fafd048306351ba2bb71be81d0143"}
+{"time_utc": "2026-11-23T03:21:13.906264+00:00", "event": "fit_start", "fit_id": "Uni-Wind:192:20:2:full"}
+{"time_utc": "2026-11-23T03:21:17.099172+00:00", "event": "fit_complete", "fit_id": "Uni-Wind:192:20:2:full", "receipt_sha256": "0000a2b795c0fc23d88f76c06195316f76483660be2c7689e1b9f015f81a9d67"}
+{"time_utc": "2026-11-23T03:21:17.101706+00:00", "event": "fit_start", "fit_id": "Uni-Wind:336:20:0:full"}
+{"time_utc": "2026-11-23T03:21:20.143359+00:00", "event": "fit_complete", "fit_id": "Uni-Wind:336:20:0:full", "receipt_sha256": "18c2ad239ca058eba9419fed9f5be7a6ae645e56d3849359ef386ca394cc6ffb"}
+{"time_utc": "2026-11-23T03:21:20.145593+00:00", "event": "fit_start", "fit_id": "Uni-Wind:336:20:1:full"}
+{"time_utc": "2026-11-23T03:21:23.203696+00:00", "event": "fit_complete", "fit_id": "Uni-Wind:336:20:1:full", "receipt_sha256": "0445462fd7b10c89d115418d0da5a86074f736a866b4453e61731ad702f06af5"}
+{"time_utc": "2026-11-23T03:21:23.205214+00:00", "event": "fit_start", "fit_id": "Uni-Wind:336:20:2:full"}
+{"time_utc": "2026-11-23T03:21:26.224117+00:00", "event": "fit_complete", "fit_id": "Uni-Wind:336:20:2:full", "receipt_sha256": "9cd86c3d85608ff5b739682dc1cbccfbde5eb97ef366b81f42e652650791e53e"}
+{"time_utc": "2026-11-23T03:21:26.226893+00:00", "event": "fit_start", "fit_id": "Uni-Wind:720:20:0:full"}
+{"time_utc": "2026-11-23T03:21:29.492784+00:00", "event": "fit_complete", "fit_id": "Uni-Wind:720:20:0:full", "receipt_sha256": "c13435899cf2c9717c1aa97363da603729ded6ba386a0910dbc98f27f1ae6e26"}
+{"time_utc": "2026-11-23T03:21:29.495316+00:00", "event": "fit_start", "fit_id": "Uni-Wind:720:20:1:full"}
+{"time_utc": "2026-11-23T03:21:32.665782+00:00", "event": "fit_complete", "fit_id": "Uni-Wind:720:20:1:full", "receipt_sha256": "53ed9faffe5bcfbdddb4de5863a1f81d9c475017307fb0015caf4e48d7ec0146"}
+{"time_utc": "2026-11-23T03:21:32.668783+00:00", "event": "fit_start", "fit_id": "Uni-Wind:720:20:2:full"}
+{"time_utc": "2026-11-23T03:21:36.708032+00:00", "event": "fit_complete", "fit_id": "Uni-Wind:720:20:2:full", "receipt_sha256": "215b96ab51df8d6fa0ba4f5bc62cc2c4b9fda7e8cc3b3dcf05eb754a2d448bca"}
+{"time_utc": "2026-11-23T03:21:36.711690+00:00", "event": "fit_start", "fit_id": "Uni-PV:96:20:0:full"}
+{"time_utc": "2026-11-23T03:21:39.721540+00:00", "event": "fit_complete", "fit_id": "Uni-PV:96:20:0:full", "receipt_sha256": "6b41b5c1f3fbb74eeb5a575560306813ee0332d1e703b5f35b6bf816bd7df059"}
+{"time_utc": "2026-11-23T03:21:39.723540+00:00", "event": "fit_start", "fit_id": "Uni-PV:96:20:1:full"}
+{"time_utc": "2026-11-23T03:21:42.626868+00:00", "event": "fit_complete", "fit_id": "Uni-PV:96:20:1:full", "receipt_sha256": "c285dbf27d60ddfacd2087c6856e231ac793f6eeadd6eed2bcf8073dfea92987"}
+{"time_utc": "2026-11-23T03:21:42.628003+00:00", "event": "fit_start", "fit_id": "Uni-PV:96:20:2:full"}
+{"time_utc": "2026-11-23T03:21:45.783705+00:00", "event": "fit_complete", "fit_id": "Uni-PV:96:20:2:full", "receipt_sha256": "869e5331b8b7248842b409232407f72cee26fe9096e135d6bf68dfe1b8c5dea0"}
+{"time_utc": "2026-11-23T03:21:45.786228+00:00", "event": "fit_start", "fit_id": "Uni-PV:192:20:0:full"}
+{"time_utc": "2026-11-23T03:21:48.877020+00:00", "event": "fit_complete", "fit_id": "Uni-PV:192:20:0:full", "receipt_sha256": "9e776aa2f1a82df565d75bf9a2f4bd2fef0702a619b7be34c68514be10987ce3"}
+{"time_utc": "2026-11-23T03:21:48.879020+00:00", "event": "fit_start", "fit_id": "Uni-PV:192:20:1:full"}
+{"time_utc": "2026-11-23T03:21:51.823298+00:00", "event": "fit_complete", "fit_id": "Uni-PV:192:20:1:full", "receipt_sha256": "4cf0bd8dd0ab5479f85882e0ec2776f237df399bab682dee3999b32837f02cfe"}
+{"time_utc": "2026-11-23T03:21:51.826114+00:00", "event": "fit_start", "fit_id": "Uni-PV:192:20:2:full"}
+{"time_utc": "2026-11-23T03:21:54.850454+00:00", "event": "fit_complete", "fit_id": "Uni-PV:192:20:2:full", "receipt_sha256": "1000ec4aa35a96c98c3de85d2f6e2b0e34d0ae462a5e7adc17a94c999a738213"}
+{"time_utc": "2026-11-23T03:21:54.852454+00:00", "event": "fit_start", "fit_id": "Uni-PV:336:20:0:full"}
+{"time_utc": "2026-11-23T03:21:57.907787+00:00", "event": "fit_complete", "fit_id": "Uni-PV:336:20:0:full", "receipt_sha256": "41a668ff4462a0574fc4210078606429f82e4c483318937b75932af570f534f6"}
+{"time_utc": "2026-11-23T03:21:57.908788+00:00", "event": "fit_start", "fit_id": "Uni-PV:336:20:1:full"}
+{"time_utc": "2026-11-23T03:22:01.182323+00:00", "event": "fit_complete", "fit_id": "Uni-PV:336:20:1:full", "receipt_sha256": "f6e47fddac2eec9f0132440c8d5f49059075f3bc8314d5f797ed408536fa3595"}
+{"time_utc": "2026-11-23T03:22:01.185324+00:00", "event": "fit_start", "fit_id": "Uni-PV:336:20:2:full"}
+{"time_utc": "2026-11-23T03:22:04.455487+00:00", "event": "fit_complete", "fit_id": "Uni-PV:336:20:2:full", "receipt_sha256": "87d03fa8fe4286195e67eda97ec8d16876991edbe79be1783917e7586c9e5189"}
+{"time_utc": "2026-11-23T03:22:04.457569+00:00", "event": "fit_start", "fit_id": "Uni-PV:720:20:0:full"}
+{"time_utc": "2026-11-23T03:22:07.942726+00:00", "event": "fit_complete", "fit_id": "Uni-PV:720:20:0:full", "receipt_sha256": "93368862b50163e88dcccd117a08474c4982e98d58b1586740c513962e19efb1"}
+{"time_utc": "2026-11-23T03:22:07.943725+00:00", "event": "fit_start", "fit_id": "Uni-PV:720:20:1:full"}
+{"time_utc": "2026-11-23T03:22:11.480833+00:00", "event": "fit_complete", "fit_id": "Uni-PV:720:20:1:full", "receipt_sha256": "70602a2a7ec80d5374ba1293706f0b3606babf8e151013f89b53e46511c93959"}
+{"time_utc": "2026-11-23T03:22:11.483273+00:00", "event": "fit_start", "fit_id": "Uni-PV:720:20:2:full"}
+{"time_utc": "2026-11-23T03:22:14.813251+00:00", "event": "fit_complete", "fit_id": "Uni-PV:720:20:2:full", "receipt_sha256": "c3799547481efd18b11a974412453eefe804f518ff8b737198b811f32071b230"}
+{"time_utc": "2026-11-23T03:22:14.814255+00:00", "event": "fit_start", "fit_id": "Uni-Load:96:20:0:full"}
+{"time_utc": "2026-11-23T03:22:17.502096+00:00", "event": "fit_complete", "fit_id": "Uni-Load:96:20:0:full", "receipt_sha256": "ed12b843e43178d68c123d4bd9cb5af5c7b8ee409bc699672b497684e6aecd5e"}
+{"time_utc": "2026-11-23T03:22:17.504099+00:00", "event": "fit_start", "fit_id": "Uni-Load:96:20:1:full"}
+{"time_utc": "2026-11-23T03:22:20.716121+00:00", "event": "fit_complete", "fit_id": "Uni-Load:96:20:1:full", "receipt_sha256": "cd0e946678ab6710e63d4edb86309df3c1056d91554b43078fb9ef07535d50e9"}
+{"time_utc": "2026-11-23T03:22:20.718493+00:00", "event": "fit_start", "fit_id": "Uni-Load:96:20:2:full"}
+{"time_utc": "2026-11-23T03:22:24.243453+00:00", "event": "fit_complete", "fit_id": "Uni-Load:96:20:2:full", "receipt_sha256": "22f1c4fdedfb52fe91789c48969735b6b50075563bd735a8757a4bda2deb46a6"}
+{"time_utc": "2026-11-23T03:22:24.246143+00:00", "event": "fit_start", "fit_id": "Uni-Load:192:20:0:full"}
+{"time_utc": "2026-11-23T03:22:27.374332+00:00", "event": "fit_complete", "fit_id": "Uni-Load:192:20:0:full", "receipt_sha256": "e9db4d22e56d62402488cc34d8eff8e0f46e5c20aea043216131352f1644a504"}
+{"time_utc": "2026-11-23T03:22:27.376836+00:00", "event": "fit_start", "fit_id": "Uni-Load:192:20:1:full"}
+{"time_utc": "2026-11-23T03:22:30.843043+00:00", "event": "fit_complete", "fit_id": "Uni-Load:192:20:1:full", "receipt_sha256": "a21b4200c808106ef53212dc6ec94684259c421862492d4d2b67d2a370aa7c3c"}
+{"time_utc": "2026-11-23T03:22:30.845357+00:00", "event": "fit_start", "fit_id": "Uni-Load:192:20:2:full"}
+{"time_utc": "2026-11-23T03:22:34.247186+00:00", "event": "fit_complete", "fit_id": "Uni-Load:192:20:2:full", "receipt_sha256": "3a627f17f6238a25e8b871bd87a11f010b027410aed1912f378f26ebf243bf12"}
+{"time_utc": "2026-11-23T03:22:34.249203+00:00", "event": "fit_start", "fit_id": "Uni-Load:336:20:0:full"}
+{"time_utc": "2026-11-23T03:22:37.451644+00:00", "event": "fit_complete", "fit_id": "Uni-Load:336:20:0:full", "receipt_sha256": "ce7ec869ea5a617c4777b58e56a36ed5a7999e2cf3f030c21a542e0b955179ad"}
+{"time_utc": "2026-11-23T03:22:37.453638+00:00", "event": "fit_start", "fit_id": "Uni-Load:336:20:1:full"}
+{"time_utc": "2026-11-23T03:22:40.453473+00:00", "event": "fit_complete", "fit_id": "Uni-Load:336:20:1:full", "receipt_sha256": "f59916dcb37094bf108db9699fa1fb13c072d2d7b3db4ae5e090d17124f30010"}
+{"time_utc": "2026-11-23T03:22:40.455484+00:00", "event": "fit_start", "fit_id": "Uni-Load:336:20:2:full"}
+{"time_utc": "2026-11-23T03:22:43.441641+00:00", "event": "fit_complete", "fit_id": "Uni-Load:336:20:2:full", "receipt_sha256": "fefb4ea2b576a0a1883046a1931beae568ff6b6ae6d40fe90d6ea2c78abd7e9e"}
+{"time_utc": "2026-11-23T03:22:43.443726+00:00", "event": "fit_start", "fit_id": "Uni-Load:720:20:0:full"}
+{"time_utc": "2026-11-23T03:22:46.948215+00:00", "event": "fit_complete", "fit_id": "Uni-Load:720:20:0:full", "receipt_sha256": "6dcf11d297e22ff4fed8f446c65e83de1cae490eef1aa4a07048173cf54a9c51"}
+{"time_utc": "2026-11-23T03:22:46.950461+00:00", "event": "fit_start", "fit_id": "Uni-Load:720:20:1:full"}
+{"time_utc": "2026-11-23T03:22:50.464066+00:00", "event": "fit_complete", "fit_id": "Uni-Load:720:20:1:full", "receipt_sha256": "e8ef93e4eae90626d984962234f4ffe7f2fa660cf5665301b305bb30fc812a82"}
+{"time_utc": "2026-11-23T03:22:50.466581+00:00", "event": "fit_start", "fit_id": "Uni-Load:720:20:2:full"}
+{"time_utc": "2026-11-23T03:22:53.912288+00:00", "event": "fit_complete", "fit_id": "Uni-Load:720:20:2:full", "receipt_sha256": "8fc739543809d6cac04dfd4adcd7bd59cc4afb65150ba644dc6b4769122b9966"}
+{"time_utc": "2026-11-23T03:22:53.914772+00:00", "event": "fit_start", "fit_id": "Multi:96:20:0:full"}
+{"time_utc": "2026-11-23T03:22:57.662792+00:00", "event": "fit_complete", "fit_id": "Multi:96:20:0:full", "receipt_sha256": "daef1dc5f847ed4d399e19d5e782e0f62950c8c3e3854bf66e65623cd6a0e196"}
+{"time_utc": "2026-11-23T03:22:57.664795+00:00", "event": "fit_start", "fit_id": "Multi:96:20:1:full"}
+{"time_utc": "2026-11-23T03:23:01.264705+00:00", "event": "fit_complete", "fit_id": "Multi:96:20:1:full", "receipt_sha256": "f89650d44fd98e158eff802b51ec59d010da3df5d399dd5a4a8dbbb9858c679e"}
+{"time_utc": "2026-11-23T03:23:01.265857+00:00", "event": "fit_start", "fit_id": "Multi:96:20:2:full"}
+{"time_utc": "2026-11-23T03:23:04.860006+00:00", "event": "fit_complete", "fit_id": "Multi:96:20:2:full", "receipt_sha256": "48a7f3ee765df7b66e0cc67f19ae7214271d2452d44e479ef69fd18f58a02660"}
+{"time_utc": "2026-11-23T03:23:04.861462+00:00", "event": "fit_start", "fit_id": "Multi:192:20:0:full"}
+{"time_utc": "2026-11-23T03:23:08.579477+00:00", "event": "fit_complete", "fit_id": "Multi:192:20:0:full", "receipt_sha256": "7f3ab620342f4479629992e616260ec409c91b0f26caf08dbf4a50e848ff65c5"}
+{"time_utc": "2026-11-23T03:23:08.581478+00:00", "event": "fit_start", "fit_id": "Multi:192:20:1:full"}
+{"time_utc": "2026-11-23T03:23:12.327655+00:00", "event": "fit_complete", "fit_id": "Multi:192:20:1:full", "receipt_sha256": "1791db5d443270e70a7f89565b3f0c788d3c622a8cc6f120750165d4f0e90f75"}
+{"time_utc": "2026-11-23T03:23:12.329879+00:00", "event": "fit_start", "fit_id": "Multi:192:20:2:full"}
+{"time_utc": "2026-11-23T03:23:15.998614+00:00", "event": "fit_complete", "fit_id": "Multi:192:20:2:full", "receipt_sha256": "7e4ea05baadddce9e2379ff092bc0f96617c88af46a56fe510d019a04aa33147"}
+{"time_utc": "2026-11-23T03:23:16.001623+00:00", "event": "fit_start", "fit_id": "Multi:336:20:0:full"}
+{"time_utc": "2026-11-23T03:23:20.136866+00:00", "event": "fit_complete", "fit_id": "Multi:336:20:0:full", "receipt_sha256": "366fc24d0903b85a2742f6d64326864f0ad94c1d90b117caa242536b383227cd"}
+{"time_utc": "2026-11-23T03:23:20.139396+00:00", "event": "fit_start", "fit_id": "Multi:336:20:1:full"}
+{"time_utc": "2026-11-23T03:23:23.458050+00:00", "event": "fit_complete", "fit_id": "Multi:336:20:1:full", "receipt_sha256": "689cebb604279a8a9ff09a30f6746f70a0534908f40940ac7c12399e01fd7062"}
+{"time_utc": "2026-11-23T03:23:23.459315+00:00", "event": "fit_start", "fit_id": "Multi:336:20:2:full"}
+{"time_utc": "2026-11-23T03:23:26.957239+00:00", "event": "fit_complete", "fit_id": "Multi:336:20:2:full", "receipt_sha256": "dd2bc87504ea5c7ca43b080b8bafb2a21d2246f95ecb778984683465c934a6e8"}
+{"time_utc": "2026-11-23T03:23:26.958743+00:00", "event": "fit_start", "fit_id": "Multi:720:20:0:full"}
+{"time_utc": "2026-11-23T03:23:32.562391+00:00", "event": "fit_complete", "fit_id": "Multi:720:20:0:full", "receipt_sha256": "5cf47c4fe4e61289c6de31686dc2849282cd921f34e3c543d2552ede379d03ed"}
+{"time_utc": "2026-11-23T03:23:32.564391+00:00", "event": "fit_start", "fit_id": "Multi:720:20:1:full"}
+{"time_utc": "2026-11-23T03:23:37.823246+00:00", "event": "fit_complete", "fit_id": "Multi:720:20:1:full", "receipt_sha256": "4a0caa18beace0b867e3aeccad1b1f54dd4d9c08fd7ad85e7d2625c81e8b6ca0"}
+{"time_utc": "2026-11-23T03:23:37.826502+00:00", "event": "fit_start", "fit_id": "Multi:720:20:2:full"}
+{"time_utc": "2026-11-23T03:23:43.011947+00:00", "event": "fit_complete", "fit_id": "Multi:720:20:2:full", "receipt_sha256": "ade54f6919dd8a1d337941b726d7dc5350a9968d62fefa952aae378e4ee8d4b7"}
+{"time_utc": "2026-11-23T03:23:43.036544+00:00", "event": "campaign_complete", "selection_status": "candidate_lengths_selected", "selection_audit": "r1a-95ece1dc7c1f46d4b4b6f51964b1b9f0_R1A_SELECTION_AUDIT.json", "selection_audit_sha256": "9b3e63d8231c5bbbc06762a5ff061ad042ce62457476491a54b49a267321dbeb"}

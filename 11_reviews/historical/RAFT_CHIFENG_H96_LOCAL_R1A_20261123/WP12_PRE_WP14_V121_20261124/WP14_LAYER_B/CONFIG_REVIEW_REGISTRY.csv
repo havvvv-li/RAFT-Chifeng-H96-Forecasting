@@ -1,0 +1,6 @@
+id,scope,description,target_version,formal_fit
+BASE-WP11,frozen_reference,Exact saved WP11 Power-only O outputs,Phys-v1,NO
+B-POWER,proposed_review,D0 shared Power-only joint-value model reference,Phys-v1,NO
+B-ORACLE,proposed_review,Wind/PV D4 and Load D0 with declared target views,Phys-v1,NO
+B-V2,blocked_review,Repeat same-version research only after PV metering audit,Phys-v2,NO
+

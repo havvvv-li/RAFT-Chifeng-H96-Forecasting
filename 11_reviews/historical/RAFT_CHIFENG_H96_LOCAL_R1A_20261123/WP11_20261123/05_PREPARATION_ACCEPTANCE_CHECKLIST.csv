@@ -1,0 +1,23 @@
+id,area,acceptance_condition,evidence_required,blocking
+A01,Source,固定Commit身份与文件哈希核实,OFFICIAL_STRIDE1_SOURCE_MAP.csv,true
+A02,Index,L720 Query数量严格等于24433,WINDOW_COUNT_AUDIT.csv,true
+A03,Index,每个Query历史720点且目标96点,TRAIN_QUERY_STRIDE1_INDEX_L720.csv,true
+A04,Index,首末窗口时间戳正确且完整位于Train,WINDOW_INDEX_TEST_REPORT.md,true
+A05,Index,Query index等于原始Train起点索引,WINDOW_INDEX_TEST_REPORT.md,true
+A06,Index,每日23:45子集255项且与R1-A逐项匹配,DAILY_ALIGNED_SUBSET_CROSSWALK.csv,true
+A07,Memory,Train-only stride1候选数24433,MEMORY_BANK_STRIDE1_INDEX.csv,true
+A08,Mask,官方掩码公式逐Query一致,MASK_PARITY_ALL_QUERIES.csv,true
+A09,Mask,重叠候选全屏蔽且不额外屏蔽,MASK_BOUNDARY_TESTS.csv,true
+A10,Mask,Top-m=20始终有足够候选,MASK_BOUNDARY_TESTS.csv,true
+A11,Time,Ordinary Val每天一个23:45 Query,SPLIT_QUERY_MANIFEST.csv,true
+A12,Time,Cold-Val每天一个23:45 Query且仅3天,SPLIT_QUERY_MANIFEST.csv,true
+A13,Time,Final Test未读取且访问门禁有效,NO_TRAINING_ATTESTATION.md,true
+A14,Phase,训练96相位分布与23:45评价相位差异已披露,TRAIN_EVAL_PHASE_SHIFT.md,true
+A15,Loader,shuffle不丢失raw index且drop_last=False,WP11_UNIT_TEST_REPORT.md,true
+A16,Runtime,真实形状检索Batch耗时已测量,BATCH_RUNTIME_PROFILE.csv,true
+A17,Memory,Uni/Multi CPU RAM与GPU峰值已测量,MEMORY_PROFILE.csv,true
+A18,Estimate,单Epoch/单Fit/36Fit总耗时已估算,RESOURCE_AND_RUNTIME_BENCHMARK.md,true
+A19,Parity,任何缓存优化与官方检索输出等价,RETRIEVAL_OPTIMIZATION_PARITY.md,true
+A20,Runner,36候选Fit身份唯一且默认拒绝训练,WP11_RUNNER_READINESS.md,true
+A21,Assets,R1-A与WP10历史资产哈希未改变,WP11_INPUT_HASHES.csv,true
+A22,Status,未执行optimizer.step或真实拟合,NO_TRAINING_ATTESTATION.md,true

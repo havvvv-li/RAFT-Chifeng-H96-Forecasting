@@ -1,0 +1,1 @@
+PASS synthetic post-fit aggregation with all 12 whitelist identities and 108 checkpoint/domain/target rows

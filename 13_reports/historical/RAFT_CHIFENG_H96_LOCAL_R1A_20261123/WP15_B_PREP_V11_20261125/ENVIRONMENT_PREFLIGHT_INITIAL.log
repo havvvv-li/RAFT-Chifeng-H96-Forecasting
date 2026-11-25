@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP15_B_PREP_V11_20261125\validate.py", line 227, in <module>
+    c.cuda()
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP15_B_PREP_V11_20261125\campaign.py", line 181, in cuda
+    raise RuntimeError('Frozen Windows Python/PyTorch identity differs')
+RuntimeError: Frozen Windows Python/PyTorch identity differs

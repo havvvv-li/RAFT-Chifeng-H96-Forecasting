@@ -1,0 +1,27 @@
+{
+  "target_version": "Phys-v1.1-PVnonneg",
+  "chosen": {
+    "Wind": {
+      "group": "D4",
+      "k": 20,
+      "rmse": 662.7854157849113,
+      "segment": "all"
+    },
+    "PV": {
+      "group": "D4",
+      "k": 20,
+      "rmse": 125.38177584364847,
+      "segment": "daylight"
+    },
+    "Load": {
+      "group": "D0",
+      "k": 20,
+      "rmse": 279.0928576912449,
+      "segment": "all"
+    }
+  },
+  "ordinary_days": 68,
+  "ranking_rows": 117504,
+  "cold_model_predictions": 0,
+  "optimizer_updates": 0
+}

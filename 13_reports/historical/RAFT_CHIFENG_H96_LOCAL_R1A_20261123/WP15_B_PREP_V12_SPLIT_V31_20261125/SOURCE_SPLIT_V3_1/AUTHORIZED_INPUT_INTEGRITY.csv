@@ -1,0 +1,4 @@
+﻿role,first,last,power_slots,finite_power_channels,native_weather_hours,raw_weather_fields,effective_weather_fields,quarter_grid,hourly_zoh,selected_prefix_sha256
+TRAIN,2022-01-01T00:00:00,2022-12-10T23:45:00,33024,3,8256,7,8,PASS,PASS,72ff9f7473be93b6deac62af096a7c58dc97745dd67687393958c08832faf10e
+CONTEXT_ONLY,2022-12-11T00:00:00,2022-12-12T23:45:00,192,3,48,7,8,PASS,PASS,f837c2a553c0be498c8f81f84ed44b823de8daf286b3d38ae37a0ac83c0dfb31
+VAL,2022-12-13T00:00:00,2022-12-19T23:45:00,672,3,168,7,8,PASS,PASS,a7847a650f56636ab532411cfd06ef6badbfa6ac0093f3bdbb186f70478798c5

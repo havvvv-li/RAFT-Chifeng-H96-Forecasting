@@ -1,0 +1,14 @@
+WP15：可信知识迁移与低温工况增强
+
+科学问题：相似Key不必然对应相似Value。检索系统必须判断历史知识是否值得迁移；不可靠时应降权或拒绝，回退全局预测。
+
+目标专属支持度特征：Top-1相似度、Top-K平均相似度、Top1与TopK差距、Softmax熵、Neff=1/sum(w_i^2)、邻居日期/事件多样性、候选未来Value加权方差、全局预测与检索参考差异、历史/未来天气一致性、连续低温过程匹配度。
+
+先采用目标专属标量门控：Yhat_j=Yglobal_j+g_j*(Yretrieval_j-Yglobal_j)，g_j属于[0,1]。低支持时g_j接近0，回退全局预测；高支持时允许更多检索知识。若证据支持，再研究随预测时刻变化的g_j(t)。
+
+门控训练必须使用严格样本外或时间交叉拟合预测；不能用训练内预测误差训练门控并在同一批样本报告结果。候选仍Train-only；Cold-Val不得训练门控或反复选阈值。
+
+低温过程状态可研究6/24/72h温度均值/最低值、24/48/72h降温量、持续低温暴露、恢复速率、相对Train-only气候基准温度偏差。ECF-B2和GB只做事后评价，不作为模型输入、检索过滤或样本权重。复用R24/C72必须核验已有文件身份和定义，不得擅自重算。
+
+对照：Global only；Retrieval only；Global+fixed retrieval；Global+reliability gate；Random retrieval；Target-specific vs shared gate。
+

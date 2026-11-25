@@ -1,0 +1,13 @@
+...............................                                          [100%]
+============================== warnings summary ===============================
+evidence\upstream\models\RAFT.py:80
+  D:\codex code\RAFT_CHIFENG_H96_ENGINEERING_V1_4_1\evidence\upstream\models\RAFT.py:80: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+    assert(seq_len == self.seq_len, channels == self.channels)
+
+evidence\upstream\layers\Retrieval.py:113
+  D:\codex code\RAFT_CHIFENG_H96_ENGINEERING_V1_4_1\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+    assert(seq_len == self.seq_len, channels == self.channels)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: D:\codex code\RAFT_CHIFENG_H96_ENGINEERING_V1_4_1\audit\pytest.xml -
+31 passed, 2 warnings in 21.90s

@@ -1,0 +1,36 @@
+{
+  "schema": "raft-h96-deployment-trust/v1",
+  "target_view": "historical_label_phys",
+  "approved_assets": {
+    "power_train_ordinary": {
+      "sha256": "7dce433e2634cfb5a9c3a27fd71970f78f4c17cda83bd7cc720005dd44d3668c",
+      "start_day": "2022-01-01",
+      "end_day": "2022-11-27"
+    },
+    "power_cold": {
+      "sha256": "7dce433e2634cfb5a9c3a27fd71970f78f4c17cda83bd7cc720005dd44d3668c",
+      "start_day": "2022-11-28",
+      "end_day": "2022-11-30"
+    },
+    "ecf_development_labels": {
+      "sha256": "8075bfa0d79cb6a31a2ec6d9d598b4430056b0b77610f2bb996851de204bd8a5",
+      "start_day": "2022-01-01",
+      "end_day": "2022-11-30"
+    },
+    "gb_development_labels": {
+      "sha256": "8075bfa0d79cb6a31a2ec6d9d598b4430056b0b77610f2bb996851de204bd8a5",
+      "start_day": "2022-01-01",
+      "end_day": "2022-11-30"
+    }
+  },
+  "revoked_grant_ids": [],
+  "signers": {
+    "REPLACE_KEY_ID": {
+      "issuer": "REPLACE_ISSUER",
+      "public_key_ed25519_base64": "REPLACE_PUBLIC_KEY_BASE64",
+      "allowed_stages": [
+        "R1-A"
+      ]
+    }
+  }
+}

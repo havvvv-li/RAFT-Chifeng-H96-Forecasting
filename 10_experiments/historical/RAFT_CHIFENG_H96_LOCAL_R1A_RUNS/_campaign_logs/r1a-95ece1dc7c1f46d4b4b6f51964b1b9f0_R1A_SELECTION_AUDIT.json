@@ -1,0 +1,124 @@
+{
+  "execution_mode": "LOCAL_RESEARCH_R1A",
+  "approval_id": "researcher-local-r1a-20261123",
+  "approval_sha256": "a608b3a609f05381c103802b74da898aa1afc1510ab34acedd720518c5c18cc5",
+  "executor": {
+    "account": "zaoli\\fudih",
+    "sid": "S-1-5-21-3037486414-865036435-489220888-1001"
+  },
+  "preflight_utc": "2026-11-23T03:20:42.644114+00:00",
+  "completed_fits": 48,
+  "receipts_sha256": {
+    "Uni-Wind:96:20:0:full": "a4927641b527903e4fe86a6ec483276f165d98cc791713581313b4b88a732402",
+    "Uni-Wind:96:20:1:full": "2809260f05c5fdf441851bc45349e0398b0e20b3322bbd365a414a7cfab3e52c",
+    "Uni-Wind:96:20:2:full": "e574ab4fb49d1bc18e206ecc608617c85ad0e6a190dfbfd4a7154ef5e65f1fa3",
+    "Uni-Wind:192:20:0:full": "0efebc60deabd99cd970dfa4227af3400e87e3b5a0ce6f73ba8fbd3ce7e1cf7e",
+    "Uni-Wind:192:20:1:full": "60f58fe13fef301ceca79a21c1c24d29701fafd048306351ba2bb71be81d0143",
+    "Uni-Wind:192:20:2:full": "0000a2b795c0fc23d88f76c06195316f76483660be2c7689e1b9f015f81a9d67",
+    "Uni-Wind:336:20:0:full": "18c2ad239ca058eba9419fed9f5be7a6ae645e56d3849359ef386ca394cc6ffb",
+    "Uni-Wind:336:20:1:full": "0445462fd7b10c89d115418d0da5a86074f736a866b4453e61731ad702f06af5",
+    "Uni-Wind:336:20:2:full": "9cd86c3d85608ff5b739682dc1cbccfbde5eb97ef366b81f42e652650791e53e",
+    "Uni-Wind:720:20:0:full": "c13435899cf2c9717c1aa97363da603729ded6ba386a0910dbc98f27f1ae6e26",
+    "Uni-Wind:720:20:1:full": "53ed9faffe5bcfbdddb4de5863a1f81d9c475017307fb0015caf4e48d7ec0146",
+    "Uni-Wind:720:20:2:full": "215b96ab51df8d6fa0ba4f5bc62cc2c4b9fda7e8cc3b3dcf05eb754a2d448bca",
+    "Uni-PV:96:20:0:full": "6b41b5c1f3fbb74eeb5a575560306813ee0332d1e703b5f35b6bf816bd7df059",
+    "Uni-PV:96:20:1:full": "c285dbf27d60ddfacd2087c6856e231ac793f6eeadd6eed2bcf8073dfea92987",
+    "Uni-PV:96:20:2:full": "869e5331b8b7248842b409232407f72cee26fe9096e135d6bf68dfe1b8c5dea0",
+    "Uni-PV:192:20:0:full": "9e776aa2f1a82df565d75bf9a2f4bd2fef0702a619b7be34c68514be10987ce3",
+    "Uni-PV:192:20:1:full": "4cf0bd8dd0ab5479f85882e0ec2776f237df399bab682dee3999b32837f02cfe",
+    "Uni-PV:192:20:2:full": "1000ec4aa35a96c98c3de85d2f6e2b0e34d0ae462a5e7adc17a94c999a738213",
+    "Uni-PV:336:20:0:full": "41a668ff4462a0574fc4210078606429f82e4c483318937b75932af570f534f6",
+    "Uni-PV:336:20:1:full": "f6e47fddac2eec9f0132440c8d5f49059075f3bc8314d5f797ed408536fa3595",
+    "Uni-PV:336:20:2:full": "87d03fa8fe4286195e67eda97ec8d16876991edbe79be1783917e7586c9e5189",
+    "Uni-PV:720:20:0:full": "93368862b50163e88dcccd117a08474c4982e98d58b1586740c513962e19efb1",
+    "Uni-PV:720:20:1:full": "70602a2a7ec80d5374ba1293706f0b3606babf8e151013f89b53e46511c93959",
+    "Uni-PV:720:20:2:full": "c3799547481efd18b11a974412453eefe804f518ff8b737198b811f32071b230",
+    "Uni-Load:96:20:0:full": "ed12b843e43178d68c123d4bd9cb5af5c7b8ee409bc699672b497684e6aecd5e",
+    "Uni-Load:96:20:1:full": "cd0e946678ab6710e63d4edb86309df3c1056d91554b43078fb9ef07535d50e9",
+    "Uni-Load:96:20:2:full": "22f1c4fdedfb52fe91789c48969735b6b50075563bd735a8757a4bda2deb46a6",
+    "Uni-Load:192:20:0:full": "e9db4d22e56d62402488cc34d8eff8e0f46e5c20aea043216131352f1644a504",
+    "Uni-Load:192:20:1:full": "a21b4200c808106ef53212dc6ec94684259c421862492d4d2b67d2a370aa7c3c",
+    "Uni-Load:192:20:2:full": "3a627f17f6238a25e8b871bd87a11f010b027410aed1912f378f26ebf243bf12",
+    "Uni-Load:336:20:0:full": "ce7ec869ea5a617c4777b58e56a36ed5a7999e2cf3f030c21a542e0b955179ad",
+    "Uni-Load:336:20:1:full": "f59916dcb37094bf108db9699fa1fb13c072d2d7b3db4ae5e090d17124f30010",
+    "Uni-Load:336:20:2:full": "fefb4ea2b576a0a1883046a1931beae568ff6b6ae6d40fe90d6ea2c78abd7e9e",
+    "Uni-Load:720:20:0:full": "6dcf11d297e22ff4fed8f446c65e83de1cae490eef1aa4a07048173cf54a9c51",
+    "Uni-Load:720:20:1:full": "e8ef93e4eae90626d984962234f4ffe7f2fa660cf5665301b305bb30fc812a82",
+    "Uni-Load:720:20:2:full": "8fc739543809d6cac04dfd4adcd7bd59cc4afb65150ba644dc6b4769122b9966",
+    "Multi:96:20:0:full": "daef1dc5f847ed4d399e19d5e782e0f62950c8c3e3854bf66e65623cd6a0e196",
+    "Multi:96:20:1:full": "f89650d44fd98e158eff802b51ec59d010da3df5d399dd5a4a8dbbb9858c679e",
+    "Multi:96:20:2:full": "48a7f3ee765df7b66e0cc67f19ae7214271d2452d44e479ef69fd18f58a02660",
+    "Multi:192:20:0:full": "7f3ab620342f4479629992e616260ec409c91b0f26caf08dbf4a50e848ff65c5",
+    "Multi:192:20:1:full": "1791db5d443270e70a7f89565b3f0c788d3c622a8cc6f120750165d4f0e90f75",
+    "Multi:192:20:2:full": "7e4ea05baadddce9e2379ff092bc0f96617c88af46a56fe510d019a04aa33147",
+    "Multi:336:20:0:full": "366fc24d0903b85a2742f6d64326864f0ad94c1d90b117caa242536b383227cd",
+    "Multi:336:20:1:full": "689cebb604279a8a9ff09a30f6746f70a0534908f40940ac7c12399e01fd7062",
+    "Multi:336:20:2:full": "dd2bc87504ea5c7ca43b080b8bafb2a21d2246f95ecb778984683465c934a6e8",
+    "Multi:720:20:0:full": "5cf47c4fe4e61289c6de31686dc2849282cd921f34e3c543d2552ede379d03ed",
+    "Multi:720:20:1:full": "4a0caa18beace0b867e3aeccad1b1f54dd4d9c08fd7ad85e7d2625c81e8b6ca0",
+    "Multi:720:20:2:full": "ade54f6919dd8a1d337941b726d7dc5350a9968d62fefa952aae378e4ee8d4b7"
+  },
+  "selection": {
+    "status": "candidate_lengths_selected",
+    "L_by_mode_and_track": {
+      "Uni-Wind/O": 720,
+      "Uni-Wind/C": 720,
+      "Uni-PV/O": 720,
+      "Uni-PV/C": 720,
+      "Uni-Load/O": 720,
+      "Uni-Load/C": 720,
+      "Multi/O": 720,
+      "Multi/C": 720
+    },
+    "mean_mse_by_mode_track_length": {
+      "Uni-Wind/O": {
+        "96": 0.8157752354939779,
+        "192": 0.8156605958938599,
+        "336": 0.7693893710772196,
+        "720": 0.7145452300707499
+      },
+      "Uni-Wind/C": {
+        "96": 1.0649975140889485,
+        "192": 1.0138933261235554,
+        "336": 0.9176934957504272,
+        "720": 0.8859063188234965
+      },
+      "Uni-PV/O": {
+        "96": 1.4098594188690186,
+        "192": 1.1211987733840942,
+        "336": 0.9641743302345276,
+        "720": 0.7847158908843994
+      },
+      "Uni-PV/C": {
+        "96": 1.2829919656117756,
+        "192": 1.1585532824198406,
+        "336": 1.0490278800328572,
+        "720": 0.9100798765818278
+      },
+      "Uni-Load/O": {
+        "96": 1.7653294404347737,
+        "192": 1.7892767190933228,
+        "336": 1.6455442508061726,
+        "720": 1.5442194541295369
+      },
+      "Uni-Load/C": {
+        "96": 2.527686834335327,
+        "192": 2.5019959608713784,
+        "336": 2.1714042822519937,
+        "720": 2.133799393971761
+      },
+      "Multi/O": {
+        "96": 1.344248612721761,
+        "192": 1.2548054456710815,
+        "336": 1.1470025777816772,
+        "720": 1.03501292069753
+      },
+      "Multi/C": {
+        "96": 1.6952630678812664,
+        "192": 1.5710212389628093,
+        "336": 1.4173132975896199,
+        "720": 1.3397603432337444
+      }
+    }
+  }
+}

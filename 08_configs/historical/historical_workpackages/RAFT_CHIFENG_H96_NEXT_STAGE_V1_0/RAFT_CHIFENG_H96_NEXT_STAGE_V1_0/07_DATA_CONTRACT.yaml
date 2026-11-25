@@ -1,0 +1,56 @@
+project: RAFT_Chifeng_H96_NextStage
+version: V1.0
+timezone: Asia/Shanghai
+task:
+  frequency: 15min
+  history_length: 720
+  history_span: 7.5_days
+  horizon: 96
+  forecast_origin: previous_day_23_45
+  forecast_target: next_day_00_00_to_23_45
+  train_query_stride: 1
+  validation_query_frequency: one_per_day_at_23_45
+splits:
+  train: 2022-01-01_to_2022-09-20
+  ordinary_val: 2022-09-21_to_2022-11-27
+  cold_val: 2022-11-28_to_2022-11-30
+  final_test: 2022-12-01_to_2022-12-31
+  final_test_sealed: true
+targets:
+  source: WP8.1_verified_Phys
+  channels: [wind, pv, load]
+  modify_target_processing: false
+  modify_pv_night_zeroing: false
+weather:
+  expected_variables: [temperature, humidity, pressure, precipitation, surface_wind_speed, wind_direction, diffuse_radiation]
+  expected_native_frequency: 1h
+  expected_alignment_description: hold_over_to_15min
+  actual_file_identity: must_be_verified_in_WP12
+  direction_encoding: [wind_direction_sin, wind_direction_cos]
+  future_weather:
+    current_nwp_archive_verified: false
+    oracle_weather_allowed_for_offline_upper_bound: true
+    oracle_weather_is_operational_forecast: false
+retrieval:
+  memory_split: train_only
+  candidate_stride: 1
+  key_value_must_be_inside_train: true
+  original_raft_periods: [1, 2, 4]
+  original_similarity: pearson
+  original_temperature: 0.1
+  modified_multiview_retrieval: research_stage_only
+coldwave:
+  primary_posthoc_label: ECF_B2
+  secondary_posthoc_label: GB
+  labels_as_model_input: false
+  labels_as_retrieval_filter: false
+  labels_recomputed: false
+  cold_val_is_single_continuous_event: true
+authorization:
+  WP12_read_only_development_audit: allowed
+  WP13_data_audit_and_preparation: allowed
+  WP13_formal_fitting: false
+  WP14_formal_fitting: false
+  WP15_formal_fitting: false
+  final_test_access: false
+

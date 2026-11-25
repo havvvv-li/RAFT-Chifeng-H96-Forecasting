@@ -1,0 +1,75 @@
+{
+  "arms": {
+    "E0": {
+      "batch_sizes": [
+        32,
+        17
+      ],
+      "validation_days": [
+        7,
+        5,
+        2
+      ],
+      "metric_rows": 306
+    },
+    "E1": {
+      "batch_sizes": [
+        32,
+        17
+      ],
+      "validation_days": [
+        7,
+        5,
+        2
+      ],
+      "metric_rows": 306
+    },
+    "E2": {
+      "batch_sizes": [
+        32,
+        17
+      ],
+      "validation_days": [
+        7,
+        5,
+        2
+      ],
+      "metric_rows": 306
+    },
+    "E3": {
+      "batch_sizes": [
+        32,
+        17
+      ],
+      "validation_days": [
+        7,
+        5,
+        2
+      ],
+      "metric_rows": 306
+    },
+    "E4": {
+      "batch_sizes": [
+        32,
+        17
+      ],
+      "validation_days": [
+        7,
+        5,
+        2
+      ],
+      "metric_rows": 306
+    }
+  },
+  "pack_host_transfer_seconds": 0.009198037500027567,
+  "train_windows": 32209,
+  "phases": 96,
+  "phase95": 336,
+  "phase_norm_mean": 1.0,
+  "real_backward": 0,
+  "real_optimizer_step": 0,
+  "formal_fits": 0,
+  "final_test_access": 0,
+  "last_timestamp": "2022-12-19T23:45",
+  "retrieval_builds": 0
+}

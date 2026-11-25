@@ -1,0 +1,121 @@
+﻿fit_id,domain,metric,max_abs_difference,hook_exact
+Uni-Wind:720:20:0:full,Ordinary Val,mae,0.0,True
+Uni-Wind:720:20:0:full,Ordinary Val,rmse,0.0,True
+Uni-Wind:720:20:0:full,Ordinary Val,mse,0.0,True
+Uni-Wind:720:20:0:full,Ordinary Val,r2,0.0,True
+Uni-Wind:720:20:0:full,Ordinary Val,ramp_mae,0.0,True
+Uni-Wind:720:20:0:full,Cold-Val,mae,0.0,True
+Uni-Wind:720:20:0:full,Cold-Val,rmse,0.0,True
+Uni-Wind:720:20:0:full,Cold-Val,mse,0.0,True
+Uni-Wind:720:20:0:full,Cold-Val,r2,0.0,True
+Uni-Wind:720:20:0:full,Cold-Val,ramp_mae,0.0,True
+Uni-Wind:720:20:1:full,Ordinary Val,mae,0.0,True
+Uni-Wind:720:20:1:full,Ordinary Val,rmse,0.0,True
+Uni-Wind:720:20:1:full,Ordinary Val,mse,0.0,True
+Uni-Wind:720:20:1:full,Ordinary Val,r2,0.0,True
+Uni-Wind:720:20:1:full,Ordinary Val,ramp_mae,0.0,True
+Uni-Wind:720:20:1:full,Cold-Val,mae,0.0,True
+Uni-Wind:720:20:1:full,Cold-Val,rmse,0.0,True
+Uni-Wind:720:20:1:full,Cold-Val,mse,0.0,True
+Uni-Wind:720:20:1:full,Cold-Val,r2,0.0,True
+Uni-Wind:720:20:1:full,Cold-Val,ramp_mae,0.0,True
+Uni-Wind:720:20:2:full,Ordinary Val,mae,0.0,True
+Uni-Wind:720:20:2:full,Ordinary Val,rmse,0.0,True
+Uni-Wind:720:20:2:full,Ordinary Val,mse,0.0,True
+Uni-Wind:720:20:2:full,Ordinary Val,r2,0.0,True
+Uni-Wind:720:20:2:full,Ordinary Val,ramp_mae,0.0,True
+Uni-Wind:720:20:2:full,Cold-Val,mae,0.0,True
+Uni-Wind:720:20:2:full,Cold-Val,rmse,0.0,True
+Uni-Wind:720:20:2:full,Cold-Val,mse,0.0,True
+Uni-Wind:720:20:2:full,Cold-Val,r2,0.0,True
+Uni-Wind:720:20:2:full,Cold-Val,ramp_mae,0.0,True
+Uni-PV:720:20:0:full,Ordinary Val,mae,0.0,True
+Uni-PV:720:20:0:full,Ordinary Val,rmse,0.0,True
+Uni-PV:720:20:0:full,Ordinary Val,mse,0.0,True
+Uni-PV:720:20:0:full,Ordinary Val,r2,0.0,True
+Uni-PV:720:20:0:full,Ordinary Val,ramp_mae,0.0,True
+Uni-PV:720:20:0:full,Cold-Val,mae,0.0,True
+Uni-PV:720:20:0:full,Cold-Val,rmse,0.0,True
+Uni-PV:720:20:0:full,Cold-Val,mse,0.0,True
+Uni-PV:720:20:0:full,Cold-Val,r2,0.0,True
+Uni-PV:720:20:0:full,Cold-Val,ramp_mae,0.0,True
+Uni-PV:720:20:1:full,Ordinary Val,mae,0.0,True
+Uni-PV:720:20:1:full,Ordinary Val,rmse,0.0,True
+Uni-PV:720:20:1:full,Ordinary Val,mse,0.0,True
+Uni-PV:720:20:1:full,Ordinary Val,r2,0.0,True
+Uni-PV:720:20:1:full,Ordinary Val,ramp_mae,0.0,True
+Uni-PV:720:20:1:full,Cold-Val,mae,0.0,True
+Uni-PV:720:20:1:full,Cold-Val,rmse,0.0,True
+Uni-PV:720:20:1:full,Cold-Val,mse,0.0,True
+Uni-PV:720:20:1:full,Cold-Val,r2,0.0,True
+Uni-PV:720:20:1:full,Cold-Val,ramp_mae,0.0,True
+Uni-PV:720:20:2:full,Ordinary Val,mae,0.0,True
+Uni-PV:720:20:2:full,Ordinary Val,rmse,0.0,True
+Uni-PV:720:20:2:full,Ordinary Val,mse,0.0,True
+Uni-PV:720:20:2:full,Ordinary Val,r2,0.0,True
+Uni-PV:720:20:2:full,Ordinary Val,ramp_mae,0.0,True
+Uni-PV:720:20:2:full,Cold-Val,mae,0.0,True
+Uni-PV:720:20:2:full,Cold-Val,rmse,0.0,True
+Uni-PV:720:20:2:full,Cold-Val,mse,0.0,True
+Uni-PV:720:20:2:full,Cold-Val,r2,0.0,True
+Uni-PV:720:20:2:full,Cold-Val,ramp_mae,0.0,True
+Uni-Load:720:20:0:full,Ordinary Val,mae,0.0,True
+Uni-Load:720:20:0:full,Ordinary Val,rmse,0.0,True
+Uni-Load:720:20:0:full,Ordinary Val,mse,0.0,True
+Uni-Load:720:20:0:full,Ordinary Val,r2,0.0,True
+Uni-Load:720:20:0:full,Ordinary Val,ramp_mae,0.0,True
+Uni-Load:720:20:0:full,Cold-Val,mae,0.0,True
+Uni-Load:720:20:0:full,Cold-Val,rmse,0.0,True
+Uni-Load:720:20:0:full,Cold-Val,mse,0.0,True
+Uni-Load:720:20:0:full,Cold-Val,r2,0.0,True
+Uni-Load:720:20:0:full,Cold-Val,ramp_mae,0.0,True
+Uni-Load:720:20:1:full,Ordinary Val,mae,0.0,True
+Uni-Load:720:20:1:full,Ordinary Val,rmse,0.0,True
+Uni-Load:720:20:1:full,Ordinary Val,mse,0.0,True
+Uni-Load:720:20:1:full,Ordinary Val,r2,0.0,True
+Uni-Load:720:20:1:full,Ordinary Val,ramp_mae,0.0,True
+Uni-Load:720:20:1:full,Cold-Val,mae,0.0,True
+Uni-Load:720:20:1:full,Cold-Val,rmse,0.0,True
+Uni-Load:720:20:1:full,Cold-Val,mse,0.0,True
+Uni-Load:720:20:1:full,Cold-Val,r2,0.0,True
+Uni-Load:720:20:1:full,Cold-Val,ramp_mae,0.0,True
+Uni-Load:720:20:2:full,Ordinary Val,mae,0.0,True
+Uni-Load:720:20:2:full,Ordinary Val,rmse,0.0,True
+Uni-Load:720:20:2:full,Ordinary Val,mse,0.0,True
+Uni-Load:720:20:2:full,Ordinary Val,r2,0.0,True
+Uni-Load:720:20:2:full,Ordinary Val,ramp_mae,0.0,True
+Uni-Load:720:20:2:full,Cold-Val,mae,0.0,True
+Uni-Load:720:20:2:full,Cold-Val,rmse,0.0,True
+Uni-Load:720:20:2:full,Cold-Val,mse,0.0,True
+Uni-Load:720:20:2:full,Cold-Val,r2,0.0,True
+Uni-Load:720:20:2:full,Cold-Val,ramp_mae,0.0,True
+Multi:720:20:0:full,Ordinary Val,mae,2.842170943040401e-14,True
+Multi:720:20:0:full,Ordinary Val,rmse,2.842170943040401e-14,True
+Multi:720:20:0:full,Ordinary Val,mse,1.1641532182693481e-10,True
+Multi:720:20:0:full,Ordinary Val,r2,3.3306690738754696e-16,True
+Multi:720:20:0:full,Ordinary Val,ramp_mae,1.1368683772161603e-13,True
+Multi:720:20:0:full,Cold-Val,mae,1.1368683772161603e-13,True
+Multi:720:20:0:full,Cold-Val,rmse,0.0,True
+Multi:720:20:0:full,Cold-Val,mse,0.0,True
+Multi:720:20:0:full,Cold-Val,r2,0.0,True
+Multi:720:20:0:full,Cold-Val,ramp_mae,5.684341886080802e-14,True
+Multi:720:20:1:full,Ordinary Val,mae,0.0,True
+Multi:720:20:1:full,Ordinary Val,rmse,1.1368683772161603e-13,True
+Multi:720:20:1:full,Ordinary Val,mse,1.7462298274040222e-10,True
+Multi:720:20:1:full,Ordinary Val,r2,4.440892098500626e-16,True
+Multi:720:20:1:full,Ordinary Val,ramp_mae,4.263256414560601e-14,True
+Multi:720:20:1:full,Cold-Val,mae,1.1368683772161603e-13,True
+Multi:720:20:1:full,Cold-Val,rmse,0.0,True
+Multi:720:20:1:full,Cold-Val,mse,0.0,True
+Multi:720:20:1:full,Cold-Val,r2,0.0,True
+Multi:720:20:1:full,Cold-Val,ramp_mae,1.1368683772161603e-13,True
+Multi:720:20:2:full,Ordinary Val,mae,2.2737367544323206e-13,True
+Multi:720:20:2:full,Ordinary Val,rmse,5.684341886080802e-14,True
+Multi:720:20:2:full,Ordinary Val,mse,2.1827872842550278e-11,True
+Multi:720:20:2:full,Ordinary Val,r2,3.3306690738754696e-16,True
+Multi:720:20:2:full,Ordinary Val,ramp_mae,5.684341886080802e-14,True
+Multi:720:20:2:full,Cold-Val,mae,2.842170943040401e-14,True
+Multi:720:20:2:full,Cold-Val,rmse,1.1368683772161603e-13,True
+Multi:720:20:2:full,Cold-Val,mse,1.1641532182693481e-10,True
+Multi:720:20:2:full,Cold-Val,r2,1.1102230246251565e-16,True
+Multi:720:20:2:full,Cold-Val,ramp_mae,1.1368683772161603e-13,True

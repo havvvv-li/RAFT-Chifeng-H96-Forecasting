@@ -1,0 +1,17 @@
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+PASS WP11 O baseline, Ordinary D0-D7, one selected Cold retrieval pass {'Wind': {'group': 'D4', 'k': 20, 'rmse': 662.7854157849113, 'segment': 'all'}, 'PV': {'group': 'D4', 'k': 20, 'rmse': 125.38177584364847, 'segment': 'daylight'}, 'Load': {'group': 'D0', 'k': 20, 'rmse': 279.0928576912449, 'segment': 'all'}}

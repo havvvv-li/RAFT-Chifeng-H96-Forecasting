@@ -1,0 +1,685 @@
+﻿domain,arm,target,period,n_days,feature,pearson,posthoc_target_based
+Cold-Val,B1,Load,1,3,effective_n,0.8941256638088022,
+Cold-Val,B1,Load,1,3,distinct_dates,,
+Cold-Val,B1,Load,1,3,overlap_components,,
+Cold-Val,B1,Load,1,3,phase_error_steps,-0.8904466513300394,
+Cold-Val,B1,Load,1,3,cold_train_events,,
+Cold-Val,B1,Load,1,3,cold_train_weight,,
+Cold-Val,B1,Load,1,3,weighted_target_key_pearson,-0.981474507677485,
+Cold-Val,B1,Load,1,3,weighted_oracle_percentile,-0.861468606451766,
+Cold-Val,B1,Load,1,3,neighbor_level_sd,0.18617611821534819,
+Cold-Val,B1,Load,2,3,effective_n,0.9231617430473679,
+Cold-Val,B1,Load,2,3,distinct_dates,,
+Cold-Val,B1,Load,2,3,overlap_components,,
+Cold-Val,B1,Load,2,3,phase_error_steps,-0.7457729550972831,
+Cold-Val,B1,Load,2,3,cold_train_events,,
+Cold-Val,B1,Load,2,3,cold_train_weight,,
+Cold-Val,B1,Load,2,3,weighted_target_key_pearson,-0.9709417911475081,
+Cold-Val,B1,Load,2,3,weighted_oracle_percentile,-0.8982606755062004,
+Cold-Val,B1,Load,2,3,neighbor_level_sd,0.17061581704798962,
+Cold-Val,B1,Load,4,3,effective_n,0.8945698319211584,
+Cold-Val,B1,Load,4,3,distinct_dates,,
+Cold-Val,B1,Load,4,3,overlap_components,,
+Cold-Val,B1,Load,4,3,phase_error_steps,-0.5133546789369379,
+Cold-Val,B1,Load,4,3,cold_train_events,,
+Cold-Val,B1,Load,4,3,cold_train_weight,,
+Cold-Val,B1,Load,4,3,weighted_target_key_pearson,-0.9593104149586371,
+Cold-Val,B1,Load,4,3,weighted_oracle_percentile,-0.8328233597393107,
+Cold-Val,B1,Load,4,3,neighbor_level_sd,0.31499495344077244,
+Cold-Val,B1,PV,1,3,effective_n,-0.3870636059533449,
+Cold-Val,B1,PV,1,3,distinct_dates,,
+Cold-Val,B1,PV,1,3,overlap_components,,
+Cold-Val,B1,PV,1,3,phase_error_steps,0.9721500469871668,
+Cold-Val,B1,PV,1,3,cold_train_events,,
+Cold-Val,B1,PV,1,3,cold_train_weight,,
+Cold-Val,B1,PV,1,3,weighted_target_key_pearson,-0.5757467379766812,
+Cold-Val,B1,PV,1,3,weighted_oracle_percentile,-0.0807824409839178,
+Cold-Val,B1,PV,1,3,neighbor_level_sd,-0.9999719500593145,
+Cold-Val,B1,PV,2,3,effective_n,-0.3630337423112515,
+Cold-Val,B1,PV,2,3,distinct_dates,,
+Cold-Val,B1,PV,2,3,overlap_components,,
+Cold-Val,B1,PV,2,3,phase_error_steps,0.997143522458164,
+Cold-Val,B1,PV,2,3,cold_train_events,,
+Cold-Val,B1,PV,2,3,cold_train_weight,,
+Cold-Val,B1,PV,2,3,weighted_target_key_pearson,-0.6064080965629608,
+Cold-Val,B1,PV,2,3,weighted_oracle_percentile,-0.1106291386170995,
+Cold-Val,B1,PV,2,3,neighbor_level_sd,-0.9988527117448882,
+Cold-Val,B1,PV,4,3,effective_n,-0.368588913839939,
+Cold-Val,B1,PV,4,3,distinct_dates,,
+Cold-Val,B1,PV,4,3,overlap_components,,
+Cold-Val,B1,PV,4,3,phase_error_steps,0.9548238588208927,
+Cold-Val,B1,PV,4,3,cold_train_events,,
+Cold-Val,B1,PV,4,3,cold_train_weight,,
+Cold-Val,B1,PV,4,3,weighted_target_key_pearson,-0.6124828097889088,
+Cold-Val,B1,PV,4,3,weighted_oracle_percentile,-0.15030576564182926,
+Cold-Val,B1,PV,4,3,neighbor_level_sd,-0.9986609231880107,
+Cold-Val,B1,Wind,1,3,effective_n,0.06632670060714854,
+Cold-Val,B1,Wind,1,3,distinct_dates,,
+Cold-Val,B1,Wind,1,3,overlap_components,,
+Cold-Val,B1,Wind,1,3,phase_error_steps,0.7645975038985812,
+Cold-Val,B1,Wind,1,3,cold_train_events,,
+Cold-Val,B1,Wind,1,3,cold_train_weight,,
+Cold-Val,B1,Wind,1,3,weighted_target_key_pearson,0.4579386548150881,
+Cold-Val,B1,Wind,1,3,weighted_oracle_percentile,0.19303488774062114,
+Cold-Val,B1,Wind,1,3,neighbor_level_sd,-0.7036337179784179,
+Cold-Val,B1,Wind,2,3,effective_n,-0.0799884477580139,
+Cold-Val,B1,Wind,2,3,distinct_dates,,
+Cold-Val,B1,Wind,2,3,overlap_components,,
+Cold-Val,B1,Wind,2,3,phase_error_steps,0.9333901197964736,
+Cold-Val,B1,Wind,2,3,cold_train_events,,
+Cold-Val,B1,Wind,2,3,cold_train_weight,,
+Cold-Val,B1,Wind,2,3,weighted_target_key_pearson,0.5975399565286862,
+Cold-Val,B1,Wind,2,3,weighted_oracle_percentile,0.3162281703801139,
+Cold-Val,B1,Wind,2,3,neighbor_level_sd,-0.7889742516836525,
+Cold-Val,B1,Wind,4,3,effective_n,-0.06882349435648916,
+Cold-Val,B1,Wind,4,3,distinct_dates,,
+Cold-Val,B1,Wind,4,3,overlap_components,,
+Cold-Val,B1,Wind,4,3,phase_error_steps,0.9999763134674876,
+Cold-Val,B1,Wind,4,3,cold_train_events,,
+Cold-Val,B1,Wind,4,3,cold_train_weight,,
+Cold-Val,B1,Wind,4,3,weighted_target_key_pearson,0.5951665149608928,
+Cold-Val,B1,Wind,4,3,weighted_oracle_percentile,0.24694194371971137,
+Cold-Val,B1,Wind,4,3,neighbor_level_sd,-0.7689954284332552,
+Cold-Val,B2,Load,1,3,effective_n,0.8941256638088022,
+Cold-Val,B2,Load,1,3,distinct_dates,,
+Cold-Val,B2,Load,1,3,overlap_components,,
+Cold-Val,B2,Load,1,3,phase_error_steps,-0.8904466513300394,
+Cold-Val,B2,Load,1,3,cold_train_events,,
+Cold-Val,B2,Load,1,3,cold_train_weight,,
+Cold-Val,B2,Load,1,3,weighted_target_key_pearson,-0.981474507677485,
+Cold-Val,B2,Load,1,3,weighted_oracle_percentile,-0.861468606451766,
+Cold-Val,B2,Load,1,3,neighbor_level_sd,0.18617611821534819,
+Cold-Val,B2,Load,2,3,effective_n,0.9231617430473679,
+Cold-Val,B2,Load,2,3,distinct_dates,,
+Cold-Val,B2,Load,2,3,overlap_components,,
+Cold-Val,B2,Load,2,3,phase_error_steps,-0.7457729550972831,
+Cold-Val,B2,Load,2,3,cold_train_events,,
+Cold-Val,B2,Load,2,3,cold_train_weight,,
+Cold-Val,B2,Load,2,3,weighted_target_key_pearson,-0.9709417911475081,
+Cold-Val,B2,Load,2,3,weighted_oracle_percentile,-0.8982606755062004,
+Cold-Val,B2,Load,2,3,neighbor_level_sd,0.17061581704798962,
+Cold-Val,B2,Load,4,3,effective_n,0.8945698319211584,
+Cold-Val,B2,Load,4,3,distinct_dates,,
+Cold-Val,B2,Load,4,3,overlap_components,,
+Cold-Val,B2,Load,4,3,phase_error_steps,-0.5133546789369379,
+Cold-Val,B2,Load,4,3,cold_train_events,,
+Cold-Val,B2,Load,4,3,cold_train_weight,,
+Cold-Val,B2,Load,4,3,weighted_target_key_pearson,-0.9593104149586371,
+Cold-Val,B2,Load,4,3,weighted_oracle_percentile,-0.8328233597393107,
+Cold-Val,B2,Load,4,3,neighbor_level_sd,0.31499495344077244,
+Cold-Val,B2,PV,1,3,effective_n,0.6134105434572912,
+Cold-Val,B2,PV,1,3,distinct_dates,-0.6395852837379742,
+Cold-Val,B2,PV,1,3,overlap_components,-0.7733347332729035,
+Cold-Val,B2,PV,1,3,phase_error_steps,-0.9987357340194806,
+Cold-Val,B2,PV,1,3,cold_train_events,0.9382571772410417,
+Cold-Val,B2,PV,1,3,cold_train_weight,0.953387374539041,
+Cold-Val,B2,PV,1,3,weighted_target_key_pearson,-0.9978787300017969,
+Cold-Val,B2,PV,1,3,weighted_oracle_percentile,-0.4217710638811134,
+Cold-Val,B2,PV,1,3,neighbor_level_sd,-0.5408288651889961,
+Cold-Val,B2,PV,2,3,effective_n,0.5914073792451612,
+Cold-Val,B2,PV,2,3,distinct_dates,-0.6389881644615647,
+Cold-Val,B2,PV,2,3,overlap_components,-0.7728421881377225,
+Cold-Val,B2,PV,2,3,phase_error_steps,-0.9951834800219959,
+Cold-Val,B2,PV,2,3,cold_train_events,0.9379882662287982,
+Cold-Val,B2,PV,2,3,cold_train_weight,0.9531549469531861,
+Cold-Val,B2,PV,2,3,weighted_target_key_pearson,-0.9971452601453716,
+Cold-Val,B2,PV,2,3,weighted_oracle_percentile,-0.45758537218031353,
+Cold-Val,B2,PV,2,3,neighbor_level_sd,-0.541387660228399,
+Cold-Val,B2,PV,4,3,effective_n,0.45726762525431114,
+Cold-Val,B2,PV,4,3,distinct_dates,-0.5255425455028129,
+Cold-Val,B2,PV,4,3,overlap_components,-0.6768524456781827,
+Cold-Val,B2,PV,4,3,phase_error_steps,-0.9784451396997484,
+Cold-Val,B2,PV,4,3,cold_train_events,0.8805168552003763,
+Cold-Val,B2,PV,4,3,cold_train_weight,0.9028158171563507,
+Cold-Val,B2,PV,4,3,weighted_target_key_pearson,-0.9968247123981688,
+Cold-Val,B2,PV,4,3,weighted_oracle_percentile,-0.626137818151248,
+Cold-Val,B2,PV,4,3,neighbor_level_sd,-0.6328071155143479,
+Cold-Val,B2,Wind,1,3,effective_n,0.938659441924843,
+Cold-Val,B2,Wind,1,3,distinct_dates,0.9532474937865215,
+Cold-Val,B2,Wind,1,3,overlap_components,,
+Cold-Val,B2,Wind,1,3,phase_error_steps,-0.9459896568093746,
+Cold-Val,B2,Wind,1,3,cold_train_events,0.21491892903106216,
+Cold-Val,B2,Wind,1,3,cold_train_weight,0.21491892903106224,
+Cold-Val,B2,Wind,1,3,weighted_target_key_pearson,0.8530533522437987,
+Cold-Val,B2,Wind,1,3,weighted_oracle_percentile,-0.6738201670723338,
+Cold-Val,B2,Wind,1,3,neighbor_level_sd,-0.9594936265622513,
+Cold-Val,B2,Wind,2,3,effective_n,0.9530085712122354,
+Cold-Val,B2,Wind,2,3,distinct_dates,0.9532475997017302,
+Cold-Val,B2,Wind,2,3,overlap_components,,
+Cold-Val,B2,Wind,2,3,phase_error_steps,-0.9459964534157445,
+Cold-Val,B2,Wind,2,3,cold_train_events,0.21491927133221805,
+Cold-Val,B2,Wind,2,3,cold_train_weight,0.21491927133221808,
+Cold-Val,B2,Wind,2,3,weighted_target_key_pearson,0.8516939580706587,
+Cold-Val,B2,Wind,2,3,weighted_oracle_percentile,-0.6749006017870757,
+Cold-Val,B2,Wind,2,3,neighbor_level_sd,-0.9594924880209251,
+Cold-Val,B2,Wind,4,3,effective_n,0.9569308012322,
+Cold-Val,B2,Wind,4,3,distinct_dates,0.9532440670067539,
+Cold-Val,B2,Wind,4,3,overlap_components,,
+Cold-Val,B2,Wind,4,3,phase_error_steps,-0.946040350508932,
+Cold-Val,B2,Wind,4,3,cold_train_events,0.21490785441229804,
+Cold-Val,B2,Wind,4,3,cold_train_weight,0.2149078544122981,
+Cold-Val,B2,Wind,4,3,weighted_target_key_pearson,0.8482596109573339,
+Cold-Val,B2,Wind,4,3,weighted_oracle_percentile,-0.6754560510590377,
+Cold-Val,B2,Wind,4,3,neighbor_level_sd,-0.9594885752611494,
+Ordinary Val,B1,Load,1,68,effective_n,0.010464567053160758,
+Ordinary Val,B1,Load,1,68,distinct_dates,0.2842009523934014,
+Ordinary Val,B1,Load,1,68,overlap_components,0.21409443123569125,
+Ordinary Val,B1,Load,1,68,phase_error_steps,-0.1265979751497946,
+Ordinary Val,B1,Load,1,68,cold_train_events,-0.10310124076440402,
+Ordinary Val,B1,Load,1,68,cold_train_weight,-0.10830548508423919,
+Ordinary Val,B1,Load,1,68,weighted_target_key_pearson,-0.10627850072971048,
+Ordinary Val,B1,Load,1,68,weighted_oracle_percentile,0.050955027378343,
+Ordinary Val,B1,Load,1,68,neighbor_level_sd,0.05055078350567011,
+Ordinary Val,B1,Load,2,68,effective_n,-0.0018846062912607612,
+Ordinary Val,B1,Load,2,68,distinct_dates,0.20660897397809264,
+Ordinary Val,B1,Load,2,68,overlap_components,0.15443712841867305,
+Ordinary Val,B1,Load,2,68,phase_error_steps,-0.18106783784357797,
+Ordinary Val,B1,Load,2,68,cold_train_events,-0.1415435169682544,
+Ordinary Val,B1,Load,2,68,cold_train_weight,-0.11244192656740143,
+Ordinary Val,B1,Load,2,68,weighted_target_key_pearson,-0.09741108360629736,
+Ordinary Val,B1,Load,2,68,weighted_oracle_percentile,0.10004463346709334,
+Ordinary Val,B1,Load,2,68,neighbor_level_sd,0.047574211016937255,
+Ordinary Val,B1,Load,4,68,effective_n,-0.004132329392350607,
+Ordinary Val,B1,Load,4,68,distinct_dates,0.2014337389131401,
+Ordinary Val,B1,Load,4,68,overlap_components,0.0946109981636668,
+Ordinary Val,B1,Load,4,68,phase_error_steps,-0.25254092545733026,
+Ordinary Val,B1,Load,4,68,cold_train_events,-0.09174346710423822,
+Ordinary Val,B1,Load,4,68,cold_train_weight,-0.0661713120473227,
+Ordinary Val,B1,Load,4,68,weighted_target_key_pearson,-0.11372671277491246,
+Ordinary Val,B1,Load,4,68,weighted_oracle_percentile,0.1579706687319297,
+Ordinary Val,B1,Load,4,68,neighbor_level_sd,0.07680751998771868,
+Ordinary Val,B1,PV,1,68,effective_n,-0.23076943763747507,
+Ordinary Val,B1,PV,1,68,distinct_dates,-0.15642138912111753,
+Ordinary Val,B1,PV,1,68,overlap_components,-0.12593133751921906,
+Ordinary Val,B1,PV,1,68,phase_error_steps,0.2656065003596784,
+Ordinary Val,B1,PV,1,68,cold_train_events,-0.0799470529225324,
+Ordinary Val,B1,PV,1,68,cold_train_weight,-0.08170334271272131,
+Ordinary Val,B1,PV,1,68,weighted_target_key_pearson,-0.11882227259415204,
+Ordinary Val,B1,PV,1,68,weighted_oracle_percentile,0.004754383086058361,
+Ordinary Val,B1,PV,1,68,neighbor_level_sd,-0.13122579002035478,
+Ordinary Val,B1,PV,2,68,effective_n,-0.22287552111070874,
+Ordinary Val,B1,PV,2,68,distinct_dates,-0.16169026472744033,
+Ordinary Val,B1,PV,2,68,overlap_components,-0.12063339900894912,
+Ordinary Val,B1,PV,2,68,phase_error_steps,0.29188807988767046,
+Ordinary Val,B1,PV,2,68,cold_train_events,-0.0911156523807859,
+Ordinary Val,B1,PV,2,68,cold_train_weight,-0.06838385860157004,
+Ordinary Val,B1,PV,2,68,weighted_target_key_pearson,-0.12439594244229994,
+Ordinary Val,B1,PV,2,68,weighted_oracle_percentile,0.01255805284003215,
+Ordinary Val,B1,PV,2,68,neighbor_level_sd,-0.1610259371677001,
+Ordinary Val,B1,PV,4,68,effective_n,-0.2192721204986361,
+Ordinary Val,B1,PV,4,68,distinct_dates,-0.29140913140336683,
+Ordinary Val,B1,PV,4,68,overlap_components,-0.2666561676938122,
+Ordinary Val,B1,PV,4,68,phase_error_steps,0.3075469668279696,
+Ordinary Val,B1,PV,4,68,cold_train_events,-0.051727735805809,
+Ordinary Val,B1,PV,4,68,cold_train_weight,-0.0441629723829674,
+Ordinary Val,B1,PV,4,68,weighted_target_key_pearson,-0.07126069499896548,
+Ordinary Val,B1,PV,4,68,weighted_oracle_percentile,0.012070584660037366,
+Ordinary Val,B1,PV,4,68,neighbor_level_sd,-0.18801215054643777,
+Ordinary Val,B1,Wind,1,68,effective_n,0.11348465775869543,
+Ordinary Val,B1,Wind,1,68,distinct_dates,0.2883131645982921,
+Ordinary Val,B1,Wind,1,68,overlap_components,0.2158393931414351,
+Ordinary Val,B1,Wind,1,68,phase_error_steps,-0.25423146544446973,
+Ordinary Val,B1,Wind,1,68,cold_train_events,-0.08118272932650593,
+Ordinary Val,B1,Wind,1,68,cold_train_weight,-0.021919910017364423,
+Ordinary Val,B1,Wind,1,68,weighted_target_key_pearson,-0.16623064878843466,
+Ordinary Val,B1,Wind,1,68,weighted_oracle_percentile,0.0709075713821897,
+Ordinary Val,B1,Wind,1,68,neighbor_level_sd,-0.009748204737910087,
+Ordinary Val,B1,Wind,2,68,effective_n,0.09812391381508807,
+Ordinary Val,B1,Wind,2,68,distinct_dates,0.1668928891652366,
+Ordinary Val,B1,Wind,2,68,overlap_components,0.1319064816360745,
+Ordinary Val,B1,Wind,2,68,phase_error_steps,-0.28600235319769884,
+Ordinary Val,B1,Wind,2,68,cold_train_events,-0.11214071863317275,
+Ordinary Val,B1,Wind,2,68,cold_train_weight,-0.021359051775189764,
+Ordinary Val,B1,Wind,2,68,weighted_target_key_pearson,-0.16784762679717388,
+Ordinary Val,B1,Wind,2,68,weighted_oracle_percentile,0.06243440060792773,
+Ordinary Val,B1,Wind,2,68,neighbor_level_sd,-0.05557458949283699,
+Ordinary Val,B1,Wind,4,68,effective_n,0.08472674269999213,
+Ordinary Val,B1,Wind,4,68,distinct_dates,0.1698291175937374,
+Ordinary Val,B1,Wind,4,68,overlap_components,0.07881879659945383,
+Ordinary Val,B1,Wind,4,68,phase_error_steps,-0.3386801932360714,
+Ordinary Val,B1,Wind,4,68,cold_train_events,-0.052311103778591404,
+Ordinary Val,B1,Wind,4,68,cold_train_weight,0.009545715970891946,
+Ordinary Val,B1,Wind,4,68,weighted_target_key_pearson,-0.18869272679138477,
+Ordinary Val,B1,Wind,4,68,weighted_oracle_percentile,0.06958142037615817,
+Ordinary Val,B1,Wind,4,68,neighbor_level_sd,0.01012867391969964,
+Ordinary Val,B2,Load,1,68,effective_n,0.010464567053160758,
+Ordinary Val,B2,Load,1,68,distinct_dates,0.2842009523934014,
+Ordinary Val,B2,Load,1,68,overlap_components,0.21409443123569125,
+Ordinary Val,B2,Load,1,68,phase_error_steps,-0.1265979751497946,
+Ordinary Val,B2,Load,1,68,cold_train_events,-0.10310124076440402,
+Ordinary Val,B2,Load,1,68,cold_train_weight,-0.10830548508423919,
+Ordinary Val,B2,Load,1,68,weighted_target_key_pearson,-0.10627850072971048,
+Ordinary Val,B2,Load,1,68,weighted_oracle_percentile,0.050955027378343,
+Ordinary Val,B2,Load,1,68,neighbor_level_sd,0.05055078350567011,
+Ordinary Val,B2,Load,2,68,effective_n,-0.0018846062912607612,
+Ordinary Val,B2,Load,2,68,distinct_dates,0.20660897397809264,
+Ordinary Val,B2,Load,2,68,overlap_components,0.15443712841867305,
+Ordinary Val,B2,Load,2,68,phase_error_steps,-0.18106783784357797,
+Ordinary Val,B2,Load,2,68,cold_train_events,-0.1415435169682544,
+Ordinary Val,B2,Load,2,68,cold_train_weight,-0.11244192656740143,
+Ordinary Val,B2,Load,2,68,weighted_target_key_pearson,-0.09741108360629736,
+Ordinary Val,B2,Load,2,68,weighted_oracle_percentile,0.10004463346709334,
+Ordinary Val,B2,Load,2,68,neighbor_level_sd,0.047574211016937255,
+Ordinary Val,B2,Load,4,68,effective_n,-0.004132329392350607,
+Ordinary Val,B2,Load,4,68,distinct_dates,0.2014337389131401,
+Ordinary Val,B2,Load,4,68,overlap_components,0.0946109981636668,
+Ordinary Val,B2,Load,4,68,phase_error_steps,-0.25254092545733026,
+Ordinary Val,B2,Load,4,68,cold_train_events,-0.09174346710423822,
+Ordinary Val,B2,Load,4,68,cold_train_weight,-0.0661713120473227,
+Ordinary Val,B2,Load,4,68,weighted_target_key_pearson,-0.11372671277491246,
+Ordinary Val,B2,Load,4,68,weighted_oracle_percentile,0.1579706687319297,
+Ordinary Val,B2,Load,4,68,neighbor_level_sd,0.07680751998771868,
+Ordinary Val,B2,PV,1,68,effective_n,-0.0384564088536298,
+Ordinary Val,B2,PV,1,68,distinct_dates,-0.032882012305925266,
+Ordinary Val,B2,PV,1,68,overlap_components,-0.06391589518588563,
+Ordinary Val,B2,PV,1,68,phase_error_steps,0.07117193381858512,
+Ordinary Val,B2,PV,1,68,cold_train_events,,
+Ordinary Val,B2,PV,1,68,cold_train_weight,,
+Ordinary Val,B2,PV,1,68,weighted_target_key_pearson,0.14185450216191955,
+Ordinary Val,B2,PV,1,68,weighted_oracle_percentile,0.12274718214552903,
+Ordinary Val,B2,PV,1,68,neighbor_level_sd,-0.07398623262781204,
+Ordinary Val,B2,PV,2,68,effective_n,-0.03467790551096981,
+Ordinary Val,B2,PV,2,68,distinct_dates,-0.017150961432973778,
+Ordinary Val,B2,PV,2,68,overlap_components,-0.05913547910220206,
+Ordinary Val,B2,PV,2,68,phase_error_steps,0.05311205996916883,
+Ordinary Val,B2,PV,2,68,cold_train_events,,
+Ordinary Val,B2,PV,2,68,cold_train_weight,,
+Ordinary Val,B2,PV,2,68,weighted_target_key_pearson,0.13887467920731067,
+Ordinary Val,B2,PV,2,68,weighted_oracle_percentile,0.1210824331381494,
+Ordinary Val,B2,PV,2,68,neighbor_level_sd,-0.08209425567375271,
+Ordinary Val,B2,PV,4,68,effective_n,-0.025438461051794384,
+Ordinary Val,B2,PV,4,68,distinct_dates,0.0004239253840611102,
+Ordinary Val,B2,PV,4,68,overlap_components,-0.07743596467716393,
+Ordinary Val,B2,PV,4,68,phase_error_steps,0.03398552393965927,
+Ordinary Val,B2,PV,4,68,cold_train_events,,
+Ordinary Val,B2,PV,4,68,cold_train_weight,,
+Ordinary Val,B2,PV,4,68,weighted_target_key_pearson,0.13827528084667093,
+Ordinary Val,B2,PV,4,68,weighted_oracle_percentile,0.13425254293262487,
+Ordinary Val,B2,PV,4,68,neighbor_level_sd,-0.09437644050850445,
+Ordinary Val,B2,Wind,1,68,effective_n,0.13519043989182983,
+Ordinary Val,B2,Wind,1,68,distinct_dates,0.08809013901037324,
+Ordinary Val,B2,Wind,1,68,overlap_components,0.05098496212576807,
+Ordinary Val,B2,Wind,1,68,phase_error_steps,-0.06607485763619694,
+Ordinary Val,B2,Wind,1,68,cold_train_events,-0.008955817036031545,
+Ordinary Val,B2,Wind,1,68,cold_train_weight,-0.00895581703603156,
+Ordinary Val,B2,Wind,1,68,weighted_target_key_pearson,-0.01534536188457562,
+Ordinary Val,B2,Wind,1,68,weighted_oracle_percentile,0.18720028154236468,
+Ordinary Val,B2,Wind,1,68,neighbor_level_sd,0.12549395600353624,
+Ordinary Val,B2,Wind,2,68,effective_n,0.14176559753174645,
+Ordinary Val,B2,Wind,2,68,distinct_dates,0.060282553363291067,
+Ordinary Val,B2,Wind,2,68,overlap_components,0.019852018624050238,
+Ordinary Val,B2,Wind,2,68,phase_error_steps,-0.053956208266227594,
+Ordinary Val,B2,Wind,2,68,cold_train_events,-0.008804196738304728,
+Ordinary Val,B2,Wind,2,68,cold_train_weight,-0.008804196738304732,
+Ordinary Val,B2,Wind,2,68,weighted_target_key_pearson,-0.0163378435278574,
+Ordinary Val,B2,Wind,2,68,weighted_oracle_percentile,0.18417280346461642,
+Ordinary Val,B2,Wind,2,68,neighbor_level_sd,0.15025661039252922,
+Ordinary Val,B2,Wind,4,68,effective_n,0.15095307625098858,
+Ordinary Val,B2,Wind,4,68,distinct_dates,0.06899594836362849,
+Ordinary Val,B2,Wind,4,68,overlap_components,0.011808247113049316,
+Ordinary Val,B2,Wind,4,68,phase_error_steps,-0.06503449709042405,
+Ordinary Val,B2,Wind,4,68,cold_train_events,-0.007566019339351541,
+Ordinary Val,B2,Wind,4,68,cold_train_weight,-0.007566019339351534,
+Ordinary Val,B2,Wind,4,68,weighted_target_key_pearson,-0.008421079209976524,
+Ordinary Val,B2,Wind,4,68,weighted_oracle_percentile,0.1867785137382016,
+Ordinary Val,B2,Wind,4,68,neighbor_level_sd,0.15207295280448682,
+Cold-Val,B1,Load,1,3,temperature_rmse,0.5177636353439935,False
+Cold-Val,B1,Load,1,3,fusion_score,-0.4879331429606961,False
+Cold-Val,B1,Load,1,3,power_level_distance,-0.03815792719360854,False
+Cold-Val,B1,Load,1,3,wind_speed_shape_corr,-0.3786538372120841,False
+Cold-Val,B1,Load,1,3,diffuse_shape_corr,0.9686063938030001,False
+Cold-Val,B1,Load,1,3,exposure_degree_hours_24h,,False
+Cold-Val,B1,Load,1,3,calendar_feature_rms,0.49497830091176426,False
+Cold-Val,B1,Load,1,3,scale_shape_corr_std,0.5492625466146216,True
+Cold-Val,B1,Load,1,3,ramp_mae,0.8482736945796888,True
+Cold-Val,B1,Load,1,3,offline_b0_error,0.8649708381294846,True
+Cold-Val,B1,Load,2,3,temperature_rmse,0.5803638354019585,False
+Cold-Val,B1,Load,2,3,fusion_score,-0.41509198255308954,False
+Cold-Val,B1,Load,2,3,power_level_distance,0.0008578481375887595,False
+Cold-Val,B1,Load,2,3,wind_speed_shape_corr,-0.3354258289494914,False
+Cold-Val,B1,Load,2,3,diffuse_shape_corr,0.9314631695629536,False
+Cold-Val,B1,Load,2,3,exposure_degree_hours_24h,,False
+Cold-Val,B1,Load,2,3,calendar_feature_rms,0.5461298671429832,False
+Cold-Val,B1,Load,2,3,scale_shape_corr_std,0.5762658416685177,True
+Cold-Val,B1,Load,2,3,ramp_mae,0.8881310692363806,True
+Cold-Val,B1,Load,2,3,offline_b0_error,0.8481172948277613,True
+Cold-Val,B1,Load,4,3,temperature_rmse,0.4813400861004934,False
+Cold-Val,B1,Load,4,3,fusion_score,-0.5194696441564705,False
+Cold-Val,B1,Load,4,3,power_level_distance,-0.08147543072880396,False
+Cold-Val,B1,Load,4,3,wind_speed_shape_corr,-0.36815079576542137,False
+Cold-Val,B1,Load,4,3,diffuse_shape_corr,0.9047881239398174,False
+Cold-Val,B1,Load,4,3,exposure_degree_hours_24h,,False
+Cold-Val,B1,Load,4,3,calendar_feature_rms,0.45811943808775163,False
+Cold-Val,B1,Load,4,3,scale_shape_corr_std,0.5080622315286177,True
+Cold-Val,B1,Load,4,3,ramp_mae,0.8280600373282994,True
+Cold-Val,B1,Load,4,3,offline_b0_error,0.8883045843273103,True
+Cold-Val,B1,PV,1,3,temperature_rmse,0.164050368265991,False
+Cold-Val,B1,PV,1,3,fusion_score,0.9386692144339933,False
+Cold-Val,B1,PV,1,3,power_level_distance,-0.9236725759781681,False
+Cold-Val,B1,PV,1,3,wind_speed_shape_corr,0.890012007667092,False
+Cold-Val,B1,PV,1,3,diffuse_shape_corr,-0.8970287238201539,False
+Cold-Val,B1,PV,1,3,exposure_degree_hours_24h,,False
+Cold-Val,B1,PV,1,3,calendar_feature_rms,0.190057042933483,False
+Cold-Val,B1,PV,1,3,scale_shape_corr_std,0.26513272685942463,True
+Cold-Val,B1,PV,1,3,ramp_mae,0.9998913763606544,True
+Cold-Val,B1,PV,1,3,offline_b0_error,0.955872078542664,True
+Cold-Val,B1,PV,2,3,temperature_rmse,0.18446618043347393,False
+Cold-Val,B1,PV,2,3,fusion_score,0.9434037256989528,False
+Cold-Val,B1,PV,2,3,power_level_distance,-0.965723086812337,False
+Cold-Val,B1,PV,2,3,wind_speed_shape_corr,0.9114361869640434,False
+Cold-Val,B1,PV,2,3,diffuse_shape_corr,-0.9079954772362455,False
+Cold-Val,B1,PV,2,3,exposure_degree_hours_24h,,False
+Cold-Val,B1,PV,2,3,calendar_feature_rms,0.22502314958025785,False
+Cold-Val,B1,PV,2,3,scale_shape_corr_std,0.3253150318424465,True
+Cold-Val,B1,PV,2,3,ramp_mae,0.9976172183420926,True
+Cold-Val,B1,PV,2,3,offline_b0_error,0.9354785143954909,True
+Cold-Val,B1,PV,4,3,temperature_rmse,0.22582931077611795,False
+Cold-Val,B1,PV,4,3,fusion_score,0.9569215584638648,False
+Cold-Val,B1,PV,4,3,power_level_distance,-0.963796030404934,False
+Cold-Val,B1,PV,4,3,wind_speed_shape_corr,0.8943591144603482,False
+Cold-Val,B1,PV,4,3,diffuse_shape_corr,-0.9582259209882309,False
+Cold-Val,B1,PV,4,3,exposure_degree_hours_24h,,False
+Cold-Val,B1,PV,4,3,calendar_feature_rms,0.2513732086095963,False
+Cold-Val,B1,PV,4,3,scale_shape_corr_std,0.33144675965066706,True
+Cold-Val,B1,PV,4,3,ramp_mae,0.9956662325758652,True
+Cold-Val,B1,PV,4,3,offline_b0_error,0.9331647447409946,True
+Cold-Val,B1,Wind,1,3,temperature_rmse,0.5880254940786358,False
+Cold-Val,B1,Wind,1,3,fusion_score,0.9937597468549313,False
+Cold-Val,B1,Wind,1,3,power_level_distance,0.719890084917409,False
+Cold-Val,B1,Wind,1,3,wind_speed_shape_corr,0.9999538765318554,False
+Cold-Val,B1,Wind,1,3,diffuse_shape_corr,-0.6045333635863022,False
+Cold-Val,B1,Wind,1,3,exposure_degree_hours_24h,,False
+Cold-Val,B1,Wind,1,3,calendar_feature_rms,0.6091913661007835,False
+Cold-Val,B1,Wind,1,3,scale_shape_corr_std,0.39539250853074526,True
+Cold-Val,B1,Wind,1,3,ramp_mae,-0.43475913531768434,True
+Cold-Val,B1,Wind,1,3,offline_b0_error,-0.724668407589507,True
+Cold-Val,B1,Wind,2,3,temperature_rmse,0.45909516077011464,False
+Cold-Val,B1,Wind,2,3,fusion_score,0.9989143878158888,False
+Cold-Val,B1,Wind,2,3,power_level_distance,0.655459114155612,False
+Cold-Val,B1,Wind,2,3,wind_speed_shape_corr,0.9912231714631696,False
+Cold-Val,B1,Wind,2,3,diffuse_shape_corr,-0.7493149384728787,False
+Cold-Val,B1,Wind,2,3,exposure_degree_hours_24h,,False
+Cold-Val,B1,Wind,2,3,calendar_feature_rms,0.4955035969491175,False
+Cold-Val,B1,Wind,2,3,scale_shape_corr_std,0.29277324874870975,True
+Cold-Val,B1,Wind,2,3,ramp_mae,-0.4360040775686334,True
+Cold-Val,B1,Wind,2,3,offline_b0_error,-0.7955545611369262,True
+Cold-Val,B1,Wind,4,3,temperature_rmse,0.5110508574845963,False
+Cold-Val,B1,Wind,4,3,fusion_score,0.9999016699799047,False
+Cold-Val,B1,Wind,4,3,power_level_distance,0.6621881203521239,False
+Cold-Val,B1,Wind,4,3,wind_speed_shape_corr,0.987982620995166,False
+Cold-Val,B1,Wind,4,3,diffuse_shape_corr,-0.8260827935230785,False
+Cold-Val,B1,Wind,4,3,exposure_degree_hours_24h,,False
+Cold-Val,B1,Wind,4,3,calendar_feature_rms,0.53348150459348,False
+Cold-Val,B1,Wind,4,3,scale_shape_corr_std,0.31530930889586944,True
+Cold-Val,B1,Wind,4,3,ramp_mae,-0.399953158060387,True
+Cold-Val,B1,Wind,4,3,offline_b0_error,-0.7810001411074278,True
+Cold-Val,B2,Load,1,3,temperature_rmse,0.5177636353439935,False
+Cold-Val,B2,Load,1,3,fusion_score,-0.4879331429606961,False
+Cold-Val,B2,Load,1,3,power_level_distance,-0.03815792719360854,False
+Cold-Val,B2,Load,1,3,wind_speed_shape_corr,-0.3786538372120841,False
+Cold-Val,B2,Load,1,3,diffuse_shape_corr,0.9686063938030001,False
+Cold-Val,B2,Load,1,3,exposure_degree_hours_24h,,False
+Cold-Val,B2,Load,1,3,calendar_feature_rms,0.49497830091176426,False
+Cold-Val,B2,Load,1,3,scale_shape_corr_std,0.5492625466146216,True
+Cold-Val,B2,Load,1,3,ramp_mae,0.8482736945796888,True
+Cold-Val,B2,Load,1,3,offline_b0_error,0.8649708381294846,True
+Cold-Val,B2,Load,2,3,temperature_rmse,0.5803638354019585,False
+Cold-Val,B2,Load,2,3,fusion_score,-0.41509198255308954,False
+Cold-Val,B2,Load,2,3,power_level_distance,0.0008578481375887595,False
+Cold-Val,B2,Load,2,3,wind_speed_shape_corr,-0.3354258289494914,False
+Cold-Val,B2,Load,2,3,diffuse_shape_corr,0.9314631695629536,False
+Cold-Val,B2,Load,2,3,exposure_degree_hours_24h,,False
+Cold-Val,B2,Load,2,3,calendar_feature_rms,0.5461298671429832,False
+Cold-Val,B2,Load,2,3,scale_shape_corr_std,0.5762658416685177,True
+Cold-Val,B2,Load,2,3,ramp_mae,0.8881310692363806,True
+Cold-Val,B2,Load,2,3,offline_b0_error,0.8481172948277613,True
+Cold-Val,B2,Load,4,3,temperature_rmse,0.4813400861004934,False
+Cold-Val,B2,Load,4,3,fusion_score,-0.5194696441564705,False
+Cold-Val,B2,Load,4,3,power_level_distance,-0.08147543072880396,False
+Cold-Val,B2,Load,4,3,wind_speed_shape_corr,-0.36815079576542137,False
+Cold-Val,B2,Load,4,3,diffuse_shape_corr,0.9047881239398174,False
+Cold-Val,B2,Load,4,3,exposure_degree_hours_24h,,False
+Cold-Val,B2,Load,4,3,calendar_feature_rms,0.45811943808775163,False
+Cold-Val,B2,Load,4,3,scale_shape_corr_std,0.5080622315286177,True
+Cold-Val,B2,Load,4,3,ramp_mae,0.8280600373282994,True
+Cold-Val,B2,Load,4,3,offline_b0_error,0.8883045843273103,True
+Cold-Val,B2,PV,1,3,temperature_rmse,-0.9718144567065214,False
+Cold-Val,B2,PV,1,3,fusion_score,-0.5054358061778762,False
+Cold-Val,B2,PV,1,3,power_level_distance,0.8263975914198134,False
+Cold-Val,B2,PV,1,3,wind_speed_shape_corr,0.8735876502547347,False
+Cold-Val,B2,PV,1,3,diffuse_shape_corr,-0.9945239510952397,False
+Cold-Val,B2,PV,1,3,exposure_degree_hours_24h,0.9961431211187296,False
+Cold-Val,B2,PV,1,3,calendar_feature_rms,-0.7875756301639514,False
+Cold-Val,B2,PV,1,3,scale_shape_corr_std,-0.31799021780845377,True
+Cold-Val,B2,PV,1,3,ramp_mae,0.08083692579591965,True
+Cold-Val,B2,PV,1,3,offline_b0_error,0.9997380782465293,True
+Cold-Val,B2,PV,2,3,temperature_rmse,-0.9720514334742025,False
+Cold-Val,B2,PV,2,3,fusion_score,-0.5114532923501782,False
+Cold-Val,B2,PV,2,3,power_level_distance,0.8252196011887418,False
+Cold-Val,B2,PV,2,3,wind_speed_shape_corr,0.8732369135712295,False
+Cold-Val,B2,PV,2,3,diffuse_shape_corr,-0.9953475087825946,False
+Cold-Val,B2,PV,2,3,exposure_degree_hours_24h,0.9962376366458919,False
+Cold-Val,B2,PV,2,3,calendar_feature_rms,-0.7869653812360242,False
+Cold-Val,B2,PV,2,3,scale_shape_corr_std,-0.3187263357348901,True
+Cold-Val,B2,PV,2,3,ramp_mae,-0.3289796034911281,True
+Cold-Val,B2,PV,2,3,offline_b0_error,0.9997555483672366,True
+Cold-Val,B2,PV,4,3,temperature_rmse,-0.9998282007651975,False
+Cold-Val,B2,PV,4,3,fusion_score,-0.6295225578742842,False
+Cold-Val,B2,PV,4,3,power_level_distance,0.674256432337251,False
+Cold-Val,B2,PV,4,3,wind_speed_shape_corr,0.6869024963135373,False
+Cold-Val,B2,PV,4,3,diffuse_shape_corr,-0.9973340448384747,False
+Cold-Val,B2,PV,4,3,exposure_degree_hours_24h,0.9999697004635365,False
+Cold-Val,B2,PV,4,3,calendar_feature_rms,-0.6999914139581742,False
+Cold-Val,B2,PV,4,3,scale_shape_corr_std,-0.4477208997258044,True
+Cold-Val,B2,PV,4,3,ramp_mae,-0.26410120619676325,True
+Cold-Val,B2,PV,4,3,offline_b0_error,0.9930792541467001,True
+Cold-Val,B2,Wind,1,3,temperature_rmse,-0.0033105682832439524,False
+Cold-Val,B2,Wind,1,3,fusion_score,0.4352553400866618,False
+Cold-Val,B2,Wind,1,3,power_level_distance,0.6716779038329286,False
+Cold-Val,B2,Wind,1,3,wind_speed_shape_corr,-0.9977399912145882,False
+Cold-Val,B2,Wind,1,3,diffuse_shape_corr,0.9389600083794301,False
+Cold-Val,B2,Wind,1,3,exposure_degree_hours_24h,0.21491892903106224,False
+Cold-Val,B2,Wind,1,3,calendar_feature_rms,-0.9830723568406156,False
+Cold-Val,B2,Wind,1,3,scale_shape_corr_std,0.5849477143346352,True
+Cold-Val,B2,Wind,1,3,ramp_mae,-0.9824872833578217,True
+Cold-Val,B2,Wind,1,3,offline_b0_error,-0.7767183039322451,True
+Cold-Val,B2,Wind,2,3,temperature_rmse,-0.0033106950225727507,False
+Cold-Val,B2,Wind,2,3,fusion_score,0.4343910219595494,False
+Cold-Val,B2,Wind,2,3,power_level_distance,0.6716834585297333,False
+Cold-Val,B2,Wind,2,3,wind_speed_shape_corr,-0.9977371327951124,False
+Cold-Val,B2,Wind,2,3,diffuse_shape_corr,0.9389646730829347,False
+Cold-Val,B2,Wind,2,3,exposure_degree_hours_24h,0.2149192713322181,False
+Cold-Val,B2,Wind,2,3,calendar_feature_rms,-0.9830731715653755,False
+Cold-Val,B2,Wind,2,3,scale_shape_corr_std,0.584947998608085,True
+Cold-Val,B2,Wind,2,3,ramp_mae,-0.9824847930370666,True
+Cold-Val,B2,Wind,2,3,offline_b0_error,-0.7767185246886106,True
+Cold-Val,B2,Wind,4,3,temperature_rmse,-0.003289448799153787,False
+Cold-Val,B2,Wind,4,3,fusion_score,0.4358512704345719,False
+Cold-Val,B2,Wind,4,3,power_level_distance,0.67170186482485,False
+Cold-Val,B2,Wind,4,3,wind_speed_shape_corr,-0.9976980903412241,False
+Cold-Val,B2,Wind,4,3,diffuse_shape_corr,0.9390157318877291,False
+Cold-Val,B2,Wind,4,3,exposure_degree_hours_24h,0.21490785441229807,False
+Cold-Val,B2,Wind,4,3,calendar_feature_rms,-0.9830656625023027,False
+Cold-Val,B2,Wind,4,3,scale_shape_corr_std,0.584938517084643,True
+Cold-Val,B2,Wind,4,3,ramp_mae,-0.9824838117439538,True
+Cold-Val,B2,Wind,4,3,offline_b0_error,-0.7767111616628579,True
+Ordinary Val,B1,Load,1,68,temperature_rmse,-0.09004450779247052,False
+Ordinary Val,B1,Load,1,68,fusion_score,-0.1395491104908401,False
+Ordinary Val,B1,Load,1,68,power_level_distance,0.07283217847096803,False
+Ordinary Val,B1,Load,1,68,wind_speed_shape_corr,-0.1604986415800039,False
+Ordinary Val,B1,Load,1,68,diffuse_shape_corr,0.1636974600821105,False
+Ordinary Val,B1,Load,1,68,exposure_degree_hours_24h,-0.04281084951191961,False
+Ordinary Val,B1,Load,1,68,calendar_feature_rms,0.24923144610280767,False
+Ordinary Val,B1,Load,1,68,scale_shape_corr_std,-0.3859318399324441,True
+Ordinary Val,B1,Load,1,68,ramp_mae,0.038401290470769824,True
+Ordinary Val,B1,Load,1,68,offline_b0_error,0.16784378063668143,True
+Ordinary Val,B1,Load,2,68,temperature_rmse,-0.11815592567619736,False
+Ordinary Val,B1,Load,2,68,fusion_score,-0.1326816703851497,False
+Ordinary Val,B1,Load,2,68,power_level_distance,0.03268815911403274,False
+Ordinary Val,B1,Load,2,68,wind_speed_shape_corr,-0.13297740524339904,False
+Ordinary Val,B1,Load,2,68,diffuse_shape_corr,0.1898644293073783,False
+Ordinary Val,B1,Load,2,68,exposure_degree_hours_24h,-0.04867442503389785,False
+Ordinary Val,B1,Load,2,68,calendar_feature_rms,0.28296813949216765,False
+Ordinary Val,B1,Load,2,68,scale_shape_corr_std,-0.38892764214707076,True
+Ordinary Val,B1,Load,2,68,ramp_mae,0.033648946079009937,True
+Ordinary Val,B1,Load,2,68,offline_b0_error,0.16823625784466567,True
+Ordinary Val,B1,Load,4,68,temperature_rmse,-0.13505855558528043,False
+Ordinary Val,B1,Load,4,68,fusion_score,-0.13855077234806804,False
+Ordinary Val,B1,Load,4,68,power_level_distance,0.002008236341150937,False
+Ordinary Val,B1,Load,4,68,wind_speed_shape_corr,-0.10194057624447753,False
+Ordinary Val,B1,Load,4,68,diffuse_shape_corr,0.176248142753898,False
+Ordinary Val,B1,Load,4,68,exposure_degree_hours_24h,-0.023961544563706763,False
+Ordinary Val,B1,Load,4,68,calendar_feature_rms,0.31949576574530975,False
+Ordinary Val,B1,Load,4,68,scale_shape_corr_std,-0.3472669788281111,True
+Ordinary Val,B1,Load,4,68,ramp_mae,0.005507888619360508,True
+Ordinary Val,B1,Load,4,68,offline_b0_error,0.1644477800501966,True
+Ordinary Val,B1,PV,1,68,temperature_rmse,-0.06856061416001014,False
+Ordinary Val,B1,PV,1,68,fusion_score,0.1125214232352107,False
+Ordinary Val,B1,PV,1,68,power_level_distance,0.04270845973962879,False
+Ordinary Val,B1,PV,1,68,wind_speed_shape_corr,0.13139179790290584,False
+Ordinary Val,B1,PV,1,68,diffuse_shape_corr,-0.07847195550878147,False
+Ordinary Val,B1,PV,1,68,exposure_degree_hours_24h,0.0019886249443510327,False
+Ordinary Val,B1,PV,1,68,calendar_feature_rms,-0.09823739601422458,False
+Ordinary Val,B1,PV,1,68,scale_shape_corr_std,-0.1272111216504912,True
+Ordinary Val,B1,PV,1,68,ramp_mae,-0.03867106560603611,True
+Ordinary Val,B1,PV,1,68,offline_b0_error,-0.13145486355046734,True
+Ordinary Val,B1,PV,2,68,temperature_rmse,-0.07577200031912372,False
+Ordinary Val,B1,PV,2,68,fusion_score,0.12697244667558164,False
+Ordinary Val,B1,PV,2,68,power_level_distance,0.07270779418715588,False
+Ordinary Val,B1,PV,2,68,wind_speed_shape_corr,0.12444091016940133,False
+Ordinary Val,B1,PV,2,68,diffuse_shape_corr,-0.08428829525158003,False
+Ordinary Val,B1,PV,2,68,exposure_degree_hours_24h,0.015110031341226585,False
+Ordinary Val,B1,PV,2,68,calendar_feature_rms,-0.10629582391442328,False
+Ordinary Val,B1,PV,2,68,scale_shape_corr_std,-0.15803343928822583,True
+Ordinary Val,B1,PV,2,68,ramp_mae,-0.05220394755449078,True
+Ordinary Val,B1,PV,2,68,offline_b0_error,-0.141705918928384,True
+Ordinary Val,B1,PV,4,68,temperature_rmse,-0.08004581876403895,False
+Ordinary Val,B1,PV,4,68,fusion_score,0.14242361259094885,False
+Ordinary Val,B1,PV,4,68,power_level_distance,0.07312446847763643,False
+Ordinary Val,B1,PV,4,68,wind_speed_shape_corr,0.12903858345926372,False
+Ordinary Val,B1,PV,4,68,diffuse_shape_corr,-0.10197617345943528,False
+Ordinary Val,B1,PV,4,68,exposure_degree_hours_24h,0.028201835970066744,False
+Ordinary Val,B1,PV,4,68,calendar_feature_rms,-0.10652726276672256,False
+Ordinary Val,B1,PV,4,68,scale_shape_corr_std,-0.18905955680207634,True
+Ordinary Val,B1,PV,4,68,ramp_mae,-0.04509070467158877,True
+Ordinary Val,B1,PV,4,68,offline_b0_error,-0.13325889300567623,True
+Ordinary Val,B1,Wind,1,68,temperature_rmse,-0.0609368299847261,False
+Ordinary Val,B1,Wind,1,68,fusion_score,-0.12085393832298195,False
+Ordinary Val,B1,Wind,1,68,power_level_distance,0.28674328798549387,False
+Ordinary Val,B1,Wind,1,68,wind_speed_shape_corr,-0.06370386080297276,False
+Ordinary Val,B1,Wind,1,68,diffuse_shape_corr,0.18375256292875936,False
+Ordinary Val,B1,Wind,1,68,exposure_degree_hours_24h,-0.02329004643365385,False
+Ordinary Val,B1,Wind,1,68,calendar_feature_rms,0.08987509485087972,False
+Ordinary Val,B1,Wind,1,68,scale_shape_corr_std,-0.004777072002732013,True
+Ordinary Val,B1,Wind,1,68,ramp_mae,0.1497635433833636,True
+Ordinary Val,B1,Wind,1,68,offline_b0_error,0.47733438514136134,True
+Ordinary Val,B1,Wind,2,68,temperature_rmse,-0.08393177588582117,False
+Ordinary Val,B1,Wind,2,68,fusion_score,-0.12140397454326082,False
+Ordinary Val,B1,Wind,2,68,power_level_distance,0.2675779321454184,False
+Ordinary Val,B1,Wind,2,68,wind_speed_shape_corr,-0.0607737031112295,False
+Ordinary Val,B1,Wind,2,68,diffuse_shape_corr,0.19618155716699193,False
+Ordinary Val,B1,Wind,2,68,exposure_degree_hours_24h,-0.021975617550895273,False
+Ordinary Val,B1,Wind,2,68,calendar_feature_rms,0.08039054186596063,False
+Ordinary Val,B1,Wind,2,68,scale_shape_corr_std,-0.043081593632992944,True
+Ordinary Val,B1,Wind,2,68,ramp_mae,0.15415395288061606,True
+Ordinary Val,B1,Wind,2,68,offline_b0_error,0.48315397282551564,True
+Ordinary Val,B1,Wind,4,68,temperature_rmse,-0.08949004532483795,False
+Ordinary Val,B1,Wind,4,68,fusion_score,-0.10330364431989118,False
+Ordinary Val,B1,Wind,4,68,power_level_distance,0.28073929247486246,False
+Ordinary Val,B1,Wind,4,68,wind_speed_shape_corr,-0.06733539158913687,False
+Ordinary Val,B1,Wind,4,68,diffuse_shape_corr,0.21461316943265757,False
+Ordinary Val,B1,Wind,4,68,exposure_degree_hours_24h,-0.014438401748332408,False
+Ordinary Val,B1,Wind,4,68,calendar_feature_rms,0.10908000564704279,False
+Ordinary Val,B1,Wind,4,68,scale_shape_corr_std,-0.061302308846810157,True
+Ordinary Val,B1,Wind,4,68,ramp_mae,0.19825801869490672,True
+Ordinary Val,B1,Wind,4,68,offline_b0_error,0.48771185270926043,True
+Ordinary Val,B2,Load,1,68,temperature_rmse,-0.09004450779247052,False
+Ordinary Val,B2,Load,1,68,fusion_score,-0.1395491104908401,False
+Ordinary Val,B2,Load,1,68,power_level_distance,0.07283217847096803,False
+Ordinary Val,B2,Load,1,68,wind_speed_shape_corr,-0.1604986415800039,False
+Ordinary Val,B2,Load,1,68,diffuse_shape_corr,0.1636974600821105,False
+Ordinary Val,B2,Load,1,68,exposure_degree_hours_24h,-0.04281084951191961,False
+Ordinary Val,B2,Load,1,68,calendar_feature_rms,0.24923144610280767,False
+Ordinary Val,B2,Load,1,68,scale_shape_corr_std,-0.3859318399324441,True
+Ordinary Val,B2,Load,1,68,ramp_mae,0.038401290470769824,True
+Ordinary Val,B2,Load,1,68,offline_b0_error,0.16784378063668143,True
+Ordinary Val,B2,Load,2,68,temperature_rmse,-0.11815592567619736,False
+Ordinary Val,B2,Load,2,68,fusion_score,-0.1326816703851497,False
+Ordinary Val,B2,Load,2,68,power_level_distance,0.03268815911403274,False
+Ordinary Val,B2,Load,2,68,wind_speed_shape_corr,-0.13297740524339904,False
+Ordinary Val,B2,Load,2,68,diffuse_shape_corr,0.1898644293073783,False
+Ordinary Val,B2,Load,2,68,exposure_degree_hours_24h,-0.04867442503389785,False
+Ordinary Val,B2,Load,2,68,calendar_feature_rms,0.28296813949216765,False
+Ordinary Val,B2,Load,2,68,scale_shape_corr_std,-0.38892764214707076,True
+Ordinary Val,B2,Load,2,68,ramp_mae,0.033648946079009937,True
+Ordinary Val,B2,Load,2,68,offline_b0_error,0.16823625784466567,True
+Ordinary Val,B2,Load,4,68,temperature_rmse,-0.13505855558528043,False
+Ordinary Val,B2,Load,4,68,fusion_score,-0.13855077234806804,False
+Ordinary Val,B2,Load,4,68,power_level_distance,0.002008236341150937,False
+Ordinary Val,B2,Load,4,68,wind_speed_shape_corr,-0.10194057624447753,False
+Ordinary Val,B2,Load,4,68,diffuse_shape_corr,0.176248142753898,False
+Ordinary Val,B2,Load,4,68,exposure_degree_hours_24h,-0.023961544563706763,False
+Ordinary Val,B2,Load,4,68,calendar_feature_rms,0.31949576574530975,False
+Ordinary Val,B2,Load,4,68,scale_shape_corr_std,-0.3472669788281111,True
+Ordinary Val,B2,Load,4,68,ramp_mae,0.005507888619360508,True
+Ordinary Val,B2,Load,4,68,offline_b0_error,0.1644477800501966,True
+Ordinary Val,B2,PV,1,68,temperature_rmse,-0.09919997042420564,False
+Ordinary Val,B2,PV,1,68,fusion_score,0.12548263134301152,False
+Ordinary Val,B2,PV,1,68,power_level_distance,-0.18645156319383477,False
+Ordinary Val,B2,PV,1,68,wind_speed_shape_corr,-0.07007636598747044,False
+Ordinary Val,B2,PV,1,68,diffuse_shape_corr,0.041854438968870596,False
+Ordinary Val,B2,PV,1,68,exposure_degree_hours_24h,-0.03564216874701024,False
+Ordinary Val,B2,PV,1,68,calendar_feature_rms,-0.18837451675987435,False
+Ordinary Val,B2,PV,1,68,scale_shape_corr_std,-0.40524827196311536,True
+Ordinary Val,B2,PV,1,68,ramp_mae,-0.043878892596546974,True
+Ordinary Val,B2,PV,1,68,offline_b0_error,0.14441950000040887,True
+Ordinary Val,B2,PV,2,68,temperature_rmse,-0.10834480712833951,False
+Ordinary Val,B2,PV,2,68,fusion_score,0.12088506285078988,False
+Ordinary Val,B2,PV,2,68,power_level_distance,-0.1826887423262721,False
+Ordinary Val,B2,PV,2,68,wind_speed_shape_corr,-0.07453396235905836,False
+Ordinary Val,B2,PV,2,68,diffuse_shape_corr,0.042071790306604386,False
+Ordinary Val,B2,PV,2,68,exposure_degree_hours_24h,-0.03820710987830365,False
+Ordinary Val,B2,PV,2,68,calendar_feature_rms,-0.18637386258522476,False
+Ordinary Val,B2,PV,2,68,scale_shape_corr_std,-0.40548325768416515,True
+Ordinary Val,B2,PV,2,68,ramp_mae,-0.0443058893189551,True
+Ordinary Val,B2,PV,2,68,offline_b0_error,0.15147408213327762,True
+Ordinary Val,B2,PV,4,68,temperature_rmse,-0.09429096259434738,False
+Ordinary Val,B2,PV,4,68,fusion_score,0.12974399860907956,False
+Ordinary Val,B2,PV,4,68,power_level_distance,-0.17719576123161776,False
+Ordinary Val,B2,PV,4,68,wind_speed_shape_corr,-0.08447774757946411,False
+Ordinary Val,B2,PV,4,68,diffuse_shape_corr,0.05654169287426631,False
+Ordinary Val,B2,PV,4,68,exposure_degree_hours_24h,-0.048811463735858776,False
+Ordinary Val,B2,PV,4,68,calendar_feature_rms,-0.19837345185409236,False
+Ordinary Val,B2,PV,4,68,scale_shape_corr_std,-0.39389595343216205,True
+Ordinary Val,B2,PV,4,68,ramp_mae,-0.04015463278751557,True
+Ordinary Val,B2,PV,4,68,offline_b0_error,0.1577950112814721,True
+Ordinary Val,B2,Wind,1,68,temperature_rmse,-0.009904120672777387,False
+Ordinary Val,B2,Wind,1,68,fusion_score,0.06348681662198626,False
+Ordinary Val,B2,Wind,1,68,power_level_distance,0.14223454424784648,False
+Ordinary Val,B2,Wind,1,68,wind_speed_shape_corr,0.012321949608195652,False
+Ordinary Val,B2,Wind,1,68,diffuse_shape_corr,0.06901353895413352,False
+Ordinary Val,B2,Wind,1,68,exposure_degree_hours_24h,0.009895950164129039,False
+Ordinary Val,B2,Wind,1,68,calendar_feature_rms,-0.2050746566087677,False
+Ordinary Val,B2,Wind,1,68,scale_shape_corr_std,0.004540439175416206,True
+Ordinary Val,B2,Wind,1,68,ramp_mae,-0.17022893445003137,True
+Ordinary Val,B2,Wind,1,68,offline_b0_error,0.35019436586728236,True
+Ordinary Val,B2,Wind,2,68,temperature_rmse,-0.007944697371544886,False
+Ordinary Val,B2,Wind,2,68,fusion_score,0.06291249425870075,False
+Ordinary Val,B2,Wind,2,68,power_level_distance,0.14893606531003137,False
+Ordinary Val,B2,Wind,2,68,wind_speed_shape_corr,0.01131046649608364,False
+Ordinary Val,B2,Wind,2,68,diffuse_shape_corr,0.057572167970217074,False
+Ordinary Val,B2,Wind,2,68,exposure_degree_hours_24h,0.010008707609362111,False
+Ordinary Val,B2,Wind,2,68,calendar_feature_rms,-0.20156731383555862,False
+Ordinary Val,B2,Wind,2,68,scale_shape_corr_std,-0.0012966434368936334,True
+Ordinary Val,B2,Wind,2,68,ramp_mae,-0.17471810193575896,True
+Ordinary Val,B2,Wind,2,68,offline_b0_error,0.3484320083202721,True
+Ordinary Val,B2,Wind,4,68,temperature_rmse,-0.0062598816674497805,False
+Ordinary Val,B2,Wind,4,68,fusion_score,0.0670344065952806,False
+Ordinary Val,B2,Wind,4,68,power_level_distance,0.15429450208452705,False
+Ordinary Val,B2,Wind,4,68,wind_speed_shape_corr,0.013519980845741925,False
+Ordinary Val,B2,Wind,4,68,diffuse_shape_corr,0.06756463380750576,False
+Ordinary Val,B2,Wind,4,68,exposure_degree_hours_24h,0.011494598955940391,False
+Ordinary Val,B2,Wind,4,68,calendar_feature_rms,-0.21279425722521447,False
+Ordinary Val,B2,Wind,4,68,scale_shape_corr_std,-0.007717203555899009,True
+Ordinary Val,B2,Wind,4,68,ramp_mae,-0.18520107285259066,True
+Ordinary Val,B2,Wind,4,68,offline_b0_error,0.34624489302048056,True

@@ -1,0 +1,13 @@
+﻿case,accepted,expected,status
+1.049,True,True,PASS
+1.05,True,True,PASS
+wind-rmse,False,False,PASS
+pv-ramp,False,False,PASS
+load-mae,False,False,PASS
+missing,False,False,PASS
+NaN,False,False,PASS
+date,False,False,PASS
+both-truncated,False,False,PASS
+version,False,False,PASS
+zero-equal,True,True,PASS
+zero-increase,False,False,PASS

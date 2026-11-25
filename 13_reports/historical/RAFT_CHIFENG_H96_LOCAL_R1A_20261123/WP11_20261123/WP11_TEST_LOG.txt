@@ -1,0 +1,20 @@
+test_development_and_sealed_scope (__main__.WP11) ... ok
+test_full_mask_artifact (__main__.WP11) ... ok
+test_mask_boundaries_and_frozen_runner (__main__.WP11) ... ok
+test_matrix_and_gate (__main__.WP11) ... ok
+test_pinned_retrieval_parity_and_backward (__main__.WP11) ... D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+ok
+test_shuffle_coverage_and_tail (__main__.WP11) ... ok
+test_windows_and_count (__main__.WP11) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 21.977s
+
+OK

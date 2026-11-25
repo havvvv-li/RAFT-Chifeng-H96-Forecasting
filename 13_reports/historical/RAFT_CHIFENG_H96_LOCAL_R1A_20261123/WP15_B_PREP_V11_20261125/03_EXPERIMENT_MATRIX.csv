@@ -1,0 +1,6 @@
+﻿Experiment,Backbone,Architecture_change,Loss,Phase_policy,Seeds,Scope
+E0,Existing B0,Reuse only,Original MSE,Original all-phase,Existing 3 seeds,Reference; no refit
+E1,Level + dynamic head,12 low-frequency control points + 96-point zero-mean dynamic correction; additive,Original MSE,Original all-phase,"0,1,2",3 new fits
+E2,Original B0 head,Unchanged,Point MSE + 0.1 Ramp loss,Original all-phase,"0,1,2",3 new fits
+E3,Original B0 head,Unchanged,Point MSE + 0.1 amplitude loss,Original all-phase,"0,1,2",3 new fits
+E4,Original B0 head,Unchanged,Soft circular phase-weighted point loss,All stride-1 windows retained,"0,1,2",3 new fits; no hard phase filtering

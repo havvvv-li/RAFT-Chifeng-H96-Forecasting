@@ -1,0 +1,22 @@
+{
+  "torch": "2.2.2+cu121",
+  "cuda": "12.1",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "cudnn": 8801,
+  "peak_allocated": 1281052672,
+  "peak_reserved": 1396703232,
+  "seconds": 349.5732213658048,
+  "model_replay_seconds": 295.7592830657959,
+  "retrieval_seconds": 53.81394070002716,
+  "memory_scope": "retrieval stage; model replay statistics not persisted before module import recovery",
+  "train_query_count": 24433,
+  "train_in_sample_count": 192,
+  "train_unique_sample_count": 191,
+  "checkpoint_count": 27,
+  "replayed_cross_eval": 54,
+  "weights_unchanged": true,
+  "formal_fit_count": 0,
+  "optimizer_updates": 0,
+  "backward_count": 0,
+  "final_test": "SEALED"
+}

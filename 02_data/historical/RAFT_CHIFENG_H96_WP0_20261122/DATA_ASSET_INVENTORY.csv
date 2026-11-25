@@ -1,0 +1,10 @@
+﻿asset,path,bytes,access,verification
+Train / Ordinary Val 开发候选,D:\codex code\ECF_GITHUB_REPOSITORY\repository\runs\CHIFENG_H96_DAYAHEAD_PILOT_PRODUCTION_READY\data\CHIFENG_TRAIN_ORDINARY_VAL_NATIVE.npz,1095855,只取文件元数据,历史源身份文档登记 331 日；尚未核验时间轴和数据接口
+Ordinary Val 身份文件,D:\codex code\ECF_GITHUB_REPOSITORY\repository\runs\CHIFENG_H96_DAYAHEAD_PILOT_PRODUCTION_READY\data\ORDINARY_VAL_DATA_IDENTITY.json,1758,只取文件元数据,历史源身份文档登记 6528 个目标点
+Cold-Val 身份文件,D:\codex code\ECF_GITHUB_REPOSITORY\repository\runs\CHIFENG_H96_DAYAHEAD_PILOT_PRODUCTION_READY\data\COLD_VAL_DATA_IDENTITY.json,1753,只取文件元数据,历史源身份文档登记 288 个目标点
+ECF-B2 候选日标签清单,D:\codex code\ECF_DATA_ROOT\results\ecf_b2_formal_20261106\VERSION_PAIRED_DAILY_LABELS.csv,2229050,只取文件元数据,未核实与项目冻结身份对应关系
+GB/T 历史交叉标签候选,D:\codex code\ECF_DATA_ROOT\12_CHIFENG_COLDWAVE_DEFINITION_SENSITIVITY_20261111\DAILY_CROSS_LABELS.csv,51813,只取文件元数据,标签血缘见同目录 REPORT.md；未核实冻结输入身份
+历史 H96 权重,D:\codex code\ECF_GITHUB_REPOSITORY\repository\runs\CHIFENG_H96_CA_D1_FORMAL_CHATGPT_REVIEW\D1-T-S3407\checkpoint.pt,400610,只取文件元数据,历史权重示例
+历史 H96 配置,D:\codex code\ECF_GITHUB_REPOSITORY\repository\runs\CHIFENG_H96_POPT_PRODUCTION_READY\POPT_EXPERIMENT_MATRIX.csv,3067,只取文件元数据,既有研究任务矩阵
+历史 H96 日志,D:\codex code\ECF_GITHUB_REPOSITORY\repository\runs\CHIFENG_H96_POPT_PRODUCTION_READY\POPT_END_TO_END_ACCEPTANCE.log,1547,只取文件元数据,既有验收日志
+Final Test,,,仅登记协议封存声明,2022-12-01 至 2022-12-31；未定位封存实体

@@ -1,0 +1,5 @@
+﻿partition,calendar_days,target_days,frozen_positive,frozen_negative,frozen_unknown,evaluation_cold,evaluation_noncold,evaluation_unknown,stratum_excluded,cold_dates
+TRAIN,344,344,12,328,4,12,328,4,0,2022-01-10|2022-02-02|2022-02-12|2022-02-13|2022-02-14|2022-02-15|2022-02-16|2022-02-17|2022-02-19|2022-11-28|2022-11-29|2022-11-30
+CONTEXT_ONLY,2,0,0,2,0,0,0,0,2,
+VAL,7,7,5,2,0,5,0,0,2,2022-12-13|2022-12-14|2022-12-15|2022-12-16|2022-12-17
+FINAL_TEST,12,12,3,7,2,3,7,2,0,2022-12-20|2022-12-21|2022-12-22

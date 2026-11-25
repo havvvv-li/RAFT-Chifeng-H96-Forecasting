@@ -1,0 +1,14 @@
+D01 当前R1/WP11仅用历史功率，不含历史气象、未来气象或显式日历。
+D02 原版P={1,2,4}是平均池化下采样倍率，不是不同lookback跨度；原版继续保留为基准。
+D03 功率Key-Value库工程上已建立；检索案例的未来Value迁移价值尚未证明。
+D04 WP12定义为赤峰数据特异性的只读检索适用性审计，不是简单重复原论文消融。
+D05 WP12审计Power、Historical Weather、Oracle Future Weather、Continuous Cold-state视角。
+D06 WP13首轮采用四组嵌套信息条件：P；P+C；P+C+W_hist；P+C+W_hist+W_future^oracle。
+D07 四组差异分别估计日历、历史天气、未来Oracle天气增量；暂不增加第五组。
+D08 Oracle不是NWP；真实业务化需历史NWP档案和forecast issue/lead/valid time。
+D09 WP14在WP12/WP13证据支持后研究多视角检索、目标专属检索和预测头。
+D10 新过程跨度候选为6h/24h/72h；168h可选；原版P={1,2,4}不替代。
+D11 WP15研究支持度、邻居分歧、天气一致性和全局-局部差异驱动的目标专属拒绝/降权。
+D12 ECF-B2/GB只做事后评价，不作为输入、检索过滤或重新计算标签。
+D13 Final Test 2022-12保持SEALED；当前不授权正式拟合。
+

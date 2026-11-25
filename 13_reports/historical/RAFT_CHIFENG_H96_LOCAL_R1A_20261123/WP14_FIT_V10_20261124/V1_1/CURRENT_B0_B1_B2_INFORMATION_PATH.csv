@@ -1,0 +1,8 @@
+source,B0_context,B1_context,B2_context,B0_rank,B1_rank,B2_Wind_rank,B2_PV_rank,B2_Load_rank
+History_power,yes,yes,yes,no,D0,D4,D4,D0
+History_weather,yes,yes,yes,no,no,no,no,no
+Future_Oracle_weather,yes,yes,yes,no,no,D4,D4,no
+Calendar,yes,yes,yes,no,no,no,no,no
+Explicit_cold_process,no,no,no,no,no,no,no,no
+ECF_GB,posthoc_only,posthoc_only,posthoc_only,no,no,no,no,no
+

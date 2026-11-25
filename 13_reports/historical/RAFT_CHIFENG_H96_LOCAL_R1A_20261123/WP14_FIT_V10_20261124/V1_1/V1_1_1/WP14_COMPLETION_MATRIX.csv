@@ -1,0 +1,7 @@
+﻿step,status,evidence
+WP14.1,BLOCKED,source and separate candidate complete; actual PV site not certified
+WP14.2,BLOCKED,"candidate scaler sensitivity created; final target-dependent bank, cache, baseline, D0-D7 pending"
+WP14.3,COMPLETE,normalized_mse and O/C pair validation
+WP14.4,COMPLETE,"three-seed eligibility, aggregate normalized MSE, existing ties"
+WP14.5,PARTIAL,9 tests passed; parent Train/Ordinary only; final version not frozen
+Release,BLOCKED,explicit gate denied prior to data/output

@@ -1,0 +1,16 @@
+WP14：RAFT-Weather天气条件化检索增强预测设计
+
+定位：原版RAFT之上的新方法，不属于原论文高保真复现。
+
+总体结构：历史三目标功率P_hist、历史天气W_hist、已知日历C、目标日未来Oracle天气W_future^oracle；全局分支编码历史功率/天气和未来天气条件；检索分支从Train-only Key-Value库取案例；三个目标独立计算检索分数、权重和预测头。Value可保留三目标联合未来功率，以保留源荷耦合。
+
+多视角检索：S_power（历史功率形态/水平/变化）；S_hist_weather（历史天气）；S_future_weather（目标日Oracle天气与历史候选未来天气）；S_cold_state（连续低温状态）。先逐视角诊断，再融合；不同变量标准化，风向sin/cos；Pearson保留为功率基准，不应对所有气象变量机械套用Pearson。
+
+初始比较：W0 Power-only原版；W1 Power+historical weather；W2 Power+future Oracle weather；W3 Power+history weather+future Oracle；W4有证据后加入continuous cold-state。
+
+目标专属候选特征：风电重点风速/风向/温度及功率；PV重点散射辐射/温度/湿度及功率，检索相似度诊断有效白天；负荷重点温度/湿度/日历及功率。三个目标的历史功率耦合信息先保留。以上是待检验物理先验，不是已证实最优特征。
+
+多尺度概念必须分开：原版P={1,2,4}是平均池化下采样倍率，同一L720仍覆盖180小时，分辨率分别15/30/60分钟；不是不同lookback跨度。新方法可研究6h(24点)、24h(96点)、72h(288点)过程窗口；168h(672点)作为可选扩展。每个候选Key以同一结束时刻对齐，Value均为紧随其后的96点。
+
+预测头：原版为局部Linear分支与检索Value多尺度投影拼接后，经Linear(2H->H)输出。新方法可采用轻量共享时序编码器+目标专属动态预测头，首版不直接堆复杂Cross-Attention。只有WP12证明检索有迁移价值、WP13证明天气有增益后才进入正式实现。
+

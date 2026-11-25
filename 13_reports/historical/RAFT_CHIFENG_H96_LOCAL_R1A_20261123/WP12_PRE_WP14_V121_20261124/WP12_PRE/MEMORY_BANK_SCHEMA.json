@@ -1,0 +1,2 @@
+{"candidate_id":"Train absolute stride-1 raw start","key":{"power":[720,3],"weather":[720,8]},"value":{"power":[96,3],"weather_metadata":[96,8],"calendar_metadata":[96,13]},"cold_state":"20 normalized continuous-temperature features, history+future","feature_manifest":"WEATHER_DEVELOPMENT_ONLY_MANIFEST.csv + CALENDAR_ASSET_AUDIT.md","available_at":"recorded final observed grid time; supplier latency unverified","target_version":"Phys-v1; provisional v2 separate"}
+

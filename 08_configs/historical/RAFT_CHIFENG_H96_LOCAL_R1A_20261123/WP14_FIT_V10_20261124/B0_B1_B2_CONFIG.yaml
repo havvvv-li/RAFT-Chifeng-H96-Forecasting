@@ -1,0 +1,9 @@
+{
+  "arms": ["B0", "B1", "B2"], "seeds": [0, 1, 2], "history": 720, "horizon": 96,
+  "target": "Phys-v1", "weather_future": "Oracle", "periods": [4, 2, 1],
+  "k": 20, "temperature": 0.1, "width": 12, "dropout": 0.05,
+  "batch": 32, "epochs": 20, "optimizer": "AdamW", "learning_rate": 0.0003,
+  "minimum_learning_rate": 0.00003, "weight_decay": 0.0001, "gradient_clip_l2": 1.0,
+  "schedule": "epochwise cosine", "checkpoint_every_epochs": 1, "ordinary_limit": 1.05
+}
+

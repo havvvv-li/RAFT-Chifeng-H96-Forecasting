@@ -1,0 +1,16 @@
+# WP16：适配后检索适用性审计与完整消融
+
+WP16取代V1.0中前置的完整WP12检索审计，必须在WP13—WP15适配完成并冻结后执行。
+
+核心证据链：相似Key → 相似天气/低温工况 → 相似未来Value → 预测增益 → 可信门控是否正确使用知识。不能只报告Top-K相似度或最终R²。
+
+诊断项目：
+A. 邻居支持度：Top-1/5/10/20、相似度分布、Top1-TopK差距、熵、Neff。
+B. 案例多样性：不同日期/过程覆盖、Top-K时间重叠率；相邻stride=1窗口不算独立案例。
+C. Value一致性：未来风光荷轨迹加权分歧、日内相关、一阶差分相关、Ramp差异。
+D. 低温迁移：检索后按ECF-B2/GB事后分层；标签不用于排序、筛选或输入。
+E. 预测贡献：原版Power-only RAFT、无检索、随机检索、固定融合、可靠性门控。
+F. 目标差异：风电、PV、负荷分别判断，不强求相同检索策略。
+G. 尺度归因：原版池化{1,2,4}与新过程跨度6h/24h/72h分开报告。
+
+Ordinary Val为主要开发评价；Cold-Val冻结后有限确认，三天作为同一连续过程。Final Test继续封存。按目标给出Strong transfer evidence、Conditional transfer evidence、Weak transfer evidence或Insufficient evidence，并报告失败案例。

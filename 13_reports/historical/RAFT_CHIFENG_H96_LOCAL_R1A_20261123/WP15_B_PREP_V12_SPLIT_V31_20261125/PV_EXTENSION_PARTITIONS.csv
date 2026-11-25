@@ -1,0 +1,4 @@
+﻿role,extension_points,strict_night,positive_night_zero,negative_non_night_zero,nonnight_positive_preserved
+TRAIN,960,539,539,0,421
+CONTEXT_ONLY,192,108,108,0,84
+VAL,672,381,381,0,291

@@ -1,0 +1,37 @@
+﻿matrix_id,stage,model_mode,target,L,H,candidate_stride,scales,offset,similarity,top_m,tau,variant,purpose,selection_rule,training_status
+R1-U-W96,R1,RAFT-Uni,wind,96,96,1,"1,2,4",on,Pearson,Ordinary-Val selected from 1/5/10/20,0.1,Full RAFT,Complete single-target high-fidelity migration,Ordinary Val only,NO-GO
+R1-U-PV96,R1,RAFT-Uni,pv,96,96,1,"1,2,4",on,Pearson,Ordinary-Val selected from 1/5/10/20,0.1,Full RAFT,Complete single-target high-fidelity migration,Ordinary Val only,NO-GO
+R1-U-L96,R1,RAFT-Uni,load,96,96,1,"1,2,4",on,Pearson,Ordinary-Val selected from 1/5/10/20,0.1,Full RAFT,Complete single-target high-fidelity migration,Ordinary Val only,NO-GO
+R1-U-W192,R1,RAFT-Uni,wind,192,96,1,"1,2,4",on,Pearson,Ordinary-Val selected from 1/5/10/20,0.1,Full RAFT,Complete single-target high-fidelity migration,Ordinary Val only,NO-GO
+R1-U-PV192,R1,RAFT-Uni,pv,192,96,1,"1,2,4",on,Pearson,Ordinary-Val selected from 1/5/10/20,0.1,Full RAFT,Complete single-target high-fidelity migration,Ordinary Val only,NO-GO
+R1-U-L192,R1,RAFT-Uni,load,192,96,1,"1,2,4",on,Pearson,Ordinary-Val selected from 1/5/10/20,0.1,Full RAFT,Complete single-target high-fidelity migration,Ordinary Val only,NO-GO
+R1-U-W336,R1,RAFT-Uni,wind,336,96,1,"1,2,4",on,Pearson,Ordinary-Val selected from 1/5/10/20,0.1,Full RAFT,Complete single-target high-fidelity migration,Ordinary Val only,NO-GO
+R1-U-PV336,R1,RAFT-Uni,pv,336,96,1,"1,2,4",on,Pearson,Ordinary-Val selected from 1/5/10/20,0.1,Full RAFT,Complete single-target high-fidelity migration,Ordinary Val only,NO-GO
+R1-U-L336,R1,RAFT-Uni,load,336,96,1,"1,2,4",on,Pearson,Ordinary-Val selected from 1/5/10/20,0.1,Full RAFT,Complete single-target high-fidelity migration,Ordinary Val only,NO-GO
+R1-U-W720,R1,RAFT-Uni,wind,720,96,1,"1,2,4",on,Pearson,Ordinary-Val selected from 1/5/10/20,0.1,Full RAFT,Complete single-target high-fidelity migration,Ordinary Val only,NO-GO
+R1-U-PV720,R1,RAFT-Uni,pv,720,96,1,"1,2,4",on,Pearson,Ordinary-Val selected from 1/5/10/20,0.1,Full RAFT,Complete single-target high-fidelity migration,Ordinary Val only,NO-GO
+R1-U-L720,R1,RAFT-Uni,load,720,96,1,"1,2,4",on,Pearson,Ordinary-Val selected from 1/5/10/20,0.1,Full RAFT,Complete single-target high-fidelity migration,Ordinary Val only,NO-GO
+R1-M96,R1,RAFT-Multi,wind+pv+load,96,96,1,"1,2,4",on,Pearson,Ordinary-Val selected from 1/5/10/20,0.1,Full RAFT,Complete joint 3-channel high-fidelity migration,Ordinary Val only,NO-GO
+R1-M192,R1,RAFT-Multi,wind+pv+load,192,96,1,"1,2,4",on,Pearson,Ordinary-Val selected from 1/5/10/20,0.1,Full RAFT,Complete joint 3-channel high-fidelity migration,Ordinary Val only,NO-GO
+R1-M336,R1,RAFT-Multi,wind+pv+load,336,96,1,"1,2,4",on,Pearson,Ordinary-Val selected from 1/5/10/20,0.1,Full RAFT,Complete joint 3-channel high-fidelity migration,Ordinary Val only,NO-GO
+R1-M720,R1,RAFT-Multi,wind+pv+load,720,96,1,"1,2,4",on,Pearson,Ordinary-Val selected from 1/5/10/20,0.1,Full RAFT,Complete joint 3-channel high-fidelity migration,Ordinary Val only,NO-GO
+R2-A0,R2-Retrieval,Uni and Multi,as R1 selected configuration,,96,1,"1,2,4",on,Pearson,selected m,0.1,Full RAFT,Reference complete model,Freeze by Ordinary Val,NO-GO
+R2-A1,R2-Retrieval,Uni and Multi,as R1 selected configuration,,96,1,none,on,n/a,n/a,0.1,No retrieval,Input-only linear predictor,Pre-registered paired ablation,NO-GO
+R2-A2,R2-Retrieval,Uni and Multi,as R1 selected configuration,,96,1,"1,2,4",on,Random,same m,0.1,Random retrieval,Tests relevance of similarity-based retrieval,Pre-registered paired ablation,NO-GO
+R2-A3,R2-Retrieval,Uni and Multi,as R1 selected configuration,,96,1,"1,2,4",on,Pearson,same m,0.1,Key-Value mismatch,"Keep key ranking, shuffle paired values",Pre-registered paired ablation,NO-GO
+R2-A4,R2-Retrieval,Uni and Multi,as R1 selected configuration,,96,1,"1,2,4",on,Pearson,same m,0.1,Pure retrieval reference,"Weighted retrieval value only, no learned fusion head",Pre-registered paired ablation,NO-GO
+R2-A5,R2-Retrieval,Uni and Multi,as R1 selected configuration,,96,1,"1,2,4",on,Top-m equal weight,same m,0.1,Without attention,Equal weights over retrieved top-m values,Paper-aligned ablation,NO-GO
+R2-B0,R2-Multiscale,Uni and Multi,as R1 selected configuration,,96,1,"1,2,4",on,Pearson,selected m,0.1,Full multiscale,Reference multiscale,Pre-registered paired ablation,NO-GO
+R2-B1,R2-Multiscale,Uni and Multi,as R1 selected configuration,,96,1,1,on,Pearson,selected m,0.1,Period 1 only,Single-scale ablation,Pre-registered paired ablation,NO-GO
+R2-B2,R2-Multiscale,Uni and Multi,as R1 selected configuration,,96,1,2,on,Pearson,selected m,0.1,Period 2 only,Single-scale ablation,Pre-registered paired ablation,NO-GO
+R2-B3,R2-Multiscale,Uni and Multi,as R1 selected configuration,,96,1,4,on,Pearson,selected m,0.1,Period 4 only,Single-scale ablation,Pre-registered paired ablation,NO-GO
+R2-C0,R2-Offset,Uni and Multi,as R1 selected configuration,,96,1,"1,2,4",on,Pearson,selected m,0.1,Offset on,Reference Offset,Pre-registered paired ablation,NO-GO
+R2-C1,R2-Offset,Uni and Multi,as R1 selected configuration,,96,1,"1,2,4",off,Pearson,selected m,0.1,Offset off,Disable Query/Key/Value Offset and endpoint restoration,Pre-registered paired ablation,NO-GO
+R2-D0,R2-Head,Uni and Multi,as R1 selected configuration,,96,1,"1,2,4",on,Pearson,selected m,0.1,Full head,Original RAFT head,Reference,NO-GO
+R2-D1,R2-Head,Uni and Multi,as R1 selected configuration,,96,1,"1,2,4",on,Pearson,selected m,0.1,No per-scale retrieval projection,Remove learnable scale-specific g(p); document dimension alignment,Pre-registered paired ablation,NO-GO
+R2-D2,R2-Head,Uni and Multi,as R1 selected configuration,,96,1,"1,2,4",on,Pearson,selected m,0.1,No final joint head,Remove final learned 2H-to-H joint head; directly combine H-dim branches,Pre-registered paired ablation,NO-GO
+R2-D3,R2-Head,Uni and Multi,as R1 selected configuration,,96,1,"1,2,4",on,Pearson,selected m,0.1,Retrieval-only head,Use weighted retrieval reference without learned input/fusion path,Pre-registered paired ablation,NO-GO
+R2-E1,R2-TopM,Uni and Multi,as R1 selected configuration,,96,1,"1,2,4",on,Pearson,1,0.1,Top-m sensitivity,Compare m=1,Ordinary Val selection and report all,NO-GO
+R2-E5,R2-TopM,Uni and Multi,as R1 selected configuration,,96,1,"1,2,4",on,Pearson,5,0.1,Top-m sensitivity,Compare m=5,Ordinary Val selection and report all,NO-GO
+R2-E10,R2-TopM,Uni and Multi,as R1 selected configuration,,96,1,"1,2,4",on,Pearson,10,0.1,Top-m sensitivity,Compare m=10,Ordinary Val selection and report all,NO-GO
+R2-E20,R2-TopM,Uni and Multi,as R1 selected configuration,,96,1,"1,2,4",on,Pearson,20,0.1,Top-m sensitivity,Compare m=20,Ordinary Val selection and report all,NO-GO

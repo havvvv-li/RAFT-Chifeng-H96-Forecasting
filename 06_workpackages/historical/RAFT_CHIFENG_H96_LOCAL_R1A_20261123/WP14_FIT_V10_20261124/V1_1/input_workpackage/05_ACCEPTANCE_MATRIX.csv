@@ -1,0 +1,20 @@
+ID,Workstream,Acceptance condition,Allowed evidence,Stop condition
+A01,Source identity,Three source ZIP hashes match and V1.0 source files preserved,Hash manifests,Any mismatch
+A02,Layer A review,D4 selected Wind/PV and D0 selected Load under Ordinary preregistered rule,Original CSV/JSON review,Any unexplained discrepancy
+A03,Scope definition,Historical weather/calendar context-only; not retrieval keys in B0/B1/B2; cold-state absent,Source-to-input mapping,Any undocumented input path
+A04,Scale fusion,9 target-scale logits; alpha=3*softmax; zero-init alpha=1,Code inspection and unit tests,Any shape/index mismatch
+A05,Original equivalence,V1.1 initial weighted sum matches V1.0 original sum,Deterministic tensor test,Error exceeds tolerance
+A06,Joint Value,Each target scale weight multiplies all 3 retrieved Value channels,Shape and gradient tests,Any channel dropped
+A07,Target independence,Separate Wind/PV/Load logits and isolated gradients,Per-target loss gradient tests,Unexpected cross-target parameter update
+A08,Phys derivative,Derived from Phys-v1; same night mask; clip only PV<0 where central solar altitude>0,Pointwise diff and hashes,Train/Wind/Load/time/Cold unexpected change
+A09,Ordinary re-evaluation,Layer A and WP11 baseline updated to new query/target version,Read-only inference and diagnostics,Old baseline reused without re-evaluation
+A10,Cold preservation,Cold labels and 720-point Query input bitwise unchanged,Pointwise identity report,Any change
+A11,Runner dry-run,Real development data loader/forward/loss works without backward or optimizer step,Runtime receipt and process audit,Any optimizer update
+A12,Cache transaction,Atomic commit/quarantine/recovery verified,Fault injection and hash checks,Partial cache silently reused
+A13,Dependencies,Python/PyTorch/NumPy/SciPy/CUDA/GPU and source hashes bound,Environment manifest,Unpinned dependency
+A14,Ordinary gate,All metrics <=1.05 and PV daylight Ramp included,Positive/negative synthetic cases,Missing metric treated as pass
+A15,Checkpoint,O/C independent, cross-evaluated, reproducible,Checkpoint tests,One slot overwrites other
+A16,Resources,Full forward/backward/AdamW synthetic measurement and updated estimate,RTX 3050 synthetic benchmark,Forward-only extrapolated as full training
+A17,Task matrix,Exactly B0/B1/B2 x seeds 0/1/2 = 9 Fits,Registry and unique Fit IDs,Any extra fit
+A18,Authorization,Command prepared but not executed; formal fit remains NO-GO,Attestation and process audit,Any real optimizer step
+A19,Final Test,No file read/decode/hash/prediction,Sealed-access audit,Any access

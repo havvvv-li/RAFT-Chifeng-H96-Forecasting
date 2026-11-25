@@ -1,0 +1,38 @@
+﻿id,requirement,files,symbol,evidence,status,open_issue,formal_impact
+0.1,原始03提示词与V1.0任务书及V1.2.1资产核对,WP14_FIT_TASKBOOK_V1.0.md; inherited source_v1_2/03_CODEX_EXECUTION_PROMPT.txt; FROZEN_BASELINE_IDENTITY.csv,read and SHA256,基准哈希、审计包,COMPLETE,现存03属于V1.2上游，未发现单独V1.0版,否
+0.2,Phys-v1 H96 L720 Train stride1 24433及23:45对齐,core.py;cache.py,development;query_indices;pack_windows,UNIT_TESTS.log alignment; V1.2.1数据报告,COMPLETE,真实训练尚未运行,否
+0.3,小时天气8维 Oracle H96 日历13维,core.py;cache.py,Development;pack_windows,UNIT_TESTS.log alignment,COMPLETE,小时值映射到15分钟，业务延迟未知,只支持离线Oracle
+0.4,ECF主GB辅、Cold一过程、Final封存,runner.py;core.py,export_strata;predict;development,UNIT_TESTS.log; NO_FITTING回执,COMPLETE,标签仅事后，实际正式评价未运行,Final不放行
+01.1,B0全局Context及零检索,core.py;cache.py;runner.py,Model.forward;trajectories;manual_run,UNIT_TESTS.log heads;资源日志,COMPLETE,同结构保留未激活投影参数,否
+01.2,B1三通道Power-only每尺度Pearson Top20 softmax .1 Offset Value,multiscale.py,MultiScale.retrieve;aggregate,UNIT_TESTS.log upstream_three_scales,COMPLETE,全量正式缓存未生成,否
+01.3,B1每尺度线性投影后求和保留三通道Value,core.py,RetrievalProjection.forward,UNIT_TESTS.log heads;源码映射,COMPLETE,官方最终线性头由共同TCN按任务书替换,否
+01.4,B2 Wind/PV D4与Load共享D0,multiscale.py;core.py,MultiScale.retrieve;Model.forward,UNIT_TESTS.log upstream_three_scales;D4诊断,COMPLETE,B2代码实现与诊断成功标准分开,科学门槛见04.3
+01.5,统一模型、种子、窗口、损失、优化器、预算和评价,runner.py;core.py;B0_B1_B2_CONFIG.yaml,ready_model;run_fit,UNIT_TESTS.log; SYNTHETIC_RUNTIME.csv,COMPLETE,正式运行尚未验证,否
+02.1,历史功率720完整因果残差TCN,core.py,Temporal;Model.power,UNIT_TESTS.log heads; 参数清单,COMPLETE,结构感受野，不是实测影响强度,否
+02.2,独立历史天气TCN,core.py,Model.weather,UNIT_TESTS.log alignment; 结构审计,COMPLETE,源天气1小时,仅限Oracle研究
+02.3,未来天气与日历时序编码及融合,core.py,Model.oracle;Model.calendar;global_mix,UNIT_TESTS.log heads,COMPLETE,Oracle不是预报产品,否
+02.4,报告详细结构、MAC、显存与耗时,core.py;bench_fit.py;模型与资源审计,macs;main,SYNTHETIC_RESOURCE.json; SYNTHETIC_RUNTIME.csv,PARTIAL,有分支参数与MAC，GPU显存和耗时为整网合成值，不分编码器,预算精度有限
+03.1,96点序列解码与三个目标头,core.py,Model.local;decoder;heads,UNIT_TESTS.log heads;参数清单,COMPLETE,靠近边端的实际可见范围小于理论127,否
+03.2,联合Value、预测真值隔离、无WP15门控,core.py;multiscale.py;cache.py,Model.forward;retrieve;pack_windows,UNIT_TESTS.log heads/alignment;源码审阅,COMPLETE,已有测试主要验证时间切片与函数契约,否
+04.1,官方多尺度机制映射与数值复核,official_reference/;multiscale.py;core.py,retrieve;RetrievalProjection,MULTISCALE_SOURCE_MAPPING.csv;UNIT_TESTS.log,COMPLETE,仅合成数值一致性测量,否
+04.2,Ordinary只读D4-P1/P2/P4/MS和D0-MS及全部指标,diagnostic.py,main;summarize,D4_MULTISCALE_ORDINARY_DIAGNOSTIC.csv;原回执,COMPLETE,原表保留；本轮未重跑,否
+04.3,确认D4-MS无明显退化,runner.py;D4_MULTISCALE_DECISION.md,verify_launch,D4_DIAGNOSTIC_RECEIPT.json,BLOCKED,PV白天Ramp MAE上升40.16%,阻塞整个9项批次
+04.4,池化倍率与过程跨度区分,core.py;WP14_FIT_PROTOCOL_V1.0.md,PERIODS;DILATIONS,模型及诊断文档,COMPLETE,无,否
+05.1,C与O独立分数、Cold主选及并列规则,runner.py,score;slot_better;manual_run,UNIT_TESTS.log checks;SYNTHETIC_RESUME.log,COMPLETE,真实C评分未执行,否
+05.2,同种子WP11 Ordinary 1.05逐目标及PV白天约束,runner.py,ordinary_reference;run_fit;manual_run,源码审阅；端到端测试使用合成参考,PARTIAL,真实参考对齐及过线、不过线的专用测试未在本轮执行,放行前需复核
+05.3,固定节点评估、无Cold训练控制、无合格者NO-GO,runner.py,rate;run_fit;manual_run,固定配置和代码检查,COMPLETE,无真实模型选择结果,否
+06.1,仅一次B1/B2缓存及共享Power评分,cache.py;multiscale.py;runner.py,build;get_cache;retrieve;manual_run,UNIT_TESTS.log cache/upstream；合成资源,COMPLETE,真实完整缓存从未建立,否
+06.2,缓存逐Query/尺度ID与权重、联合Value无损定位,cache.py;multiscale.py,build;trajectories;aggregate,UNIT_TESTS.log cache;源码审阅,COMPLETE,取用重新聚合缓存权重，不重新排名,否
+06.3,跨seed与Epoch、B0不检索、缓存身份绑定,cache.py;runner.py,binding;get_cache;trajectories,UNIT_TESTS.log cache,PARTIAL,固定数据和主要源码已绑定，未绑定全部依赖及运行库版本,重启复用的完整复现边界
+06.4,任务注册表9项和三个固定seed,B0_B1_B2_TASK_REGISTRY.csv;runner.py,configuration,UNIT_TESTS.log gate;矩阵审阅,COMPLETE,无,否
+06.5,Train-only归一化及正式更新循环,runner.py;multiscale.py,train_scale;normalized_batch;run_fit,合成逆变换、资源、续训日志,PARTIAL,真实入口未获准端到端验证,是
+06.6,逐Epoch日志和独立O/C及双域交评,runner.py,run_fit;predict,SYNTHETIC_RESUME.log;源码审阅,COMPLETE,每轮O/C最优写进LAST，独立文件在Fit收尾生成,否
+06.7,预测导出及权重文件哈希,runner.py,run_fit;export_strata,SYNTHETIC_RESUME.log; COMPLETE的SHA逻辑,COMPLETE,记录文件SHA，不是逐参数哈希,否
+06.8,异常退出和恢复,runner.py;cache.py,atomic_save;resume_state;get_cache,SYNTHETIC_RESUME.log,PARTIAL,已提交LAST可恢复；写入中死亡可能残留tmp或单边缓存，需人工复核；无自动失败回执,是
+06.9,唯一训练配置及WP11实践依据,B0_B1_B2_CONFIG.yaml;TRAINING_CONFIG_RATIONALE.md,configuration;rate,WP11 120 Epoch日志，Bench日志,COMPLETE,收敛为WP14提案，未经真实拟合验证,否
+07.1,规定合成测试覆盖,test_fit.py;LOCAL_ADAPTER_TEST.log,Checks;本地形状守卫,6+1历史通过加一次局部验证,PARTIAL,未穷举异常时间点、完成回执篡改与真实CUDA续训,是
+07.2,RTX3050全流程10步及资源量,bench_fit.py;SYNTHETIC_RESOURCE.json,main,RESOURCE_MEASUREMENT.log; SYNTHETIC_RUNTIME.csv,COMPLETE,只有短时合成样本；无实测验证/IO耗时,只影响估时
+07.3,"24,433窗口固定20轮9项资源预算",RESOURCE_AND_RUNTIME_FINAL.md,估算表,已有日志与推导,COMPLETE,验证/Checkpoint是估算,否
+08.1,原任务书17个交付和完整ZIP哈希,SHA256_MANIFEST.txt;审计ZIP,清单及验包,新发布清单,COMPLETE,原候选脚本仅历史保留,否
+08.2,唯一可用正式运行命令,RUN_COMMANDS.ps1;runner.py,verify_launch,PREPARATION_ONLY实测,BLOCKED,未通过D4；正式端到端仍未验证,不发布可执行放行命令
+08.3,无真实训练、不访问Final、无需签名门禁,runner.py;NO_FITTING_ATTESTATION.md,verify_launch;development,本轮只读日志和局部合成,COMPLETE,无,保持NO-GO

@@ -1,0 +1,25 @@
+ID,Acceptance item,Evidence required,Pass condition,Stop if failed
+A01,Weather source identity,Path/source/hash/coverage,Actual file and source verified,Yes
+A02,Weather fields and units,Field audit CSV,No guessed fields or units,Yes
+A03,Oracle/NWP distinction,NWP audit,Oracle not mislabeled NWP,Yes
+A04,Final Test isolation,Boundary attestation,No Dec access/hash/decode,Yes
+A05,H96 time contract,Time audit,23:45 included; L720 start d-8 12:00; H96 aligned,Yes
+A06,Train-only memory,Candidate index,Key+Value+metadata wholly Train,Yes
+A07,WP11 overlap mask,Code/equivalence audit,Reuse exact accepted mask,Yes
+A08,Weather-Value alignment,Timestamp join audit,Candidate future weather aligns 96 Value timestamps,Yes
+A09,Target future power isolation,Unit test,Changing Y_future does not change Top-K,Yes
+A10,Calendar view,Feature audit,Known deterministic calendar only,Yes
+A11,Cold-state view,Feature derivation audit,Continuous temperature only; no ECF/GB labels,Yes
+A12,Target-specific retrieval,Top-K comparison,Wind/PV/Load can have distinct ranking,Yes
+A13,Joint Value retention,Tensor shape/test,Every retrieved Value is 96x3,Yes
+A14,Value transfer metrics,Metric outputs,MAE/RMSE/shape/difference/Ramp by target,Yes
+A15,Negative controls,Random and mismatch outputs,Same K and legal Train source,Yes
+A16,Cold-Val discipline,Run log,Only after Ordinary config freeze; one limited pass,Yes
+A17,Model engineering,Source/config/interface,No WP15 gate trained; no real fit,Yes
+A18,Synthetic tests,Test report,All critical tests pass,Yes
+A19,Resource estimate,Runtime/memory report,Hardware and environment identified,Yes
+A20,No-fitting attestation,Runner logs/counters,"0 optimizer steps, 0 backward, 0 fits",Yes
+A21,WP11 immutability,Hash comparison,No baseline or Phys change,Yes
+A22,Final status,START_HERE and attestation,Engineering ready for review; formal fit NO-GO,Yes
+A23,Phys-v2 adoption,Telemetry semantics and geometry provenance,Adopt only with evidence,Yes
+A24,Cold-primary proposed rules,Pre-registration and independent O/C,Review required before any fit,Yes

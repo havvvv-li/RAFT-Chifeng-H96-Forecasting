@@ -1,0 +1,17 @@
+{
+  "sha256": "14be1de388b999134197322b8c507e843774e679e5fc38272cc9ebb409796b3a",
+  "commit_sha256": "591a3901579080a0afbe8cae1493b9f72354e53354669ee411d717a30f54d2a4",
+  "queries": {
+    "Train": 24433,
+    "Ordinary Val": 68,
+    "Cold-Val": 3
+  },
+  "bank": 24433,
+  "seconds": 5408.9547909999965,
+  "bytes": 70769908,
+  "cuda_allocated": 1117426176,
+  "cuda_reserved": 1182793728,
+  "real_backward": 0,
+  "optimizer_updates": 0,
+  "final_test_access": 0
+}

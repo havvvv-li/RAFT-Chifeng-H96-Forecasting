@@ -1,0 +1,40 @@
+{
+  "reason": "WP11-RUN V1.1 checkpoint metadata recovery",
+  "time": "2026-11-23T09:37:00.261417+00:00",
+  "legacy_checkpoint_sha256": {
+    "O": "62aee1b9789c282469b451e408f2a08eb92702669ef0f77067b7b05f01aa54e5",
+    "C": "d412e5d6acfcf818391733340b9b5f8eb6782673156c75c13ca0fc7d2b4d6065",
+    "final": "dc9678fc41e950c6590f27f728188f2fb6785f22f946ac117d4d01e210a171f0"
+  },
+  "recovered_checkpoints": [
+    {
+      "slot": "O",
+      "epoch": 3,
+      "file_sha256": "b7abdc57bcaf72616c11543fe60bc1a870a0fe58b077e9f9f64bc30c95b0e367",
+      "weight_sha256": "ad929127bec5295519f4f319f64b02dd646ba794eb56efd8394bf7d93cadb614",
+      "ordinary_mse": 0.6275027394294739,
+      "cold_mse": 0.7391183376312256
+    },
+    {
+      "slot": "C",
+      "epoch": 4,
+      "file_sha256": "e54a91ffdcc0835563e576d679d4820c300fd47a3a2ab5603531dbbad92e07ae",
+      "weight_sha256": "f7784aee2467d2694d945a2297d2ac17ec6137e1d4fbb1223d10ad5cee5cea00",
+      "ordinary_mse": 0.6313226819038391,
+      "cold_mse": 0.7149829864501953
+    },
+    {
+      "slot": "final",
+      "epoch": 10,
+      "file_sha256": "b643ae580677c9fadff6a1c04fcb2e98934c9ec335e789b102eba4ec48218100",
+      "weight_sha256": "a31f4feaef166a390ebfe295354c719572abce0ea167e876eabc2de79f45f8b3",
+      "ordinary_mse": 0.6341441869735718,
+      "cold_mse": 0.7371098399162292
+    }
+  ],
+  "original_runner_sha256": "55eebf1fb14e6e77b6f6a3d16f260054383bf84858212b90bc38c1c2fc941c00",
+  "patched_runner_sha256": "681f43eee1c4eacf28236f87c81b38181c29c70d07424113d29013e37465e324",
+  "recovery_runner_sha256": "457f64943196066709d319d4c7b0aeab5435260fa79f9f299df4db59a10681b3",
+  "new_optimizer_updates": 0,
+  "timing": "Original start-to-stop; training-retrieval-only duration and process memory unrecorded"
+}

@@ -1,0 +1,12 @@
+feature,wind,pv,load,actual_support
+temperature,yes,yes,yes,hourly observed archive
+ground_wind,yes,no,no,ground speed only
+wind_direction_sin_cos,yes,no,no,one circular field
+diffuse_radiation,no,yes,no,diffuse only
+humidity,no,no,yes,hourly observed archive
+pressure_and_precipitation,no,no,no,audited but not used in initial target map
+calendar,yes,yes,yes,deterministic known
+continuous_temperature,yes,yes,yes,D7 with Train-only numerical thresholds
+cloud_and_total_radiation,no,no,no,absent
+NWP,no,no,no,no verifiable issue or release archive
+

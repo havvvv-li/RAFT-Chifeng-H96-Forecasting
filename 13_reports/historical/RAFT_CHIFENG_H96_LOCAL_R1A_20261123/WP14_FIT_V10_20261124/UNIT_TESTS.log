@@ -1,0 +1,15 @@
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+test_alignment_and_target_free (__main__.Checks) ... ok
+test_cache_reused (__main__.Checks) ... ok
+test_checkpoints_rng_and_inversion (__main__.Checks) ... ok
+test_heads_offset_and_receptive_fields (__main__.Checks) ... ok
+test_training_stays_no_go (__main__.Checks) ... ok
+test_upstream_three_scales (__main__.Checks) ... D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 42.240s
+
+OK

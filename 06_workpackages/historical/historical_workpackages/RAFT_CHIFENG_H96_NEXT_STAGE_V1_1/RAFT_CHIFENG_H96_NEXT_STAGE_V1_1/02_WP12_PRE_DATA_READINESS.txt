@@ -1,0 +1,15 @@
+# WP12-PRE：数据与接口准备（只读）
+
+授权：只允许开发域资产核验与接口准备。禁止拟合、梯度更新、正式训练、访问2022年12月Final Test、修改WP11基准/标签/切分/功率口径或GitHub远端。
+
+A. 气象资产：核验真实文件路径、来源、字段、单位、原生频率、时区、时间戳、缺失/重复、对齐；明确观测/再分析与NWP区别。若存在NWP，核验forecast issue time、lead time、valid time。风向sin/cos。1h保持到15min不代表15min独立观测。不得根据旧报告猜测字段。
+
+B. 封存边界：若全年度文件读取或哈希会触及12月封存数据，立即停止并要求开发期独立导出；不得以事后切片为由先读取全文件。
+
+C. H96接口：沿用WP8.1 Phys目标；Train 2022-01-01至09-20，Ordinary Val至11-27，Cold-Val 11-28至11-30，Final Test 12月封存。起报前一日23:45，L=720，H=96；Train监督Query与候选库stride=1；Key+Value完整落在Train；验证日级Query不变。归一化仅Train拟合。
+
+D. 基准身份：登记WP11 RAFT-Uni/Multi代码、权重、配置、指标和输出；不重跑已完成的原版消融。不得宣称存在已冻结的非检索H96直接预测器；发现其他预测代码只登记，不自动替换。
+
+交付：WP12_PRE_START_HERE.md、WEATHER_ASSET_IDENTITY.md、WEATHER_FIELD_TIME_AUDIT.csv、WEATHER_DEVELOPMENT_ONLY_MANIFEST.csv、NWP_ARCHIVE_AUDIT.md、H96_DATA_INTERFACE_AUDIT.md、WP11_BASELINE_IDENTITY.md、MISSING_ASSETS_AND_BLOCKERS.md、SHA256及ZIP。
+
+WP12-PRE不输出Power/Weather/Cold-state检索Strong/Conditional/Weak最终结论。最终状态：DATA_AND_INTERFACE_READINESS_COMPLETE / NO_FITTING / FINAL_TEST_SEALED。

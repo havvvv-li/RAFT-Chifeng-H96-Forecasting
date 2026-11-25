@@ -1,0 +1,7 @@
+﻿arm,domain,finite_normalized_mse,indices,data
+B0,Train,True,0|24432,Phys-v1.1-PVday0
+B0,Ordinary Val,True,24528|30960,Phys-v1.1-PVday0
+B1,Train,True,0|24432,Phys-v1.1-PVday0
+B1,Ordinary Val,True,24528|30960,Phys-v1.1-PVday0
+B2,Train,True,0|24432,Phys-v1.1-PVday0
+B2,Ordinary Val,True,24528|30960,Phys-v1.1-PVday0

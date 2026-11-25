@@ -1,0 +1,62 @@
+module,test,origin,status,seconds
+tests.test_additional_evidence,test_existing_labels_are_only_posthoc,WP8.1 or earlier,pass,0.007
+tests.test_additional_evidence,test_disallowed_cli_scope_does_not_create_output,WP8.1 or earlier,pass,6.272
+tests.test_additional_evidence,test_cuda_runner_end_to_end[Uni-Wind],WP8.1 or earlier,pass,14.154
+tests.test_additional_evidence,test_cuda_runner_end_to_end[Multi],WP8.1 or earlier,pass,0.629
+tests.test_additional_evidence,test_gpu_matches_cpu_non_tied_ranking,WP8.1 or earlier,pass,0.439
+tests.test_engineering,test_absolute_windows[96-2022-09-20T00:00],WP8.1 or earlier,pass,0.005
+tests.test_engineering,test_absolute_windows[192-2022-09-19T00:00],WP8.1 or earlier,pass,0.002
+tests.test_engineering,test_absolute_windows[336-2022-09-17T12:00],WP8.1 or earlier,pass,0.002
+tests.test_engineering,test_absolute_windows[720-2022-09-13T12:00],WP8.1 or earlier,pass,0.002
+tests.test_engineering,test_math_and_invalid_mask,WP8.1 or earlier,pass,0.013
+tests.test_engineering,test_full_reference_and_backward[96-1],WP8.1 or earlier,pass,0.066
+tests.test_engineering,test_full_reference_and_backward[96-3],WP8.1 or earlier,pass,0.061
+tests.test_engineering,test_full_reference_and_backward[192-1],WP8.1 or earlier,pass,0.055
+tests.test_engineering,test_full_reference_and_backward[192-3],WP8.1 or earlier,pass,0.087
+tests.test_engineering,test_full_reference_and_backward[336-1],WP8.1 or earlier,pass,0.065
+tests.test_engineering,test_full_reference_and_backward[336-3],WP8.1 or earlier,pass,0.154
+tests.test_engineering,test_full_reference_and_backward[720-1],WP8.1 or earlier,pass,0.123
+tests.test_engineering,test_full_reference_and_backward[720-3],WP8.1 or earlier,pass,0.349
+tests.test_engineering,test_constant_ties_and_offset,WP8.1 or earlier,pass,0.013
+tests.test_engineering,test_ablation_shapes[B],WP8.1 or earlier,pass,0.017
+tests.test_engineering,test_ablation_shapes[D],WP8.1 or earlier,pass,0.007
+tests.test_engineering,test_ablation_shapes[F],WP8.1 or earlier,pass,0.019
+tests.test_engineering,test_ablation_shapes[I],WP8.1 or earlier,pass,0.019
+tests.test_engineering,test_untrained_retrieval_and_control_interfaces,WP8.1 or earlier,pass,0.034
+tests.test_engineering,test_synthetic_runner[Uni-Wind],WP8.1 or earlier,pass,0.347
+tests.test_engineering,test_synthetic_runner[Multi],WP8.1 or earlier,pass,0.508
+tests.test_engineering,test_independent_checkpoints,WP8.1 or earlier,pass,0.147
+tests.test_engineering,test_gate_before_path_access,WP8.1 or earlier,pass,0.010
+tests.test_engineering,test_dual_registry_counts[True],WP8.1 or earlier,pass,0.005
+tests.test_engineering,test_dual_registry_counts[False],WP8.1 or earlier,pass,0.120
+tests.test_engineering,test_ties_and_scaler,WP8.1 or earlier,pass,0.059
+tests.test_wp8,test_signature_preflight_reads_only_release_artifacts,WP8.1 or earlier,pass,0.152
+tests.test_wp8,test_signed_or_unsigned_denial[tamper],WP8.1 or earlier,pass,0.012
+tests.test_wp8,test_signed_or_unsigned_denial[unknown_key],WP8.1 or earlier,pass,0.013
+tests.test_wp8,test_signed_or_unsigned_denial[expired],WP8.1 or earlier,pass,0.014
+tests.test_wp8,test_signed_or_unsigned_denial[extend_final],WP8.1 or earlier,pass,0.015
+tests.test_wp8,test_signed_or_unsigned_denial[duplicate],WP8.1 or earlier,pass,0.013
+tests.test_wp8,test_signed_or_unsigned_denial[wrong_config_hash],WP8.1 or earlier,pass,0.015
+tests.test_wp8,test_signed_or_unsigned_denial[unapproved_view],WP8.1 or earlier,pass,0.011
+tests.test_wp8,test_signed_or_unsigned_denial[revoked],WP8.1 or earlier,pass,0.012
+tests.test_wp8,test_signed_or_unsigned_denial[wrong_stage],WP8.1 or earlier,pass,0.014
+tests.test_wp8,test_unknown_grant_path_never_opened,WP8.1 or earlier,pass,0.001
+tests.test_wp8,test_r2_c_equals_finest_upstream_trajectory[1],WP8.1 or earlier,pass,0.020
+tests.test_wp8,test_r2_c_equals_finest_upstream_trajectory[3],WP8.1 or earlier,pass,0.036
+tests.test_wp8,test_registry_bounds_relative_to_configs,WP8.1 or earlier,pass,0.021
+tests.test_wp8,test_public_entry_stops_after_synthetic_preflight,WP8.1 or earlier,pass,0.079
+tests.test_wp8,test_cold_feedback_cannot_change_model_or_optimizer,WP8.1 or earlier,pass,0.472
+tests.test_wp8,test_csv_task_identity_against_planner_and_config,WP8.1 or earlier,pass,0.004
+tests.test_wp8_1,test_phys_rejects_invalid_bound_content[hash],WP8.1 or earlier,pass,0.040
+tests.test_wp8_1,test_phys_rejects_invalid_bound_content[time],WP8.1 or earlier,pass,0.055
+tests.test_wp8_1,test_phys_rejects_invalid_bound_content[night],WP8.1 or earlier,pass,0.044
+tests.test_wp8_1,test_real_gate_before_any_input_or_write,WP8.1 or earlier,pass,0.010
+tests.test_wp8_1,test_native_grant_cannot_read_or_route_into_phys,WP8.1 or earlier,pass,0.002
+tests.test_wp8_1,test_full_synthetic_formal_route_and_reservation,WP8.1 or earlier,pass,1.968
+tests.test_wp8_2,test_unsigned_payload_exact_and_other_stages_denied,WP8.2,pass,0.032
+tests.test_wp8_2,test_development_labels_keep_unknown_and_both_schemes_separate,WP8.2,pass,0.001
+tests.test_wp8_2,test_campaign_48_tasks_and_verified_restart,WP8.2,pass,3.581
+tests.test_wp8_2,test_campaign_stops_at_existing_unknown_or_failed_task[None],WP8.2,pass,0.055
+tests.test_wp8_2,test_campaign_stops_at_existing_unknown_or_failed_task[failed_requires_review],WP8.2,pass,0.158
+tests.test_wp8_2,test_campaign_stops_at_existing_unknown_or_failed_task[reserved],WP8.2,pass,0.059
+tests.test_wp8_2,test_release_denial_precedes_output,WP8.2,pass,0.012

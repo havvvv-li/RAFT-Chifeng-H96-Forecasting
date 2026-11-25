@@ -1,0 +1,37 @@
+{
+  "domain_scope": [
+    "Train",
+    "Ordinary Val"
+  ],
+  "file": "CHIFENG_TRAIN_ORDINARY_VAL_NATIVE.npz",
+  "producer_sha256_and_actual_match": "558b790a2bcd55ccc7151719022048b9a2f9c1f88ed1f4483d55f29b76b674fe",
+  "ordinary_identity_document_sha256": "ccde30f4bffef6acf85c34e60055d391fee0f08547bf480d2e33732b3f67a980",
+  "time_first": "2022-01-01T00:00",
+  "time_last": "2022-11-27T23:45",
+  "local_calendar": "Asia/Shanghai",
+  "timestamp_step_minutes": 15,
+  "source_time_storage": "ISO local date strings",
+  "checked_power_shape": [
+    331,
+    96,
+    3
+  ],
+  "source_channel_order": [
+    "Wind",
+    "PV",
+    "Load"
+  ],
+  "source_domain_day_counts": {
+    "Train": 263,
+    "Validation": 68
+  },
+  "checks": [
+    "upstream SHA256",
+    "timestamp full grid",
+    "frozen split positions",
+    "finite power"
+  ],
+  "cold_real_opened": false,
+  "final_test_read": false,
+  "real_fitting": false
+}

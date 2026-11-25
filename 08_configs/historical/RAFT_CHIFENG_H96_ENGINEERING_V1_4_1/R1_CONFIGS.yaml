@@ -1,0 +1,19 @@
+protocol: V1.4.1
+execution: PREPARATION_ONLY
+modes: [Uni-Wind, Uni-PV, Uni-Load, Multi]
+lengths: [96, 192, 336, 720]
+horizon: 96
+seeds: [0, 1, 2]
+stage_A_m: 20
+stage_B_ms: [1, 5, 10, 20]
+stage_B_reuse_m: 20
+identity: [mode, length, m, seed]
+loss: normalized_element_mean_mse
+optimizer: Adam
+learning_rate: 0.0001
+schedule: type1
+batch_size: 32
+epoch_cap: 10
+ordinary_patience: 10
+checkpoint_slots: [O, C, final]
+

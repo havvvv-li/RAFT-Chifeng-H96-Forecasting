@@ -1,0 +1,145 @@
+stage,mode,L,m,seed,track,action,condition
+R1-A,Uni-Wind,96,20,0,O/C,fit,fixed
+R1-A,Uni-Wind,96,20,1,O/C,fit,fixed
+R1-A,Uni-Wind,96,20,2,O/C,fit,fixed
+R1-A,Uni-Wind,192,20,0,O/C,fit,fixed
+R1-A,Uni-Wind,192,20,1,O/C,fit,fixed
+R1-A,Uni-Wind,192,20,2,O/C,fit,fixed
+R1-A,Uni-Wind,336,20,0,O/C,fit,fixed
+R1-A,Uni-Wind,336,20,1,O/C,fit,fixed
+R1-A,Uni-Wind,336,20,2,O/C,fit,fixed
+R1-A,Uni-Wind,720,20,0,O/C,fit,fixed
+R1-A,Uni-Wind,720,20,1,O/C,fit,fixed
+R1-A,Uni-Wind,720,20,2,O/C,fit,fixed
+R1-A,Uni-PV,96,20,0,O/C,fit,fixed
+R1-A,Uni-PV,96,20,1,O/C,fit,fixed
+R1-A,Uni-PV,96,20,2,O/C,fit,fixed
+R1-A,Uni-PV,192,20,0,O/C,fit,fixed
+R1-A,Uni-PV,192,20,1,O/C,fit,fixed
+R1-A,Uni-PV,192,20,2,O/C,fit,fixed
+R1-A,Uni-PV,336,20,0,O/C,fit,fixed
+R1-A,Uni-PV,336,20,1,O/C,fit,fixed
+R1-A,Uni-PV,336,20,2,O/C,fit,fixed
+R1-A,Uni-PV,720,20,0,O/C,fit,fixed
+R1-A,Uni-PV,720,20,1,O/C,fit,fixed
+R1-A,Uni-PV,720,20,2,O/C,fit,fixed
+R1-A,Uni-Load,96,20,0,O/C,fit,fixed
+R1-A,Uni-Load,96,20,1,O/C,fit,fixed
+R1-A,Uni-Load,96,20,2,O/C,fit,fixed
+R1-A,Uni-Load,192,20,0,O/C,fit,fixed
+R1-A,Uni-Load,192,20,1,O/C,fit,fixed
+R1-A,Uni-Load,192,20,2,O/C,fit,fixed
+R1-A,Uni-Load,336,20,0,O/C,fit,fixed
+R1-A,Uni-Load,336,20,1,O/C,fit,fixed
+R1-A,Uni-Load,336,20,2,O/C,fit,fixed
+R1-A,Uni-Load,720,20,0,O/C,fit,fixed
+R1-A,Uni-Load,720,20,1,O/C,fit,fixed
+R1-A,Uni-Load,720,20,2,O/C,fit,fixed
+R1-A,Multi,96,20,0,O/C,fit,fixed
+R1-A,Multi,96,20,1,O/C,fit,fixed
+R1-A,Multi,96,20,2,O/C,fit,fixed
+R1-A,Multi,192,20,0,O/C,fit,fixed
+R1-A,Multi,192,20,1,O/C,fit,fixed
+R1-A,Multi,192,20,2,O/C,fit,fixed
+R1-A,Multi,336,20,0,O/C,fit,fixed
+R1-A,Multi,336,20,1,O/C,fit,fixed
+R1-A,Multi,336,20,2,O/C,fit,fixed
+R1-A,Multi,720,20,0,O/C,fit,fixed
+R1-A,Multi,720,20,1,O/C,fit,fixed
+R1-A,Multi,720,20,2,O/C,fit,fixed
+R1-B,Uni-Wind,L_O,1,0,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_O,1,1,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_O,1,2,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_O,5,0,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_O,5,1,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_O,5,2,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_O,10,0,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_O,10,1,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_O,10,2,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_O,20,0,O,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_O,20,1,O,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_O,20,2,O,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_C,1,0,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_C,1,1,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_C,1,2,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_C,5,0,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_C,5,1,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_C,5,2,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_C,10,0,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_C,10,1,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_C,10,2,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_C,20,0,C,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_C,20,1,C,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Uni-Wind,L_C,20,2,C,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_O,1,0,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_O,1,1,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_O,1,2,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_O,5,0,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_O,5,1,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_O,5,2,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_O,10,0,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_O,10,1,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_O,10,2,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_O,20,0,O,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_O,20,1,O,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_O,20,2,O,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_C,1,0,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_C,1,1,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_C,1,2,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_C,5,0,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_C,5,1,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_C,5,2,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_C,10,0,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_C,10,1,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_C,10,2,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_C,20,0,C,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_C,20,1,C,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Uni-PV,L_C,20,2,C,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_O,1,0,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_O,1,1,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_O,1,2,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_O,5,0,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_O,5,1,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_O,5,2,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_O,10,0,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_O,10,1,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_O,10,2,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_O,20,0,O,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_O,20,1,O,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_O,20,2,O,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_C,1,0,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_C,1,1,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_C,1,2,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_C,5,0,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_C,5,1,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_C,5,2,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_C,10,0,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_C,10,1,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_C,10,2,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_C,20,0,C,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_C,20,1,C,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Uni-Load,L_C,20,2,C,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Multi,L_O,1,0,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_O,1,1,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_O,1,2,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_O,5,0,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_O,5,1,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_O,5,2,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_O,10,0,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_O,10,1,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_O,10,2,O,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_O,20,0,O,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Multi,L_O,20,1,O,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Multi,L_O,20,2,O,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Multi,L_C,1,0,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_C,1,1,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_C,1,2,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_C,5,0,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_C,5,1,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_C,5,2,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_C,10,0,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_C,10,1,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_C,10,2,C,conditional_fit,"dedupe mode,L,m,seed"
+R1-B,Multi,L_C,20,0,C,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Multi,L_C,20,1,C,reuse_R1-A,"dedupe mode,L,m,seed"
+R1-B,Multi,L_C,20,2,C,reuse_R1-A,"dedupe mode,L,m,seed"

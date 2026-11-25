@@ -1,0 +1,60 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "torch": "2.2.2+cu121",
+  "cuda": "12.1",
+  "cudnn": 8801,
+  "measurements": {
+    "E1": {
+      "step_seconds": 0.09546295000473037,
+      "updates": 10,
+      "warmup": 2,
+      "validation_71_seconds": 0.20105539995711297,
+      "checkpoint_io_seconds": 0.1681730000418611,
+      "checkpoint_bytes": 785141,
+      "allocated": 234864640,
+      "reserved": 427819008,
+      "rss": 2604187648,
+      "parameters": 28884,
+      "active_parameters": 12459
+    },
+    "E2": {
+      "step_seconds": 0.09356346999993548,
+      "updates": 10,
+      "warmup": 2,
+      "validation_71_seconds": 0.181054100045003,
+      "checkpoint_io_seconds": 0.1385020000161603,
+      "checkpoint_bytes": 766425,
+      "allocated": 234758144,
+      "reserved": 427819008,
+      "rss": 2605969408,
+      "parameters": 28416,
+      "active_parameters": 11991
+    },
+    "E3": {
+      "step_seconds": 0.0867465200019069,
+      "updates": 10,
+      "warmup": 2,
+      "validation_71_seconds": 0.18410960002802312,
+      "checkpoint_io_seconds": 0.18211649998556823,
+      "checkpoint_bytes": 766425,
+      "allocated": 234758144,
+      "reserved": 427819008,
+      "rss": 2606112768,
+      "parameters": 28416,
+      "active_parameters": 11991
+    },
+    "E4": {
+      "step_seconds": 0.08593517999979668,
+      "updates": 10,
+      "warmup": 2,
+      "validation_71_seconds": 0.19077079999260604,
+      "checkpoint_io_seconds": 0.15896940004313365,
+      "checkpoint_bytes": 766425,
+      "allocated": 234794496,
+      "reserved": 427819008,
+      "rss": 2606112768,
+      "parameters": 28416,
+      "active_parameters": 11991
+    }
+  }
+}

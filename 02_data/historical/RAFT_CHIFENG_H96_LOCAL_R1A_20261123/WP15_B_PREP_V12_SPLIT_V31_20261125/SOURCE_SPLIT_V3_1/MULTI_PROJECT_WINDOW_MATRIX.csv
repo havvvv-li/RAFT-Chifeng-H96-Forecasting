@@ -1,0 +1,31 @@
+﻿model,history_steps,horizon_steps,split,calendar_targets,legal_windows,verified_value_windows,sealed_geometry_only_windows,excluded_windows,first_legal_target,last_legal_target,target_crosses_partition,history_available_as_of,train_only_stride1_bank
+PRDFA-CfN,168,96,Train,344,342,342,0,2,2022-01-03,2022-12-10,False,calendar_as_of_rule; actual publication latency not certified,
+PRDFA-CfN,168,96,Val,7,7,7,0,0,2022-12-13,2022-12-19,False,calendar_as_of_rule; actual publication latency not certified,
+PRDFA-CfN,168,96,Cold-Val,5,5,5,0,0,2022-12-13,2022-12-17,False,calendar_as_of_rule; actual publication latency not certified,
+PRDFA-CfN,168,96,Test,12,12,0,12,0,2022-12-20,2022-12-31,False,calendar_as_of_rule; actual publication latency not certified,
+PRDFA-CfN,168,96,Cold-Test,3,3,0,3,0,2022-12-20,2022-12-22,False,calendar_as_of_rule; actual publication latency not certified,
+RAFT,96,96,Train,344,343,343,0,1,2022-01-02,2022-12-10,False,calendar_as_of_rule; actual publication latency not certified,32833
+RAFT,96,96,Val,7,7,7,0,0,2022-12-13,2022-12-19,False,calendar_as_of_rule; actual publication latency not certified,
+RAFT,96,96,Cold-Val,5,5,5,0,0,2022-12-13,2022-12-17,False,calendar_as_of_rule; actual publication latency not certified,
+RAFT,96,96,Test,12,12,0,12,0,2022-12-20,2022-12-31,False,calendar_as_of_rule; actual publication latency not certified,
+RAFT,96,96,Cold-Test,3,3,0,3,0,2022-12-20,2022-12-22,False,calendar_as_of_rule; actual publication latency not certified,
+RAFT,192,96,Train,344,342,342,0,2,2022-01-03,2022-12-10,False,calendar_as_of_rule; actual publication latency not certified,32737
+RAFT,192,96,Val,7,7,7,0,0,2022-12-13,2022-12-19,False,calendar_as_of_rule; actual publication latency not certified,
+RAFT,192,96,Cold-Val,5,5,5,0,0,2022-12-13,2022-12-17,False,calendar_as_of_rule; actual publication latency not certified,
+RAFT,192,96,Test,12,12,0,12,0,2022-12-20,2022-12-31,False,calendar_as_of_rule; actual publication latency not certified,
+RAFT,192,96,Cold-Test,3,3,0,3,0,2022-12-20,2022-12-22,False,calendar_as_of_rule; actual publication latency not certified,
+RAFT,336,96,Train,344,340,340,0,4,2022-01-05,2022-12-10,False,calendar_as_of_rule; actual publication latency not certified,32593
+RAFT,336,96,Val,7,7,7,0,0,2022-12-13,2022-12-19,False,calendar_as_of_rule; actual publication latency not certified,
+RAFT,336,96,Cold-Val,5,5,5,0,0,2022-12-13,2022-12-17,False,calendar_as_of_rule; actual publication latency not certified,
+RAFT,336,96,Test,12,12,0,12,0,2022-12-20,2022-12-31,False,calendar_as_of_rule; actual publication latency not certified,
+RAFT,336,96,Cold-Test,3,3,0,3,0,2022-12-20,2022-12-22,False,calendar_as_of_rule; actual publication latency not certified,
+RAFT,720,96,Train,344,336,336,0,8,2022-01-09,2022-12-10,False,calendar_as_of_rule; actual publication latency not certified,32209
+RAFT,720,96,Val,7,7,7,0,0,2022-12-13,2022-12-19,False,calendar_as_of_rule; actual publication latency not certified,
+RAFT,720,96,Cold-Val,5,5,5,0,0,2022-12-13,2022-12-17,False,calendar_as_of_rule; actual publication latency not certified,
+RAFT,720,96,Test,12,12,0,12,0,2022-12-20,2022-12-31,False,calendar_as_of_rule; actual publication latency not certified,
+RAFT,720,96,Cold-Test,3,3,0,3,0,2022-12-20,2022-12-22,False,calendar_as_of_rule; actual publication latency not certified,
+A3,,,Train,344,UNKNOWN_NO_FROZEN_CHIFENG_A3_CONTRACT,,,,,,,UNVERIFIED,
+A3,,,Val,7,UNKNOWN_NO_FROZEN_CHIFENG_A3_CONTRACT,,,,,,,UNVERIFIED,
+A3,,,Cold-Val,5,UNKNOWN_NO_FROZEN_CHIFENG_A3_CONTRACT,,,,,,,UNVERIFIED,
+A3,,,Test,12,UNKNOWN_NO_FROZEN_CHIFENG_A3_CONTRACT,,,,,,,UNVERIFIED,
+A3,,,Cold-Test,3,UNKNOWN_NO_FROZEN_CHIFENG_A3_CONTRACT,,,,,,,UNVERIFIED,

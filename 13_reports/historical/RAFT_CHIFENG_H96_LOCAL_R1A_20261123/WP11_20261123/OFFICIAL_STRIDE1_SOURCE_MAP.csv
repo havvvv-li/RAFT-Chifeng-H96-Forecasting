@@ -1,0 +1,16 @@
+mechanism,source_pinned_commit,lines,WP11
+Dataset start returned as index,data_provider/data_loader.py,289-300,StrideWindows returns raw start without renumbering
+Query and future Value,data_provider/data_loader.py,290-298,Query [i i+720) and future target [i+720 i+816); upstream trailing pred_len extracted
+Dataset length,data_provider/data_loader.py,302-303,N-L-H+1
+Train shuffle and no dropping,data_provider/data_factory.py,17-19 and 38-42,DataLoader shuffle with batch32 no tail drop
+Train forwards raw index,exp/exp_long_term_forecasting.py,110-130,Prepared raw index goes directly to pinned retrieve
+Candidate ordering and Value tail,layers/Retrieval.py,39-58,Train view order matches Dataset rows; trailing H is Value
+Train retrieval mode,layers/Retrieval.py,159-173 and models/RAFT.py 55-63,Train mask on; held-out mask off
+Scale and Offset,layers/Retrieval.py,60-84,Pinned decompose_mg retained
+All-candidate block scoring,layers/Retrieval.py,86-107,Pinned Pearson across every candidate
+Mask and saturation,layers/Retrieval.py,109-134,All start pairs audited using literal clip and scatter
+Top-m and weighted aggregation,layers/Retrieval.py,136-154,Pinned dense ranking softmax and Value bmm
+CLI defaults,run.py,100-106,WP11 LR candidate matrix fixed separately
+Type1 epoch placement,exp/exp_long_term_forecasting.py,163-170,Epoch-end placement
+Type1 LR formula,utils/tools.py,12-26,Initial lr times 0.5 to epoch-minus-one
+

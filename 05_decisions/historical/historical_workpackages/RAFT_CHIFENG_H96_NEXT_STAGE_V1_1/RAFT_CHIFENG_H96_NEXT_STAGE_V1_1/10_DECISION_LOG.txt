@@ -1,0 +1,14 @@
+# V1.1决策记录
+D01：当前已核验H96模型为RAFT-Uni/RAFT-Multi，Power-only输入；未证明存在已冻结的非检索H96直接预测器。
+D02：原WP12完整检索审计拆分为WP12-PRE和WP16。
+D03：WP12-PRE只核验数据、时间、接口、NWP身份、Final Test隔离和WP11基准身份，不作最终多视角检索结论。
+D04：WP13不另建小型TCN，沿用当前RAFT结构，在预测端增加统一外生信息残差分支。
+D05：WP13 I0必须严格退化为冻结RAFT；I1=P+C；I2=P+C+W_hist；I3=P+C+W_hist+W_future^oracle。
+D06：WP13固定Power-only检索排序、Key、Value、Top-m、原版尺度和候选库；天气条件化检索属于WP14。
+D07：WP14研究多视角天气检索、目标专属检索和目标专属预测头。
+D08：原版{1,2,4}为池化倍率；新过程跨度候选6h/24h/72h，168h可选。
+D09：WP15研究可靠性门控、拒绝/降权、全局回退和连续低温状态。
+D10：WP16在WP13—WP15完成后开展完整检索审计与消融。
+D11：WP14/WP15工程准备可并行，正式训练逐阶段另行批准。
+D12：ECF-B2/GB只作事后评价；Oracle不等同NWP；Cold-Val三天属于一个连续过程。
+D13：Final Test 2022年12月严格SEALED。

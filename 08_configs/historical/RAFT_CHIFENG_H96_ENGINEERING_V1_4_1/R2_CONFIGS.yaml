@@ -1,0 +1,15 @@
+protocol: V1.4.1
+execution: PREPARATION_ONLY
+fit_only: [B, D, F, I]
+variants:
+  A: {action: reuse_R1}
+  B: {action: fit, retrieval: false}
+  C: {action: deterministic, status: reference_period_policy_pending, interface: per_period_direct_retrieval}
+  D: {action: fit, periods: [1]}
+  F: {action: fit, offset: false}
+  H: {action: reuse_R1}
+  I: {action: fit, fusion: additive}
+negative_controls: [random, mismatch]
+negative_controls_execution: interface_only
+deduplicate_by: [mode, length, m]
+

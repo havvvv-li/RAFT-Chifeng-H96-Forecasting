@@ -1,0 +1,366 @@
+﻿date,old_partition,new_partition,new_role,old_ordinary_development_touched,final_test_still_sealed
+2022-01-01,Train,TRAIN,TRAIN,False,False
+2022-01-02,Train,TRAIN,TRAIN,False,False
+2022-01-03,Train,TRAIN,TRAIN,False,False
+2022-01-04,Train,TRAIN,TRAIN,False,False
+2022-01-05,Train,TRAIN,TRAIN,False,False
+2022-01-06,Train,TRAIN,TRAIN,False,False
+2022-01-07,Train,TRAIN,TRAIN,False,False
+2022-01-08,Train,TRAIN,TRAIN,False,False
+2022-01-09,Train,TRAIN,TRAIN,False,False
+2022-01-10,Train,TRAIN,TRAIN,False,False
+2022-01-11,Train,TRAIN,TRAIN,False,False
+2022-01-12,Train,TRAIN,TRAIN,False,False
+2022-01-13,Train,TRAIN,TRAIN,False,False
+2022-01-14,Train,TRAIN,TRAIN,False,False
+2022-01-15,Train,TRAIN,TRAIN,False,False
+2022-01-16,Train,TRAIN,TRAIN,False,False
+2022-01-17,Train,TRAIN,TRAIN,False,False
+2022-01-18,Train,TRAIN,TRAIN,False,False
+2022-01-19,Train,TRAIN,TRAIN,False,False
+2022-01-20,Train,TRAIN,TRAIN,False,False
+2022-01-21,Train,TRAIN,TRAIN,False,False
+2022-01-22,Train,TRAIN,TRAIN,False,False
+2022-01-23,Train,TRAIN,TRAIN,False,False
+2022-01-24,Train,TRAIN,TRAIN,False,False
+2022-01-25,Train,TRAIN,TRAIN,False,False
+2022-01-26,Train,TRAIN,TRAIN,False,False
+2022-01-27,Train,TRAIN,TRAIN,False,False
+2022-01-28,Train,TRAIN,TRAIN,False,False
+2022-01-29,Train,TRAIN,TRAIN,False,False
+2022-01-30,Train,TRAIN,TRAIN,False,False
+2022-01-31,Train,TRAIN,TRAIN,False,False
+2022-02-01,Train,TRAIN,TRAIN,False,False
+2022-02-02,Train,TRAIN,TRAIN,False,False
+2022-02-03,Train,TRAIN,TRAIN,False,False
+2022-02-04,Train,TRAIN,TRAIN,False,False
+2022-02-05,Train,TRAIN,TRAIN,False,False
+2022-02-06,Train,TRAIN,TRAIN,False,False
+2022-02-07,Train,TRAIN,TRAIN,False,False
+2022-02-08,Train,TRAIN,TRAIN,False,False
+2022-02-09,Train,TRAIN,TRAIN,False,False
+2022-02-10,Train,TRAIN,TRAIN,False,False
+2022-02-11,Train,TRAIN,TRAIN,False,False
+2022-02-12,Train,TRAIN,TRAIN,False,False
+2022-02-13,Train,TRAIN,TRAIN,False,False
+2022-02-14,Train,TRAIN,TRAIN,False,False
+2022-02-15,Train,TRAIN,TRAIN,False,False
+2022-02-16,Train,TRAIN,TRAIN,False,False
+2022-02-17,Train,TRAIN,TRAIN,False,False
+2022-02-18,Train,TRAIN,TRAIN,False,False
+2022-02-19,Train,TRAIN,TRAIN,False,False
+2022-02-20,Train,TRAIN,TRAIN,False,False
+2022-02-21,Train,TRAIN,TRAIN,False,False
+2022-02-22,Train,TRAIN,TRAIN,False,False
+2022-02-23,Train,TRAIN,TRAIN,False,False
+2022-02-24,Train,TRAIN,TRAIN,False,False
+2022-02-25,Train,TRAIN,TRAIN,False,False
+2022-02-26,Train,TRAIN,TRAIN,False,False
+2022-02-27,Train,TRAIN,TRAIN,False,False
+2022-02-28,Train,TRAIN,TRAIN,False,False
+2022-03-01,Train,TRAIN,TRAIN,False,False
+2022-03-02,Train,TRAIN,TRAIN,False,False
+2022-03-03,Train,TRAIN,TRAIN,False,False
+2022-03-04,Train,TRAIN,TRAIN,False,False
+2022-03-05,Train,TRAIN,TRAIN,False,False
+2022-03-06,Train,TRAIN,TRAIN,False,False
+2022-03-07,Train,TRAIN,TRAIN,False,False
+2022-03-08,Train,TRAIN,TRAIN,False,False
+2022-03-09,Train,TRAIN,TRAIN,False,False
+2022-03-10,Train,TRAIN,TRAIN,False,False
+2022-03-11,Train,TRAIN,TRAIN,False,False
+2022-03-12,Train,TRAIN,TRAIN,False,False
+2022-03-13,Train,TRAIN,TRAIN,False,False
+2022-03-14,Train,TRAIN,TRAIN,False,False
+2022-03-15,Train,TRAIN,TRAIN,False,False
+2022-03-16,Train,TRAIN,TRAIN,False,False
+2022-03-17,Train,TRAIN,TRAIN,False,False
+2022-03-18,Train,TRAIN,TRAIN,False,False
+2022-03-19,Train,TRAIN,TRAIN,False,False
+2022-03-20,Train,TRAIN,TRAIN,False,False
+2022-03-21,Train,TRAIN,TRAIN,False,False
+2022-03-22,Train,TRAIN,TRAIN,False,False
+2022-03-23,Train,TRAIN,TRAIN,False,False
+2022-03-24,Train,TRAIN,TRAIN,False,False
+2022-03-25,Train,TRAIN,TRAIN,False,False
+2022-03-26,Train,TRAIN,TRAIN,False,False
+2022-03-27,Train,TRAIN,TRAIN,False,False
+2022-03-28,Train,TRAIN,TRAIN,False,False
+2022-03-29,Train,TRAIN,TRAIN,False,False
+2022-03-30,Train,TRAIN,TRAIN,False,False
+2022-03-31,Train,TRAIN,TRAIN,False,False
+2022-04-01,Train,TRAIN,TRAIN,False,False
+2022-04-02,Train,TRAIN,TRAIN,False,False
+2022-04-03,Train,TRAIN,TRAIN,False,False
+2022-04-04,Train,TRAIN,TRAIN,False,False
+2022-04-05,Train,TRAIN,TRAIN,False,False
+2022-04-06,Train,TRAIN,TRAIN,False,False
+2022-04-07,Train,TRAIN,TRAIN,False,False
+2022-04-08,Train,TRAIN,TRAIN,False,False
+2022-04-09,Train,TRAIN,TRAIN,False,False
+2022-04-10,Train,TRAIN,TRAIN,False,False
+2022-04-11,Train,TRAIN,TRAIN,False,False
+2022-04-12,Train,TRAIN,TRAIN,False,False
+2022-04-13,Train,TRAIN,TRAIN,False,False
+2022-04-14,Train,TRAIN,TRAIN,False,False
+2022-04-15,Train,TRAIN,TRAIN,False,False
+2022-04-16,Train,TRAIN,TRAIN,False,False
+2022-04-17,Train,TRAIN,TRAIN,False,False
+2022-04-18,Train,TRAIN,TRAIN,False,False
+2022-04-19,Train,TRAIN,TRAIN,False,False
+2022-04-20,Train,TRAIN,TRAIN,False,False
+2022-04-21,Train,TRAIN,TRAIN,False,False
+2022-04-22,Train,TRAIN,TRAIN,False,False
+2022-04-23,Train,TRAIN,TRAIN,False,False
+2022-04-24,Train,TRAIN,TRAIN,False,False
+2022-04-25,Train,TRAIN,TRAIN,False,False
+2022-04-26,Train,TRAIN,TRAIN,False,False
+2022-04-27,Train,TRAIN,TRAIN,False,False
+2022-04-28,Train,TRAIN,TRAIN,False,False
+2022-04-29,Train,TRAIN,TRAIN,False,False
+2022-04-30,Train,TRAIN,TRAIN,False,False
+2022-05-01,Train,TRAIN,TRAIN,False,False
+2022-05-02,Train,TRAIN,TRAIN,False,False
+2022-05-03,Train,TRAIN,TRAIN,False,False
+2022-05-04,Train,TRAIN,TRAIN,False,False
+2022-05-05,Train,TRAIN,TRAIN,False,False
+2022-05-06,Train,TRAIN,TRAIN,False,False
+2022-05-07,Train,TRAIN,TRAIN,False,False
+2022-05-08,Train,TRAIN,TRAIN,False,False
+2022-05-09,Train,TRAIN,TRAIN,False,False
+2022-05-10,Train,TRAIN,TRAIN,False,False
+2022-05-11,Train,TRAIN,TRAIN,False,False
+2022-05-12,Train,TRAIN,TRAIN,False,False
+2022-05-13,Train,TRAIN,TRAIN,False,False
+2022-05-14,Train,TRAIN,TRAIN,False,False
+2022-05-15,Train,TRAIN,TRAIN,False,False
+2022-05-16,Train,TRAIN,TRAIN,False,False
+2022-05-17,Train,TRAIN,TRAIN,False,False
+2022-05-18,Train,TRAIN,TRAIN,False,False
+2022-05-19,Train,TRAIN,TRAIN,False,False
+2022-05-20,Train,TRAIN,TRAIN,False,False
+2022-05-21,Train,TRAIN,TRAIN,False,False
+2022-05-22,Train,TRAIN,TRAIN,False,False
+2022-05-23,Train,TRAIN,TRAIN,False,False
+2022-05-24,Train,TRAIN,TRAIN,False,False
+2022-05-25,Train,TRAIN,TRAIN,False,False
+2022-05-26,Train,TRAIN,TRAIN,False,False
+2022-05-27,Train,TRAIN,TRAIN,False,False
+2022-05-28,Train,TRAIN,TRAIN,False,False
+2022-05-29,Train,TRAIN,TRAIN,False,False
+2022-05-30,Train,TRAIN,TRAIN,False,False
+2022-05-31,Train,TRAIN,TRAIN,False,False
+2022-06-01,Train,TRAIN,TRAIN,False,False
+2022-06-02,Train,TRAIN,TRAIN,False,False
+2022-06-03,Train,TRAIN,TRAIN,False,False
+2022-06-04,Train,TRAIN,TRAIN,False,False
+2022-06-05,Train,TRAIN,TRAIN,False,False
+2022-06-06,Train,TRAIN,TRAIN,False,False
+2022-06-07,Train,TRAIN,TRAIN,False,False
+2022-06-08,Train,TRAIN,TRAIN,False,False
+2022-06-09,Train,TRAIN,TRAIN,False,False
+2022-06-10,Train,TRAIN,TRAIN,False,False
+2022-06-11,Train,TRAIN,TRAIN,False,False
+2022-06-12,Train,TRAIN,TRAIN,False,False
+2022-06-13,Train,TRAIN,TRAIN,False,False
+2022-06-14,Train,TRAIN,TRAIN,False,False
+2022-06-15,Train,TRAIN,TRAIN,False,False
+2022-06-16,Train,TRAIN,TRAIN,False,False
+2022-06-17,Train,TRAIN,TRAIN,False,False
+2022-06-18,Train,TRAIN,TRAIN,False,False
+2022-06-19,Train,TRAIN,TRAIN,False,False
+2022-06-20,Train,TRAIN,TRAIN,False,False
+2022-06-21,Train,TRAIN,TRAIN,False,False
+2022-06-22,Train,TRAIN,TRAIN,False,False
+2022-06-23,Train,TRAIN,TRAIN,False,False
+2022-06-24,Train,TRAIN,TRAIN,False,False
+2022-06-25,Train,TRAIN,TRAIN,False,False
+2022-06-26,Train,TRAIN,TRAIN,False,False
+2022-06-27,Train,TRAIN,TRAIN,False,False
+2022-06-28,Train,TRAIN,TRAIN,False,False
+2022-06-29,Train,TRAIN,TRAIN,False,False
+2022-06-30,Train,TRAIN,TRAIN,False,False
+2022-07-01,Train,TRAIN,TRAIN,False,False
+2022-07-02,Train,TRAIN,TRAIN,False,False
+2022-07-03,Train,TRAIN,TRAIN,False,False
+2022-07-04,Train,TRAIN,TRAIN,False,False
+2022-07-05,Train,TRAIN,TRAIN,False,False
+2022-07-06,Train,TRAIN,TRAIN,False,False
+2022-07-07,Train,TRAIN,TRAIN,False,False
+2022-07-08,Train,TRAIN,TRAIN,False,False
+2022-07-09,Train,TRAIN,TRAIN,False,False
+2022-07-10,Train,TRAIN,TRAIN,False,False
+2022-07-11,Train,TRAIN,TRAIN,False,False
+2022-07-12,Train,TRAIN,TRAIN,False,False
+2022-07-13,Train,TRAIN,TRAIN,False,False
+2022-07-14,Train,TRAIN,TRAIN,False,False
+2022-07-15,Train,TRAIN,TRAIN,False,False
+2022-07-16,Train,TRAIN,TRAIN,False,False
+2022-07-17,Train,TRAIN,TRAIN,False,False
+2022-07-18,Train,TRAIN,TRAIN,False,False
+2022-07-19,Train,TRAIN,TRAIN,False,False
+2022-07-20,Train,TRAIN,TRAIN,False,False
+2022-07-21,Train,TRAIN,TRAIN,False,False
+2022-07-22,Train,TRAIN,TRAIN,False,False
+2022-07-23,Train,TRAIN,TRAIN,False,False
+2022-07-24,Train,TRAIN,TRAIN,False,False
+2022-07-25,Train,TRAIN,TRAIN,False,False
+2022-07-26,Train,TRAIN,TRAIN,False,False
+2022-07-27,Train,TRAIN,TRAIN,False,False
+2022-07-28,Train,TRAIN,TRAIN,False,False
+2022-07-29,Train,TRAIN,TRAIN,False,False
+2022-07-30,Train,TRAIN,TRAIN,False,False
+2022-07-31,Train,TRAIN,TRAIN,False,False
+2022-08-01,Train,TRAIN,TRAIN,False,False
+2022-08-02,Train,TRAIN,TRAIN,False,False
+2022-08-03,Train,TRAIN,TRAIN,False,False
+2022-08-04,Train,TRAIN,TRAIN,False,False
+2022-08-05,Train,TRAIN,TRAIN,False,False
+2022-08-06,Train,TRAIN,TRAIN,False,False
+2022-08-07,Train,TRAIN,TRAIN,False,False
+2022-08-08,Train,TRAIN,TRAIN,False,False
+2022-08-09,Train,TRAIN,TRAIN,False,False
+2022-08-10,Train,TRAIN,TRAIN,False,False
+2022-08-11,Train,TRAIN,TRAIN,False,False
+2022-08-12,Train,TRAIN,TRAIN,False,False
+2022-08-13,Train,TRAIN,TRAIN,False,False
+2022-08-14,Train,TRAIN,TRAIN,False,False
+2022-08-15,Train,TRAIN,TRAIN,False,False
+2022-08-16,Train,TRAIN,TRAIN,False,False
+2022-08-17,Train,TRAIN,TRAIN,False,False
+2022-08-18,Train,TRAIN,TRAIN,False,False
+2022-08-19,Train,TRAIN,TRAIN,False,False
+2022-08-20,Train,TRAIN,TRAIN,False,False
+2022-08-21,Train,TRAIN,TRAIN,False,False
+2022-08-22,Train,TRAIN,TRAIN,False,False
+2022-08-23,Train,TRAIN,TRAIN,False,False
+2022-08-24,Train,TRAIN,TRAIN,False,False
+2022-08-25,Train,TRAIN,TRAIN,False,False
+2022-08-26,Train,TRAIN,TRAIN,False,False
+2022-08-27,Train,TRAIN,TRAIN,False,False
+2022-08-28,Train,TRAIN,TRAIN,False,False
+2022-08-29,Train,TRAIN,TRAIN,False,False
+2022-08-30,Train,TRAIN,TRAIN,False,False
+2022-08-31,Train,TRAIN,TRAIN,False,False
+2022-09-01,Train,TRAIN,TRAIN,False,False
+2022-09-02,Train,TRAIN,TRAIN,False,False
+2022-09-03,Train,TRAIN,TRAIN,False,False
+2022-09-04,Train,TRAIN,TRAIN,False,False
+2022-09-05,Train,TRAIN,TRAIN,False,False
+2022-09-06,Train,TRAIN,TRAIN,False,False
+2022-09-07,Train,TRAIN,TRAIN,False,False
+2022-09-08,Train,TRAIN,TRAIN,False,False
+2022-09-09,Train,TRAIN,TRAIN,False,False
+2022-09-10,Train,TRAIN,TRAIN,False,False
+2022-09-11,Train,TRAIN,TRAIN,False,False
+2022-09-12,Train,TRAIN,TRAIN,False,False
+2022-09-13,Train,TRAIN,TRAIN,False,False
+2022-09-14,Train,TRAIN,TRAIN,False,False
+2022-09-15,Train,TRAIN,TRAIN,False,False
+2022-09-16,Train,TRAIN,TRAIN,False,False
+2022-09-17,Train,TRAIN,TRAIN,False,False
+2022-09-18,Train,TRAIN,TRAIN,False,False
+2022-09-19,Train,TRAIN,TRAIN,False,False
+2022-09-20,Train,TRAIN,TRAIN,False,False
+2022-09-21,Ordinary Val,TRAIN,TRAIN,True,False
+2022-09-22,Ordinary Val,TRAIN,TRAIN,True,False
+2022-09-23,Ordinary Val,TRAIN,TRAIN,True,False
+2022-09-24,Ordinary Val,TRAIN,TRAIN,True,False
+2022-09-25,Ordinary Val,TRAIN,TRAIN,True,False
+2022-09-26,Ordinary Val,TRAIN,TRAIN,True,False
+2022-09-27,Ordinary Val,TRAIN,TRAIN,True,False
+2022-09-28,Ordinary Val,TRAIN,TRAIN,True,False
+2022-09-29,Ordinary Val,TRAIN,TRAIN,True,False
+2022-09-30,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-01,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-02,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-03,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-04,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-05,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-06,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-07,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-08,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-09,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-10,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-11,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-12,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-13,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-14,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-15,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-16,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-17,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-18,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-19,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-20,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-21,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-22,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-23,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-24,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-25,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-26,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-27,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-28,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-29,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-30,Ordinary Val,TRAIN,TRAIN,True,False
+2022-10-31,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-01,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-02,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-03,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-04,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-05,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-06,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-07,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-08,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-09,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-10,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-11,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-12,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-13,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-14,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-15,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-16,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-17,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-18,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-19,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-20,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-21,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-22,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-23,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-24,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-25,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-26,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-27,Ordinary Val,TRAIN,TRAIN,True,False
+2022-11-28,Cold-Val,TRAIN,TRAIN,False,False
+2022-11-29,Cold-Val,TRAIN,TRAIN,False,False
+2022-11-30,Cold-Val,TRAIN,TRAIN,False,False
+2022-12-01,Final Test,TRAIN,TRAIN,False,False
+2022-12-02,Final Test,TRAIN,TRAIN,False,False
+2022-12-03,Final Test,TRAIN,TRAIN,False,False
+2022-12-04,Final Test,TRAIN,TRAIN,False,False
+2022-12-05,Final Test,TRAIN,TRAIN,False,False
+2022-12-06,Final Test,TRAIN,TRAIN,False,False
+2022-12-07,Final Test,TRAIN,TRAIN,False,False
+2022-12-08,Final Test,TRAIN,TRAIN,False,False
+2022-12-09,Final Test,TRAIN,TRAIN,False,False
+2022-12-10,Final Test,TRAIN,TRAIN,False,False
+2022-12-11,Final Test,CONTEXT_ONLY,CONTEXT_ONLY / PURGE_TARGETS,False,False
+2022-12-12,Final Test,CONTEXT_ONLY,CONTEXT_ONLY / PURGE_TARGETS,False,False
+2022-12-13,Final Test,VAL,VAL,False,False
+2022-12-14,Final Test,VAL,VAL,False,False
+2022-12-15,Final Test,VAL,VAL,False,False
+2022-12-16,Final Test,VAL,VAL,False,False
+2022-12-17,Final Test,VAL,VAL,False,False
+2022-12-18,Final Test,VAL,VAL_AUXILIARY_TARGETS,False,False
+2022-12-19,Final Test,VAL,VAL_AUXILIARY_TARGETS,False,False
+2022-12-20,Final Test,FINAL_TEST,FINAL_TEST,False,True
+2022-12-21,Final Test,FINAL_TEST,FINAL_TEST,False,True
+2022-12-22,Final Test,FINAL_TEST,FINAL_TEST,False,True
+2022-12-23,Final Test,FINAL_TEST,FINAL_TEST,False,True
+2022-12-24,Final Test,FINAL_TEST,FINAL_TEST,False,True
+2022-12-25,Final Test,FINAL_TEST,FINAL_TEST,False,True
+2022-12-26,Final Test,FINAL_TEST,FINAL_TEST,False,True
+2022-12-27,Final Test,FINAL_TEST,FINAL_TEST,False,True
+2022-12-28,Final Test,FINAL_TEST,FINAL_TEST,False,True
+2022-12-29,Final Test,FINAL_TEST,FINAL_TEST,False,True
+2022-12-30,Final Test,FINAL_TEST,FINAL_TEST,False,True
+2022-12-31,Final Test,FINAL_TEST,FINAL_TEST,False,True

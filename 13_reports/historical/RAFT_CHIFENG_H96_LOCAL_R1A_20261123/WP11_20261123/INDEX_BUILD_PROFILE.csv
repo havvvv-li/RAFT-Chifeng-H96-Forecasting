@@ -1,0 +1,2 @@
+﻿query_count,seconds,scope
+24433,0.18625619998783804,explicit timestamp fields; excludes CSV disk I/O

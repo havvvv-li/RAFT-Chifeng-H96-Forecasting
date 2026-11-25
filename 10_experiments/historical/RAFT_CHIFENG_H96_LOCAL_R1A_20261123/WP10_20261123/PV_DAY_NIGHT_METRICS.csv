@@ -1,0 +1,529 @@
+﻿fit_id,domain,branch,segment,count,mae,rmse
+Uni-PV:720:20:0:full,Ordinary Val,final,day,3272,187.88042642451606,243.62023249246184
+Uni-PV:720:20:0:full,Ordinary Val,final,night,3256,46.44659644609851,61.82026321562766
+Uni-PV:720:20:0:full,Ordinary Val,final,negative_day,138,56.03574285818178,69.76113107446261
+Uni-PV:720:20:0:full,Ordinary Val,final,zero_night,3256,46.44659644609851,61.82026321562766
+Uni-PV:720:20:0:full,Ordinary Val,local,day,3272,410.6212996217107,510.16066628848364
+Uni-PV:720:20:0:full,Ordinary Val,local,night,3256,242.0114175512453,278.6200161066713
+Uni-PV:720:20:0:full,Ordinary Val,local,negative_day,138,253.94862933059613,278.61539402899695
+Uni-PV:720:20:0:full,Ordinary Val,local,zero_night,3256,242.0114175512453,278.6200161066713
+Uni-PV:720:20:0:full,Ordinary Val,pure_p1,day,3272,107.58007816961724,137.03946710621332
+Uni-PV:720:20:0:full,Ordinary Val,pure_p1,night,3256,1.0514149418803065,3.446056420870306
+Uni-PV:720:20:0:full,Ordinary Val,pure_p1,negative_day,138,27.973188639423114,33.73221572449886
+Uni-PV:720:20:0:full,Ordinary Val,pure_p1,zero_night,3256,1.0514149418803065,3.446056420870306
+Uni-PV:720:20:0:full,Ordinary Val,pure_p2,day,3272,108.10921630071215,137.33322582086876
+Uni-PV:720:20:0:full,Ordinary Val,pure_p2,night,3256,1.1238853189274711,3.685173317446436
+Uni-PV:720:20:0:full,Ordinary Val,pure_p2,negative_day,138,28.701416404927645,34.4211137945119
+Uni-PV:720:20:0:full,Ordinary Val,pure_p2,zero_night,3256,1.1238853189274711,3.685173317446436
+Uni-PV:720:20:0:full,Ordinary Val,pure_p4,day,3272,110.96265136972964,139.67329751830977
+Uni-PV:720:20:0:full,Ordinary Val,pure_p4,night,3256,1.5038073518436557,5.010874861802113
+Uni-PV:720:20:0:full,Ordinary Val,pure_p4,negative_day,138,34.68305126522069,44.30831729349641
+Uni-PV:720:20:0:full,Ordinary Val,pure_p4,zero_night,3256,1.5038073518436557,5.010874861802113
+Uni-PV:720:20:0:full,Ordinary Val,head_local_bias,day,3272,228.31599880172473,289.8348345018092
+Uni-PV:720:20:0:full,Ordinary Val,head_local_bias,night,3256,84.7897855152902,108.2047613980382
+Uni-PV:720:20:0:full,Ordinary Val,head_local_bias,negative_day,138,103.21568668246059,128.03462449822112
+Uni-PV:720:20:0:full,Ordinary Val,head_local_bias,zero_night,3256,84.7897855152902,108.2047613980382
+Uni-PV:720:20:0:full,Ordinary Val,projection_p1_proxy,day,3272,343.0890109383713,416.86844484854646
+Uni-PV:720:20:0:full,Ordinary Val,projection_p1_proxy,night,3256,114.38217726070012,150.5438083044626
+Uni-PV:720:20:0:full,Ordinary Val,projection_p1_proxy,negative_day,138,156.03819639982476,176.98912857922969
+Uni-PV:720:20:0:full,Ordinary Val,projection_p1_proxy,zero_night,3256,114.38217726070012,150.5438083044626
+Uni-PV:720:20:0:full,Ordinary Val,projection_p2_proxy,day,3272,339.4577550433726,411.69420740342173
+Uni-PV:720:20:0:full,Ordinary Val,projection_p2_proxy,night,3256,97.47320506655365,123.95625979896423
+Uni-PV:720:20:0:full,Ordinary Val,projection_p2_proxy,negative_day,138,103.57852507705599,129.9217341473027
+Uni-PV:720:20:0:full,Ordinary Val,projection_p2_proxy,zero_night,3256,97.47320506655365,123.95625979896423
+Uni-PV:720:20:0:full,Ordinary Val,projection_p4_proxy,day,3272,349.6557077863781,427.8352142188285
+Uni-PV:720:20:0:full,Ordinary Val,projection_p4_proxy,night,3256,127.75625958294289,154.03134624084643
+Uni-PV:720:20:0:full,Ordinary Val,projection_p4_proxy,negative_day,138,110.94616077340334,124.92616528585731
+Uni-PV:720:20:0:full,Ordinary Val,projection_p4_proxy,zero_night,3256,127.75625958294289,154.03134624084643
+Uni-PV:720:20:0:full,Ordinary Val,retrieval_sum_proxy,day,3272,335.04539238890465,424.12148350437656
+Uni-PV:720:20:0:full,Ordinary Val,retrieval_sum_proxy,night,3256,220.04276639382618,269.19474173603874
+Uni-PV:720:20:0:full,Ordinary Val,retrieval_sum_proxy,negative_day,138,222.91535972387155,283.5339491684395
+Uni-PV:720:20:0:full,Ordinary Val,retrieval_sum_proxy,zero_night,3256,220.04276639382618,269.19474173603874
+Uni-PV:720:20:0:full,Ordinary Val,lag96,day,3272,97.69257579901421,151.97110817084157
+Uni-PV:720:20:0:full,Ordinary Val,lag96,night,3256,0.005145275325790623,0.09564989777198701
+Uni-PV:720:20:0:full,Ordinary Val,lag96,negative_day,138,1.1443424657363244,2.378933013797384
+Uni-PV:720:20:0:full,Ordinary Val,lag96,zero_night,3256,0.005145275325790623,0.09564989777198701
+Uni-PV:720:20:0:full,Cold-Val,final,day,129,213.47042678275164,288.56629766499776
+Uni-PV:720:20:0:full,Cold-Val,final,night,159,39.055460940503565,51.365978460648215
+Uni-PV:720:20:0:full,Cold-Val,final,negative_day,0,,
+Uni-PV:720:20:0:full,Cold-Val,final,zero_night,159,39.055460940503565,51.365978460648215
+Uni-PV:720:20:0:full,Cold-Val,local,day,129,352.4923711956212,443.11853827872307
+Uni-PV:720:20:0:full,Cold-Val,local,night,159,160.48929671654003,184.0120955281499
+Uni-PV:720:20:0:full,Cold-Val,local,negative_day,0,,
+Uni-PV:720:20:0:full,Cold-Val,local,zero_night,159,160.48929671654003,184.0120955281499
+Uni-PV:720:20:0:full,Cold-Val,pure_p1,day,129,141.90232426436194,170.8365165208136
+Uni-PV:720:20:0:full,Cold-Val,pure_p1,night,159,1.1848515461084281,4.76503708009339
+Uni-PV:720:20:0:full,Cold-Val,pure_p1,negative_day,0,,
+Uni-PV:720:20:0:full,Cold-Val,pure_p1,zero_night,159,1.1848515461084281,4.76503708009339
+Uni-PV:720:20:0:full,Cold-Val,pure_p2,day,129,141.59030334642893,170.3708623504681
+Uni-PV:720:20:0:full,Cold-Val,pure_p2,night,159,1.2847859087882056,5.355821237480647
+Uni-PV:720:20:0:full,Cold-Val,pure_p2,negative_day,0,,
+Uni-PV:720:20:0:full,Cold-Val,pure_p2,zero_night,159,1.2847859087882056,5.355821237480647
+Uni-PV:720:20:0:full,Cold-Val,pure_p4,day,129,147.44771717968635,176.75214296627072
+Uni-PV:720:20:0:full,Cold-Val,pure_p4,night,159,1.6453329754522534,6.10182482989969
+Uni-PV:720:20:0:full,Cold-Val,pure_p4,negative_day,0,,
+Uni-PV:720:20:0:full,Cold-Val,pure_p4,zero_night,159,1.6453329754522534,6.10182482989969
+Uni-PV:720:20:0:full,Cold-Val,head_local_bias,day,129,232.24314675152954,319.50481964015984
+Uni-PV:720:20:0:full,Cold-Val,head_local_bias,night,159,59.96957047371159,73.8892732636415
+Uni-PV:720:20:0:full,Cold-Val,head_local_bias,negative_day,0,,
+Uni-PV:720:20:0:full,Cold-Val,head_local_bias,zero_night,159,59.96957047371159,73.8892732636415
+Uni-PV:720:20:0:full,Cold-Val,projection_p1_proxy,day,129,298.3108307313707,394.0322448752214
+Uni-PV:720:20:0:full,Cold-Val,projection_p1_proxy,night,159,93.84823229221328,121.57781247873523
+Uni-PV:720:20:0:full,Cold-Val,projection_p1_proxy,negative_day,0,,
+Uni-PV:720:20:0:full,Cold-Val,projection_p1_proxy,zero_night,159,93.84823229221328,121.57781247873523
+Uni-PV:720:20:0:full,Cold-Val,projection_p2_proxy,day,129,297.1155195083466,387.5776671968162
+Uni-PV:720:20:0:full,Cold-Val,projection_p2_proxy,night,159,79.32749272251344,100.0284609945659
+Uni-PV:720:20:0:full,Cold-Val,projection_p2_proxy,negative_day,0,,
+Uni-PV:720:20:0:full,Cold-Val,projection_p2_proxy,zero_night,159,79.32749272251344,100.0284609945659
+Uni-PV:720:20:0:full,Cold-Val,projection_p4_proxy,day,129,307.4554370010319,402.9880640656193
+Uni-PV:720:20:0:full,Cold-Val,projection_p4_proxy,night,159,97.87557364537037,118.20981292103869
+Uni-PV:720:20:0:full,Cold-Val,projection_p4_proxy,negative_day,0,,
+Uni-PV:720:20:0:full,Cold-Val,projection_p4_proxy,zero_night,159,97.87557364537037,118.20981292103869
+Uni-PV:720:20:0:full,Cold-Val,retrieval_sum_proxy,day,129,288.77817382358774,387.4507405400676
+Uni-PV:720:20:0:full,Cold-Val,retrieval_sum_proxy,night,159,174.04774188607593,213.84722854185173
+Uni-PV:720:20:0:full,Cold-Val,retrieval_sum_proxy,negative_day,0,,
+Uni-PV:720:20:0:full,Cold-Val,retrieval_sum_proxy,zero_night,159,174.04774188607593,213.84722854185173
+Uni-PV:720:20:0:full,Cold-Val,lag96,day,129,128.81047771365792,213.7597615120716
+Uni-PV:720:20:0:full,Cold-Val,lag96,night,159,0.007042053607218077,0.08873414477115123
+Uni-PV:720:20:0:full,Cold-Val,lag96,negative_day,0,,
+Uni-PV:720:20:0:full,Cold-Val,lag96,zero_night,159,0.007042053607218077,0.08873414477115123
+Uni-PV:720:20:1:full,Ordinary Val,final,day,3272,201.02895174954423,262.4250134241837
+Uni-PV:720:20:1:full,Ordinary Val,final,night,3256,40.22349112334618,55.64103489837859
+Uni-PV:720:20:1:full,Ordinary Val,final,negative_day,138,25.002758022139236,32.79514169835651
+Uni-PV:720:20:1:full,Ordinary Val,final,zero_night,3256,40.22349112334618,55.64103489837859
+Uni-PV:720:20:1:full,Ordinary Val,local,day,3272,407.09187536537064,475.92171923024125
+Uni-PV:720:20:1:full,Ordinary Val,local,night,3256,234.49822901931984,275.05733066799945
+Uni-PV:720:20:1:full,Ordinary Val,local,negative_day,138,330.1765790824337,380.24466655783215
+Uni-PV:720:20:1:full,Ordinary Val,local,zero_night,3256,234.49822901931984,275.05733066799945
+Uni-PV:720:20:1:full,Ordinary Val,pure_p1,day,3272,107.58007816961724,137.03946710621332
+Uni-PV:720:20:1:full,Ordinary Val,pure_p1,night,3256,1.0514149418803065,3.446056420870306
+Uni-PV:720:20:1:full,Ordinary Val,pure_p1,negative_day,138,27.973188639423114,33.73221572449886
+Uni-PV:720:20:1:full,Ordinary Val,pure_p1,zero_night,3256,1.0514149418803065,3.446056420870306
+Uni-PV:720:20:1:full,Ordinary Val,pure_p2,day,3272,108.10921630071215,137.33322582086876
+Uni-PV:720:20:1:full,Ordinary Val,pure_p2,night,3256,1.1238853189274711,3.685173317446436
+Uni-PV:720:20:1:full,Ordinary Val,pure_p2,negative_day,138,28.701416404927645,34.4211137945119
+Uni-PV:720:20:1:full,Ordinary Val,pure_p2,zero_night,3256,1.1238853189274711,3.685173317446436
+Uni-PV:720:20:1:full,Ordinary Val,pure_p4,day,3272,110.96265136972964,139.67329751830977
+Uni-PV:720:20:1:full,Ordinary Val,pure_p4,night,3256,1.5038073518436557,5.010874861802113
+Uni-PV:720:20:1:full,Ordinary Val,pure_p4,negative_day,138,34.68305126522069,44.30831729349641
+Uni-PV:720:20:1:full,Ordinary Val,pure_p4,zero_night,3256,1.5038073518436557,5.010874861802113
+Uni-PV:720:20:1:full,Ordinary Val,head_local_bias,day,3272,243.4710242141618,311.3921577778995
+Uni-PV:720:20:1:full,Ordinary Val,head_local_bias,night,3256,61.981172640052925,77.91515162248481
+Uni-PV:720:20:1:full,Ordinary Val,head_local_bias,negative_day,138,37.61041654591473,49.6992013079035
+Uni-PV:720:20:1:full,Ordinary Val,head_local_bias,zero_night,3256,61.981172640052925,77.91515162248481
+Uni-PV:720:20:1:full,Ordinary Val,projection_p1_proxy,day,3272,374.98534531823,465.93259484178196
+Uni-PV:720:20:1:full,Ordinary Val,projection_p1_proxy,night,3256,123.79096151918833,149.26308667080616
+Uni-PV:720:20:1:full,Ordinary Val,projection_p1_proxy,negative_day,138,162.37220077591073,185.4572330518405
+Uni-PV:720:20:1:full,Ordinary Val,projection_p1_proxy,zero_night,3256,123.79096151918833,149.26308667080616
+Uni-PV:720:20:1:full,Ordinary Val,projection_p2_proxy,day,3272,332.40022344343976,417.3912752092211
+Uni-PV:720:20:1:full,Ordinary Val,projection_p2_proxy,night,3256,118.71798092825479,144.7587919519269
+Uni-PV:720:20:1:full,Ordinary Val,projection_p2_proxy,negative_day,138,74.42605823238098,89.05571409400163
+Uni-PV:720:20:1:full,Ordinary Val,projection_p2_proxy,zero_night,3256,118.71798092825479,144.7587919519269
+Uni-PV:720:20:1:full,Ordinary Val,projection_p4_proxy,day,3272,361.8861329945871,426.25978933810063
+Uni-PV:720:20:1:full,Ordinary Val,projection_p4_proxy,night,3256,103.23543206483423,128.53271862343254
+Uni-PV:720:20:1:full,Ordinary Val,projection_p4_proxy,negative_day,138,147.1808522380736,183.47222057554058
+Uni-PV:720:20:1:full,Ordinary Val,projection_p4_proxy,zero_night,3256,103.23543206483423,128.53271862343254
+Uni-PV:720:20:1:full,Ordinary Val,retrieval_sum_proxy,day,3272,397.52417263050216,480.4507354781315
+Uni-PV:720:20:1:full,Ordinary Val,retrieval_sum_proxy,night,3256,192.7856527346021,233.3703226508088
+Uni-PV:720:20:1:full,Ordinary Val,retrieval_sum_proxy,negative_day,138,266.3960390649872,324.8686531716858
+Uni-PV:720:20:1:full,Ordinary Val,retrieval_sum_proxy,zero_night,3256,192.7856527346021,233.3703226508088
+Uni-PV:720:20:1:full,Ordinary Val,lag96,day,3272,97.69257579901421,151.97110817084157
+Uni-PV:720:20:1:full,Ordinary Val,lag96,night,3256,0.005145275325790623,0.09564989777198701
+Uni-PV:720:20:1:full,Ordinary Val,lag96,negative_day,138,1.1443424657363244,2.378933013797384
+Uni-PV:720:20:1:full,Ordinary Val,lag96,zero_night,3256,0.005145275325790623,0.09564989777198701
+Uni-PV:720:20:1:full,Cold-Val,final,day,129,219.48585737038948,300.7017039465332
+Uni-PV:720:20:1:full,Cold-Val,final,night,159,31.26124486795513,41.57261222553623
+Uni-PV:720:20:1:full,Cold-Val,final,negative_day,0,,
+Uni-PV:720:20:1:full,Cold-Val,final,zero_night,159,31.26124486795513,41.57261222553623
+Uni-PV:720:20:1:full,Cold-Val,local,day,129,334.8305564941829,412.8428400280644
+Uni-PV:720:20:1:full,Cold-Val,local,night,159,161.77439981199115,193.05984147151486
+Uni-PV:720:20:1:full,Cold-Val,local,negative_day,0,,
+Uni-PV:720:20:1:full,Cold-Val,local,zero_night,159,161.77439981199115,193.05984147151486
+Uni-PV:720:20:1:full,Cold-Val,pure_p1,day,129,141.90232426436194,170.8365165208136
+Uni-PV:720:20:1:full,Cold-Val,pure_p1,night,159,1.1848515461084281,4.76503708009339
+Uni-PV:720:20:1:full,Cold-Val,pure_p1,negative_day,0,,
+Uni-PV:720:20:1:full,Cold-Val,pure_p1,zero_night,159,1.1848515461084281,4.76503708009339
+Uni-PV:720:20:1:full,Cold-Val,pure_p2,day,129,141.59030334642893,170.3708623504681
+Uni-PV:720:20:1:full,Cold-Val,pure_p2,night,159,1.2847859087882056,5.355821237480647
+Uni-PV:720:20:1:full,Cold-Val,pure_p2,negative_day,0,,
+Uni-PV:720:20:1:full,Cold-Val,pure_p2,zero_night,159,1.2847859087882056,5.355821237480647
+Uni-PV:720:20:1:full,Cold-Val,pure_p4,day,129,147.44771717968635,176.75214296627072
+Uni-PV:720:20:1:full,Cold-Val,pure_p4,night,159,1.6453329754522534,6.10182482989969
+Uni-PV:720:20:1:full,Cold-Val,pure_p4,negative_day,0,,
+Uni-PV:720:20:1:full,Cold-Val,pure_p4,zero_night,159,1.6453329754522534,6.10182482989969
+Uni-PV:720:20:1:full,Cold-Val,head_local_bias,day,129,243.35961705020864,336.2413936804404
+Uni-PV:720:20:1:full,Cold-Val,head_local_bias,night,159,41.71634131065508,51.963169393004854
+Uni-PV:720:20:1:full,Cold-Val,head_local_bias,negative_day,0,,
+Uni-PV:720:20:1:full,Cold-Val,head_local_bias,zero_night,159,41.71634131065508,51.963169393004854
+Uni-PV:720:20:1:full,Cold-Val,projection_p1_proxy,day,129,330.7037480853168,436.11394228730154
+Uni-PV:720:20:1:full,Cold-Val,projection_p1_proxy,night,159,99.73036474790064,120.21437163300374
+Uni-PV:720:20:1:full,Cold-Val,projection_p1_proxy,negative_day,0,,
+Uni-PV:720:20:1:full,Cold-Val,projection_p1_proxy,zero_night,159,99.73036474790064,120.21437163300374
+Uni-PV:720:20:1:full,Cold-Val,projection_p2_proxy,day,129,292.25169856278364,397.0351570001626
+Uni-PV:720:20:1:full,Cold-Val,projection_p2_proxy,night,159,95.49084104826038,116.57650517742664
+Uni-PV:720:20:1:full,Cold-Val,projection_p2_proxy,negative_day,0,,
+Uni-PV:720:20:1:full,Cold-Val,projection_p2_proxy,zero_night,159,95.49084104826038,116.57650517742664
+Uni-PV:720:20:1:full,Cold-Val,projection_p4_proxy,day,129,314.9787304236841,400.3288697048263
+Uni-PV:720:20:1:full,Cold-Val,projection_p4_proxy,night,159,87.98319587131003,109.95644235393246
+Uni-PV:720:20:1:full,Cold-Val,projection_p4_proxy,negative_day,0,,
+Uni-PV:720:20:1:full,Cold-Val,projection_p4_proxy,zero_night,159,87.98319587131003,109.95644235393246
+Uni-PV:720:20:1:full,Cold-Val,retrieval_sum_proxy,day,129,346.90945619196407,440.1851437141592
+Uni-PV:720:20:1:full,Cold-Val,retrieval_sum_proxy,night,159,156.1551823077995,191.9078971010475
+Uni-PV:720:20:1:full,Cold-Val,retrieval_sum_proxy,negative_day,0,,
+Uni-PV:720:20:1:full,Cold-Val,retrieval_sum_proxy,zero_night,159,156.1551823077995,191.9078971010475
+Uni-PV:720:20:1:full,Cold-Val,lag96,day,129,128.81047771365792,213.7597615120716
+Uni-PV:720:20:1:full,Cold-Val,lag96,night,159,0.007042053607218077,0.08873414477115123
+Uni-PV:720:20:1:full,Cold-Val,lag96,negative_day,0,,
+Uni-PV:720:20:1:full,Cold-Val,lag96,zero_night,159,0.007042053607218077,0.08873414477115123
+Uni-PV:720:20:2:full,Ordinary Val,final,day,3272,200.35880782354582,258.3152385519518
+Uni-PV:720:20:2:full,Ordinary Val,final,night,3256,50.03313887134394,69.83133402562427
+Uni-PV:720:20:2:full,Ordinary Val,final,negative_day,138,61.31996743208844,91.82572931396261
+Uni-PV:720:20:2:full,Ordinary Val,final,zero_night,3256,50.03313887134394,69.83133402562427
+Uni-PV:720:20:2:full,Ordinary Val,local,day,3272,445.6745291459837,554.4012978844008
+Uni-PV:720:20:2:full,Ordinary Val,local,night,3256,225.15713553344023,275.8331103212267
+Uni-PV:720:20:2:full,Ordinary Val,local,negative_day,138,274.13607689342984,317.60583620295904
+Uni-PV:720:20:2:full,Ordinary Val,local,zero_night,3256,225.15713553344023,275.8331103212267
+Uni-PV:720:20:2:full,Ordinary Val,pure_p1,day,3272,107.58007816961724,137.03946710621332
+Uni-PV:720:20:2:full,Ordinary Val,pure_p1,night,3256,1.0514149418803065,3.446056420870306
+Uni-PV:720:20:2:full,Ordinary Val,pure_p1,negative_day,138,27.973188639423114,33.73221572449886
+Uni-PV:720:20:2:full,Ordinary Val,pure_p1,zero_night,3256,1.0514149418803065,3.446056420870306
+Uni-PV:720:20:2:full,Ordinary Val,pure_p2,day,3272,108.10921630071215,137.33322582086876
+Uni-PV:720:20:2:full,Ordinary Val,pure_p2,night,3256,1.1238853189274711,3.685173317446436
+Uni-PV:720:20:2:full,Ordinary Val,pure_p2,negative_day,138,28.701416404927645,34.4211137945119
+Uni-PV:720:20:2:full,Ordinary Val,pure_p2,zero_night,3256,1.1238853189274711,3.685173317446436
+Uni-PV:720:20:2:full,Ordinary Val,pure_p4,day,3272,110.96265136972964,139.67329751830977
+Uni-PV:720:20:2:full,Ordinary Val,pure_p4,night,3256,1.5038073518436557,5.010874861802113
+Uni-PV:720:20:2:full,Ordinary Val,pure_p4,negative_day,138,34.68305126522069,44.30831729349641
+Uni-PV:720:20:2:full,Ordinary Val,pure_p4,zero_night,3256,1.5038073518436557,5.010874861802113
+Uni-PV:720:20:2:full,Ordinary Val,head_local_bias,day,3272,229.56219784630113,290.7461957864025
+Uni-PV:720:20:2:full,Ordinary Val,head_local_bias,night,3256,67.80368036176738,86.3526241052966
+Uni-PV:720:20:2:full,Ordinary Val,head_local_bias,negative_day,138,86.38657705730556,116.56484182477692
+Uni-PV:720:20:2:full,Ordinary Val,head_local_bias,zero_night,3256,67.80368036176738,86.3526241052966
+Uni-PV:720:20:2:full,Ordinary Val,projection_p1_proxy,day,3272,328.8914268429118,402.4802294464077
+Uni-PV:720:20:2:full,Ordinary Val,projection_p1_proxy,night,3256,128.10344753062017,157.76824357364725
+Uni-PV:720:20:2:full,Ordinary Val,projection_p1_proxy,negative_day,138,188.77892795742687,214.55077255301345
+Uni-PV:720:20:2:full,Ordinary Val,projection_p1_proxy,zero_night,3256,128.10344753062017,157.76824357364725
+Uni-PV:720:20:2:full,Ordinary Val,projection_p2_proxy,day,3272,351.8453344332964,421.6830780557333
+Uni-PV:720:20:2:full,Ordinary Val,projection_p2_proxy,night,3256,84.2400349421602,104.32222961495134
+Uni-PV:720:20:2:full,Ordinary Val,projection_p2_proxy,negative_day,138,159.85186290632535,165.6787687948066
+Uni-PV:720:20:2:full,Ordinary Val,projection_p2_proxy,zero_night,3256,84.2400349421602,104.32222961495134
+Uni-PV:720:20:2:full,Ordinary Val,projection_p4_proxy,day,3272,396.3457171941225,477.76210653618324
+Uni-PV:720:20:2:full,Ordinary Val,projection_p4_proxy,night,3256,128.59730293972567,149.26167348015258
+Uni-PV:720:20:2:full,Ordinary Val,projection_p4_proxy,negative_day,138,162.85670687814743,172.16063994130377
+Uni-PV:720:20:2:full,Ordinary Val,projection_p4_proxy,zero_night,3256,128.59730293972567,149.26167348015258
+Uni-PV:720:20:2:full,Ordinary Val,retrieval_sum_proxy,day,3272,392.45356454230307,470.9518730312136
+Uni-PV:720:20:2:full,Ordinary Val,retrieval_sum_proxy,night,3256,161.50591801734743,215.58694976287583
+Uni-PV:720:20:2:full,Ordinary Val,retrieval_sum_proxy,negative_day,138,262.34690965272057,333.1654502833491
+Uni-PV:720:20:2:full,Ordinary Val,retrieval_sum_proxy,zero_night,3256,161.50591801734743,215.58694976287583
+Uni-PV:720:20:2:full,Ordinary Val,lag96,day,3272,97.69257579901421,151.97110817084157
+Uni-PV:720:20:2:full,Ordinary Val,lag96,night,3256,0.005145275325790623,0.09564989777198701
+Uni-PV:720:20:2:full,Ordinary Val,lag96,negative_day,138,1.1443424657363244,2.378933013797384
+Uni-PV:720:20:2:full,Ordinary Val,lag96,zero_night,3256,0.005145275325790623,0.09564989777198701
+Uni-PV:720:20:2:full,Cold-Val,final,day,129,218.68199173963964,291.5355390893576
+Uni-PV:720:20:2:full,Cold-Val,final,night,159,42.48094824829727,58.09710658878798
+Uni-PV:720:20:2:full,Cold-Val,final,negative_day,0,,
+Uni-PV:720:20:2:full,Cold-Val,final,zero_night,159,42.48094824829727,58.09710658878798
+Uni-PV:720:20:2:full,Cold-Val,local,day,129,370.00244712422284,478.12079736529915
+Uni-PV:720:20:2:full,Cold-Val,local,night,159,152.12641457797557,186.99267836276837
+Uni-PV:720:20:2:full,Cold-Val,local,negative_day,0,,
+Uni-PV:720:20:2:full,Cold-Val,local,zero_night,159,152.12641457797557,186.99267836276837
+Uni-PV:720:20:2:full,Cold-Val,pure_p1,day,129,141.90232426436194,170.8365165208136
+Uni-PV:720:20:2:full,Cold-Val,pure_p1,night,159,1.1848515461084281,4.76503708009339
+Uni-PV:720:20:2:full,Cold-Val,pure_p1,negative_day,0,,
+Uni-PV:720:20:2:full,Cold-Val,pure_p1,zero_night,159,1.1848515461084281,4.76503708009339
+Uni-PV:720:20:2:full,Cold-Val,pure_p2,day,129,141.59030334642893,170.3708623504681
+Uni-PV:720:20:2:full,Cold-Val,pure_p2,night,159,1.2847859087882056,5.355821237480647
+Uni-PV:720:20:2:full,Cold-Val,pure_p2,negative_day,0,,
+Uni-PV:720:20:2:full,Cold-Val,pure_p2,zero_night,159,1.2847859087882056,5.355821237480647
+Uni-PV:720:20:2:full,Cold-Val,pure_p4,day,129,147.44771717968635,176.75214296627072
+Uni-PV:720:20:2:full,Cold-Val,pure_p4,night,159,1.6453329754522534,6.10182482989969
+Uni-PV:720:20:2:full,Cold-Val,pure_p4,negative_day,0,,
+Uni-PV:720:20:2:full,Cold-Val,pure_p4,zero_night,159,1.6453329754522534,6.10182482989969
+Uni-PV:720:20:2:full,Cold-Val,head_local_bias,day,129,225.98459756152585,315.3307242444943
+Uni-PV:720:20:2:full,Cold-Val,head_local_bias,night,159,49.24583898548632,62.07666614053096
+Uni-PV:720:20:2:full,Cold-Val,head_local_bias,negative_day,0,,
+Uni-PV:720:20:2:full,Cold-Val,head_local_bias,zero_night,159,49.24583898548632,62.07666614053096
+Uni-PV:720:20:2:full,Cold-Val,projection_p1_proxy,day,129,280.6673061954965,381.5191674767924
+Uni-PV:720:20:2:full,Cold-Val,projection_p1_proxy,night,159,110.02480903577404,134.14879708931093
+Uni-PV:720:20:2:full,Cold-Val,projection_p1_proxy,negative_day,0,,
+Uni-PV:720:20:2:full,Cold-Val,projection_p1_proxy,zero_night,159,110.02480903577404,134.14879708931093
+Uni-PV:720:20:2:full,Cold-Val,projection_p2_proxy,day,129,303.7196748372225,394.9231724114496
+Uni-PV:720:20:2:full,Cold-Val,projection_p2_proxy,night,159,74.25474694675843,90.04264228309798
+Uni-PV:720:20:2:full,Cold-Val,projection_p2_proxy,negative_day,0,,
+Uni-PV:720:20:2:full,Cold-Val,projection_p2_proxy,zero_night,159,74.25474694675843,90.04264228309798
+Uni-PV:720:20:2:full,Cold-Val,projection_p4_proxy,day,129,343.93540736729994,444.0006595531651
+Uni-PV:720:20:2:full,Cold-Val,projection_p4_proxy,night,159,104.7899984508692,119.9275597891966
+Uni-PV:720:20:2:full,Cold-Val,projection_p4_proxy,negative_day,0,,
+Uni-PV:720:20:2:full,Cold-Val,projection_p4_proxy,zero_night,159,104.7899984508692,119.9275597891966
+Uni-PV:720:20:2:full,Cold-Val,retrieval_sum_proxy,day,129,338.1969423031552,426.78207108621984
+Uni-PV:720:20:2:full,Cold-Val,retrieval_sum_proxy,night,159,141.4257790128238,184.72026777171106
+Uni-PV:720:20:2:full,Cold-Val,retrieval_sum_proxy,negative_day,0,,
+Uni-PV:720:20:2:full,Cold-Val,retrieval_sum_proxy,zero_night,159,141.4257790128238,184.72026777171106
+Uni-PV:720:20:2:full,Cold-Val,lag96,day,129,128.81047771365792,213.7597615120716
+Uni-PV:720:20:2:full,Cold-Val,lag96,night,159,0.007042053607218077,0.08873414477115123
+Uni-PV:720:20:2:full,Cold-Val,lag96,negative_day,0,,
+Uni-PV:720:20:2:full,Cold-Val,lag96,zero_night,159,0.007042053607218077,0.08873414477115123
+Multi:720:20:0:full,Ordinary Val,final,day,3272,200.71289076951538,257.4751531811443
+Multi:720:20:0:full,Ordinary Val,final,night,3256,51.724817799673986,64.84609323955006
+Multi:720:20:0:full,Ordinary Val,final,negative_day,138,73.66791278337588,87.54912744186302
+Multi:720:20:0:full,Ordinary Val,final,zero_night,3256,51.724817799673986,64.84609323955006
+Multi:720:20:0:full,Ordinary Val,local,day,3272,390.62584303035027,480.9461989068337
+Multi:720:20:0:full,Ordinary Val,local,night,3256,223.6462540052704,257.3017479663217
+Multi:720:20:0:full,Ordinary Val,local,negative_day,138,220.77806383630187,247.3153400304098
+Multi:720:20:0:full,Ordinary Val,local,zero_night,3256,223.6462540052704,257.3017479663217
+Multi:720:20:0:full,Ordinary Val,pure_p1,day,3272,124.53687529214963,158.76958368432483
+Multi:720:20:0:full,Ordinary Val,pure_p1,night,3256,5.707180556078773,15.760827494995882
+Multi:720:20:0:full,Ordinary Val,pure_p1,negative_day,138,38.59276739826143,45.96325215051994
+Multi:720:20:0:full,Ordinary Val,pure_p1,zero_night,3256,5.707180556078773,15.760827494995882
+Multi:720:20:0:full,Ordinary Val,pure_p2,day,3272,126.53912687938124,160.9433391724859
+Multi:720:20:0:full,Ordinary Val,pure_p2,night,3256,5.886371210652734,15.975706242841104
+Multi:720:20:0:full,Ordinary Val,pure_p2,negative_day,138,40.63105872174614,48.343445818470585
+Multi:720:20:0:full,Ordinary Val,pure_p2,zero_night,3256,5.886371210652734,15.975706242841104
+Multi:720:20:0:full,Ordinary Val,pure_p4,day,3272,130.2330523195004,165.1451630026207
+Multi:720:20:0:full,Ordinary Val,pure_p4,night,3256,6.7416329620494375,18.83895121416959
+Multi:720:20:0:full,Ordinary Val,pure_p4,negative_day,138,46.85456509661799,59.98778077847605
+Multi:720:20:0:full,Ordinary Val,pure_p4,zero_night,3256,6.7416329620494375,18.83895121416959
+Multi:720:20:0:full,Ordinary Val,head_local_bias,day,3272,234.32194279145932,301.44122529307316
+Multi:720:20:0:full,Ordinary Val,head_local_bias,night,3256,74.56756504516912,93.22239249807146
+Multi:720:20:0:full,Ordinary Val,head_local_bias,negative_day,138,77.09462014803313,100.21732328433532
+Multi:720:20:0:full,Ordinary Val,head_local_bias,zero_night,3256,74.56756504516912,93.22239249807146
+Multi:720:20:0:full,Ordinary Val,projection_p1_proxy,day,3272,345.285099633831,419.623969206901
+Multi:720:20:0:full,Ordinary Val,projection_p1_proxy,night,3256,119.07479948044075,156.09338717400786
+Multi:720:20:0:full,Ordinary Val,projection_p1_proxy,negative_day,138,148.5614316944958,172.3237926083964
+Multi:720:20:0:full,Ordinary Val,projection_p1_proxy,zero_night,3256,119.07479948044075,156.09338717400786
+Multi:720:20:0:full,Ordinary Val,projection_p2_proxy,day,3272,340.6698219095372,413.75709055807147
+Multi:720:20:0:full,Ordinary Val,projection_p2_proxy,night,3256,102.15431393088423,130.94659089183781
+Multi:720:20:0:full,Ordinary Val,projection_p2_proxy,negative_day,138,102.10007628857383,127.46068677197549
+Multi:720:20:0:full,Ordinary Val,projection_p2_proxy,zero_night,3256,102.15431393088423,130.94659089183781
+Multi:720:20:0:full,Ordinary Val,projection_p4_proxy,day,3272,349.4479721165994,427.6521791879277
+Multi:720:20:0:full,Ordinary Val,projection_p4_proxy,night,3256,133.97978739837475,163.10140374970425
+Multi:720:20:0:full,Ordinary Val,projection_p4_proxy,negative_day,138,101.03013330866911,115.79803983096645
+Multi:720:20:0:full,Ordinary Val,projection_p4_proxy,zero_night,3256,133.97978739837475,163.10140374970425
+Multi:720:20:0:full,Ordinary Val,retrieval_sum_proxy,day,3272,338.8899653994854,427.70784271140576
+Multi:720:20:0:full,Ordinary Val,retrieval_sum_proxy,night,3256,224.26242916514227,277.8158220759622
+Multi:720:20:0:full,Ordinary Val,retrieval_sum_proxy,negative_day,138,212.8307845743449,274.35952591560783
+Multi:720:20:0:full,Ordinary Val,retrieval_sum_proxy,zero_night,3256,224.26242916514227,277.8158220759622
+Multi:720:20:0:full,Ordinary Val,lag96,day,3272,97.69257579901148,151.97110817083612
+Multi:720:20:0:full,Ordinary Val,lag96,night,3256,0.00514527533790281,0.09564989777188708
+Multi:720:20:0:full,Ordinary Val,lag96,negative_day,138,1.1443424657325878,2.3789330137921545
+Multi:720:20:0:full,Ordinary Val,lag96,zero_night,3256,0.00514527533790281,0.09564989777188708
+Multi:720:20:0:full,Cold-Val,final,day,129,213.84386781400698,287.4704356475021
+Multi:720:20:0:full,Cold-Val,final,night,159,48.98815507784744,63.78355778278014
+Multi:720:20:0:full,Cold-Val,final,negative_day,0,,
+Multi:720:20:0:full,Cold-Val,final,zero_night,159,48.98815507784744,63.78355778278014
+Multi:720:20:0:full,Cold-Val,local,day,129,341.53790475058736,428.1069705866673
+Multi:720:20:0:full,Cold-Val,local,night,159,148.68830872992314,172.07094943030498
+Multi:720:20:0:full,Cold-Val,local,negative_day,0,,
+Multi:720:20:0:full,Cold-Val,local,zero_night,159,148.68830872992314,172.07094943030498
+Multi:720:20:0:full,Cold-Val,pure_p1,day,129,184.14934554554253,211.19872528941394
+Multi:720:20:0:full,Cold-Val,pure_p1,night,159,17.16063548832563,37.58950736908878
+Multi:720:20:0:full,Cold-Val,pure_p1,negative_day,0,,
+Multi:720:20:0:full,Cold-Val,pure_p1,zero_night,159,17.16063548832563,37.58950736908878
+Multi:720:20:0:full,Cold-Val,pure_p2,day,129,185.97434815416807,215.8291154966795
+Multi:720:20:0:full,Cold-Val,pure_p2,night,159,17.45622310388367,37.53774589997717
+Multi:720:20:0:full,Cold-Val,pure_p2,negative_day,0,,
+Multi:720:20:0:full,Cold-Val,pure_p2,zero_night,159,17.45622310388367,37.53774589997717
+Multi:720:20:0:full,Cold-Val,pure_p4,day,129,184.05120274101947,212.4804502456058
+Multi:720:20:0:full,Cold-Val,pure_p4,night,159,18.668584292125953,39.43920542128813
+Multi:720:20:0:full,Cold-Val,pure_p4,negative_day,0,,
+Multi:720:20:0:full,Cold-Val,pure_p4,zero_night,159,18.668584292125953,39.43920542128813
+Multi:720:20:0:full,Cold-Val,head_local_bias,day,129,236.1579832541753,327.0770874817729
+Multi:720:20:0:full,Cold-Val,head_local_bias,night,159,52.55326888259334,64.71494644466367
+Multi:720:20:0:full,Cold-Val,head_local_bias,negative_day,0,,
+Multi:720:20:0:full,Cold-Val,head_local_bias,zero_night,159,52.55326888259334,64.71494644466367
+Multi:720:20:0:full,Cold-Val,projection_p1_proxy,day,129,310.97006580139777,403.78127771788286
+Multi:720:20:0:full,Cold-Val,projection_p1_proxy,night,159,126.53897489341277,161.661555193085
+Multi:720:20:0:full,Cold-Val,projection_p1_proxy,negative_day,0,,
+Multi:720:20:0:full,Cold-Val,projection_p1_proxy,zero_night,159,126.53897489341277,161.661555193085
+Multi:720:20:0:full,Cold-Val,projection_p2_proxy,day,129,310.6454025593155,397.39418420862575
+Multi:720:20:0:full,Cold-Val,projection_p2_proxy,night,159,109.94538222402333,136.78350156436596
+Multi:720:20:0:full,Cold-Val,projection_p2_proxy,negative_day,0,,
+Multi:720:20:0:full,Cold-Val,projection_p2_proxy,zero_night,159,109.94538222402333,136.78350156436596
+Multi:720:20:0:full,Cold-Val,projection_p4_proxy,day,129,316.18711381339205,408.40279586153616
+Multi:720:20:0:full,Cold-Val,projection_p4_proxy,night,159,134.55992391147913,162.23591385798682
+Multi:720:20:0:full,Cold-Val,projection_p4_proxy,negative_day,0,,
+Multi:720:20:0:full,Cold-Val,projection_p4_proxy,zero_night,159,134.55992391147913,162.23591385798682
+Multi:720:20:0:full,Cold-Val,retrieval_sum_proxy,day,129,308.17037739248815,406.32582337562644
+Multi:720:20:0:full,Cold-Val,retrieval_sum_proxy,night,159,235.5396435164505,286.66488661397085
+Multi:720:20:0:full,Cold-Val,retrieval_sum_proxy,negative_day,0,,
+Multi:720:20:0:full,Cold-Val,retrieval_sum_proxy,zero_night,159,235.5396435164505,286.66488661397085
+Multi:720:20:0:full,Cold-Val,lag96,day,129,128.81047771364345,213.75976151205495
+Multi:720:20:0:full,Cold-Val,lag96,night,159,0.007042053619229556,0.08873414477018723
+Multi:720:20:0:full,Cold-Val,lag96,negative_day,0,,
+Multi:720:20:0:full,Cold-Val,lag96,zero_night,159,0.007042053619229556,0.08873414477018723
+Multi:720:20:1:full,Ordinary Val,final,day,3272,210.02074241548254,271.32211961146663
+Multi:720:20:1:full,Ordinary Val,final,night,3256,43.54756649566393,57.1084952540729
+Multi:720:20:1:full,Ordinary Val,final,negative_day,138,34.370552680175685,41.48075837561122
+Multi:720:20:1:full,Ordinary Val,final,zero_night,3256,43.54756649566393,57.1084952540729
+Multi:720:20:1:full,Ordinary Val,local,day,3272,400.32674848989393,472.8050313973683
+Multi:720:20:1:full,Ordinary Val,local,night,3256,205.8838604501814,248.6518188654074
+Multi:720:20:1:full,Ordinary Val,local,negative_day,138,322.35979804677464,366.62505722384935
+Multi:720:20:1:full,Ordinary Val,local,zero_night,3256,205.8838604501814,248.6518188654074
+Multi:720:20:1:full,Ordinary Val,pure_p1,day,3272,124.53687529214963,158.76958368432483
+Multi:720:20:1:full,Ordinary Val,pure_p1,night,3256,5.707180556078773,15.760827494995882
+Multi:720:20:1:full,Ordinary Val,pure_p1,negative_day,138,38.59276739826143,45.96325215051994
+Multi:720:20:1:full,Ordinary Val,pure_p1,zero_night,3256,5.707180556078773,15.760827494995882
+Multi:720:20:1:full,Ordinary Val,pure_p2,day,3272,126.53912687938124,160.9433391724859
+Multi:720:20:1:full,Ordinary Val,pure_p2,night,3256,5.886371210652734,15.975706242841104
+Multi:720:20:1:full,Ordinary Val,pure_p2,negative_day,138,40.63105872174614,48.343445818470585
+Multi:720:20:1:full,Ordinary Val,pure_p2,zero_night,3256,5.886371210652734,15.975706242841104
+Multi:720:20:1:full,Ordinary Val,pure_p4,day,3272,130.2330523195004,165.1451630026207
+Multi:720:20:1:full,Ordinary Val,pure_p4,night,3256,6.7416329620494375,18.83895121416959
+Multi:720:20:1:full,Ordinary Val,pure_p4,negative_day,138,46.85456509661799,59.98778077847605
+Multi:720:20:1:full,Ordinary Val,pure_p4,zero_night,3256,6.7416329620494375,18.83895121416959
+Multi:720:20:1:full,Ordinary Val,head_local_bias,day,3272,249.92443697870516,320.7836611880961
+Multi:720:20:1:full,Ordinary Val,head_local_bias,night,3256,55.181965462616084,69.1421693075765
+Multi:720:20:1:full,Ordinary Val,head_local_bias,negative_day,138,39.76795167386491,47.35419564939294
+Multi:720:20:1:full,Ordinary Val,head_local_bias,zero_night,3256,55.181965462616084,69.1421693075765
+Multi:720:20:1:full,Ordinary Val,projection_p1_proxy,day,3272,377.03894167298023,469.1141613858939
+Multi:720:20:1:full,Ordinary Val,projection_p1_proxy,night,3256,130.4661486163428,158.3931500199826
+Multi:720:20:1:full,Ordinary Val,projection_p1_proxy,negative_day,138,145.57076473616314,171.8447771688973
+Multi:720:20:1:full,Ordinary Val,projection_p1_proxy,zero_night,3256,130.4661486163428,158.3931500199826
+Multi:720:20:1:full,Ordinary Val,projection_p2_proxy,day,3272,333.8718819975909,419.4428026504547
+Multi:720:20:1:full,Ordinary Val,projection_p2_proxy,night,3256,121.99796133215779,149.373410702159
+Multi:720:20:1:full,Ordinary Val,projection_p2_proxy,negative_day,138,72.9953185902759,87.03765807955432
+Multi:720:20:1:full,Ordinary Val,projection_p2_proxy,zero_night,3256,121.99796133215779,149.373410702159
+Multi:720:20:1:full,Ordinary Val,projection_p4_proxy,day,3272,362.5996087484213,426.2138000390681
+Multi:720:20:1:full,Ordinary Val,projection_p4_proxy,night,3256,106.55512669901717,134.97509261810677
+Multi:720:20:1:full,Ordinary Val,projection_p4_proxy,negative_day,138,138.50095686086615,175.18399886946173
+Multi:720:20:1:full,Ordinary Val,projection_p4_proxy,zero_night,3256,106.55512669901717,134.97509261810677
+Multi:720:20:1:full,Ordinary Val,retrieval_sum_proxy,day,3272,397.37448172857825,483.3531482813145
+Multi:720:20:1:full,Ordinary Val,retrieval_sum_proxy,night,3256,200.05980692759513,245.47545716781607
+Multi:720:20:1:full,Ordinary Val,retrieval_sum_proxy,negative_day,138,241.47246133618302,305.2043439655661
+Multi:720:20:1:full,Ordinary Val,retrieval_sum_proxy,zero_night,3256,200.05980692759513,245.47545716781607
+Multi:720:20:1:full,Ordinary Val,lag96,day,3272,97.69257579901148,151.97110817083612
+Multi:720:20:1:full,Ordinary Val,lag96,night,3256,0.00514527533790281,0.09564989777188708
+Multi:720:20:1:full,Ordinary Val,lag96,negative_day,138,1.1443424657325878,2.3789330137921545
+Multi:720:20:1:full,Ordinary Val,lag96,zero_night,3256,0.00514527533790281,0.09564989777188708
+Multi:720:20:1:full,Cold-Val,final,day,129,222.22132555874163,296.3709140599997
+Multi:720:20:1:full,Cold-Val,final,night,159,41.19854786473545,51.08412622223342
+Multi:720:20:1:full,Cold-Val,final,negative_day,0,,
+Multi:720:20:1:full,Cold-Val,final,zero_night,159,41.19854786473545,51.08412622223342
+Multi:720:20:1:full,Cold-Val,local,day,129,327.85958267535227,413.61121660788007
+Multi:720:20:1:full,Cold-Val,local,night,159,146.4132474222344,180.02665558312918
+Multi:720:20:1:full,Cold-Val,local,negative_day,0,,
+Multi:720:20:1:full,Cold-Val,local,zero_night,159,146.4132474222344,180.02665558312918
+Multi:720:20:1:full,Cold-Val,pure_p1,day,129,184.14934554554253,211.19872528941394
+Multi:720:20:1:full,Cold-Val,pure_p1,night,159,17.16063548832563,37.58950736908878
+Multi:720:20:1:full,Cold-Val,pure_p1,negative_day,0,,
+Multi:720:20:1:full,Cold-Val,pure_p1,zero_night,159,17.16063548832563,37.58950736908878
+Multi:720:20:1:full,Cold-Val,pure_p2,day,129,185.97434815416807,215.8291154966795
+Multi:720:20:1:full,Cold-Val,pure_p2,night,159,17.45622310388367,37.53774589997717
+Multi:720:20:1:full,Cold-Val,pure_p2,negative_day,0,,
+Multi:720:20:1:full,Cold-Val,pure_p2,zero_night,159,17.45622310388367,37.53774589997717
+Multi:720:20:1:full,Cold-Val,pure_p4,day,129,184.05120274101947,212.4804502456058
+Multi:720:20:1:full,Cold-Val,pure_p4,night,159,18.668584292125953,39.43920542128813
+Multi:720:20:1:full,Cold-Val,pure_p4,negative_day,0,,
+Multi:720:20:1:full,Cold-Val,pure_p4,zero_night,159,18.668584292125953,39.43920542128813
+Multi:720:20:1:full,Cold-Val,head_local_bias,day,129,244.54037025522516,341.7137480608537
+Multi:720:20:1:full,Cold-Val,head_local_bias,night,159,37.74687230964892,47.224730053743464
+Multi:720:20:1:full,Cold-Val,head_local_bias,negative_day,0,,
+Multi:720:20:1:full,Cold-Val,head_local_bias,zero_night,159,37.74687230964892,47.224730053743464
+Multi:720:20:1:full,Cold-Val,projection_p1_proxy,day,129,350.29771174041616,455.33103105964113
+Multi:720:20:1:full,Cold-Val,projection_p1_proxy,night,159,134.11965093316647,160.57452243253724
+Multi:720:20:1:full,Cold-Val,projection_p1_proxy,negative_day,0,,
+Multi:720:20:1:full,Cold-Val,projection_p1_proxy,zero_night,159,134.11965093316647,160.57452243253724
+Multi:720:20:1:full,Cold-Val,projection_p2_proxy,day,129,301.50310231659444,403.55509274447223
+Multi:720:20:1:full,Cold-Val,projection_p2_proxy,night,159,126.33832112418163,151.02096071172036
+Multi:720:20:1:full,Cold-Val,projection_p2_proxy,negative_day,0,,
+Multi:720:20:1:full,Cold-Val,projection_p2_proxy,zero_night,159,126.33832112418163,151.02096071172036
+Multi:720:20:1:full,Cold-Val,projection_p4_proxy,day,129,328.037067779236,404.5621732715212
+Multi:720:20:1:full,Cold-Val,projection_p4_proxy,night,159,115.38960104014917,145.3512836588261
+Multi:720:20:1:full,Cold-Val,projection_p4_proxy,negative_day,0,,
+Multi:720:20:1:full,Cold-Val,projection_p4_proxy,zero_night,159,115.38960104014917,145.3512836588261
+Multi:720:20:1:full,Cold-Val,retrieval_sum_proxy,day,129,370.81607809746134,466.2665952690151
+Multi:720:20:1:full,Cold-Val,retrieval_sum_proxy,night,159,210.558894747788,256.8420610789267
+Multi:720:20:1:full,Cold-Val,retrieval_sum_proxy,negative_day,0,,
+Multi:720:20:1:full,Cold-Val,retrieval_sum_proxy,zero_night,159,210.558894747788,256.8420610789267
+Multi:720:20:1:full,Cold-Val,lag96,day,129,128.81047771364345,213.75976151205495
+Multi:720:20:1:full,Cold-Val,lag96,night,159,0.007042053619229556,0.08873414477018723
+Multi:720:20:1:full,Cold-Val,lag96,negative_day,0,,
+Multi:720:20:1:full,Cold-Val,lag96,zero_night,159,0.007042053619229556,0.08873414477018723
+Multi:720:20:2:full,Ordinary Val,final,day,3272,210.13763488805583,269.2823663954339
+Multi:720:20:2:full,Ordinary Val,final,night,3256,55.08903958552382,75.57801935950958
+Multi:720:20:2:full,Ordinary Val,final,negative_day,138,69.08540104290661,95.12190505244608
+Multi:720:20:2:full,Ordinary Val,final,zero_night,3256,55.08903958552382,75.57801935950958
+Multi:720:20:2:full,Ordinary Val,local,day,3272,446.52250986354625,550.415705766638
+Multi:720:20:2:full,Ordinary Val,local,night,3256,210.69849730724857,261.0647337940181
+Multi:720:20:2:full,Ordinary Val,local,negative_day,138,235.96864739836033,284.28686257113725
+Multi:720:20:2:full,Ordinary Val,local,zero_night,3256,210.69849730724857,261.0647337940181
+Multi:720:20:2:full,Ordinary Val,pure_p1,day,3272,124.53687529214963,158.76958368432483
+Multi:720:20:2:full,Ordinary Val,pure_p1,night,3256,5.707180556078773,15.760827494995882
+Multi:720:20:2:full,Ordinary Val,pure_p1,negative_day,138,38.59276739826143,45.96325215051994
+Multi:720:20:2:full,Ordinary Val,pure_p1,zero_night,3256,5.707180556078773,15.760827494995882
+Multi:720:20:2:full,Ordinary Val,pure_p2,day,3272,126.53912687938124,160.9433391724859
+Multi:720:20:2:full,Ordinary Val,pure_p2,night,3256,5.886371210652734,15.975706242841104
+Multi:720:20:2:full,Ordinary Val,pure_p2,negative_day,138,40.63105872174614,48.343445818470585
+Multi:720:20:2:full,Ordinary Val,pure_p2,zero_night,3256,5.886371210652734,15.975706242841104
+Multi:720:20:2:full,Ordinary Val,pure_p4,day,3272,130.2330523195004,165.1451630026207
+Multi:720:20:2:full,Ordinary Val,pure_p4,night,3256,6.7416329620494375,18.83895121416959
+Multi:720:20:2:full,Ordinary Val,pure_p4,negative_day,138,46.85456509661799,59.98778077847605
+Multi:720:20:2:full,Ordinary Val,pure_p4,zero_night,3256,6.7416329620494375,18.83895121416959
+Multi:720:20:2:full,Ordinary Val,head_local_bias,day,3272,233.12928255324567,296.45162604830756
+Multi:720:20:2:full,Ordinary Val,head_local_bias,night,3256,61.381775818635305,79.00666198861732
+Multi:720:20:2:full,Ordinary Val,head_local_bias,negative_day,138,90.44532583837245,115.0597353805545
+Multi:720:20:2:full,Ordinary Val,head_local_bias,zero_night,3256,61.381775818635305,79.00666198861732
+Multi:720:20:2:full,Ordinary Val,projection_p1_proxy,day,3272,329.7804403265726,402.24082726097083
+Multi:720:20:2:full,Ordinary Val,projection_p1_proxy,night,3256,133.2427167908313,164.09470898590752
+Multi:720:20:2:full,Ordinary Val,projection_p1_proxy,negative_day,138,176.44836988127742,204.03064674934976
+Multi:720:20:2:full,Ordinary Val,projection_p1_proxy,zero_night,3256,133.2427167908313,164.09470898590752
+Multi:720:20:2:full,Ordinary Val,projection_p2_proxy,day,3272,352.83112229296404,422.9979988470703
+Multi:720:20:2:full,Ordinary Val,projection_p2_proxy,night,3256,89.05331186241436,111.66375840773419
+Multi:720:20:2:full,Ordinary Val,projection_p2_proxy,negative_day,138,152.83838798137,161.00504293625903
+Multi:720:20:2:full,Ordinary Val,projection_p2_proxy,zero_night,3256,89.05331186241436,111.66375840773419
+Multi:720:20:2:full,Ordinary Val,projection_p4_proxy,day,3272,401.0893549943791,483.00673634429495
+Multi:720:20:2:full,Ordinary Val,projection_p4_proxy,night,3256,134.35237603873085,157.98993165164717
+Multi:720:20:2:full,Ordinary Val,projection_p4_proxy,negative_day,138,154.3854428563909,165.2424282867225
+Multi:720:20:2:full,Ordinary Val,projection_p4_proxy,zero_night,3256,134.35237603873085,157.98993165164717
+Multi:720:20:2:full,Ordinary Val,retrieval_sum_proxy,day,3272,396.0091730365553,475.1439063905132
+Multi:720:20:2:full,Ordinary Val,retrieval_sum_proxy,night,3256,163.25281554652275,221.37788476975032
+Multi:720:20:2:full,Ordinary Val,retrieval_sum_proxy,negative_day,138,244.5579008926215,310.0796017225036
+Multi:720:20:2:full,Ordinary Val,retrieval_sum_proxy,zero_night,3256,163.25281554652275,221.37788476975032
+Multi:720:20:2:full,Ordinary Val,lag96,day,3272,97.69257579901148,151.97110817083612
+Multi:720:20:2:full,Ordinary Val,lag96,night,3256,0.00514527533790281,0.09564989777188708
+Multi:720:20:2:full,Ordinary Val,lag96,negative_day,138,1.1443424657325878,2.3789330137921545
+Multi:720:20:2:full,Ordinary Val,lag96,zero_night,3256,0.00514527533790281,0.09564989777188708
+Multi:720:20:2:full,Cold-Val,final,day,129,228.47896578887412,297.3937252940566
+Multi:720:20:2:full,Cold-Val,final,night,159,50.680128411689466,69.11481202187731
+Multi:720:20:2:full,Cold-Val,final,negative_day,0,,
+Multi:720:20:2:full,Cold-Val,final,zero_night,159,50.680128411689466,69.11481202187731
+Multi:720:20:2:full,Cold-Val,local,day,129,371.6369917507947,476.8797625545862
+Multi:720:20:2:full,Cold-Val,local,night,159,143.83663380123545,178.1916063128423
+Multi:720:20:2:full,Cold-Val,local,negative_day,0,,
+Multi:720:20:2:full,Cold-Val,local,zero_night,159,143.83663380123545,178.1916063128423
+Multi:720:20:2:full,Cold-Val,pure_p1,day,129,184.14934554554253,211.19872528941394
+Multi:720:20:2:full,Cold-Val,pure_p1,night,159,17.16063548832563,37.58950736908878
+Multi:720:20:2:full,Cold-Val,pure_p1,negative_day,0,,
+Multi:720:20:2:full,Cold-Val,pure_p1,zero_night,159,17.16063548832563,37.58950736908878
+Multi:720:20:2:full,Cold-Val,pure_p2,day,129,185.97434815416807,215.8291154966795
+Multi:720:20:2:full,Cold-Val,pure_p2,night,159,17.45622310388367,37.53774589997717
+Multi:720:20:2:full,Cold-Val,pure_p2,negative_day,0,,
+Multi:720:20:2:full,Cold-Val,pure_p2,zero_night,159,17.45622310388367,37.53774589997717
+Multi:720:20:2:full,Cold-Val,pure_p4,day,129,184.05120274101947,212.4804502456058
+Multi:720:20:2:full,Cold-Val,pure_p4,night,159,18.668584292125953,39.43920542128813
+Multi:720:20:2:full,Cold-Val,pure_p4,negative_day,0,,
+Multi:720:20:2:full,Cold-Val,pure_p4,zero_night,159,18.668584292125953,39.43920542128813
+Multi:720:20:2:full,Cold-Val,head_local_bias,day,129,227.1695005076551,318.9770863948122
+Multi:720:20:2:full,Cold-Val,head_local_bias,night,159,45.19046827117475,58.57782244326413
+Multi:720:20:2:full,Cold-Val,head_local_bias,negative_day,0,,
+Multi:720:20:2:full,Cold-Val,head_local_bias,zero_night,159,45.19046827117475,58.57782244326413
+Multi:720:20:2:full,Cold-Val,projection_p1_proxy,day,129,292.2601312697652,384.47070582824324
+Multi:720:20:2:full,Cold-Val,projection_p1_proxy,night,159,142.43318418223052,171.2240149055718
+Multi:720:20:2:full,Cold-Val,projection_p1_proxy,negative_day,0,,
+Multi:720:20:2:full,Cold-Val,projection_p1_proxy,zero_night,159,142.43318418223052,171.2240149055718
+Multi:720:20:2:full,Cold-Val,projection_p2_proxy,day,129,312.80147868343516,401.75031236923854
+Multi:720:20:2:full,Cold-Val,projection_p2_proxy,night,159,101.50865826753939,122.88711032063775
+Multi:720:20:2:full,Cold-Val,projection_p2_proxy,negative_day,0,,
+Multi:720:20:2:full,Cold-Val,projection_p2_proxy,zero_night,159,101.50865826753939,122.88711032063775
+Multi:720:20:2:full,Cold-Val,projection_p4_proxy,day,129,368.7273597489379,470.2196274549555
+Multi:720:20:2:full,Cold-Val,projection_p4_proxy,night,159,141.98372246317558,162.67876586477908
+Multi:720:20:2:full,Cold-Val,projection_p4_proxy,negative_day,0,,
+Multi:720:20:2:full,Cold-Val,projection_p4_proxy,zero_night,159,141.98372246317558,162.67876586477908
+Multi:720:20:2:full,Cold-Val,retrieval_sum_proxy,day,129,372.06996056073064,460.14674562445174
+Multi:720:20:2:full,Cold-Val,retrieval_sum_proxy,night,159,178.07226111541473,232.7182473111858
+Multi:720:20:2:full,Cold-Val,retrieval_sum_proxy,negative_day,0,,
+Multi:720:20:2:full,Cold-Val,retrieval_sum_proxy,zero_night,159,178.07226111541473,232.7182473111858
+Multi:720:20:2:full,Cold-Val,lag96,day,129,128.81047771364345,213.75976151205495
+Multi:720:20:2:full,Cold-Val,lag96,night,159,0.007042053619229556,0.08873414477018723
+Multi:720:20:2:full,Cold-Val,lag96,negative_day,0,,
+Multi:720:20:2:full,Cold-Val,lag96,zero_night,159,0.007042053619229556,0.08873414477018723

@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP15_B_PREP_V12_SPLIT_V31_20261125\derive.py", line 140, in <module>
+    if __name__=='__main__':derive()
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP15_B_PREP_V12_SPLIT_V31_20261125\derive.py", line 104, in derive
+    np.testing.assert_array_equal(c[:k],calendar(k))
+  File "D:\ProgramData\anaconda\envs\pytorch\lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "D:\ProgramData\anaconda\envs\pytorch\lib\contextlib.py", line 79, in inner
+    return func(*args, **kwds)
+  File "D:\ProgramData\anaconda\envs\pytorch\lib\site-packages\numpy\testing\_private\utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 672 / 416832 (0.161%)
+Max absolute difference: 1.
+Max relative difference: 1.
+ x: array([[ 0.      ,  0.      ,  0.      , ...,  1.      ,  0.      ,
+         1.      ],
+       [ 0.      ,  0.      ,  0.      , ...,  1.      ,  0.065403,...
+ y: array([[ 0.      ,  0.      ,  0.      , ...,  1.      ,  0.      ,
+         1.      ],
+       [ 0.      ,  0.      ,  0.      , ...,  1.      ,  0.065403,...

@@ -1,0 +1,13 @@
+﻿L,domain,legal_days,excluded_days,exclusion,first_query_start,first_target_start,last_target_end_inclusive,train_memory_candidates,evidence,revision_source
+96,Train,262,1,insufficient_start_history,2022-01-01T00:00,2022-01-02T00:00,2022-09-20T23:45,25057,verified_development_grid,original row retained
+96,Ordinary Val,68,0,,2022-09-20T00:00,2022-09-21T00:00,2022-11-27T23:45,25057,verified_development_grid,original row retained
+96,Cold-Val,3,0,,2022-11-27T00:00,2022-11-28T00:00,2022-11-30T23:45,25057,formal_R1A_Phys_Cold_Val_evaluated_3_days,WP8.1 Phys identity and real R1-A checkpoint evaluation reports; verified in WP9
+192,Train,261,2,insufficient_start_history,2022-01-01T00:00,2022-01-03T00:00,2022-09-20T23:45,24961,verified_development_grid,original row retained
+192,Ordinary Val,68,0,,2022-09-19T00:00,2022-09-21T00:00,2022-11-27T23:45,24961,verified_development_grid,original row retained
+192,Cold-Val,3,0,,2022-11-26T00:00,2022-11-28T00:00,2022-11-30T23:45,24961,formal_R1A_Phys_Cold_Val_evaluated_3_days,WP8.1 Phys identity and real R1-A checkpoint evaluation reports; verified in WP9
+336,Train,259,4,insufficient_start_history,2022-01-01T12:00,2022-01-05T00:00,2022-09-20T23:45,24817,verified_development_grid,original row retained
+336,Ordinary Val,68,0,,2022-09-17T12:00,2022-09-21T00:00,2022-11-27T23:45,24817,verified_development_grid,original row retained
+336,Cold-Val,3,0,,2022-11-24T12:00,2022-11-28T00:00,2022-11-30T23:45,24817,formal_R1A_Phys_Cold_Val_evaluated_3_days,WP8.1 Phys identity and real R1-A checkpoint evaluation reports; verified in WP9
+720,Train,255,8,insufficient_start_history,2022-01-01T12:00,2022-01-09T00:00,2022-09-20T23:45,24433,verified_development_grid,original row retained
+720,Ordinary Val,68,0,,2022-09-13T12:00,2022-09-21T00:00,2022-11-27T23:45,24433,verified_development_grid,original row retained
+720,Cold-Val,3,0,,2022-11-20T12:00,2022-11-28T00:00,2022-11-30T23:45,24433,formal_R1A_Phys_Cold_Val_evaluated_3_days,WP8.1 Phys identity and real R1-A checkpoint evaluation reports; verified in WP9

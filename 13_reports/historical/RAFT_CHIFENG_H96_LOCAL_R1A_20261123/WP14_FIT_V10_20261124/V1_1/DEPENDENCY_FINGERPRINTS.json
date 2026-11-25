@@ -1,0 +1,41 @@
+{
+  "python": "3.10.18",
+  "executable": "D:\\ProgramData\\anaconda\\envs\\pytorch\\python.exe",
+  "executable_sha": "1528904a43037efee64b4d91fa73db1d5fac79c2be75aebc5d8b210b496e7e6c",
+  "packages": {
+    "torch": "2.2.2+cu121",
+    "numpy": "1.26.4",
+    "scipy": "1.15.2",
+    "psutil": "7.0.0"
+  },
+  "cuda": "12.1",
+  "cudnn": 8801,
+  "driver": "NVIDIA GeForce RTX 3050 Laptop GPU, 531.88",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpu_total_bytes": 4294443008,
+  "hashes": {
+    "WP12_PRE_WP14_V121_20261124\\assets.py": "7ffe630cf012b92d5b18de14d59bf6dd1f976aa8cbdd5a74061dfd325703b22b",
+    "WP12_PRE_WP14_V121_20261124\\retrieval.py": "5491ffc1858c15577e08c44d40259b93943ec33d07846e371f98c8d46283b1db",
+    "WP12_PRE_WP14_V121_20261124\\diagnose.py": "76dc2c9e0c547aede0e7218c309568be462bb48728620df996ff42562cccebf9",
+    "WP11_20261123\\wp11_runner.py": "38be7b954673cffd0e3d40ab3e2b32c1c7aebb9a1448bbd2c48b982a20960bd0",
+    "WP11_20261123\\MEMORY_BANK_STRIDE1_INDEX.csv": "882669ad769e7a911cef7aba5489940d4173ddf2db96d371e1789325adc448ce",
+    "WP11_20261123\\TRAIN_QUERY_STRIDE1_INDEX_L720.csv": "a6ed5b5118eab61175e56e84a8bbf0935c6df311a8b1732e7af8358bf1d39f22",
+    "evidence\\upstream\\layers\\Retrieval.py": "cd5b4c7d269a3682aaa630cef7ed5bbb8aa6dac7c812687655b227ff33b60434",
+    "src\\raft.py": "b971d3f869bd5ae976b2c2dab9172e7d2c4c00bbc139171b833f6dd35b4dfebf",
+    "src\\data.py": "185522f9f9acfe1286c1b87d0414d02993b8d481da4cedd86d190926bcb0c87d",
+    "WP11_RUN_20261123\\run_first12.py": "681f43eee1c4eacf28236f87c81b38181c29c70d07424113d29013e37465e324",
+    "WP14_FIT_V10_20261124\\V1_1\\official_reference\\Retrieval.py": "cd5b4c7d269a3682aaa630cef7ed5bbb8aa6dac7c812687655b227ff33b60434",
+    "WP14_FIT_V10_20261124\\V1_1\\core.py": "4e043f897747415a1066bc73829a4ce8a66307d66558b5ecdaff9db071c86525",
+    "WP14_FIT_V10_20261124\\V1_1\\cache.py": "f2c948bb9b3ff6ec5900e46957c120a96e590cd18fd3f6985f1c2242e7eb7031",
+    "WP14_FIT_V10_20261124\\V1_1\\official_adapter.py": "68dbe725bb378df394a6cad13a6400b9871c438e56824890624b7a2597ac10bf",
+    "WP14_FIT_V10_20261124\\V1_1\\multiscale.py": "210049b11e7f0627182bbe69de9b1b919851dde4087101927cc35fac3aa7d041",
+    "WP14_FIT_V10_20261124\\V1_1\\runner.py": "bf3ff05aa998e2ff272fff6f9b6e5589d01de1494bf026576013e6653aec8e1a",
+    "WP14_FIT_V10_20261124\\V1_1\\identity.py": "58c0f4e8c99764029479dfea836699fef9bdb741f90051b6909a6f660cb4cdab",
+    "WP14_FIT_V10_20261124\\V1_1\\reevaluate.py": "f882a3ad5e257231da21737074cdf0e80cc1ca36bf9a0684e57e58de606666b5",
+    "WP14_FIT_V10_20261124\\V1_1\\PHYS_V1_1_PVDAY0_BUILD.py": "e3039c8dce6564b520f76500c4eeb9b335ba3f0ba86c32f4ce2e08bacf833de2",
+    "WP14_FIT_V10_20261124\\V1_1\\B0_B1_B2_CONFIG.yaml": "399a8f35e5391a765eb69e54e64394b2f803bf1ee8e83809edf466ca3c181ad9",
+    "WP14_FIT_V10_20261124\\V1_1\\B0_B1_B2_TASK_REGISTRY.csv": "401926c781c474e12d9774768482a9af8898b73d8f6bc538f0e804de248265c6",
+    "WP14_FIT_V10_20261124\\V1_1\\PHYS_VERSION_BINDING.json": "bd023915765ea2cb12921ad0613a88f11827766851a51199b044ed66b5809ba8",
+    "WP14_FIT_V10_20261124\\V1_1\\DEVELOPMENT_QUERY_HASHES.csv": "88954396c3f4f3d12e5cf7bec770f9406c39a71d3542597cd3c25d7ad0373b3a"
+  }
+}

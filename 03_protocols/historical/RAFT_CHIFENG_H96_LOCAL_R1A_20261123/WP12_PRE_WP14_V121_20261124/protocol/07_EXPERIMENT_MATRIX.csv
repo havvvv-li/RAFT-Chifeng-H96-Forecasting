@@ -1,0 +1,21 @@
+Stage,ID,Task,Method/Inputs,Purpose,Execution type,Authorization
+WP12-PRE,P0,Weather asset audit,Actual fields/source/units/native frequency/timezone/coverage,Establish real weather assets and availability,Read-only,Allowed
+WP12-PRE,P1,NWP vs Oracle audit,Issue time/lead time/valid time/publication; distinguish reanalysis/observation,Prevent Oracle being mislabeled as NWP,Read-only,Allowed
+WP12-PRE,P2,H96 and memory interface,L720/H96; 23:45 included; stride1 Train; Train-only bank; WP11 mask,Prove time legality and interface readiness,Read-only,Allowed
+WP14-A,D0,Original shared Power-only,Frozen RAFT retrieval,Reference ranking,Retrieval-only diagnostic,Allowed
+WP14-A,D1,Target-specific Power-only,Separate Wind/PV/Load power similarity,Check target-specific retrieval,Retrieval-only diagnostic,Allowed
+WP14-A,D2,Power+Calendar,D1 plus future-horizon calendar view,Calendar incremental value,Retrieval-only diagnostic,Allowed
+WP14-A,D3,Power+historical weather,D1 plus aligned historical weather Key,Historical weather matching value,Retrieval-only diagnostic,Allowed
+WP14-A,D4,Power+future Oracle weather,D1 plus Query future Oracle vs candidate future weather,Future weather matching upper-bound value,Retrieval-only diagnostic,Allowed
+WP14-A,D5,Power+history+future weather,D1 plus both weather views,Joint weather matching value,Retrieval-only diagnostic,Allowed
+WP14-A,D6,D5+Calendar,Joint weather plus calendar view,Calendar additional value,Retrieval-only diagnostic,Allowed
+WP14-A,D7,D6+Cold-state,"Continuous temperature process state, if supported",Cold process matching value,Retrieval-only diagnostic,Allowed if data support
+WP14-A,K,Top-K sensitivity,"K={1,5,10,20}",Measure support and Value consistency,Retrieval-only diagnostic,Allowed; no fitting
+WP14-A,NC1,Random retrieval,"Random legal Train candidates, same K",Negative control,Retrieval-only diagnostic,Allowed
+WP14-A,NC2,Key-Value mismatch,Pre-registered Value permutation/mismatch,Negative control,Retrieval-only diagnostic,Allowed
+WP14-B,M0,Weather-conditioned model implementation,Global context + multiview retrieval + joint Value + target-specific heads,Prepare model,Code/synthetic tests only,Allowed; no fitting
+WP14-B,M1,Training/evaluation runner,"Train stride1, overlap mask, Train-only scaling, O/C outputs",Prepare formal runner,Code/synthetic tests only,Allowed; no fitting
+WP14-B,R,Resource benchmark,RTX 3050 4GB and verified environment,Estimate later fitting cost,Synthetic benchmark only,Allowed
+WP14-FIT,F,Formal fitting,Only after Stage A/B review and separate approval,Train selected WP14 configuration,Real fitting,NO-GO
+WP12-PRE,P3,Phys-v1/v2 audit,Raw PV and geometric solar altitude,Independent candidate only when unresolved,Read-only and derivative,Allowed
+WP14-B,S,Cold-primary selection specification,Independent O/C and per-target Ordinary constraints,Researcher review,Code and proposal only,Allowed

@@ -1,0 +1,88 @@
+protocol: WP14-FIT-V1.1
+base_protocol: WP14-FIT-V1.0
+formal_fitting_authorized: false
+final_test_access: false
+
+target:
+  proposed_version: Phys-v1.1-PVday0
+  parent_version: Phys-v1
+  preserve_phys_v1_night_mask: true
+  clip_only_if:
+    central_solar_altitude_deg_gt: 0
+    pv_value_lt: 0
+  expected_changed_points:
+    Train: 0
+    Ordinary_Val: 9
+    Cold_Val: 0
+  expected_counts_are_assertions_to_verify: true
+  do_not_use_phys_v2_provisional_as_parent: true
+
+task:
+  history: 720
+  horizon: 96
+  train_stride: 1
+  train_windows: 24433
+  target_channels: [Wind, PV, Load]
+
+models:
+  B0:
+    retrieval: false
+  B1:
+    retrieval: shared_power_only
+    periods_code_order: [4, 2, 1]
+    top_k: 20
+    temperature: 0.1
+    target_specific_scale_fusion: true
+  B2:
+    retrieval:
+      Wind: D4_power_plus_future_oracle_weather
+      PV: D4_power_plus_future_oracle_weather
+      Load: D0_shared_power_only
+    periods_code_order: [4, 2, 1]
+    top_k: 20
+    temperature: 0.1
+    target_specific_scale_fusion: true
+
+scale_fusion:
+  logits_shape: [3, 3]
+  target_order: [Wind, PV, Load]
+  scale_order: [P4, P2, P1]
+  formula: "alpha = 3 * softmax(logits, dim=scale)"
+  init_logits: 0
+  init_alpha_each_scale: 1
+  init_equivalent_to_v1_0_sum: true
+  projection_matrices: one_per_scale_shared_across_target_axis
+  applies_to_all_three_joint_value_channels: true
+  dynamic_gate: false
+
+training:
+  seeds: [0, 1, 2]
+  batch: 32
+  epochs: 20
+  optimizer: AdamW
+  learning_rate: 0.0003
+  minimum_learning_rate: 0.00003
+  weight_decay: 0.0001
+  gradient_clip_l2: 1.0
+  schedule: epochwise_cosine
+  fit_count: 9
+
+selection:
+  cold_primary: true
+  ordinary_noninferiority: true
+  threshold: 1.05
+  ordinary_metrics:
+    - all_target_MAE
+    - all_target_RMSE
+    - all_target_Ramp_MAE
+    - PV_daylight_MAE
+    - PV_daylight_RMSE
+    - PV_daylight_Ramp_MAE
+  seeds_must_each_pass: true
+
+execution:
+  real_data_dry_run_allowed: true
+  real_data_backward_allowed: false
+  real_data_optimizer_step_allowed: false
+  formal_fit: NO_GO
+  codex_may_execute_run_command: false

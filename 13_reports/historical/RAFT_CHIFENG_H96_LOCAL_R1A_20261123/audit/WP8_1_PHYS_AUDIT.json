@@ -1,0 +1,237 @@
+{
+  "sha256": "7dce433e2634cfb5a9c3a27fd71970f78f4c17cda83bd7cc720005dd44d3668c",
+  "native_reference_sha256": "558b790a2bcd55ccc7151719022048b9a2f9c1f88ed1f4483d55f29b76b674fe",
+  "cross_labels_sha256": "8075bfa0d79cb6a31a2ec6d9d598b4430056b0b77610f2bb996851de204bd8a5",
+  "first": "2022-01-01T00:00",
+  "last": "2022-11-30T23:45",
+  "step_minutes": 15,
+  "days": 334,
+  "points": 32064,
+  "channels": [
+    "Wind",
+    "PV",
+    "Load"
+  ],
+  "arrays": {
+    "time": {
+      "shape": [
+        32064
+      ],
+      "dtype": "datetime64[m]"
+    },
+    "values": {
+      "shape": [
+        32064,
+        17
+      ],
+      "dtype": "float64"
+    },
+    "mask": {
+      "shape": [
+        32064
+      ],
+      "dtype": "bool"
+    },
+    "alt": {
+      "shape": [
+        32064
+      ],
+      "dtype": "float64"
+    },
+    "mean": {
+      "shape": [
+        17
+      ],
+      "dtype": "float64"
+    },
+    "scale": {
+      "shape": [
+        17
+      ],
+      "dtype": "float64"
+    }
+  },
+  "target_shape": [
+    32064,
+    3
+  ],
+  "raw_overlap": {
+    "count": [
+      0,
+      13325,
+      0
+    ],
+    "max_abs": [
+      0.0,
+      28.710375,
+      0.0
+    ]
+  },
+  "label_phys_overlap": {
+    "count": [
+      0,
+      0,
+      0
+    ],
+    "max_abs": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "daytime_PV_overlap": {
+    "count": [
+      0
+    ],
+    "max_abs": [
+      0.0
+    ]
+  },
+  "nighttime_PV_overlap": {
+    "count": [
+      13325
+    ],
+    "max_abs": [
+      28.710375
+    ]
+  },
+  "daytime_negative_PV_retained_overlap": 149,
+  "mask_altitude_threshold_mismatch": 0,
+  "night_PV_nonzero_total": 0,
+  "cold_native_counterpart_verified": false,
+  "cold_summary": {
+    "2022-11-28": {
+      "points": 96,
+      "mean": [
+        1285.9132822083334,
+        36.58970186458333,
+        670.5532480520832
+      ],
+      "std_population": [
+        1068.6104923060357,
+        53.36329184601722,
+        347.3789120691079
+      ],
+      "min": [
+        81.532104,
+        0.0,
+        266.339996
+      ],
+      "max": [
+        2666.777344,
+        176.901642,
+        1154.949463
+      ],
+      "night_points": 53,
+      "night_PV_nonzero": 0,
+      "day_PV_negative": 0
+    },
+    "2022-11-29": {
+      "points": 96,
+      "mean": [
+        2532.040382354166,
+        165.8408690208333,
+        1123.3390973333335
+      ],
+      "std_population": [
+        174.78274556593215,
+        252.3662317912708,
+        93.31634260826894
+      ],
+      "min": [
+        2061.094482,
+        0.0,
+        961.837891
+      ],
+      "max": [
+        2679.834229,
+        673.653259,
+        1277.052246
+      ],
+      "night_points": 53,
+      "night_PV_nonzero": 0,
+      "day_PV_negative": 0
+    },
+    "2022-11-30": {
+      "points": 96,
+      "mean": [
+        2380.227839125,
+        186.33221916666662,
+        1136.8533102395834
+      ],
+      "std_population": [
+        182.74212330078078,
+        283.98284401246747,
+        114.37179482939338
+      ],
+      "min": [
+        2066.150146,
+        0.0,
+        931.463379
+      ],
+      "max": [
+        2643.677734,
+        764.351318,
+        1354.93103
+      ],
+      "night_points": 53,
+      "night_PV_nonzero": 0,
+      "day_PV_negative": 0
+    },
+    "overall": {
+      "points": 288,
+      "mean": [
+        2066.0605012291676,
+        129.58759668402774,
+        976.9152185416666
+      ],
+      "std_population": [
+        842.6822503574234,
+        231.2037138796653,
+        307.3210906197978
+      ],
+      "min": [
+        81.532104,
+        0.0,
+        266.339996
+      ],
+      "max": [
+        2679.834229,
+        764.351318,
+        1354.93103
+      ],
+      "night_points": 159,
+      "night_PV_nonzero": 0,
+      "day_PV_negative": 0
+    }
+  },
+  "cold_labels": [
+    {
+      "date": "2022-11-28",
+      "ECF_B2": "COLD",
+      "ECF_valid": true,
+      "ECF_unknown": false,
+      "GB": "no_trigger",
+      "GB_valid": true,
+      "GB_unknown": false
+    },
+    {
+      "date": "2022-11-29",
+      "ECF_B2": "COLD",
+      "ECF_valid": true,
+      "ECF_unknown": false,
+      "GB": "trigger",
+      "GB_valid": true,
+      "GB_unknown": false
+    },
+    {
+      "date": "2022-11-30",
+      "ECF_B2": "COLD",
+      "ECF_valid": true,
+      "ECF_unknown": false,
+      "GB": "trigger",
+      "GB_valid": true,
+      "GB_unknown": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+2026-11-23T08:55:36.069788+00:00 DRYRUN_START Uni-Wind
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+2026-11-23T08:57:18.561691+00:00 DRYRUN_PASS Uni-Wind 99.23840009997366
+2026-11-23T08:57:18.746700+00:00 DRYRUN_START Uni-PV
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+2026-11-23T08:58:42.869522+00:00 DRYRUN_PASS Uni-PV 82.68244530001539
+2026-11-23T08:58:42.943900+00:00 DRYRUN_START Uni-Load
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+2026-11-23T09:00:09.508090+00:00 DRYRUN_PASS Uni-Load 85.214647899993
+2026-11-23T09:00:09.606881+00:00 DRYRUN_START Multi
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+2026-11-23T09:03:40.226525+00:00 DRYRUN_PASS Multi 205.60834639999666

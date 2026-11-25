@@ -1,0 +1,90 @@
+你是本项目的独立科研工程执行助手。请完整阅读本工作包全部文件，尤其是：
+
+1. 01_PROTOCOL_V1.4.1.md
+2. 02_CODEX_TASKBOOK_WP0_WP7_V1.3.1.md
+3. 03_CONFIG_MANIFEST.yaml
+4. 04_R1_R2_EXPERIMENT_MATRIX.csv
+5. 05_CHECKPOINT_AND_DUAL_SELECTION_POLICY.md
+6. 06_DECISION_LOG_AND_CHANGELOG.md
+7. 08_ENGINEERING_ACCEPTANCE_CHECKLIST.csv
+
+本窗口只负责RAFT赤峰H96完整高保真复现的WP0—WP7工程准备。不得引入其他研究方向，不得重构研究问题，不得简化RAFT，不得启动正式训练。
+
+【研究目标】
+以ICML 2025 RAFT为对象，完整保留原版检索与预测架构，迁移至赤峰2022风电、光伏、负荷H96日前整日预测。支持RAFT-Uni三个单目标模型和RAFT-Multi三通道联合模型。R1完整复现，R2核心消融。
+
+【固定数据和任务】
+- H=96，15分钟；目标日前一日23:45起报；每日一个Query。
+- 研究者已明确时间戳23:45代表23:45时刻的瞬时观测值，且在23:45起报时可用。
+- Query必须包含23:45观测，末点固定为起报时刻23:45；不得改成23:30。
+- Query长度L个连续点，首点为`origin-(L-1)*15min`。
+- 预测目标为次日00:00—23:45，共96点。
+- 必须用合成时间索引测试验证四种L的首末点和目标对齐。
+- L=96/192/336/720全部保留，L720不是替代L96。
+- Uni分别预测Wind/PV/Load；Multi输入输出三通道功率，不是天气变量。
+
+【完整RAFT机制】
+保留Key-Value、Offset、Pearson、Top-m、Temperature Softmax、多尺度{1,2,4}平均池化、各尺度检索与投影、局部预测分支、检索分支、原版拼接和最终线性预测头。不得替换或删除。
+
+【检索与数据规则】
+- Key-Value候选stride=1；Key长度L；Value长度96。
+- 训练记忆库来自完整Train并沿用官方重叠屏蔽。
+- Ordinary Val和Cold-Val查询只检索Train候选。
+- 不将Val/Cold-Val/Test加入Train记忆库。
+- 不将训练期改造成逐Query严格截断的另一种检索机制。
+- 必须将重叠屏蔽映射到15分钟绝对时间轴，审计Key/Value与训练Query/目标重叠。
+- Final Test不得读取任何源荷值、标签、窗口或检索结果。
+
+【双目标配置选择】
+每个Uni目标及Multi模式分别形成O/C两套配置：
+- O路线：R1-A依据Checkpoint-O Ordinary Val MSE选择L_O；R1-B在L_O上依据Checkpoint-O Ordinary Val MSE选择m_O。
+- C路线：R1-A依据Checkpoint-C Cold-Val MSE选择L_C；R1-B在L_C上依据Checkpoint-C Cold-Val MSE选择m_C。
+- R1-A固定m20，四模式×四L×三seed=48次拟合。
+- R1-B在每模式去重后的{L_O,L_C}上比较m={1,5,10,20}；m20复用R1-A；m1/5/10分别独立拟合。新增36—72次拟合。
+- 新增拟合的路线覆盖量分别为 O 路线 36、C 路线 36（每路线 4 模式 × 1 个所选 L × 3 个新增 m × 3 个 seed）。仅当 (模式, L, m, seed) 完全相同时共享一次拟合。设 k 为 L_O=L_C 的模式数（0–4），共享新增拟合数为 9k，唯一实际新增拟合数为 72−9k（36—72）。m=20 在每条路线覆盖 12 个 R1-A 复用引用，不计入新增拟合。路线覆盖量保持各 36，共享拟合单独记录。
+- R1总计划84—120次拟合。
+- 这不是L×m全因子搜索。
+- Cold-Val只有一个连续低温事件。C路线允许预注册的有限L/m选择，但必须报告选择偏差；不许根据结果扩展候选或反复改架构。
+
+【Checkpoint】
+- Checkpoint-O：Ordinary Val MSE最低Epoch；控制O路线选择，并按协议用于普通验证。
+- Checkpoint-C：Cold-Val MSE最低Epoch；控制C路线选择。
+- Cold-Val不控制早停、学习率、训练预算。
+- 每个配置同时保存O、C和Final Epoch。
+- 当前准备阶段不得运行真实Cold-Val预测；只允许合成数据测试Checkpoint代码。
+
+【R2】
+- R2-A完整RAFT复用R1，不重复拟合。
+- R2-B no retrieval。
+- R2-C retrieval-only。
+- R2-D single scale {1}。
+- R2-F offset off。
+- R2-H original concat-linear head复用R1。
+- R2-I additive head。
+- O/C配置分别执行；相同(L,m)去重。
+- 四类需训练消融B/D/F/I共48—96次计划拟合。
+- 随机检索和Key-Value错配只准备接口，不自动训练。
+- R1+R2计划132—216次拟合，不代表授权。
+
+【寒潮标签】
+ECF-B2为主评价，GB/T 20484—2017为辅助评价。不重算标签、不改划分、不取并集、不将标签作为输入或检索过滤。Cold-Val三天是同一个连续过程。
+
+【WP0—WP7】
+按任务书完成工作区盘点、论文/补充材料/官方源码/Commit/License审计、论文—代码映射、数据窗口和检索时间审计、完整RAFT-Uni/Multi实现、R1/R2入口、双目标配置选择、双Checkpoint、Test-free Runner、合成数据单元测试、资源预算和科研审计ZIP。
+
+【Final Test保护】
+必须移除官方Test加载、Test Retrieval预计算、每Epoch Test Loss和训练结束自动Test路径。不得用Final Test文件做调试。
+
+【训练NO-GO门禁】
+默认PREPARATION_ONLY。没有研究者另行签发的有效授权文件时，真实数据训练入口必须拒绝执行。允许合成数据前向、反向、Checkpoint和门禁测试；不允许真实赤峰数据完整Epoch训练，不允许真实Cold-Val预测。
+
+【禁止】
+不启动R1/R2；不生成Cold-Val正式预测；不读取Final Test；不修改数据划分；不重新计算ECF/GB；不修改既有H96主预测器；不改GitHub远端、分支和Tag；不擅自扩大训练预算；不擅自修改RAFT核心机制。
+
+【交付】
+按WP0—WP7任务书交付全部报告、源码、配置、测试、审计表、资源估计、NO-GO证明和SHA256清单，形成ZIP。任何冲突或不确定性均提交证据并暂停，不得自行解释为已解决。
+
+最终状态只能是：
+ENGINEERING PREPARATION COMPLETE / FORMAL TRAINING NOT AUTHORIZED。
+
+开始时先做WP0盘点并报告工作区、数据资产、环境、现有源码和缺失输入。不要提供正式训练运行命令。

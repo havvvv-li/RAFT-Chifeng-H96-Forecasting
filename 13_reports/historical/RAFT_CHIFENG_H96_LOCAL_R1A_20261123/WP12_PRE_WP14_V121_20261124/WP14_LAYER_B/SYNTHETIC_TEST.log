@@ -1,0 +1,15 @@
+test_checkpoints_cross_and_gate (__main__.TestWP14) ... ok
+test_frozen_pearson_periods (__main__.TestWP14) ... D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+ok
+test_joint_target_heads_gradient_and_shared (__main__.TestWP14) ... ok
+test_label_isolation_distinct_targets_and_controls (__main__.TestWP14) ... ok
+test_mask_reuse_training (__main__.TestWP14) ... ok
+test_missing_weather_disable (__main__.TestWP14) ... ok
+test_pv_and_calendar_fixture (__main__.TestWP14) ... ok
+test_windows_availability_and_weather_match (__main__.TestWP14) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 3.674s
+
+OK

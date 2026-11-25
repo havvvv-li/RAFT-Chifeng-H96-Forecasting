@@ -1,0 +1,12 @@
+请在当前RAFT赤峰H96 Codex工作窗口、当前RAFT工程工作区继续执行，不新建Codex窗口、不新建工程、不重复WP0—WP11。先完整阅读本工作包全部文件。研究主线仅限RAFT赤峰H96天气条件化检索增强与可信历史知识迁移。
+
+当前允许：WP12气象资产核验；在Train-only记忆库下对Ordinary Val和Cold-Val做只读检索/支持度/Value迁移价值分析；WP13数据合同、输入接口、配置、索引、资源估计、合成测试准备；WP14/WP15方法设计细化。
+
+严禁：任何真实数据梯度更新或模型拟合；启动WP13/14/15训练；访问、读取、解码、哈希、加载或计算2022年12月Final Test；修改WP11权重/输出/协议；修改ECF/GB标签；把Oracle-weather称为NWP；把ECF/GB标签作为模型输入或检索过滤条件；把Cold-Val三天当作三个独立事件；修改GitHub远端/分支/Tag。
+
+关键要求：若气象源为全年度容器且读取/哈希会触及12月数据，停止并要求开发期独立导出。功率沿用WP8.1 Phys。1小时气象保持到15分钟时报告原生分辨率。风向sin/cos。24,433个stride=1候选不等于24,433个独立案例。目标日真实未来天气仅作Oracle上限；目标日真实功率仅作事后Value评价。ECF-B2主评价、GB辅助评价只做事后分层。Ordinary Val为主要开发评价；Cold-Val只作有限专项描述，不调参。
+
+交付WP12完整只读审计ZIP和WP13准备包，含气象资产身份、字段时间审计、KV记忆库身份、Top-K案例、相似度/Neff/熵/Value分歧/多样性、纯检索Value预测和lag96/随机检索对照、按目标Strong/Conditional/Weak/Insufficient判断、WP13四组实验注册表、输入合同、资源估计、WP14/WP15设计备忘录、SHA256和NO_FITTING_ATTESTATION。
+
+最终状态：WP12 READ-ONLY COMPLETE / WP13 PREPARATION COMPLETE / NO FORMAL FITTING / FINAL TEST SEALED。若气象资产缺失或封存边界无法保证，明确阻塞，不得猜测或绕过。
+

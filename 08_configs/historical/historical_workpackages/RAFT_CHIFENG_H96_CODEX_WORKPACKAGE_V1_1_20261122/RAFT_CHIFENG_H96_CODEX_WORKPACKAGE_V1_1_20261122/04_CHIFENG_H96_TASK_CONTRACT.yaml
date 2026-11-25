@@ -1,0 +1,116 @@
+protocol_version: RAFT-Chifeng-H96-V1.1
+research_direction: RAFT_ICML_2025_only
+status:
+  engineering_preparation: ALLOWED
+  R1_R2_formal_training: NO_GO
+  real_sample_fit: FORBIDDEN
+  real_sample_inference: FORBIDDEN
+  cold_val_repeated_selection: FORBIDDEN
+  final_test_2022_12: SEALED
+task:
+  dataset: Chifeng_2022
+  sampling_frequency: 15min
+  forecast_type: day_ahead_direct
+  forecast_origin: previous_day_23:45
+  target_window: target_day_00:00_to_23:45
+  horizon_points: 96
+  query_frequency: one_query_per_target_day
+  candidate_window_stride_points: 1
+  candidate_stride_minutes: 15
+  history_lengths_points: [96, 192, 336, 720]
+  history_lengths_hours: [24, 48, 84, 180]
+  history_length_unit: 15min_points
+  prediction_horizon_points: 96
+  base_model_inputs:
+    weather_features: false
+    low_temperature_labels: false
+    future_weather: false
+    history_power_only: true
+  output_channels:
+    order: [wind_power, pv_power, load_power]
+RAFT_modes:
+  RAFT_Uni:
+    definition: three_independent_single_target_models
+    targets: [wind_power, pv_power, load_power]
+    input_shape: [B, L, 1]
+    output_shape: [B, 96, 1]
+    retrieval_library: separate_per_target
+  RAFT_Multi:
+    definition: one_joint_three_channel_model
+    channels: 3
+    input_shape: [B, L, 3]
+    output_shape: [B, 96, 3]
+    retrieval_similarity: flatten_time_and_channels_then_pearson
+    shared_neighbors_and_weights: true
+    target_specific_retrieval: false
+retrieval:
+  candidate_source: Train_only
+  candidate_key_length: L
+  candidate_value_length: 96
+  key_value_must_be_fully_inside_train: true
+  stride: 1
+  full_train_library: true
+  causal_sub_library_for_train_queries: false
+  preserve_official_train_overlap_mask: true
+  add_ordinary_val_or_cold_val_to_library: false
+  scales: [1, 2, 4]
+  scale_operation: average_pool
+  offset:
+    enabled_in_R1: true
+    apply_to_query_key_value: true
+    restore_query_endpoint_offset: true
+  similarity: pearson
+  top_m_candidates: [1, 5, 10, 20]
+  softmax_temperature: 0.1
+  weighted_value_aggregation: true
+  preserve_original_retrieval_projections: true
+  preserve_original_prediction_head: true
+splits:
+  train: 2022-01-01_to_2022-09-20
+  ordinary_val: 2022-09-21_to_2022-11-27
+  cold_val: 2022-11-28_to_2022-11-30
+  cold_val_is_one_contiguous_period: true
+  final_test: 2022-12-01_to_2022-12-31
+  final_test_sealed: true
+evaluation:
+  ordinary_val: development_and_hyperparameter_selection
+  cold_val: one_time_limited_confirmation_after_freeze
+  cold_primary_label: existing_ECF_frozen_label
+  GB: auxiliary_posthoc_evaluation
+  recalculate_ECF_or_GB: false
+  GB_ECF_stratified_training_or_validation: false
+  cross_split_event_continuity_audit: false
+training_baseline:
+  batch_size: 32
+  train_epochs: 10
+  learning_rate_default_from_official_code: 0.0001
+  convergence_diagnostics_required: true
+  extend_epochs_without_new_approval: false
+  random_seed_runs: 3
+  exact_seed_values: freeze_in_separate_training_permit
+official_code:
+  repository: https://github.com/archon159/RAFT
+  commit: bfe2320f5d719d1e2a024330de3410b370bbb2a9
+  license: MIT
+  remove_test_data_loading_from_local_runner: true
+  remove_per_epoch_test_monitoring: true
+  remove_test_retrieval_precompute: true
+  remove_automatic_post_training_test: true
+  change_RAFT_algorithm: false
+permissions:
+  inspect_project_and_data_manifests: true
+  inspect_train_val_cold_metadata: true
+  inspect_final_test_files: false
+  implement_in_isolated_directory: true
+  synthetic_unit_tests: true
+  real_data_training: false
+  real_data_prediction: false
+  cold_val_selection: false
+  final_test_read: false
+  modify_existing_H96_predictor: false
+  github_remote_push: false
+  github_branch_or_tag_change: false
+future_extensions_not_in_R1_R2:
+  - low_temperature_multiview_retrieval_power_weather_legal_cold_dynamics
+  - target_specific_wind_pv_load_knowledge_selection
+  - support_reliability_control_and_reject_or_fallback

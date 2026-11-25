@@ -1,0 +1,5 @@
+请以本工作包为当前唯一V1.1定点修订任务。先读取00_START_HERE.md、01_LAYER_A_EVIDENCE_AND_SCOPE.md、02_WP14_FIT_PROTOCOL_V1.1.md、03_CODEX_TASKBOOK_WP14_FIT_V1.1.md、04_CONFIG_DELTA.yaml、05_ACCEPTANCE_MATRIX.csv、06_RESEARCHER_DECISIONS.md，同时优先遵守08_SCOPE_CLARIFICATION_ADDENDUM_A.md，然后读取原始V1.2.1、V1.0和V10审计资产。必须在当前RAFT工程窗口和现有工作区继续，不要新建研究分支。
+
+按WP14.1—WP14.7顺序完成：Layer A证据复核；实现B1/B2目标专属尺度权重alpha=3*softmax(logits)，零初始化并验证与V1.0原始求和等价；派生Phys-v1.1-PVday0并重核受影响Ordinary Query/Layer A/WP11基线；完成真实开发数据只读Dry-run；修复缓存事务、恢复和依赖指纹；完成含PV白天Ramp的Ordinary 1.05非劣化门槛测试；重新测量RTX 3050完整合成训练资源；冻结原9项Fit并生成唯一PowerShell命令。
+
+本轮严禁真实数据backward、optimizer.step、正式拟合或Final Test访问。不得执行最终运行命令。任何资产身份或数据差异未解释时立即停止并提交证据。最终交付V1.1审计ZIP、逐文件SHA256、完成矩阵、资源预算、NO-FITTING证明及唯一正式运行命令。

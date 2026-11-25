@@ -1,0 +1,1 @@
+PASS simulated crash preserves last committed checkpoint; failed staging is preserved.

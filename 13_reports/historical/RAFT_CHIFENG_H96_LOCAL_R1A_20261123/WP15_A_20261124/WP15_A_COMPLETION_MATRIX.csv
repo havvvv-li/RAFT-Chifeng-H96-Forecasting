@@ -1,0 +1,9 @@
+﻿stage,status,coverage,evidence,qualification
+A0,COMPLETE,"9 fits, O/C pointwise and LAST metric replay",WP14_IMPLEMENTATION_REPLAY_AUDIT.md,共同初值核验为源码重建，训练早期初始化未逐 Fit 归档
+A1,COMPLETE,physical/decomp/day/lead/PV projection,BASE_PREDICTOR_ERROR_DECOMPOSITION.csv,WP11 可比资产仅 Ordinary；分窗指标与整域 R² 分离
+A2,COMPLETE,paired interventions + logs and Train in-sample,BASE_CONTEXT_UTILIZATION_REPORT.md,既有日志为裁剪前最大范数；时间相位观察非独立因果估计
+A3,COMPLETE,"frozen neighbor paths, all dev rerank diagnostics",COLD_PROCESS_SUPPORT_REPORT.md,低温按 Train P10 连续事件代理；Train 诊断不做全库缓存重建
+A4,COMPLETE,frozen traced handoff and value references,RETRIEVAL_VALUE_TRANSMISSION_REPORT.md,V1 物理再锚定是诊断代理；投影张量无物理单位
+A5,COMPLETE,"all O/C paired controls, scale, cross-target and Oracle",INTERVENTION_PAIRED_SEED_SUMMARY.csv,分布外敏感性不能当作重新训练消融结果
+A6,COMPLETE,"strict pairs, oracle and fixed lambda",RETRIEVAL_MARGINAL_VALUE_REPORT.md,无严格 Train OOF 残差资产；不派生训练内残差库
+A7,COMPLETE,nine hypothesis matrix and plots,COMPREHENSIVE_RESEARCH_DIAGNOSTIC_REPORT.md,无独立寒潮泛化结论或因果训练归因

@@ -1,0 +1,24 @@
+{
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpu_bytes": 4294443008,
+  "torch": "2.2.2+cu121",
+  "cuda": "12.1",
+  "cudnn": 8801,
+  "cpu_peak": 5662978048,
+  "bank_candidates": 24433,
+  "bank_seconds": 0.3714406999933999,
+  "cache_median_seconds_32": 2.06837560000713,
+  "retrieval_allocated_peak": 1264711168,
+  "synthetic_steps": 30,
+  "real_steps": 0,
+  "encoded_cache_bytes": 70571520,
+  "macs": {
+    "power": 1192320,
+    "weather": 1235520,
+    "oracle": 78336,
+    "calendar": 49536,
+    "global_and_local": 1008,
+    "decoder_and_heads": 490752,
+    "projection": 145152
+  }
+}

@@ -1,0 +1,8 @@
+﻿WP,事项,验收标准,状态
+P0,V3.1及V1.1身份,原清单19项一致、变更矩阵、新独立路径,NOT_STARTED
+P1,开发资产,33888槽、源分区摘要SHA、旧32064槽一致、12月1824槽物理延伸、Test未解码,NOT_STARTED
+P2,窗口/尺度,33024 Train槽、32209全相位、336固定相位、7/5/2 Val、1007步、仅Train统计,NOT_STARTED
+P3,模型/注册,E0 fresh、E1-E4不变、15 Fit、无检索,NOT_STARTED
+P4,选模,V/C raw、E0同Seed C七日12项门槛、E0回退、逐日动态报告,NOT_STARTED
+P5,测试/资源,合成回归及恢复锁、真实只读、RTX3050预算,NOT_STARTED
+P6,发布,新绑定、唯一启动命令、完整审计、真实更新0、Final Test sealed,NOT_STARTED

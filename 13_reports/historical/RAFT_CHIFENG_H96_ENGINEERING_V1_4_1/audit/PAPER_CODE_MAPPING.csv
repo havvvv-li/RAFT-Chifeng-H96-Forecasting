@@ -1,0 +1,17 @@
+mechanism,paper,official_fixed_commit_path,adaptation,verification
+Query and stride-1 Key/Value,3.2,data_provider/data_loader.py:289 and layers/Retrieval.py:39,src/data.py plus MemoryBank view,exhaustive time audit
+Per-scale pooling,3.3,layers/Retrieval.py:60,src/raft.py pooled,numerical oracle
+Offset by segment,Eq.1,layers/Retrieval.py:60 and models/RAFT.py:76,pooled and RAFT.forward,offset fixture and oracle
+Flattened Multi Pearson,Eq.2,layers/Retrieval.py:86 and 117,pearson_features,Multi numerical oracle
+Train overlap,3.2,layers/Retrieval.py:123,src/raft.py overlap,exact absolute audit
+Top-m,Eq.3,layers/Retrieval.py:138,MemoryBank.retrieve,rank ordering and ties
+Temperature Softmax,Eq.4,layers/Retrieval.py:149,MemoryBank.retrieve,weights test
+Weighted Value,Eq.5,layers/Retrieval.py:152,MemoryBank.retrieve,per-scale oracle
+Local linear and multiscale projection,Eq.6–7,models/RAFT.py:84–104,RAFT.forward,equivalent state dict and oracle
+Concat-linear and restore,Eq.7–8,models/RAFT.py:106–110,RAFT.forward,forward and backprop oracle
+Train MSE and Adam,Eq.9,exp/exp_long_term_forecasting.py:41–47,src/runner.py run_synthetic,update and checkpoint
+Scheduler and stopping,Appendix B,utils/tools.py:12 and exp/exp_long_term_forecasting.py:167–171,runner type1 and O patience,documented metric scope
+Loss/checkpoint,Appendix B,exp/exp_long_term_forecasting.py:169–177,Checkpoints independent O/C/final,controlled epoch test
+Evaluation,4.1,utils/metrics.py and exp/exp_long_term_forecasting.py:252,src/evaluation.py and src/runner.py metrics,synthetic label and metric tests
+Test paths,N/A,run.py:194 and 221 plus exp/model paths,replaced by development-only public entry,gate canary and CLI
+

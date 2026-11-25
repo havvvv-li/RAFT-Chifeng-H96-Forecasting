@@ -1,0 +1,10 @@
+﻿arm,target,history_power_encoder,history_weather_encoder,future_oracle_encoder,calendar_encoder,retrieval_key,D4_future_weather_match,joint_value,target_scale_fusion,explicit_cold_state
+B0,Wind,True,True,True,True,none,False,none,False,False
+B0,PV,True,True,True,True,none,False,none,False,False
+B0,Load,True,True,True,True,none,False,none,False,False
+B1,Wind,True,True,True,True,shared history power D0,False,H96x3,True,False
+B1,PV,True,True,True,True,shared history power D0,False,H96x3,True,False
+B1,Load,True,True,True,True,shared history power D0,False,H96x3,True,False
+B2,Wind,True,True,True,True,target historical power D4,True,H96x3,True,False
+B2,PV,True,True,True,True,target historical power D4,True,H96x3,True,False
+B2,Load,True,True,True,True,shared history power D0,False,H96x3,True,False

@@ -1,0 +1,122 @@
+{
+  "identity": {
+    "row": {
+      "fit_id": "B1-s0",
+      "arm": "B1",
+      "seed": "0",
+      "lr": "0.0003",
+      "epochs": "20",
+      "batch": "32"
+    },
+    "cache_sha256": "591a3901579080a0afbe8cae1493b9f72354e53354669ee411d717a30f54d2a4",
+    "configuration": {
+      "arms": [
+        "B0",
+        "B1",
+        "B2"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "history": 720,
+      "horizon": 96,
+      "target": "Phys-v1.1-PVnonneg",
+      "weather_future": "Oracle",
+      "periods": [
+        4,
+        2,
+        1
+      ],
+      "k": 20,
+      "temperature": 0.1,
+      "width": 12,
+      "dropout": 0.05,
+      "batch": 32,
+      "epochs": 20,
+      "optimizer": "AdamW",
+      "learning_rate": 0.0003,
+      "minimum_learning_rate": 3e-05,
+      "weight_decay": 0.0001,
+      "gradient_clip_l2": 1.0,
+      "schedule": "epochwise cosine",
+      "checkpoint_every_epochs": 1,
+      "ordinary_limit": 1.05
+    },
+    "scope": "WP14-FIT-V112-B012-S0-S2",
+    "target": "Phys-v1.1-PVnonneg",
+    "checkpoint_metric": "normalized_mse",
+    "release_sha256": "0a2205ddfc5d6d1d87fa300fd62518be1a01243dc7f2f71cec31ce68794b2bac"
+  },
+  "outputs_sha256": {
+    "C.pt": "702db94e9980ddaa4ecc5c65b1dc4990d75a1f96b7f44379142a63bf1736998c",
+    "CHECKPOINT_CROSS_EVALUATION.json": "9ff726df243e9b7b3bb1413b4709c9a1ede068231d90d265cc14a66201464546",
+    "DEVELOPMENT_PREDICTIONS.npz": "77fb78526cc1761e4c7f41470c269896f419cd857c1611c2b55d278755b910c6",
+    "ECF_GB_POSTHOC.csv": "aaa2f01e6792b5ef013310578ca730d0202e8e2f847784f5a0606643c3a48188",
+    "EPOCH_LOG.csv": "8941b763b73f9049d5ead6684dfb4df42aca44b514dca6bc8a77776714f91087",
+    "LAST.pt": "4f6822528fcf895b3e83fc6f3caf7d5e48402494cd88e88ca332a3dab44e401f",
+    "O.pt": "dd10a70898abdd49c01affe37222a4e47a84cb06b4cf754964c5817ce2686906",
+    "SCALE_WEIGHTS_O_C.json": "f217217105c2b5ed8d9e7da0af038d8f2077d515d4b07c96f19460c1027c78c2"
+  },
+  "selection": {
+    "fit": "B1-s0",
+    "arm": "B1",
+    "seed": 0,
+    "ordinary_eligible": true,
+    "ordinary_reference": "Reevaluated WP11 Multi Checkpoint-O matched seed and derived target",
+    "ordinary_metrics": {
+      "mae": [
+        260.43408257688395,
+        55.14818501764697,
+        106.70945880202922
+      ],
+      "rmse": [
+        345.6909245958052,
+        76.14602048741095,
+        139.6300460176809
+      ],
+      "ramp_mae": [
+        37.36170170545752,
+        11.652680480692803,
+        23.845513763581703
+      ],
+      "r2": [
+        0.7749400355175393,
+        0.9013780669858434,
+        0.6673263733692323
+      ],
+      "pv_day_mae": 78.24765419541441,
+      "pv_day_rmse": 104.33388111673547,
+      "pv_day_ramp_mae": 17.677534860072427
+    },
+    "ordinary_reference_metrics": {
+      "mae": [
+        512.0906205286099,
+        60.7711718660555,
+        172.21115814036747
+      ],
+      "rmse": [
+        669.3331242909555,
+        92.88734352663137,
+        222.40859931163894
+      ],
+      "ramp_mae": [
+        51.16898567954022,
+        17.56838607452016,
+        27.975661510323285
+      ],
+      "r2": [
+        0.1562633274982933,
+        0.8532452478388269,
+        0.1559585782354469
+      ],
+      "pv_day_mae": 110.26756902712107,
+      "pv_day_rmse": 136.25967734419012,
+      "pv_day_ramp_mae": 22.453567112566652
+    },
+    "cold_normalized_mse": 0.20048922337856212,
+    "o_epoch": 15,
+    "c_epoch": 6
+  }
+}

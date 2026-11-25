@@ -1,0 +1,4 @@
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+Recovered first Fit without optimizer updates. Verified complete receipt.
+PASS: synthetic evaluation, all six checkpoint/domain pairs, completion receipt, original archive and zero fitting.

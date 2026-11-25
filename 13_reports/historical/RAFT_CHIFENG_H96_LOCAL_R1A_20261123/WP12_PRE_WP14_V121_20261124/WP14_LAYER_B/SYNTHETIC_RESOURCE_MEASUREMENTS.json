@@ -1,0 +1,19 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "gpu_bytes": 4294443008,
+  "train_candidates": 24433,
+  "query_count": 32,
+  "batch": 32,
+  "bank_seconds": 0.6512794999871403,
+  "retrieval_seconds": 14.269916100020055,
+  "model_forward_autograd_median_seconds": 0.017573349992744625,
+  "gpu_allocated_peak": 874715136,
+  "gpu_reserved_peak": 878706688,
+  "cpu_peak_working_set": 4160614400,
+  "cpu_rss_now": 4152557568,
+  "optimizer_steps": 0,
+  "real_data_access": 0,
+  "direct_joint_cache_float32_bytes": 1688808960,
+  "compressed_reference_cache_float32_bytes": 84440448,
+  "weights_id_cache_bytes": 17591760
+}

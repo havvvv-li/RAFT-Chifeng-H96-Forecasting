@@ -1,0 +1,19 @@
+phys fields ['time', 'values', 'mask', 'alt', 'mean', 'scale']
+Provenance, data and cache verified
+Read-only fit replay and interventions: B0-s0
+Read-only fit replay and interventions: B0-s1
+Read-only fit replay and interventions: B0-s2
+Read-only fit replay and interventions: B1-s0
+Read-only fit replay and interventions: B1-s1
+Read-only fit replay and interventions: B1-s2
+Read-only fit replay and interventions: B2-s0
+Read-only fit replay and interventions: B2-s1
+Read-only fit replay and interventions: B2-s2
+Traceback (most recent call last):
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP15_A_20261124\diagnose.py", line 397, in <module>
+    if __name__=='__main__':main()
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP15_A_20261124\diagnose.py", line 387, in main
+    from retrieval_diagnostics import audit_retrieval
+  File "D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP15_A_20261124\retrieval_diagnostics.py", line 4, in <module>
+    from diagnose import save, physical, metrics, corr, rms, DOMS, TARGETS, PERIODS, H, L
+ImportError: cannot import name 'save' from 'diagnose' (D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\WP12_PRE_WP14_V121_20261124\diagnose.py)

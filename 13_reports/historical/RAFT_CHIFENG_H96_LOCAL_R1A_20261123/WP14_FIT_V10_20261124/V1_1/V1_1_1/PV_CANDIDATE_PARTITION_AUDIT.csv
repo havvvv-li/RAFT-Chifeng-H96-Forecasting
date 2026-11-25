@@ -1,0 +1,4 @@
+﻿split,rows,parent_negative,central_night,central_positive_night_zeroed,central_twilight_positive_preserved,central_changed,guard_night_sensitivity,guard_positive_night_zeroed_sensitivity,night_mask_disagreement,candidate_output_disagreement,candidate_negative
+Train,25248,11,10510,438,1253,449,9426,0,1084,438,0
+Ordinary Val,6528,129,3339,56,199,185,3106,0,233,56,0
+Cold-Val,288,0,162,3,17,3,151,0,11,3,0

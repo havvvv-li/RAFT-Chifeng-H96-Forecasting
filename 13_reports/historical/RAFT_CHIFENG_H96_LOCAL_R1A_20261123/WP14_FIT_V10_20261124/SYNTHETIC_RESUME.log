@@ -1,0 +1,11 @@
+D:\codex code\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\evidence\upstream\layers\Retrieval.py:113: SyntaxWarning: assertion is always true, perhaps remove parentheses?
+  assert(seq_len == self.seq_len, channels == self.channels)
+B0-s0 1 train=5.07416
+B0-s0 2 train=5.09341
+B0-s0 2 train=5.09341
+test_end_to_end_fit_resume_on_synthetic (__main__.Checks) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 13.846s
+
+OK

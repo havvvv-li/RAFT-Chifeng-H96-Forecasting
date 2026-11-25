@@ -1,0 +1,67 @@
+{
+  "status": "SPLIT_V3_1_FINALIZED",
+  "frozen_label_sha256": "f0bce9b04a5f40c4d230630860ec835a6d8240719d49744c11edeaff7def1e1e",
+  "v1_0_ledger_sha256": "d574a0d340ff5ebb7129027ac1b86bd81e616ff08392222e767e607a3b5dc0d2",
+  "workbook_path": "C:\\Users\\fudih\\Desktop\\chifeng1.xlsx",
+  "sheet": "Sheet1",
+  "historical_workbook_sha256_not_recomputed": "8a3e1fd5d07711e6943168f463175939e26613181ba2da7f6b62f18d56ddf265",
+  "selected_fields": [
+    "日期",
+    "时间",
+    "气温℃",
+    "湿度%",
+    "气压hPa",
+    "降水量mm/h",
+    "地面风速m/s",
+    "风向°",
+    "散射辐射W/m^2",
+    "风电功率",
+    "光伏功率",
+    "负荷"
+  ],
+  "workbook_decode_cap_date": "2022-12-19",
+  "workbook_last_row_decoded": 33889,
+  "final_test_power_decoded": false,
+  "no_training_or_inference": true,
+  "checks": [
+    {
+      "role": "TRAIN",
+      "first": "2022-01-01T00:00:00",
+      "last": "2022-12-10T23:45:00",
+      "power_slots": 33024,
+      "finite_power_channels": 3,
+      "native_weather_hours": 8256,
+      "raw_weather_fields": 7,
+      "effective_weather_fields": 8,
+      "quarter_grid": "PASS",
+      "hourly_zoh": "PASS",
+      "selected_prefix_sha256": "72ff9f7473be93b6deac62af096a7c58dc97745dd67687393958c08832faf10e"
+    },
+    {
+      "role": "CONTEXT_ONLY",
+      "first": "2022-12-11T00:00:00",
+      "last": "2022-12-12T23:45:00",
+      "power_slots": 192,
+      "finite_power_channels": 3,
+      "native_weather_hours": 48,
+      "raw_weather_fields": 7,
+      "effective_weather_fields": 8,
+      "quarter_grid": "PASS",
+      "hourly_zoh": "PASS",
+      "selected_prefix_sha256": "f837c2a553c0be498c8f81f84ed44b823de8daf286b3d38ae37a0ac83c0dfb31"
+    },
+    {
+      "role": "VAL",
+      "first": "2022-12-13T00:00:00",
+      "last": "2022-12-19T23:45:00",
+      "power_slots": 672,
+      "finite_power_channels": 3,
+      "native_weather_hours": 168,
+      "raw_weather_fields": 7,
+      "effective_weather_fields": 8,
+      "quarter_grid": "PASS",
+      "hourly_zoh": "PASS",
+      "selected_prefix_sha256": "a7847a650f56636ab532411cfd06ef6badbfa6ac0093f3bdbb186f70478798c5"
+    }
+  ]
+}

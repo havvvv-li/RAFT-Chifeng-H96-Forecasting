@@ -1,0 +1,44 @@
+请在当前RAFT赤峰H96 Codex工程继续执行，不要新建工程，不要重复WP0-WP11。请先完整阅读本工作包中的00_START_HERE.md、01_PROTOCOL_V1.2.md、02_CODEX_TASKBOOK_WP12_PRE_WP14.md、04_DATA_AND_TIME_CONTRACT.md、05_WP14_RETRIEVAL_DIAGNOSTIC_SPEC.md、06_WP14_MODEL_INTERFACE_SPEC.md、07_EXPERIMENT_MATRIX.csv和08_ACCEPTANCE_CHECKLIST.csv。
+
+本轮唯一执行依据为V1.2。V1.1中“WP13只增加预测端外生分支、检索保持Power-only”的独立训练阶段已取消；天气、日历必须先参与WP14天气条件化检索研究。不要自行恢复WP13。
+
+请一次性完成以下全部准备工作，不要每完成一个小步骤就等待我确认：
+1. WP12-PRE：只读核验气象/日历/NWP/功率Phys/H96时间索引/Train-only Key-Value接口/WP11基准身份/Final Test封存边界。
+2. WP14 Layer A：使用开发域真实数据完成无训练多视角检索诊断，逐Query输出Top-K历史案例，评价检索Value是否具有迁移价值。
+3. WP14 Layer B：实现天气条件化RAFT-Weather模型、目标专属检索、联合Value、目标专属预测头、训练和评价入口；完成合成数据测试、资源估计，但不进行真实数据拟合。
+
+必须执行的结构要求：
+- Query历史Key同时包含历史功率和历史气象。
+- 目标日未来Oracle天气参与Query与候选未来工况的匹配。
+- 每个历史候选Value必须有严格对齐的未来96点天气和日历元数据。
+- 日历作为独立检索视角。
+- 连续低温状态由连续温度数值构造，不使用ECF/GB标签。
+- Wind/PV/Load目标专属检索评分；每个候选仍保留完整96×3联合功率Value。
+- 原版Power-only RAFT作为冻结基准。
+- 原版池化{1,2,4}与6h/24h/72h过程跨度严格区分。
+
+本轮允许：读取Train、Ordinary Val、Cold-Val开发资产；构建Train-only记忆库；计算检索排名和检索Value参考预测；Ordinary Val开发诊断；配置冻结后对Cold-Val做一次有限确认；合成数据测试；模型代码准备；资源估计。
+
+本轮禁止：任何真实数据optimizer step、backward、梯度更新、正式拟合；启动WP14正式模型训练；启动WP15训练；读取、扫描、解码、哈希或计算2022年12月Final Test；修改WP11基准、Phys目标口径、PV夜间处理、数据划分或标签；重新计算ECF/GB；把ECF/GB用于模型输入或检索筛选；把Oracle天气称为NWP；修改GitHub远端、分支或Tag；擅自扩大矩阵；擅自增加Epoch或超参数搜索。
+
+时间合同：
+- 每个验证目标日d在d-1日23:45起报，23:45观测属于历史Query。
+- L=720，Query首点d-8日12:00，末点d-1日23:45。
+- H=96，目标日00:00—23:45。
+- Train监督Query和候选记忆库stride=1；候选Key=720点，Value=紧随其后的96点。
+- Train query重叠屏蔽必须复用WP11已验收完整足迹屏蔽。
+- Val/Cold-Val只能检索Train库；Ordinary Val不得加入Cold-Val库。
+- 归一化仅Train拟合。
+
+检索诊断组至少包括D0原版共享Power-only、D1目标专属Power-only、D2 Power+Calendar、D3 Power+历史天气、D4 Power+未来Oracle天气、D5 Power+历史天气+未来Oracle天气、D6 D5+Calendar、D7 D6+连续低温状态（字段支持时）。K={1,5,10,20}仅用于无训练检索诊断，不自动形成训练任务。目标未来真实功率只可在检索排序完成后用于离线评价，不得进入检索函数。
+
+Layer A必须比较Top-K支持度、有效邻居数、候选日期多样性、窗口重叠、Value MAE/RMSE/NRMSE、日内相关、一阶差分相关、Ramp MAE，并与lag96、冻结RAFT、随机检索、Key-Value错配比较。Ordinary Val用于开发选择；Cold-Val只在方案冻结后一次性有限确认，三天按一个连续低温过程解释。
+
+Layer B首版采用轻量、可解释的目标专属预测头，不堆复杂Cross-Attention；不提前实现WP15可靠性门控。训练入口必须保持NO-GO，合成测试不得触发真实数据拟合。
+
+不要引入新的Ed25519/管理员账号/独立训练账号签发流程；本轮只做工程准备。如现有运行器有既存强制安全门禁且无法绕过，报告其真实约束，不要自行增加新机制。
+
+最终提交完整ZIP、逐文件SHA256、WP12-PRE报告、WP14 Layer A报告、Layer B代码、测试报告、资源估计、NO-FITTING回执。最终状态必须是：
+WP12-PRE COMPLETE / WP14 LAYER-A COMPLETE / WP14 ENGINEERING READY FOR REVIEW / FORMAL FITTING NOT AUTHORIZED / FINAL TEST SEALED。
+
+如发现数据、时间、天气来源或检索合法性问题，保留证据并停止受影响模块，不得擅自修改协议。

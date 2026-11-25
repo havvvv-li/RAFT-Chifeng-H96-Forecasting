@@ -1,0 +1,32 @@
+WP12：赤峰H96历史案例检索适用性与气象资产只读审计
+
+0. 授权
+只允许读取Train、Ordinary Val、Cold-Val开发数据，构造Train-only候选库，执行相似度计算和只读检索参考评价。禁止梯度更新、Epoch训练、正式新模型拟合、Final Test读取、12月数据访问、重算/修改ECF与GB标签、修改WP11权重/协议或GitHub远端。必须在当前RAFT工程工作区继续，不新建工程、不重复WP0—WP11。
+
+WP12-A 气象数据资产核验
+1. 核验气象文件路径、SHA256、来源、字段名、单位、原始频率、时间戳/时区、缺失/重复和对齐。
+2. 若气象源是全年度压缩容器，读取或哈希会触及12月封存数据，则停止并要求开发期独立导出。
+3. 核实是观测/再分析，还是存在带forecast issue time、lead time、valid time的历史NWP档案。
+4. 风向用sin/cos编码。
+5. 1小时气象值保持到15分钟时，明确报告原生分辨率，不得称为15分钟独立观测。
+6. 功率继续使用WP8.1核验Phys口径，不改PV夜间处理，不重生成标签。仅允许数据截至2022-11-30 23:45。
+
+WP12-B 原版功率检索复核
+L=720、H=96；Key=连续720点历史功率；Value=紧随其后的96点真实功率；候选stride=1；Key+Value完整位于Train；Uni/Multi分别核验；Ordinary Val 68个日级Query、Cold-Val 3个日级Query；Cold-Val三天作为一个连续过程。不得改变Pearson、Offset、Top-m、Softmax、多尺度{1,2,4}。
+
+WP12-C 多视角检索支持度诊断（只读）
+A Power view：原版Offset+Pearson。
+B Historical-weather view：Query历史天气与候选Key历史天气匹配；变量Train-only标准化，风向sin/cos。
+C Future-weather Oracle view：Query目标日实际天气轨迹与候选Value对应未来时段的历史实际天气轨迹匹配；明确Oracle-only，不可部署。
+D Continuous cold-state view：仅使用已冻结且文件身份可核验的连续温度诊断量；可分析温度水平、24/48/72h降温量、持续暴露/恢复速度。不得重算ECF/GB，不得用标签筛选检索。
+
+每个视角输出Top-1/5/10/20、相似度分布、Top1-TopK差距、Softmax熵、有效邻居数Neff、邻居日期/月份/已知事件、Top-K时间重叠率、不同日期/事件覆盖、Value离散程度。24,433个stride=1候选不是24,433个独立事件。
+
+WP12-D Value迁移价值
+对每个开发Query，用检索权重聚合候选未来96点功率，形成纯检索参考轨迹。报告MAE/RMSE/MSE/R2、日内相关、一阶差分相关、Ramp MAE、方向准确率；PV全天和有效白天分开。与lag96、随机候选检索只读负对照比较。排序只使用Query时允许的信息；目标日真实功率只用于事后评价。ECF-B2/GB只作检索后的事后描述。
+
+WP12-E 交付
+WP12_START_HERE.md；WEATHER_ASSET_IDENTITY.md；WEATHER_FIELD_TIME_AUDIT.csv；WEATHER_DEVELOPMENT_ONLY_MANIFEST.csv；KV_MEMORY_IDENTITY.csv；RETRIEVAL_TOPK_CASES.csv；RETRIEVAL_SUPPORT_METRICS.csv；NEIGHBOR_DIVERSITY_AUDIT.csv；RETRIEVED_VALUE_FORECASTS.npz；RETRIEVAL_ONLY_METRICS.csv；RETRIEVAL_VS_LAG96_AND_RANDOM.md；COLD_CASE_RETRIEVAL_REVIEW.md；WP12_TARGETWISE_GO_NO_GO.md；SHA256_MANIFEST.txt；ZIP。
+
+按目标判断Strong support / Conditional support / Weak support / Insufficient evidence。不得仅凭Cold-Val三天决定结构或超参数。最终状态：WP12 READ-ONLY COMPLETE / NO FITTING / FINAL TEST SEALED。
+

@@ -1,0 +1,58 @@
+{
+  "status": "complete",
+  "fit_id": "Uni-Wind:96:20:0:full",
+  "stage": "R1-A",
+  "binding": {
+    "phys_sha256": "7dce433e2634cfb5a9c3a27fd71970f78f4c17cda83bd7cc720005dd44d3668c",
+    "label_sha256": "8075bfa0d79cb6a31a2ec6d9d598b4430056b0b77610f2bb996851de204bd8a5",
+    "artifacts": {
+      "protocol/01_PROTOCOL_V1.4.1.md": "150788f3bf0a839138525d85b622a048877de579f19366e6ec445a68f17175ca",
+      "protocol/WP8_PROTOCOL_ERRATA.md": "54a6a0e4331085b0e1f3406ccd24158143c380bb3c4e597a349dd0f25c80abcc",
+      "protocol/03_CONFIG_MANIFEST.yaml": "a4bda1acb8168af0474aae895f47b0bc0a42bfc8cfc5ba506f1d9e355769e11e",
+      "audit/R1_TASK_REGISTRY.csv": "599a0453b10e1e933dff863cb4b54cd28f7df0bc8ab77814ac1bd46a9ad8979a",
+      "audit/R2_TASK_REGISTRY.csv": "0176e93852a6fe2a3bcbcc456975481f88ee567ab629b6d9694a2220e76e00fa",
+      "R1_CONFIGS.yaml": "64b50809c599e5e254e9203254643eaac556d2cb1b7e6cca8598bb2a6164823c",
+      "R2_CONFIGS.yaml": "53ed3ba8af5c41fd5d5af7babeeb81b246e264060e0b8fa7588b48b46b624bbf",
+      "protocol/WP8_1_PHYS_BINDING.md": "18596c9c60d7b1961988b044c0141855b7a07fc2ed5bc0fab3fd55f7b3643753",
+      "REAL_TRAINING_ENTRY.py": "a58ddd3f23ef83e1260713b38b1329125bff26ea237596124d7539d98252635d",
+      "src/authorization.py": "2b427250179cc9894ec1aebc30ce4c3ae8fcdae516254be6ad0210ecf9cb28b8",
+      "src/formal_runner.py": "a1be5f7f69707fa6e44946eeb3115db500c80256720da1f2754e75ab78ca9dc7",
+      "src/runner.py": "2e1000269858ce182d6f4ef4ee65c835c43175e52425a3245993978f13eefb7e",
+      "src/phys.py": "67aa41776baa3a7f7620c3d5e85c4ca4e9b857f9e82a381f46b4acccbbeddb9f",
+      "src/raft.py": "b971d3f869bd5ae976b2c2dab9172e7d2c4c00bbc139171b833f6dd35b4dfebf",
+      "src/data.py": "185522f9f9acfe1286c1b87d0414d02993b8d481da4cedd86d190926bcb0c87d",
+      "src/plan.py": "fe8a7471ed817736a1465fe96e7713b4971314ee635e8e2316a6c781de6205dd",
+      "src/evaluation.py": "ba21c35e4186cb2e8d410c03b23c52cc6ecb888c1b941174a51e70202877c4a8",
+      "protocol/WP8_2_R1A_RELEASE.md": "0144e11ec98f952dd43a72355f50efeb19bbc83f972c129517ebae81d4ff91f2",
+      "src/r1a_campaign.py": "701444860b90a19127c0aabbfa94479ea6ac6d368f6d265e04012b48bfa298b0",
+      "R1A_BATCH_ENTRY.py": "b0abc5e452bf3a0ec6a36d74613364335c36c8aa0072de0f240e784d1417f9de",
+      "deploy/Run-R1A.ps1": "44f9fa9c24c59573ec9b6a8a149afe5809bc8dac9d66163067a563b738ca154b",
+      "deploy/Test-R1AAcl.ps1": "c3d5d08f667068e492644cb90a642e9087c43389d538b78e6504ae960922d147",
+      "deploy/grant_materials.py": "a9286f1d096c61857ac1b6f7f3cce857a786c994c3531344028ecdce44b5916f",
+      "deploy/sign_r1a.py": "a55978fd6ef5c8c7abc48a234574d9bc929057786fe32c4164c61726d77fe2e1",
+      "src/local_r1a.py": "955b07af3c9be3ac694f745f08b723e0297bfe700812996b9e43d6be2199162c",
+      "LOCAL_R1A_BATCH_ENTRY.py": "564ce7da3903aeb81c824a61cf15a0191ea3570b6afde98faa296b5c6bf9b24d",
+      "deploy/Run-LocalResearchR1A.ps1": "93a2a8a35753845208fc99a045b4f15cb443a609e359f8cc1bb41f159319c1ff",
+      "protocol/LOCAL_R1A_EXECUTION_ERRATA.md": "0a99282e224e4bb5aaa218376064eadd543418248291c688a1f605d94a04eb2e"
+    },
+    "target_view": "historical_label_phys",
+    "execution_mode": "LOCAL_RESEARCH_R1A",
+    "approval_sha256": "a608b3a609f05381c103802b74da898aa1afc1510ab34acedd720518c5c18cc5",
+    "executor_sid": "S-1-5-21-3037486414-865036435-489220888-1001"
+  },
+  "execution_mode": "LOCAL_RESEARCH_R1A",
+  "approval_id": "researcher-local-r1a-20261123",
+  "approval_sha256": "a608b3a609f05381c103802b74da898aa1afc1510ab34acedd720518c5c18cc5",
+  "executor": {
+    "account": "zaoli\\fudih",
+    "sid": "S-1-5-21-3037486414-865036435-489220888-1001"
+  },
+  "preflight_utc": "2026-11-23T03:20:42.644114+00:00",
+  "task_started_utc": "2026-11-23T03:20:42.649351+00:00",
+  "outputs_sha256": {
+    "checkpoint/O.pt": "896a2be3dd7b4ca57ebe465bd1d6381e0b0a86039583a39a8f04fa28a3bd83c0",
+    "checkpoint/C.pt": "d814ea4df7b0556431c28dada8b7b3a4702e38c9f42e7d54bb832bb5b9747e0f",
+    "checkpoint/final.pt": "fb02fb019aaa394ae9367d22e217f8c0cc4231ef08cad0565b6ae9faf2c20b12",
+    "CHECKPOINT_METRICS.json": "edea3375ab162651776f251e592b9478b82b27bc96e524ba4e9b0e2d6a573b2d"
+  }
+}

@@ -1,0 +1,22 @@
+phase: ENGINEERING_ONLY
+formal_fitting: NO_GO
+training_data_scope: Train_only
+validation_scope: [Ordinary Val, Cold-Val]
+target_versions:
+  active_research: Phys-v1
+  provisional_unapproved: Phys-v2
+history: 720
+horizon: 96
+stride: 1
+power_pool_periods: [1, 2, 4]
+process_spans_slots: [24, 96, 288]
+diagnostic_k: [1, 5, 10, 20]
+weather_future_identity: Oracle
+heads: [Wind, PV, Load]
+no_wp15_gate: true
+formal_candidates_frozen: false
+formal_epochs: null
+formal_learning_rate: null
+formal_seed: null
+formal_batch: null
+

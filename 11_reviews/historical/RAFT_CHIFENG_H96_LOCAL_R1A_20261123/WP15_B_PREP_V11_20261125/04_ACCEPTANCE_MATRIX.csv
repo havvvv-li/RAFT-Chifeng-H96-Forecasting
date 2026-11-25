@@ -1,0 +1,12 @@
+﻿WP,Workstream,Acceptance_criteria,Stop_condition
+P0,B0 identity,Source/data/config/checkpoint/prediction hashes reconcile,Stop on mismatch
+P1,Phase evidence,"Retrieve exact hard-alignment protocol, counts, scripts and metrics",Stop if phase definition conflicts
+P2,E1 head,12-knot level; zero-mean dynamic correction; zero-init; <=125% params; target isolation,No real-data training
+P3,E2 Ramp,Train-only normalized; target equal-weight; PV transitions retained,No amplitude loss
+P4,E3 amplitude,Daily standard deviation; PV daylight only; Train-only scale,No Ramp loss
+P5,E4 soft phase,All stride-1 windows retained; circular Gaussian max 1.25; sigma 2 bins; mean weight 1,No hard phase filtering/quota
+P6,Runner/checkpoints,12 Fit IDs; independent C/O; atomic save/resume,No real backward/update
+P7,PV physics,Raw/nonnegative/night-masked outputs; positive transitions preserved,No new solar proxy
+P8,Cold-priority evaluation,Cold-Val C selection; Ordinary 1.05 guardrail; daily/event metrics,Final Test sealed
+P9,Tests/resources,Synthetic backward/resume; RTX 3050 benchmark,No real-data backward
+P10,Release audit,"ZIP, SHA256, NO-FITTING proof, budget, unique launch command",Do not execute launch command
