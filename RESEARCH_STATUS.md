@@ -105,3 +105,7 @@ WP15-B V1.2已完成10/10 Fit，200 Epoch、201,400次已提交更新，正式�
 ## 2026-11-26 · WP15-B真实曲线图件有限共享授权
 
 研究者已授权10份指定Cold-Val raw预测PDF及其第1、2、4页PNG进入私人GitHub并供当前ChatGPT视觉审阅。计划10 PDF + 30 PNG，不制作全部90张。状态：AUTHORIZED_READY_FOR_CODEX / TRANSFER_NOT_YET_EXECUTED。Codex仅做文件复制、页面渲染、哈希与提交；无新增Fit/推理/指标重算。其他186份PDF、未选60页PNG、NPZ、Checkpoint、原始气象/功率及Final Test不在授权范围。Final Test SEALED。
+
+## WP15-B V1.2 · Cold-Val 曲线有限共享
+
+十份 C 槽 Cold-Val 原始 PDF 和三十张指定页面归档至 [真实图件目录](12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/README.md)，逐文件回读证据见 [Transfer Receipt](12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/ASSET_TRANSFER_RECEIPT.json)。此轮仅传递既有图件。正式实验结果和训练授权沿用既有记录，Final Test 保持 SEALED。

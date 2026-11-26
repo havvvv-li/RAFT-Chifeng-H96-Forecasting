@@ -10,3 +10,7 @@
 ## 2026-11-26 · 有限共享授权补充
 
 研究者已批准仅10份E0–E4 × Seed42/3407、C/Cold-Val/raw/all PDF及其第1、2、4页（共30张PNG）上传私人GitHub并供当前ChatGPT视觉审阅。PDF完整9页保留；不导出未选60页PNG。其余186份PDF、NPZ、Checkpoint、原始天气/功率和Final Test继续受限。上传完成状态以同目录`CHATGPT_VISUAL_REVIEW/ASSET_TRANSFER_RECEIPT.json`为准；授权与任务见 [决策](../../../05_decisions/2026-11-26_WP15B_REAL_FIGURE_TRANSFER_AUTHORIZATION_AND_POLICY_V1.1.md) 和 [任务书](../../../06_workpackages/wp15b_v12/WP15B_V12_REAL_FIGURE_TRANSFER_V1.0/CODEX_TASK.md)。
+
+## 本轮传递记录
+
+[授权图件及逐页索引](CHATGPT_VISUAL_REVIEW/README.md)提供十份 PDF 原件和三十张 180 dpi 页面。其余真实图件沿用原归档权限。
