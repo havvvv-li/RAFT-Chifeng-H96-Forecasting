@@ -9,7 +9,7 @@
 | WP14 V1.1.2 | 9 份完成回执，均到 Epoch 20；历史选择 B0 | `COMPLETE.json`、`EPOCH_LOG.csv`、`SELECTION.json` |
 | WP15-A | 冻结诊断完成 | `COMPREHENSIVE_RESEARCH_DIAGNOSTIC_REPORT.md` |
 | WP15-B V1.1 | 准备版本归档，旧入口停用 | V1.1 `START_HERE.md` |
-| WP15-B V1.2 | 工程准备，10 Fit 冻结，指定正式输出目录不存在，实际 0 Fit | `REAL_READ_ONLY_RECEIPT.json` 及 `FIT_REGISTRY.csv` |
+| WP15-B V1.2 | 10/10正式Fit完成，200 Epoch、201,400次已提交更新；E0正式选择；图件后处理完成但有声明缺项；当前无新运行授权 | `../13_reports/WP15-B_V1.2_FORMAL_RESULTS_20261126.md`、`2026-11-26_FORMAL/ACCEPTANCE_RESULTS.csv`、Codex归档日志 |
 
 当前任务仅仓库初始化和迁移。未因归档重训、重测、重新预测或解封。V3.1 Final Test 2022-12-20 至 12-31 为 SEALED；既有时间几何为元数据。历史实验数据口径按各自协议解释。
 
@@ -27,3 +27,8 @@ WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。1
 - [真实图件索引](../12_figures/wp15b_v12/REAL_RESULTS_20261126/README.md)
 
 核验时匹配正式训练进程 0。原运行目录不写回。
+
+
+## 2026-11-26 · 当前运行事实覆盖层（接续核验）
+
+WP15-B V1.2正式运行与结果归档已由Codex只读审计：10/10 Fit PASS、200 Epoch、201,400次已提交更新、70/70正式输出SHA核验，正式选择E0 / NO_ENHANCEMENT。当前没有新的正式Runner任务或新增Fit授权。独立绘图器已完成196份真实PDF（1753页），180/180预测图验收；E1两条独立分支轨迹未保存，物理恢复/重放次数因缺少独立事件日志而未知。归档审计记录本轮新Fit=0、新预测=0、Test读取/预测/指标=0。真实混合图、NPZ、Checkpoint留本机；Final Test SEALED。旧0/10条目是当时核验快照，不再代表当前状态。

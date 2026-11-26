@@ -5,12 +5,12 @@
 |R1-A/WP11/WP14|48/首12/9项完成（Codex回执）|
 |WP15-A|诊断完成，新Fit0|
 |WP15-B V1.1|SUPERSEDED，旧入口停用|
-|WP15-B V1.2|FIT_COMPLETE 10/10；200 Epoch、201,400已提交更新；正式选择E0 / NO_ENHANCEMENT；曲线诊断待完成|
+|WP15-B V1.2|FIT_COMPLETE 10/10；200 Epoch、201,400已提交更新；正式选择E0 / NO_ENHANCEMENT；FIGURES_COMPLETE_WITH_DECLARED_GAPS（196 PDF本机、180/180预测图验收）；曲线诊断待研究者批准|
 |WP15-C/D|候选路线，无新拟合授权|
 |Final Test|SEALED，仅已准时间几何|
-|科研历史|H01–08、决策和证据索引已合并；5项及原ZIP元数据待补|
-|协同|首次ChatGPT提交以Git记录为准；Codex同步、G08/G10/G15待闭环|
-|图件|4条历史图索引；完整来源和独立后处理准备待核；真实新图PENDING|
+|科研历史|H01–H08、决策及历史证据已合并；51/51源映射已核验，G08/G15闭环；G10历史图件缺项保留，不阻断当前WP15-B结果|
+|协同|ChatGPT/Codex逐轮提交与回读；G08/G15闭环；WP15-B V1.2结果及图件已归档，历史缺项如实保留|
+|图件|WP15-B V1.2真实图件后处理完成：196 PDF/1753页、180/180预测图；真实PDF本机受限；2条E1独立分支轨迹未保存|
 
 
 ## 暂存元数据补交（同轮后继提交）
@@ -77,3 +77,12 @@ WP15-B V1.2已完成10/10 Fit，200 Epoch、201,400次已提交更新，正式�
 ## 2026-11-26 · ChatGPT启动指令统一
 
 已核验每轮归档制度及当前仓库状态。研究者简明指令更适合作为新ChatGPT窗口主启动指令；长篇交接作为背景补充。新增 01_background/CHATGPT_NEW_WINDOW_START_PROMPT_V1.1_20261126.md，详细事实继续见 01_background/CHATGPT_NEW_WINDOW_HANDOFF_20261126.md。新指令补充读取PROJECT_BINDINGS、CURRENT_RUN_STATUS、协作协议、目录规范、决策和H01–H08历史，并要求按日期/Commit/正式结果核对旧状态。PROJECT_BINDINGS及CURRENT_RUN_STATUS存在旧20 Epoch/0-of-10快照，不能误当当前状态，也不得静默删除。当前WP15-B V1.2仍为10/10、200 Epoch、E0正式选择；无新增实验授权，Final Test SEALED。
+
+## 2026-11-26 · 当前事实覆盖层（ChatGPT接续核验）
+
+- 输入 main HEAD：`07045eee0cae03da102f80b798559af054aa09a1`。
+- WP15-B V1.2 / V3.1：10/10 Fit PASS，200/200 Epoch，201,400次已提交更新，70/70输出SHA核验；正式选择 E0 / NO_ENHANCEMENT。
+- 图件：196份真实PDF/1753页，180/180预测图验收通过；10收敛、4机制、2 E1水平/动态日志；E1两条独立分支轨迹未保存。PDF含观测与预测，按transfer_permission=none留本机。
+- 当前无新Fit、推理、Test读取/预测/指标授权；Final Test SEALED。物理恢复/重放次数因缺少独立事件日志仍未知。
+- 当前首要建议：研究者批准后执行本机只读10图曲线诊断；未批准前不启动Codex工作或任何实验。
+- 早期0/10为当时机器核验快照，保留作历史，不再表示当前WP15-B状态。

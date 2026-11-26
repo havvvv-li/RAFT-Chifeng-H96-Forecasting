@@ -11,3 +11,14 @@
 - 受限或缺失证据：[登记](00_governance/UNRESOLVED_EVIDENCE_REGISTER.md)。
 
 - 历史科研：13_reports/research-history/V1.0/README.md；有效协议：03_protocols/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/01_WP15_B_PROTOCOL_V1.2.md + 13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/V1.2_DUAL_SEED_ADDENDUM.md；注册表 13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/FIT_REGISTRY.csv。治理不新增实验授权，0/10是本机核验时点状态。
+
+
+## 2026-11-26 · 当前状态覆盖层（保留历史快照）
+
+以下状态依据 main `07045eee0cae03da102f80b798559af054aa09a1` 及后续正式结果报告/Codex审计回执核验，覆盖上文初始化时点的“0/10、仅初始化与迁移”状态描述；原记录保留为历史事实，不删除：
+
+- WP15-B V1.2 / SPLIT V3.1：E0–E4 × Seed42/3407共10/10 Fit完成，每Fit 20 Epoch，总200 Epoch、201,400次已提交更新，70/70输出SHA核验。
+- 正式选模：E0 / NO_ENHANCEMENT。E1–E4未形成满足冻结保护与Cold-Val排序规则的稳定综合增益。
+- 图件：196份真实PDF/1753页，180/180预测诊断图验收；E1两条独立分支轨迹未保存。真实PDF/预测NPZ/Checkpoint等按访问登记留在本机。
+- 当前无新增Fit/推理/Test访问授权；Final Test 2022-12-20—12-31 SEALED。
+- 下一步建议为研究者批准后的本机只读曲线诊断；未授权前不启动Codex工作。

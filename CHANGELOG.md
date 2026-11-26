@@ -56,3 +56,7 @@ WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。1
 ## 2026-11-26 · ChatGPT新窗口启动指令统一
 
 新增 01_background/CHATGPT_NEW_WINDOW_START_PROMPT_V1.1_20261126.md，以研究者的简明启动指令为主，补充完整首读文件、状态冲突审计、历史专题、权限、Codex任务书及每轮归档闭环；详细研究事实由 CHATGPT_NEW_WINDOW_HANDOFF_20261126.md 承载。新增逐轮科研日志。未改变实验协议、数据、结果、权限或授权。
+
+## 2026-11-26 · ChatGPT科研上下文恢复与状态覆盖层
+
+读取并核验 main HEAD `07045eee0cae03da102f80b798559af054aa09a1`、核心治理文件、H01–H08、WP15-B V1.2/V3.1/双Seed协议、Codex正式结果审计、指标及图件索引。确认10/10 Fit、200 Epoch、201,400次已提交更新、70/70输出SHA核验，正式选择E0 / NO_ENHANCEMENT；真实图件196份PDF/1753页，180/180预测图通过，E1两条分支轨迹缺项留档。新增科研上下文恢复日志，更新HANDOFF、RESEARCH_STATUS、PROJECT_BINDINGS和CURRENT_RUN_STATUS当前状态覆盖层。未修改冻结协议/数据/模型/授权/权限，未启动训练、推理或Test访问；Final Test SEALED。下一步建议研究者批准后本机只读曲线诊断。

@@ -98,3 +98,15 @@ E0 C槽Cold-Val raw聚合指标初步显示：Wind/Load Ramp相关弱（约0.28�
 主指令补入 PROJECT_BINDINGS、CURRENT_RUN_STATUS、协作协议、目录规范、决策台账、历史专题和专项交接的读取要求，并要求按日期/Commit/正式结果/机器回执核对旧状态快照。当前 PROJECT_BINDINGS 仍保留早期20 Epoch/0-of-10信息，CURRENT_RUN_STATUS顶部保留早期0/10快照，而后续结果记录及 RESEARCH_STATUS/HANDOFF 已记录 WP15-B V1.2 10/10、200 Epoch、E0正式选择；须保留历史，不静默覆盖。
 
 本轮只核验仓库制度并整合启动指令；未修改实验协议、结果、数据划分、权限或授权。无新增Fit/推理/Test访问授权，Final Test SEALED。逐轮日志见 [START-PROMPT-COMPARISON-AND-UNIFICATION-20261126.md](04_journal/2026/11/2026-11-26/ChatGPT/START-PROMPT-COMPARISON-AND-UNIFICATION-20261126.md)。
+
+## 2026-11-26 · ChatGPT新窗口科研上下文恢复
+
+本轮输入 main HEAD：`07045eee0cae03da102f80b798559af054aa09a1`。已重新核验实际HEAD及指定六份核心文件，并按其指向读取 PROJECT_BINDINGS、CURRENT_RUN_STATUS、协作/目录制度、H01–H08、决策台账、WP15-B V1.2/V3.1/双Seed协议、Codex结果归档回执、正式指标、图件索引和最新ChatGPT日志。详细逐轮记录见 [科研上下文恢复日志](04_journal/2026/11/2026-11-26/ChatGPT/RESEARCH-CONTEXT-RESTORE-AND-CURRENT-STATE-20261126.md)。
+
+当前事实：WP15-B V1.2 / SPLIT V3.1 的 E0–E4 × Seed42/3407 共10/10 Fit PASS，200 Epoch、201,400次已提交更新、70/70输出SHA核验；正式选择 **E0 / NO_ENHANCEMENT**。独立后处理生成196份真实PDF/1753页，其中180/180预测图验收通过；E1两条独立分支轨迹未保存，保持缺项。真实PDF、NPZ、Checkpoint等仍按 `transfer_permission=none` 留在本机。无新增Fit、推理或Test访问，Final Test SEALED。
+
+本轮科研判断：WP15-B V1.2是无检索基础预测实验，不能据E0胜出判定RAFT检索失败。现有聚合指标提示Wind/Load Ramp响应弱、PV白天幅值偏小，但真实曲线根因尚未视觉诊断；无Persistence对照，Cold-Val五日是连续留出窗口而非五个独立事件。
+
+下一步建议为研究者批准后本机只读审阅10份 E0–E4 × 双Seed、C槽、Cold-Val、raw真实图；不训练、不新增预测、不重选Checkpoint、不读取Final Test。曲线诊断工作包仍未获执行授权。WP15-C/D、检索重设计、显式C/R低温过程编码、共享—专属多任务和第三Seed均未授权。本轮未启动实验。
+
+PROJECT_BINDINGS / CURRENT_RUN_STATUS中的早期0/10记录保留为历史时点，不再作为当前状态；本轮通过日期化覆盖层与状态表更新纠正。旧窗口未提交的聊天/本机材料无法自动恢复，如有须由研究者补充。本轮没有修改冻结科研协议或权限。
