@@ -120,3 +120,10 @@ PROJECT_BINDINGS / CURRENT_RUN_STATUS中的早期0/10记录保留为历史时点
 [`06_workpackages/wp15b_v12/WP15B_V12_CURVE_DIAGNOSTIC_LOCAL_ONLY_V1.0/START_HERE.md`](`06_workpackages/wp15b_v12/WP15B_V12_CURVE_DIAGNOSTIC_LOCAL_ONLY_V1.0/START_HERE.md`)。
 
 本轮工作包状态 `PREPARED_NOT_AUTHORIZED`：研究者尚未明确批准本机只读诊断，Codex不得开始实际PDF读取/渲染/分析。无训练、推理、Test访问授权，Final Test SEALED。详见 [逐轮科研日志](04_journal/2026/11/2026-11-26/ChatGPT/WP15B-V12-PDF-TRANSFER-DECISION-AND-LOCAL-ONLY-WORKPACKAGE-20261126.md)。
+
+
+## 2026-11-26 · 真实PDF GitHub—ChatGPT流转权限修订提案
+
+研究者提出真实科研曲线可提供给私人GitHub和当前ChatGPT，认为旧 `transfer_permission=none` 过于严格，阻碍科研协作。已验证当前ChatGPT可通过GitHub连接读取PNG的base64并将图像直接传入视觉上下文；PDF二进制本身不能由该接口直接渲染。因此推荐Codex上传选定PDF原件并逐页渲染PNG，ChatGPT再从GitHub读取PNG，无需研究者手工压缩上传。
+
+建议最小范围：10份 E0–E4 × Seed42/3407、C/Cold-Val/raw/all PDF（每份9页）及90张对应PNG。NPZ、Checkpoint、原始气象/功率、其他图件和Final Test不自动开放。当前仅为权限修订提案，待研究者确认具体范围；本轮未改访问登记、未上传文件、未启动Codex诊断。详细日志：[`04_journal/2026/11/2026-11-26/ChatGPT/WP15B-PDF-GITHUB-CHATGPT-TRANSFER-REVISION-PROPOSAL-20261126.md`](`04_journal/2026/11/2026-11-26/ChatGPT/WP15B-PDF-GITHUB-CHATGPT-TRANSFER-REVISION-PROPOSAL-20261126.md`)。Final Test SEALED。

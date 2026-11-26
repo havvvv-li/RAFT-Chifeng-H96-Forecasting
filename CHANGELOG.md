@@ -65,3 +65,8 @@ WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。1
 ## 2026-11-26 · 真实PDF外传决策与本机只读诊断工作包
 
 重新核验真实图件访问登记和归档政策，确认10份Cold-Val真实PDF的 `transfer_permission=none`；不支持直接上传GitHub/当前对话，也不允许转PNG/截图规避。考虑GitHub连接器不支持二进制PDF视觉读取，采用本机只读诊断 + 脱敏聚合文字报告路线。新增本机诊断工作包、Codex详细任务书和脱敏报告模板，状态PREPARED_NOT_AUTHORIZED。更新逐轮日志、HANDOFF、RESEARCH_STATUS和CURRENT_RUN_STATUS。未执行PDF审阅，未上传受限资产，未改变访问权限、实验协议或Final Test封存。
+
+
+## 2026-11-26 · 真实PDF流转权限修订提案与PNG连接验证
+
+记录研究者关于放宽真实曲线图件外传限制的意见。通过GitHub连接读取既有PNG的base64并成功向当前ChatGPT传递图像，确认可用“PDF归档 + PNG逐页预览”打通GitHub到ChatGPT的视觉审阅。建议最小授权仅覆盖10份指定Cold-Val PDF及其90页PNG，不扩展NPZ、Checkpoint、原始数据、其他图件或Final Test。权限变更和Codex上传仍待研究者确认；本轮未修改访问登记或上传资产。
