@@ -99,3 +99,8 @@ ChatGPT已从私人GitHub读取并逐张审阅获授权30张PNG，覆盖E0–E4 
 ## 2026-11-27 · 完整科研资产归档政策V1.0与WP15-B授权V1.1
 
 研究者明确批准本RAFT私人仓库对符合范围的非Test开发实验核心资产实行长期默认完整归档和ChatGPT复核，不再逐实验申请相同类别权限。新增长期政策、WP15-B完整资产上传授权决策、V1.1 Codex任务包、ChatGPT可读点值复核包规范；更新正式资产访问登记、WP15-B数据访问政策和旧工作包SUPERSEDED标记。当前登记276项：50 formal_run、196 real_figures、30既有PNG；50+196项获得新完整归档许可，30 PNG沿用既有许可。尚未由Codex上传。Final Test SEALED，原始第三方数据仍按再分发权管理。
+
+
+## 2026-11-27 · WP15-B V1.1工作包指标/绘图合同补全
+
+新增独立METRIC_SPEC_V1.0与PLOT_OUTPUT_CONTRACT_V1.0，补全定量定义、绘图规范及ChatGPT逐点CSV验收；START_HERE/CODEX_TASK增加对应链接。未执行诊断或上传本机二进制资产。

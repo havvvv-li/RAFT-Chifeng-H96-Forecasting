@@ -63,6 +63,8 @@ GitHub连接器可直接读取文本CSV/JSON/Markdown；NPZ/PT等二进制原件
 
 ## E. 定量诊断指标
 
+完整逐项定义见同目录`METRIC_SPEC_V1.0.md`；图件规范见`PLOT_OUTPUT_CONTRACT_V1.0.md`。
+
 严格沿用V1.0指标口径：
 1. 每Fit×Seed×Target×Day的Bias、MAE、RMSE、R²、Pearson；五日pooled与macro daily分开；nMAE/nRMSE以Cold-Val真实值标准差归一。
 2. Bias/CenteredRMSE分解并验证`RMSE²=Bias²+CenteredRMSE²`。

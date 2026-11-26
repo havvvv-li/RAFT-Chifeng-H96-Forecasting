@@ -189,3 +189,8 @@ P2是五个独立H96日预测的拼接图，不是H480单次预测。Cold-Val是
 当前登记276项：50项formal_run（完整NPZ、Checkpoint、SVG）、196项真实图件、30项既有PNG。研究者已授权本轮完整归档；资产本机SHA核验和Git上传尚待Codex执行。完整NPZ允许上传，但本轮分析仍只读C/Cold-Val指定成员。原始输入数据仍须有再分发权；Final Test SEALED；无新Fit/推理/预测授权。仓库已核验Private。
 
 V1.0旧工作包/数据政策及原访问登记均保留为历史版本，当前权限以新决策和长期政策为准。二进制NPZ/PT须配套CSV/JSON复核包，避免仅有二进制链接无法直接复算。
+
+
+## 2026-11-27 · WP15-B V1.1指标与绘图合同补全
+
+V1.1工作包已补充独立`METRIC_SPEC_V1.0.md`与`PLOT_OUTPUT_CONTRACT_V1.0.md`，明确Bias/CenteredRMSE恒等式、振幅/相位、8段Lead、日内Ramp、P90/P95尾部、同Seed配对及ChatGPT逐点CSV/真实曲线输出要求。当前执行入口仍为`06_workpackages/wp15b_v12/WP15B_COLDVAL_QUANT_DIAGNOSTIC_V1.1/START_HERE.md`。尚未运行Codex，资产上传待本机核验。

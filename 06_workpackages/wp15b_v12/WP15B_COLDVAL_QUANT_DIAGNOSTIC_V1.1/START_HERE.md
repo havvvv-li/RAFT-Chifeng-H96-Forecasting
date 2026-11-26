@@ -7,3 +7,6 @@
 `00_governance/RESEARCH_DATA_ARCHIVE_AND_CHATGPT_REVIEW_POLICY_V1.0.md`。
 
 输入main HEAD：`6f2052d18efc288f480e6e9c278c9005327b91e8`。先同步最新main。当前诊断仅分析C/Cold-Val指定5成员，但完整NPZ、Checkpoint和登记真实图件允许原字节归档。必须生成10份Cold-Val逐点CSV供ChatGPT读取。Final Test SEALED。
+
+
+指标规范：`METRIC_SPEC_V1.0.md`；绘图合同：`PLOT_OUTPUT_CONTRACT_V1.0.md`。
