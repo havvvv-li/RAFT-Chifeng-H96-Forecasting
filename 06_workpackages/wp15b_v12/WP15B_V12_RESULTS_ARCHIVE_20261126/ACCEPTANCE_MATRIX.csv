@@ -1,0 +1,20 @@
+item,acceptance,evidence,blocking
+A01,最新main与任务输入Commit核验并读取全部上位规则,Input Commit + Codex log,YES
+A02,冻结运行根目录存在且身份正确；不移动不覆盖,Path + directory audit,YES
+A03,十项Fit ID与FIT_REGISTRY.csv完全一致,10-row Fit matrix,YES
+A04,10/10 COMPLETE回执身份和release正确,COMPLETE.json sanitized receipts,YES
+A05,10项各20 Epoch连续有限；共200 Epoch,epoch audit table,YES
+A06,7项输出逐个存在且SHA匹配COMPLETE回执,per-file SHA audit,YES
+A07,Train/Context/Val/Cold/Aux日期、尺度、掩码和窗口身份符合V3.1,read-only data audit,YES
+A08,同Seed E0真值/日期/尺度/掩码配对通过,paired audit,YES
+A09,V/C最早最低raw nMSE与SELECTION_CONTRACT一致,checkpoint selection audit,YES
+A10,每Seed候选12项七日Val 1.05保护独立复算,guardrail table,YES
+A11,Cold-Val五日C槽双Seed算术均值排序与E0回退复算,selection audit,YES
+A12,计划更新201400与实际更新/重放分别核验,update and recovery log,YES
+A13,独立renderer运行成功且不新增预测/不访问Test,FIGURE_RECEIPT + renderer log,YES
+A14,180条forecast_dynamics图件记录完整或逐项解释缺失,figure manifest,YES
+A15,收敛/机制图及E1未保存分支轨迹缺项如实登记,figure manifest,NO
+A16,受限NPZ/权重/混合图件本机留存且逐项SHA登记,local restricted asset manifest,YES
+A17,合法汇总/日志/复算/报告/图索引提交GitHub并回读,remote file list + commit,YES
+A18,HANDOFF/STATUS/CHANGELOG/CURRENT_RUN_STATUS更新，Test SEALED,updated governance files,YES
+A19,失败/缺项/未知/未提交资产如实报告，不补训不伪造,exceptions register,YES
