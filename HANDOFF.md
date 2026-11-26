@@ -56,3 +56,22 @@ WP15-B V1.2 **没有加入相似检索**：E0为B0无检索基线，E1–E4分�
 E0 C槽Cold-Val raw聚合指标初步显示：Wind/Load Ramp相关弱（约0.28–0.31、0.145），Load幅值比约0.87–0.95且逐日不稳，PV白天幅值比约0.86–0.87但Ramp相关较好（约0.80），Wind峰值时刻误差约13–15个15min步。以上是聚合指标诊断，不等于已完成真实曲线视觉审阅；最终根因仍待分析。本轮无Persistence对照，不能判定E0绝对优劣；Cold-Val为连续五日而非五个独立事件。
 
 **下一步建议为本机只读曲线诊断，不是重训。** 图件Manifest中准确的10张首轮目标是E0–E4 × Seed42/3407，每Fit一张 `C__Cold-Val__all__raw` PDF，全部留在本机。依据 `DATA_ACCESS_AND_ARCHIVE_POLICY.md` 与访问清单 `transfer_permission=none`，不得上传GitHub或当前对话，也不得转PNG/截图规避。Codex可在本机查看并制作本地接触表；对外只提交无逐点序列/图像/NPZ/Checkpoint的聚合文本诊断报告。此工作包目前为建议，尚未执行/授权。详见 [逐轮日志](04_journal/2026/11/2026-11-26/ChatGPT/WP15B-V12-CURVE-DIAGNOSTIC-PLAN.md)。Final Test SEALED。
+
+
+## 2026-11-26 · WP15-B研究方向讨论与逐轮归档纠偏
+
+研究者再次提醒每轮科研讨论均须实际写入04_journal、更新HANDOFF/必要状态并提交GitHub。本轮已依据最新HEAD及AGENTS、TURN_ARCHIVE_AND_CONTINUITY_PROTOCOL、RESEARCH_COLLABORATION_PROTOCOL完成补记。此前未提交的讨论不追认为当时已归档。
+
+**PDF权限纠正：** 上一轮ChatGPT肯定建议上传真实PDF的答复不符合当前访问登记，现撤回。真实图件在RESTRICTED_ASSET_ACCESS_REGISTER.csv中为transfer_permission=none，图件README标记REAL_RESTRICTED_LOCAL。本轮未上传PDF/PNG/截图/NPZ/Checkpoint，也未修改权限。研究者关于放宽外传权限的意见登记为待明确提案；如需变更，须先明确资产类别和目的地并更新访问登记。
+
+**研究判断（候选假设，不是结论）：**
+1. V3.1 Train低温阳性日12天，样本支持有限；相似检索可能提高历史低温知识可访问性，但不能创造缺失工况，必须评价近邻多样性、可信度和预测净增益。
+2. WP15-B V1.2没有显式低温过程状态编码；可研究快速降温冲击C、持续极冷/累积暴露R及多尺度状态演化。
+3. H96一次性96点预测可能存在局部动态跟踪不足、Ramp幅值收缩、峰谷相位偏移；现有Wind/Load Ramp聚合指标提供线索，但最终根因须经逐日曲线诊断。
+4. 风光荷可能存在共享表示负迁移；部分共享、目标专属分支、共享—专属专家和条件路由均为候选，先做逐目标误差与梯度冲突诊断，不预先选定复杂MoE。
+
+**事实边界：** WP15-B V1.2是无检索基础预测实验，E0为B0无检索基线，E1–E4为Level-Dynamic/Ramp/amplitude/soft phase机制。10/10 Fit完成、200 Epoch、201,400次已提交更新、正式选择E0 / NO_ENHANCEMENT。它没有验证检索机制是否有效。真实196份PDF、1753页本机保留，180/180预测图已验收，两项E1分支轨迹未保存。Cold-Val五天为连续留出窗口，不等于五个独立事件；无Persistence对照，不能判断E0绝对优劣。
+
+**下一步建议：** 先对E0–E4 × Seed42/3407的10份C槽、Cold-Val、raw、all图进行开发域曲线诊断。访问登记未变更前，PDF仅本机查看，对外只提交获准的非敏感聚合文字。曲线诊断完成后再决定低温过程编码、检索重设计、多目标协同和动态解码的实验次序。此处WP16–WP19均未冻结；无新Fit、推理或Test授权，Final Test继续SEALED。
+
+详见 [本轮逐轮科研记录](04_journal/2026/11/2026-11-26/ChatGPT/WP15B-RESEARCH-DIRECTION-AND-ARCHIVE-CORRECTION.md)。
