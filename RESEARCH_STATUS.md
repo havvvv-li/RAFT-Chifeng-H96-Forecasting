@@ -73,3 +73,7 @@ WP15-B V1.2已完成10/10 Fit，200 Epoch、201,400次已提交更新，正式�
 当前状态仍为 WP15-B V1.2 / V3.1 10/10 Fit完成、E0 / NO_ENHANCEMENT；曲线诊断仅建议、未授权Codex执行；无新增Fit/推理/Test访问授权；Final Test SEALED。真实PDF及混合预测资产transfer_permission=none，留在本机。
 
 新窗口须继承逐轮日志、HANDOFF/状态/CHANGELOG更新、Git提交及回读制度；ChatGPT科研分析、Codex工程执行、研究者批准实验/权限。注意PROJECT_BINDINGS及旧状态快照的时间差，先审计再修订，不静默覆盖历史。
+
+## 2026-11-26 · ChatGPT启动指令统一
+
+已核验每轮归档制度及当前仓库状态。研究者简明指令更适合作为新ChatGPT窗口主启动指令；长篇交接作为背景补充。新增 01_background/CHATGPT_NEW_WINDOW_START_PROMPT_V1.1_20261126.md，详细事实继续见 01_background/CHATGPT_NEW_WINDOW_HANDOFF_20261126.md。新指令补充读取PROJECT_BINDINGS、CURRENT_RUN_STATUS、协作协议、目录规范、决策和H01–H08历史，并要求按日期/Commit/正式结果核对旧状态。PROJECT_BINDINGS及CURRENT_RUN_STATUS存在旧20 Epoch/0-of-10快照，不能误当当前状态，也不得静默删除。当前WP15-B V1.2仍为10/10、200 Epoch、E0正式选择；无新增实验授权，Final Test SEALED。
