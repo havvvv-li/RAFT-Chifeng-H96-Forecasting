@@ -48,3 +48,7 @@ WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。1
 归档研究者关于低温样本支持、显式低温过程状态、H96局部动态和风光荷多目标负迁移的讨论。明确这些为待检验假设；相似检索、C/R多尺度低温过程编码、部分共享/目标专属分支/动态路由均为候选研究机制，未冻结新协议或Fit。澄清WP15-B V1.2为无检索基础预测实验，正式选择E0 / NO_ENHANCEMENT，不能据此判定RAFT检索机制失败。
 
 撤回此前“可直接上传真实PDF”的肯定建议：正式图件访问登记仍为transfer_permission=none，真实PDF标记REAL_RESTRICTED_LOCAL。本轮未上传或转换受限资产，未改变权限。下一步建议开发域曲线诊断；Final Test SEALED。详见本轮ChatGPT逐轮日志。
+
+## 2026-11-26 · 新 ChatGPT 窗口接续交接文件
+
+新增 01_background/CHATGPT_NEW_WINDOW_HANDOFF_20261126.md，系统记录项目身份、仓库及Commit锚点、首读文件清单、H01–H08历史专题、V3.1与WP15-B V1.2事实、E0选择结果、曲线诊断下一步、受限资产权限、Final Test封存、ChatGPT/Codex/研究者职责，以及逐轮GitHub归档制度。未改变正式协议、实验结果、授权或数据权限。详见对应逐轮日志。
