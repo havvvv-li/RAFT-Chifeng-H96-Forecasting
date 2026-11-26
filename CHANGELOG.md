@@ -104,3 +104,8 @@ ChatGPT已从私人GitHub读取并逐张审阅获授权30张PNG，覆盖E0–E4 
 ## 2026-11-27 · WP15-B V1.1工作包指标/绘图合同补全
 
 新增独立METRIC_SPEC_V1.0与PLOT_OUTPUT_CONTRACT_V1.0，补全定量定义、绘图规范及ChatGPT逐点CSV验收；START_HERE/CODEX_TASK增加对应链接。未执行诊断或上传本机二进制资产。
+
+
+## 2026-11-27 · WP15-B V1.1最终发布基线
+
+V1.1完整资产授权、长期政策、276项资产登记、Cold-Val定量诊断任务、ChatGPT逐点CSV规范、独立指标规范和绘图合同均已提交。工作包发布Commit：`0f98c5ff63129dbe7af669218a81de1e732e7a1f`。Codex执行时同步最新main。未执行本机资产上传或定量诊断。

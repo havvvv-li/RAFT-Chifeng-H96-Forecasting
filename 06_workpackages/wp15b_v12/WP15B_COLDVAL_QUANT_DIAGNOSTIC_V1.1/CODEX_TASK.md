@@ -3,7 +3,9 @@
 - Task ID：`WP15B-COLDVAL-QUANT-DIAGNOSTIC-20261127`
 - Repository：`havvvv-li/RAFT-Chifeng-H96-Forecasting`
 - Branch：`main`
-- Input Commit：`6f2052d18efc288f480e6e9c278c9005327b91e8`
+- Workpackage base Commit：`6f2052d18efc288f480e6e9c278c9005327b91e8`
+- V1.1 release Commit：`0f98c5ff63129dbe7af669218a81de1e732e7a1f`
+- Execution baseline：必须同步并记录执行时最新main HEAD
 - Effective decision：`WP15B-FULL-ARTIFACT-ARCHIVE-20261127`
 - Standing policy：`00_governance/RESEARCH_DATA_ARCHIVE_AND_CHATGPT_REVIEW_POLICY_V1.0.md`
 - Authorization：`FULL_DEVELOPMENT_ASSET_ARCHIVE_AUTHORIZED`
