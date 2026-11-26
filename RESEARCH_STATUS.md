@@ -25,3 +25,7 @@
 
 ## 2026-11-26 · WP15-B V1.2 正式运行授权
 研究者已明确批准E0–E4 × 42/3407共10Fit并亲自手动启动。AUTHORIZED / MANUAL LAUNCH PENDING CONFIRMATION；上次核验0/10，本轮尚无实际启动证据。授权 05_decisions/2026-11-26_WP15B_V12_FORMAL_RUN_AUTHORIZATION.md；监控验收 06_workpackages/wp15b_v12/WP15B_FORMAL_RUN_MONITOR_AND_ACCEPTANCE.md；日志 04_journal/2026/11/2026-11-26/ChatGPT/WP15B-V12-FORMAL-AUTHORIZATION.md。冻结release SHA256 77eac1601e0c949439e587ea68aa24a3d700dc7dbbb2fa2c3ca30c68daf77282。旧准备未授权回执是历史事实，不改写；不新增签发、代码/配置/数据/选择改动。G08/G15已闭环，G10真实图及历史缺项不阻断。Final Test SEALED，其他Fit与测试未授权。
+
+
+## 2026-11-26 WP15-B正式结果归档待审计
+研究者报告V1.2十项Fit运行完毕；Codex尚未核验本机正式回执，不能视为10/10验收通过。结果归档任务包：06_workpackages/wp15b_v12/WP15B_V12_RESULTS_ARCHIVE_20261126/START_HERE.md（Commit 13a05561be088542bfb77ec3c71fb4a7406883df）。待核验10 Fit/200 Epoch/输出SHA/选择规则/绘图。Final Test SEALED；无重训、额外推理或Test权限。

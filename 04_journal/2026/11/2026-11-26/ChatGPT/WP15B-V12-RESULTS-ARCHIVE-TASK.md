@@ -1,0 +1,2 @@
+# 2026-11-26 | ChatGPT | WP15B-V12-RESULTS-ARCHIVE-TASK
+Input main 13a05561be088542bfb77ec3c71fb4a7406883df。研究者报告WP15-B V1.2十项正式拟合运行完成，提出Codex归档。已读取AGENTS、HANDOFF、STATUS、目录/科研绘图/数据访问制度、正式授权、监控验收、V1.2双Seed补充、Fit Registry、绘图输出合同和实际renderer源码。结论：先审计本机正式运行根目录，不能把用户报告当作10/10验收事实。已建立任务包 06_workpackages/wp15b_v12/WP15B_V12_RESULTS_ARCHIVE_20261126/START_HERE.md、ACCEPTANCE_MATRIX.csv、DATA_ACCESS_AND_ARCHIVE_POLICY.md，要求10Fit逐项哈希与epoch、选模规则复算、180条预测图记录及收敛/机制图、敏感数据隔离、合法结果Git提交。没有授权重训/推理/测试访问。Final Test SEALED。任务包Commit 13a05561be088542bfb77ec3c71fb4a7406883df。

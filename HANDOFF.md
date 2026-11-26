@@ -23,3 +23,7 @@ WP15-B 独立后处理可从现有结果重绘，[接口及合成验收](12_figu
 
 ## 2026-11-26 · WP15-B V1.2 正式运行授权
 研究者已明确批准E0–E4 × 42/3407共10Fit并亲自手动启动。AUTHORIZED / MANUAL LAUNCH PENDING CONFIRMATION；上次核验0/10，本轮尚无实际启动证据。授权 05_decisions/2026-11-26_WP15B_V12_FORMAL_RUN_AUTHORIZATION.md；监控验收 06_workpackages/wp15b_v12/WP15B_FORMAL_RUN_MONITOR_AND_ACCEPTANCE.md；日志 04_journal/2026/11/2026-11-26/ChatGPT/WP15B-V12-FORMAL-AUTHORIZATION.md。冻结release SHA256 77eac1601e0c949439e587ea68aa24a3d700dc7dbbb2fa2c3ca30c68daf77282。旧准备未授权回执是历史事实，不改写；不新增签发、代码/配置/数据/选择改动。G08/G15已闭环，G10真实图及历史缺项不阻断。Final Test SEALED，其他Fit与测试未授权。
+
+
+## 2026-11-26 · WP15-B V1.2 正式结果归档任务
+研究者报告10项正式Fit已运行完成，要求Codex上传并提交GitHub。此为用户报告，尚未核验本机回执；当前状态应为 RESULTS_REPORTED / AUDIT_PENDING，不预先宣称10/10 PASS或已完成归档。已建立完整Codex任务包 06_workpackages/wp15b_v12/WP15B_V12_RESULTS_ARCHIVE_20261126/START_HERE.md，验收矩阵及数据权限规则同目录。输入工作包前HEAD 23795a01f33e14681dcba61d33798515a98b9a76；任务包Commit 13a05561be088542bfb77ec3c71fb4a7406883df。要求只读核验10Fit、200Epoch、7输出SHA、V/C选模与双Seed保护、Cold-Val主排序；合法时运行冻结独立绘图器，不训练/不推理。真值预测NPZ、权重、混合图件本机留存，提交合法汇总、日志、回执、图件Manifest/Receipt及SHA。Final Test SEALED，Test读取/预测/指标均禁止。本轮不改冻结工程与实验协议。
