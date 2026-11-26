@@ -36,3 +36,12 @@ WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。1
 - [事实报告](13_reports/WP15-B_V1.2_FORMAL_RESULTS_20261126.md)
 - [正式结果与合法日志](10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL)
 - [真实图件索引](12_figures/wp15b_v12/REAL_RESULTS_20261126/README.md)
+
+
+## 2026-11-26 · ChatGPT逐轮归档纠偏与图件访问权限纠正
+
+研究者指出前一轮ChatGPT回复未按强制制度完成逐轮科研记录及GitHub提交。重新读取 `AGENTS.md`、`TURN_ARCHIVE_AND_CONTINUITY_PROTOCOL_V1.0.md` 与 `RESEARCH_COLLABORATION_PROTOCOL_V1.0.md`：每轮回复（含简短讨论/确认）均须写 `04_journal`、更新HANDOFF及必要状态、核对HEAD并提交回读。本轮补记前一轮遗漏；不声称前一轮已归档。
+
+**撤回前一轮真实图件上传建议。** `RESTRICTED_ASSET_ACCESS_REGISTER.csv` 将真实图件标记 `transfer_permission=none`；`12_figures/wp15b_v12/REAL_RESULTS_20261126/README.md` 明确真实PDF含真实观测/逐点预测，标记 `REAL_RESTRICTED_LOCAL` 并保留本机。不得上传PDF、PNG转换件、截图、NPZ、Checkpoint或其他权限为none的资产。只提交被许可的非敏感汇总、索引、哈希和审计元数据；后续审阅须先确认合规访问路径。
+
+WP15-B事实基线不变：V1.2/V3.1 10/10 Fit、200 Epoch、201,400已提交更新，正式选择E0 / NO_ENHANCEMENT；真实196份PDF（1753页）本机保留，180/180预测图验收，两项E1分支轨迹缺项已登记。无新增训练/推理/Test访问，Final Test SEALED。详见 [逐轮日志](04_journal/2026/11/2026-11-26/ChatGPT/WP15B-REVIEW-ARCHIVE-CORRECTION.md)。后续继续严格执行逐轮归档闭环。

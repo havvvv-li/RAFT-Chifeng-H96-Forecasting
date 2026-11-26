@@ -31,3 +31,8 @@ WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。1
 - [事实报告](13_reports/WP15-B_V1.2_FORMAL_RESULTS_20261126.md)
 - [正式结果与合法日志](10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL)
 - [真实图件索引](12_figures/wp15b_v12/REAL_RESULTS_20261126/README.md)
+
+
+## 2026-11-26 · ChatGPT逐轮归档纠偏与图件权限纠正
+
+补记前一轮ChatGPT回复遗漏的逐轮科研归档，确认 `AGENTS.md` 与 `TURN_ARCHIVE_AND_CONTINUITY_PROTOCOL_V1.0.md` 仍为强制制度。撤回前一轮上传真实Cold-Val PDF/PNG的建议：访问清单规定真实图件 `transfer_permission=none`，按 `REAL_RESTRICTED_LOCAL` 留本机；不得通过格式转换规避。WP15-B V1.2正式结果与E0选择不变；无新增训练、推理或Test访问，Final Test SEALED。详见逐轮日志及HANDOFF补记。
