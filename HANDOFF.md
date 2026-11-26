@@ -110,3 +110,13 @@ E0 C槽Cold-Val raw聚合指标初步显示：Wind/Load Ramp相关弱（约0.28�
 下一步建议为研究者批准后本机只读审阅10份 E0–E4 × 双Seed、C槽、Cold-Val、raw真实图；不训练、不新增预测、不重选Checkpoint、不读取Final Test。曲线诊断工作包仍未获执行授权。WP15-C/D、检索重设计、显式C/R低温过程编码、共享—专属多任务和第三Seed均未授权。本轮未启动实验。
 
 PROJECT_BINDINGS / CURRENT_RUN_STATUS中的早期0/10记录保留为历史时点，不再作为当前状态；本轮通过日期化覆盖层与状态表更新纠正。旧窗口未提交的聊天/本机材料无法自动恢复，如有须由研究者补充。本轮没有修改冻结科研协议或权限。
+
+
+## 2026-11-26 · 真实PDF外传决策与本机曲线诊断工作包
+
+研究者询问是否把10份真实Cold-Val PDF上传GitHub并由当前ChatGPT审阅。本轮重新核验访问登记、WP15-B数据访问政策、真实图件README和科研绘图政策：真实PDF `transfer_permission=none`，包含真实观测/逐点预测；禁止上传GitHub或当前对话，也不得转PNG/截图、LFS、Release、Actions Artifact等规避。GitHub连接器也不支持二进制PDF视觉读取。故**不批准直接上传10份真实PDF**，不修改访问权限。
+
+支持替代方案：Codex在研究者本机只读审阅10份PDF，原件和所有真实曲线派生图留本机；只提交经脱敏审计的聚合文字报告/审计回执。当前ChatGPT审阅报告和已有合法聚合指标，不声称直接看过PDF。完整任务书：
+[`06_workpackages/wp15b_v12/WP15B_V12_CURVE_DIAGNOSTIC_LOCAL_ONLY_V1.0/START_HERE.md`](`06_workpackages/wp15b_v12/WP15B_V12_CURVE_DIAGNOSTIC_LOCAL_ONLY_V1.0/START_HERE.md`)。
+
+本轮工作包状态 `PREPARED_NOT_AUTHORIZED`：研究者尚未明确批准本机只读诊断，Codex不得开始实际PDF读取/渲染/分析。无训练、推理、Test访问授权，Final Test SEALED。详见 [逐轮科研日志](04_journal/2026/11/2026-11-26/ChatGPT/WP15B-V12-PDF-TRANSFER-DECISION-AND-LOCAL-ONLY-WORKPACKAGE-20261126.md)。

@@ -86,3 +86,12 @@ WP15-B V1.2已完成10/10 Fit，200 Epoch、201,400次已提交更新，正式�
 - 当前无新Fit、推理、Test读取/预测/指标授权；Final Test SEALED。物理恢复/重放次数因缺少独立事件日志仍未知。
 - 当前首要建议：研究者批准后执行本机只读10图曲线诊断；未批准前不启动Codex工作或任何实验。
 - 早期0/10为当时机器核验快照，保留作历史，不再表示当前WP15-B状态。
+
+
+## 2026-11-26 · 真实PDF访问决策与曲线诊断工作包
+
+- 10份真实Cold-Val PDF直接上传GitHub/当前对话：**不批准**；访问登记 `transfer_permission=none`，不得转换PNG/截图规避；不修改权限。
+- 已准备本机只读替代工作包：`06_workpackages/wp15b_v12/WP15B_V12_CURVE_DIAGNOSTIC_LOCAL_ONLY_V1.0/START_HERE.md`；状态 `PREPARED_NOT_AUTHORIZED`。
+- 只有研究者另行明确批准本机只读诊断后Codex才可读取/渲染这10份PDF。原图及真实曲线派生物留本机；仅可提交经审计的脱敏聚合文字报告和审计回执。
+- 当前ChatGPT只能审阅合规共享报告和已归档聚合指标，不能声称直接查看本机PDF；GitHub连接器不支持二进制PDF视觉读取。
+- 无新增Fit、推理、Test访问；Final Test SEALED。访问登记和冻结协议未修改。

@@ -32,3 +32,8 @@ WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。1
 ## 2026-11-26 · 当前运行事实覆盖层（接续核验）
 
 WP15-B V1.2正式运行与结果归档已由Codex只读审计：10/10 Fit PASS、200 Epoch、201,400次已提交更新、70/70正式输出SHA核验，正式选择E0 / NO_ENHANCEMENT。当前没有新的正式Runner任务或新增Fit授权。独立绘图器已完成196份真实PDF（1753页），180/180预测图验收；E1两条独立分支轨迹未保存，物理恢复/重放次数因缺少独立事件日志而未知。归档审计记录本轮新Fit=0、新预测=0、Test读取/预测/指标=0。真实混合图、NPZ、Checkpoint留本机；Final Test SEALED。旧0/10条目是当时核验快照，不再代表当前状态。
+
+
+## 2026-11-26 · WP15-B曲线诊断任务准备状态
+
+本机只读曲线诊断工作包已提交：`06_workpackages/wp15b_v12/WP15B_V12_CURVE_DIAGNOSTIC_LOCAL_ONLY_V1.0/START_HERE.md`，输入HEAD `4dd10bd71732e88c6dd77a04353fffe4d91f4118`。研究者询问上传10份真实PDF至GitHub，因访问登记 `transfer_permission=none` 与数据访问政策禁止，未批准外传；不修改权限。替代方案为Codex本机只读审阅，原PDF和任何真实曲线派生图留本机，仅提交经审计的脱敏聚合报告。当前状态 `PREPARED_NOT_AUTHORIZED`，研究者尚未批准实际执行，故本机PDF尚不得开始读取/渲染。无Fit/推理/Test访问授权，Final Test SEALED。
