@@ -84,3 +84,8 @@ WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。1
 ## 2026-11-27 · WP15-B V1.2 C槽Cold-Val视觉审阅首轮
 
 ChatGPT已从私人GitHub读取并逐张审阅获授权30张PNG，覆盖E0–E4 × Seed42/3407。首轮发现日级轮廓可部分捕捉，但局部动态/高Ramp被平滑，负荷最突出；风电有峰谷与Seed敏感性，光伏日周期较好但峰值偏差。E1–E4无稳定跨目标、跨Seed净增益，正式选择仍为E0 / NO_ENHANCEMENT。新增视觉审阅报告和逐轮日志；未读取NPZ/Checkpoint/原始数据，无新Fit/预测/推理/指标重算，Final Test SEALED。
+
+
+## 2026-11-27 · ChatGPT新窗口科研上下文恢复
+
+核验输入 main HEAD `5f0c6e4271067ffb0fda1dc2857514a5c56e2f31`，读取六份核心治理/接续文件、项目绑定、决策台账、历史H01–H08、WP15-B V1.2/V3.1/双Seed协议、正式结果和最新视觉审阅证据。恢复当前阶段为WP15-B结果解释后的开发域误差结构诊断；确认10/10 Fit、200 Epoch、201,400次更新、70/70输出SHA，正式选择E0 / NO_ENHANCEMENT；30张授权PNG视觉审阅完成。记录局部动态压缩、Load最突出等结论及证据边界。建议经单独批准后只读量化现有Cold-Val数组；本轮未读取NPZ/Checkpoint/原始数据，未启动Fit/预测/推理/指标重算，Final Test SEALED。新增逐轮日志并更新HANDOFF/RESEARCH_STATUS；未修改冻结协议、数据、权限或授权。

@@ -151,3 +151,16 @@ PROJECT_BINDINGS / CURRENT_RUN_STATUS中的早期0/10记录保留为历史时点
 P2是五个独立H96日预测的拼接图，不是H480单次预测。Cold-Val是连续五日窗口，不是五个独立事件；无Persistence对照，不能据此评价E0相对持续性基线的绝对优劣。完整报告：[首轮视觉审阅](`11_reviews/2026-11-27_CHATGPT_WP15B_COLDVAL_CURVE_VISUAL_REVIEW.md`)；逐轮日志：[本轮记录](`04_journal/2026/11/2026-11-27/ChatGPT/WP15B-COLDVAL-CURVE-VISUAL-REVIEW-20261127.md`)。
 
 下一步仅建议先整理目标×日期×Seed×误差类型诊断矩阵，优先负荷动态，其次风电快速变化和Seed敏感性，再看光伏峰值偏差。精确逐点/高Ramp尾部量化需另行批准已有Cold-Val数组只读访问。无新Fit、预测、推理、指标重算或Test访问；Final Test继续SEALED。
+
+
+## 2026-11-27 · 新窗口科研上下文恢复与当前阶段判断
+
+输入 main HEAD：`5f0c6e4271067ffb0fda1dc2857514a5c56e2f31`。本轮重新核验六份核心治理/接续文件，并读取 PROJECT_BINDINGS、CHANGELOG、CURRENT_RUN_STATUS、决策台账、H01–H08历史、WP15-B V1.2/V3.1/双Seed协议、正式结果、最新视觉审阅报告及日志。
+
+**当前阶段覆盖：** WP15-B V1.2 / V3.1 已完成10/10 Fit、200 Epoch、201,400次已提交更新、70/70输出SHA核验，正式选择E0 / NO_ENHANCEMENT。指定10 PDF + 30 PNG的40项共享资产SHA核验通过，30张PNG已完成视觉审阅。现阶段是开发域误差结构诊断，不是新Fit阶段。WP15-B为无检索基础预测实验，不能据E0胜出判断RAFT检索失败。
+
+**当前视觉诊断事实：** 风光荷日级轮廓可部分捕捉，但局部动态、高幅值Ramp、阶跃和转折明显被平滑；Load最突出，Wind其次且存在Seed敏感性，PV日周期相对较好但峰值/过渡仍有偏差。E1–E4没有稳定跨目标、跨Seed净增益，正式选择不变。Cold-Val为连续五日窗口而非五个独立事件；本轮图件无Persistence对照，不能判断E0绝对优于持续性基线。
+
+**下一步建议（非授权）：** 先对既有Cold-Val逐点预测/真值资产做只读定量诊断，构建目标×日期×Seed×Lead矩阵，重点量化Load动态、Wind高Ramp和Seed差异、PV峰值/相位。当前授权仅覆盖指定PDF/PNG，不含NPZ、Checkpoint或原始数据；须研究者另行明确批准逐点数组只读访问后，才可建立Codex工作包。无新Fit、预测、推理或指标重算授权。WP16及检索重设计、C/R过程编码、多目标协同、第三Seed和Final Test均未获授权。
+
+本轮未实时查询研究者本机Runner/PowerShell，仓库中最后的机器状态记录不应冒充当前实时进程状态。可检索的旧窗口最新视觉审阅与仓库记录一致，未发现有证据支持的后续未提交决定；旧窗口本机未提交文件/未发送草稿无法自动读取，若存在须由研究者补充。详见 [本轮科研恢复日志](`04_journal/2026/11/2026-11-27/ChatGPT/RESEARCH-CONTEXT-RESTORE-AND-CURRENT-STATE-20261127.md`)。Final Test继续SEALED。

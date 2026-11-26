@@ -118,3 +118,17 @@ WP15-B V1.2已完成10/10 Fit，200 Epoch、201,400次已提交更新，正式�
 首轮视觉诊断：模型可捕捉部分日级轮廓，但风光荷局部动态和高幅值Ramp明显被平滑；负荷最突出，风电有峰谷/Seed敏感性，光伏日周期较好但高出力日峰值收缩。E1–E4均未形成跨目标、跨Seed的稳定净增益，正式选择保持E0 / NO_ENHANCEMENT。P2为五个独立H96日预测拼接，不是H480预测；Cold-Val为连续五日窗口，无Persistence对照，不能宣称独立事件泛化或E0绝对优于持续性基线。详细报告：`11_reviews/2026-11-27_CHATGPT_WP15B_COLDVAL_CURVE_VISUAL_REVIEW.md`。
 
 本轮仅视觉审阅授权图件和已有汇总证据；无NPZ/Checkpoint/原始数据访问，无新Fit、预测、推理或指标重算。精确逐点/高Ramp尾部量化如有需要，须另行批准已有Cold-Val数组只读访问。Final Test SEALED。
+
+
+## 2026-11-27 · 新窗口接续恢复事实覆盖层
+
+本轮输入 main HEAD `5f0c6e4271067ffb0fda1dc2857514a5c56e2f31`。已读取核心治理文件、H01–H08历史、当前V3.1/V1.2/双Seed协议及最新视觉审阅证据。
+
+- 当前阶段：WP15-B V1.2结果解释后的开发域误差结构诊断。
+- WP15-B：10/10 Fit PASS；200 Epoch；201,400次已提交更新；70/70正式输出SHA核验；正式选择E0 / NO_ENHANCEMENT。
+- 图件：196 PDF/1753页，180/180预测诊断图验收；E1两条独立分支轨迹缺失。限定共享10 PDF+30 PNG，40/40 SHA核验、30/30 PNG解码；视觉审阅已完成。
+- 视觉结论：局部动态及高Ramp被平滑，Load最突出，Wind其次且Seed敏感，PV日周期较好但峰值/过渡仍偏差。E1–E4未形成稳定净增益。
+- 当前未授权：读取NPZ/Checkpoint/原始数据；新Fit/预测/推理/指标重算；WP16及后续新机制；Final Test解封。Final Test SEALED。
+- 推荐下一步：经研究者另行批准后，对现有Cold-Val数组进行只读定量诊断；不重新预测、不训练、不使用Test。尚未获准，故本轮未创建Codex实验工作包。
+- 本轮未实时查询本机Runner；不宣称当前本机进程状态。旧窗口本机未提交材料无法自动恢复，需研究者补充。
+- 本轮新增日志：`04_journal/2026/11/2026-11-27/ChatGPT/RESEARCH-CONTEXT-RESTORE-AND-CURRENT-STATE-20261127.md`。本轮Fit=0、预测/推理=0、指标重算=0、Test访问=0。
