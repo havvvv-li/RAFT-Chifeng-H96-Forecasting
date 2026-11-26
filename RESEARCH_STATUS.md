@@ -65,3 +65,11 @@ WP15-B V1.2已完成10/10 Fit，200 Epoch、201,400次已提交更新，正式�
 研究者提出的低温样本支持、低温过程表征、H96局部动态、多目标协同四类问题已记录；相似检索、C/R过程编码、部分共享/目标专属/动态路由均为候选研究方向，尚未形成新正式协议或Fit授权。
 
 真实预测PDF访问登记仍为transfer_permission=none；上轮直接上传建议已撤回。本轮未上传真实PDF/PNG/截图/NPZ/Checkpoint，未改变数据访问登记。下一步优先开发域曲线诊断，具体访问须遵循当前登记。无新增Fit、推理或Test访问，Final Test SEALED。日志：04_journal/2026/11/2026-11-26/ChatGPT/WP15B-RESEARCH-DIRECTION-AND-ARCHIVE-CORRECTION.md。
+
+## 2026-11-26 · 新 ChatGPT 窗口交接准备
+
+已新增正式交接说明 01_background/CHATGPT_NEW_WINDOW_HANDOFF_20261126.md，并记录本轮逐轮日志。交接锚点 main HEAD 6d12d3aa941f8bd1a07df5d98761d0d8cebf80ac；新窗口必须重新核验最新HEAD。
+
+当前状态仍为 WP15-B V1.2 / V3.1 10/10 Fit完成、E0 / NO_ENHANCEMENT；曲线诊断仅建议、未授权Codex执行；无新增Fit/推理/Test访问授权；Final Test SEALED。真实PDF及混合预测资产transfer_permission=none，留在本机。
+
+新窗口须继承逐轮日志、HANDOFF/状态/CHANGELOG更新、Git提交及回读制度；ChatGPT科研分析、Codex工程执行、研究者批准实验/权限。注意PROJECT_BINDINGS及旧状态快照的时间差，先审计再修订，不静默覆盖历史。
