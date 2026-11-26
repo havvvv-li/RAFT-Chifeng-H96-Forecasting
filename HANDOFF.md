@@ -75,3 +75,18 @@ E0 C槽Cold-Val raw聚合指标初步显示：Wind/Load Ramp相关弱（约0.28�
 **下一步建议：** 先对E0–E4 × Seed42/3407的10份C槽、Cold-Val、raw、all图进行开发域曲线诊断。访问登记未变更前，PDF仅本机查看，对外只提交获准的非敏感聚合文字。曲线诊断完成后再决定低温过程编码、检索重设计、多目标协同和动态解码的实验次序。此处WP16–WP19均未冻结；无新Fit、推理或Test授权，Final Test继续SEALED。
 
 详见 [本轮逐轮科研记录](04_journal/2026/11/2026-11-26/ChatGPT/WP15B-RESEARCH-DIRECTION-AND-ARCHIVE-CORRECTION.md)。
+
+## 2026-11-26 · 新 ChatGPT 窗口接续交接
+
+研究者因上下文接近上限准备新建ChatGPT窗口。本轮已新增完整接续说明：
+[01_background/CHATGPT_NEW_WINDOW_HANDOFF_20261126.md](01_background/CHATGPT_NEW_WINDOW_HANDOFF_20261126.md)。
+
+交接锚点 main HEAD：6d12d3aa941f8bd1a07df5d98761d0d8cebf80ac（新窗口启动仍须重新核验最新HEAD）。新窗口必须先读README、AGENTS、HANDOFF、RESEARCH_STATUS、PROJECT_BINDINGS、RESEARCH_RESUME_PROMPT、CHANGELOG、逐轮协作/绘图/目录规范、CURRENT_RUN_STATUS、决策台账；再读历史H01–H08、V3.1、WP15-B V1.2、双Seed补充、注册表、正式结果、验收/选模/保护/访问清单、真实图件索引和最新ChatGPT日志。
+
+当前事实基线：WP15-B V1.2 / V3.1 10/10 Fit完成，200 Epoch，201,400次已提交更新，70/70正式输出SHA核验，正式选择E0 / NO_ENHANCEMENT；180/180预测诊断PDF通过验收，196份真实PDF/1753页本机保留，两项E1分支轨迹缺项已登记。WP15-B不含检索；E0为无检索B0，E1–E4为Level-Dynamic/Ramp/amplitude/soft phase机制对照。Final Test SEALED。
+
+下一步建议为WP15B-V12-CURVE-DIAGNOSTIC-LOCAL-ONLY：10份C槽/Cold-Val/raw/all真实PDF本机只读诊断；目前仅为建议，未授权Codex执行。当前访问登记transfer_permission=none，禁止上传PDF/PNG/截图/NPZ/Checkpoint。新窗口不得自动Fit、推理、读取Test或改变协议。
+
+交接文件明确继承每轮科研日志、HANDOFF/状态/CHANGELOG更新、HEAD核对、真实Git提交与远端回读制度；ChatGPT负责科研分析/方案/审阅，Codex负责获准工程实施，研究者批准实验与权限。另提示PROJECT_BINDINGS和部分旧状态文件可能保留0/10初始化快照，须按日期和证据核验并提出同步，不静默覆盖历史。
+
+详见逐轮日志：04_journal/2026/11/2026-11-26/ChatGPT/NEW-CHAT-CONTINUATION-HANDOFF-20261126.md。
