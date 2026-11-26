@@ -41,3 +41,10 @@ WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。1
 ## 2026-11-26 · WP15B-V12-CURVE-DIAGNOSTIC-PLAN
 
 记录WP15-B V1.2科研解释：本轮无相似检索，E0为无检索基线，E1–E4为基础模型机制对照；正式选择E0 / NO_ENHANCEMENT。初步聚合指标显示Wind/Load Ramp弱、Load幅值/逐日稳定性不足、PV白天幅值偏小，曲线根因尚未完成视觉诊断。提议本机只读审阅10张C槽Cold-Val raw真实PDF，真实图按 `transfer_permission=none` 留本机；仅分享脱敏聚合文字报告。无新Fit、推理或Test授权，Final Test SEALED。详见逐轮日志。
+
+
+## 2026-11-26 · WP15-B研究方向讨论与权限纠偏
+
+归档研究者关于低温样本支持、显式低温过程状态、H96局部动态和风光荷多目标负迁移的讨论。明确这些为待检验假设；相似检索、C/R多尺度低温过程编码、部分共享/目标专属分支/动态路由均为候选研究机制，未冻结新协议或Fit。澄清WP15-B V1.2为无检索基础预测实验，正式选择E0 / NO_ENHANCEMENT，不能据此判定RAFT检索机制失败。
+
+撤回此前“可直接上传真实PDF”的肯定建议：正式图件访问登记仍为transfer_permission=none，真实PDF标记REAL_RESTRICTED_LOCAL。本轮未上传或转换受限资产，未改变权限。下一步建议开发域曲线诊断；Final Test SEALED。详见本轮ChatGPT逐轮日志。
