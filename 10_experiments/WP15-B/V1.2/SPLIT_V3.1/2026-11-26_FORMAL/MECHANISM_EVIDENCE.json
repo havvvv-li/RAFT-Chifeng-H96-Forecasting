@@ -1,0 +1,222 @@
+[
+  {
+    "arm": "E1",
+    "seed": 42,
+    "target": "Wind",
+    "segment": "all",
+    "metric": "centered_mse",
+    "definition": "centered_mse",
+    "candidate": 22220.192761074526,
+    "E0": 22054.242229272346,
+    "delta": 165.9505318021802
+  },
+  {
+    "arm": "E1",
+    "seed": 42,
+    "target": "PV",
+    "segment": "all",
+    "metric": "centered_mse",
+    "definition": "centered_mse",
+    "candidate": 2878.0733030133374,
+    "E0": 2995.6922364018255,
+    "delta": -117.61893338848813
+  },
+  {
+    "arm": "E1",
+    "seed": 42,
+    "target": "Load",
+    "segment": "all",
+    "metric": "centered_mse",
+    "definition": "centered_mse",
+    "candidate": 6286.729084363861,
+    "E0": 5742.763179325255,
+    "delta": 543.9659050386063
+  },
+  {
+    "arm": "E1",
+    "seed": 3407,
+    "target": "Wind",
+    "segment": "all",
+    "metric": "centered_mse",
+    "definition": "centered_mse",
+    "candidate": 23871.633785281265,
+    "E0": 32023.205299266825,
+    "delta": -8151.57151398556
+  },
+  {
+    "arm": "E1",
+    "seed": 3407,
+    "target": "PV",
+    "segment": "all",
+    "metric": "centered_mse",
+    "definition": "centered_mse",
+    "candidate": 3473.527012638783,
+    "E0": 3740.849425689569,
+    "delta": -267.32241305078605
+  },
+  {
+    "arm": "E1",
+    "seed": 3407,
+    "target": "Load",
+    "segment": "all",
+    "metric": "centered_mse",
+    "definition": "centered_mse",
+    "candidate": 6938.210866099483,
+    "E0": 6295.972116504187,
+    "delta": 642.2387495952953
+  },
+  {
+    "arm": "E2",
+    "seed": 42,
+    "target": "Wind",
+    "segment": "all",
+    "metric": "ramp_mae",
+    "definition": "ramp_mae",
+    "candidate": 26.722400462246036,
+    "E0": 28.70993238720405,
+    "delta": -1.987531924958013
+  },
+  {
+    "arm": "E2",
+    "seed": 42,
+    "target": "PV",
+    "segment": "day",
+    "metric": "ramp_mae",
+    "definition": "ramp_mae",
+    "candidate": 18.920414880219422,
+    "E0": 19.74441520921661,
+    "delta": -0.8240003289971867
+  },
+  {
+    "arm": "E2",
+    "seed": 42,
+    "target": "Load",
+    "segment": "all",
+    "metric": "ramp_mae",
+    "definition": "ramp_mae",
+    "candidate": 25.692392132835742,
+    "E0": 26.419523917482582,
+    "delta": -0.7271317846468399
+  },
+  {
+    "arm": "E2",
+    "seed": 3407,
+    "target": "Wind",
+    "segment": "all",
+    "metric": "ramp_mae",
+    "definition": "ramp_mae",
+    "candidate": 26.8456547955544,
+    "E0": 31.923586063147223,
+    "delta": -5.077931267592824
+  },
+  {
+    "arm": "E2",
+    "seed": 3407,
+    "target": "PV",
+    "segment": "day",
+    "metric": "ramp_mae",
+    "definition": "ramp_mae",
+    "candidate": 20.25917360180843,
+    "E0": 20.21075698366284,
+    "delta": 0.04841661814559117
+  },
+  {
+    "arm": "E2",
+    "seed": 3407,
+    "target": "Load",
+    "segment": "all",
+    "metric": "ramp_mae",
+    "definition": "ramp_mae",
+    "candidate": 25.60701605644619,
+    "E0": 25.77574311469641,
+    "delta": -0.16872705825021939
+  },
+  {
+    "arm": "E3",
+    "seed": 42,
+    "target": "Load",
+    "segment": "all",
+    "metric": "amplitude_ratio",
+    "definition": "mean daily abs(amplitude_ratio-1)",
+    "candidate": 0.1525261457846771,
+    "E0": 0.16220482249041066,
+    "delta": -0.009678676705733552
+  },
+  {
+    "arm": "E3",
+    "seed": 3407,
+    "target": "Load",
+    "segment": "all",
+    "metric": "amplitude_ratio",
+    "definition": "mean daily abs(amplitude_ratio-1)",
+    "candidate": 0.16870160428756747,
+    "E0": 0.17291368549288672,
+    "delta": -0.00421208120531924
+  },
+  {
+    "arm": "E4",
+    "seed": 42,
+    "target": "Wind",
+    "segment": "all",
+    "metric": "normalized_mse",
+    "definition": "normalized_mse",
+    "candidate": 0.04518529672562082,
+    "E0": 0.045996401438903246,
+    "delta": -0.0008111047132824262
+  },
+  {
+    "arm": "E4",
+    "seed": 42,
+    "target": "PV",
+    "segment": "all",
+    "metric": "normalized_mse",
+    "definition": "normalized_mse",
+    "candidate": 0.07367061349187384,
+    "E0": 0.07154584988534987,
+    "delta": 0.0021247636065239717
+  },
+  {
+    "arm": "E4",
+    "seed": 42,
+    "target": "Load",
+    "segment": "all",
+    "metric": "normalized_mse",
+    "definition": "normalized_mse",
+    "candidate": 0.19502714820244674,
+    "E0": 0.19682608470223048,
+    "delta": -0.0017989364997837431
+  },
+  {
+    "arm": "E4",
+    "seed": 3407,
+    "target": "Wind",
+    "segment": "all",
+    "metric": "normalized_mse",
+    "definition": "normalized_mse",
+    "candidate": 0.06557614918046474,
+    "E0": 0.06577899051596482,
+    "delta": -0.00020284133550008132
+  },
+  {
+    "arm": "E4",
+    "seed": 3407,
+    "target": "PV",
+    "segment": "all",
+    "metric": "normalized_mse",
+    "definition": "normalized_mse",
+    "candidate": 0.0951651031002372,
+    "E0": 0.09490203531095173,
+    "delta": 0.00026306778928546215
+  },
+  {
+    "arm": "E4",
+    "seed": 3407,
+    "target": "Load",
+    "segment": "all",
+    "metric": "normalized_mse",
+    "definition": "normalized_mse",
+    "candidate": 0.17894935455176061,
+    "E0": 0.1781878822531185,
+    "delta": 0.0007614722986421241
+  }
+]

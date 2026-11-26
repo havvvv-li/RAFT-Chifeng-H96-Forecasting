@@ -1,0 +1,17 @@
+{
+  "data_asset_alias": "pinned development NPZ from release",
+  "rows": 33888,
+  "partition_days": {
+    "Train": 344,
+    "Context": 2,
+    "Val": 7,
+    "Cold_Val": 5,
+    "Val_Aux": 2
+  },
+  "train_windows": 32209,
+  "phases": 96,
+  "phase95": 336,
+  "prediction_mask_arrays_verified": 120,
+  "development_power_or_weather_arrays_decoded": 0,
+  "test_payload_reads": 0
+}

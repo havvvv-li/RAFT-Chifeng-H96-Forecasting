@@ -1,0 +1,21 @@
+{
+  "fits": 10,
+  "epochs": 200,
+  "committed_updates": 201400,
+  "planned_updates": 201400,
+  "sum_epoch_seconds": 19257.54546479974,
+  "campaign_lock_to_final_selection_seconds": 19383.55391049385,
+  "recovery_or_extra_updates": "No recovery journal in provided output; total physical replay and count unknown",
+  "guardrails": 120,
+  "pair_rows": 31620,
+  "pair_summary_rows": 15810,
+  "mechanism_rows": 20,
+  "last_optimizer_steps_per_active_state": 20140,
+  "selected": "E0",
+  "final_test": "SEALED",
+  "test_payload_reads": 0,
+  "test_predictions": 0,
+  "test_metrics": 0,
+  "new_fits": 0,
+  "new_predictions": 0
+}

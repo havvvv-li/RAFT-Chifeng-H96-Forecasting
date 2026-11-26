@@ -1,0 +1,1118 @@
+{
+  "selected": "E0",
+  "decision": "NO_ENHANCEMENT",
+  "ranking": [
+    {
+      "arm": "E0",
+      "eligible": true,
+      "mean": 0.10887287401775313,
+      "sample_sd": 0.005774840214005273,
+      "per_seed": {
+        "42": 0.10478944534216122,
+        "3407": 0.11295630269334503
+      }
+    },
+    {
+      "arm": "E4",
+      "eligible": true,
+      "mean": 0.108928944208734,
+      "sample_sd": 0.006082897496097943,
+      "per_seed": {
+        "42": 0.10462768613998047,
+        "3407": 0.11323020227748752
+      }
+    },
+    {
+      "arm": "E3",
+      "eligible": true,
+      "mean": 0.10945909651251823,
+      "sample_sd": 0.005763771072786054,
+      "per_seed": {
+        "42": 0.10538349490174434,
+        "3407": 0.1135346981232921
+      }
+    },
+    {
+      "arm": "E2",
+      "eligible": false,
+      "mean": 0.10324382384139982,
+      "sample_sd": 0.026428446643400112,
+      "per_seed": {
+        "42": 0.08455609000362475,
+        "3407": 0.12193155767917489
+      }
+    },
+    {
+      "arm": "E1",
+      "eligible": false,
+      "mean": 0.11455573701691024,
+      "sample_sd": 0.009638257027152387,
+      "per_seed": {
+        "42": 0.10774046011419189,
+        "3407": 0.12137101391962858
+      }
+    }
+  ],
+  "results": [
+    {
+      "arm": "E0",
+      "seed": 42,
+      "eligible": true,
+      "gate": [
+        {
+          "target": "Wind",
+          "metric": "mae",
+          "candidate": 150.3725254466159,
+          "reference": 150.3725254466159,
+          "threshold": 157.8911517189467,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "mae",
+          "candidate": 40.88601374930535,
+          "reference": 40.88601374930535,
+          "threshold": 42.930314436770615,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "mae",
+          "candidate": 81.89110397437624,
+          "reference": 81.89110397437624,
+          "threshold": 85.98565917309506,
+          "passed": true
+        },
+        {
+          "target": "Wind",
+          "metric": "rmse",
+          "candidate": 214.76091166775583,
+          "reference": 214.76091166775583,
+          "threshold": 225.49895725114362,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "rmse",
+          "candidate": 65.72455919675623,
+          "reference": 65.72455919675623,
+          "threshold": 69.01078715659405,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "rmse",
+          "candidate": 113.41660810210921,
+          "reference": 113.41660810210921,
+          "threshold": 119.08743850721467,
+          "passed": true
+        },
+        {
+          "target": "Wind",
+          "metric": "ramp_mae",
+          "candidate": 29.942548842039894,
+          "reference": 29.942548842039894,
+          "threshold": 31.43967628414189,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "ramp_mae",
+          "candidate": 9.141996713671489,
+          "reference": 9.141996713671489,
+          "threshold": 9.599096549355064,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "ramp_mae",
+          "candidate": 25.91398395202745,
+          "reference": 25.91398395202745,
+          "threshold": 27.209683149628823,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_mae",
+          "candidate": 91.98673002316531,
+          "reference": 91.98673002316531,
+          "threshold": 96.58606652432357,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_rmse",
+          "candidate": 106.53914264552644,
+          "reference": 106.53914264552644,
+          "threshold": 111.86609977780276,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_ramp_mae",
+          "candidate": 18.457965062693823,
+          "reference": 18.457965062693823,
+          "threshold": 19.380863315828517,
+          "passed": true
+        }
+      ],
+      "cold_normalized_mse": 0.10478944534216122,
+      "v_epoch": 2,
+      "c_epoch": 15
+    },
+    {
+      "arm": "E0",
+      "seed": 3407,
+      "eligible": true,
+      "gate": [
+        {
+          "target": "Wind",
+          "metric": "mae",
+          "candidate": 176.184613213489,
+          "reference": 176.184613213489,
+          "threshold": 184.99384387416345,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "mae",
+          "candidate": 42.69608559794092,
+          "reference": 42.69608559794092,
+          "threshold": 44.83088987783797,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "mae",
+          "candidate": 73.48196760183956,
+          "reference": 73.48196760183956,
+          "threshold": 77.15606598193153,
+          "passed": true
+        },
+        {
+          "target": "Wind",
+          "metric": "rmse",
+          "candidate": 221.8352002675282,
+          "reference": 221.8352002675282,
+          "threshold": 232.9269602809046,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "rmse",
+          "candidate": 68.82564572022666,
+          "reference": 68.82564572022666,
+          "threshold": 72.26692800623799,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "rmse",
+          "candidate": 95.86868525024396,
+          "reference": 95.86868525024396,
+          "threshold": 100.66211951275616,
+          "passed": true
+        },
+        {
+          "target": "Wind",
+          "metric": "ramp_mae",
+          "candidate": 33.038877546663336,
+          "reference": 33.038877546663336,
+          "threshold": 34.6908214239965,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "ramp_mae",
+          "candidate": 9.154876707489448,
+          "reference": 9.154876707489448,
+          "threshold": 9.61262054286392,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "ramp_mae",
+          "candidate": 25.436769334173334,
+          "reference": 25.436769334173334,
+          "threshold": 26.708607800882003,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_mae",
+          "candidate": 92.5732495639555,
+          "reference": 92.5732495639555,
+          "threshold": 97.20191204215328,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_rmse",
+          "candidate": 111.2007897416164,
+          "reference": 111.2007897416164,
+          "threshold": 116.76082922869723,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_ramp_mae",
+          "candidate": 18.431886356736122,
+          "reference": 18.431886356736122,
+          "threshold": 19.35348067457293,
+          "passed": true
+        }
+      ],
+      "cold_normalized_mse": 0.11295630269334503,
+      "v_epoch": 7,
+      "c_epoch": 6
+    },
+    {
+      "arm": "E1",
+      "seed": 42,
+      "eligible": false,
+      "gate": [
+        {
+          "target": "Wind",
+          "metric": "mae",
+          "candidate": 147.69173907331665,
+          "reference": 150.3725254466159,
+          "threshold": 157.8911517189467,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "mae",
+          "candidate": 48.58595487565133,
+          "reference": 40.88601374930535,
+          "threshold": 42.930314436770615,
+          "passed": false
+        },
+        {
+          "target": "Load",
+          "metric": "mae",
+          "candidate": 74.23368979976885,
+          "reference": 81.89110397437624,
+          "threshold": 85.98565917309506,
+          "passed": true
+        },
+        {
+          "target": "Wind",
+          "metric": "rmse",
+          "candidate": 194.05571201240892,
+          "reference": 214.76091166775583,
+          "threshold": 225.49895725114362,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "rmse",
+          "candidate": 76.77061499431488,
+          "reference": 65.72455919675623,
+          "threshold": 69.01078715659405,
+          "passed": false
+        },
+        {
+          "target": "Load",
+          "metric": "rmse",
+          "candidate": 100.56226847353715,
+          "reference": 113.41660810210921,
+          "threshold": 119.08743850721467,
+          "passed": true
+        },
+        {
+          "target": "Wind",
+          "metric": "ramp_mae",
+          "candidate": 32.89387873319259,
+          "reference": 29.942548842039894,
+          "threshold": 31.43967628414189,
+          "passed": false
+        },
+        {
+          "target": "PV",
+          "metric": "ramp_mae",
+          "candidate": 9.799123177068607,
+          "reference": 9.141996713671489,
+          "threshold": 9.599096549355064,
+          "passed": false
+        },
+        {
+          "target": "Load",
+          "metric": "ramp_mae",
+          "candidate": 26.15598976998869,
+          "reference": 25.91398395202745,
+          "threshold": 27.209683149628823,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_mae",
+          "candidate": 101.38954380765922,
+          "reference": 91.98673002316531,
+          "threshold": 96.58606652432357,
+          "passed": false
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_rmse",
+          "candidate": 123.5338302488328,
+          "reference": 106.53914264552644,
+          "threshold": 111.86609977780276,
+          "passed": false
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_ramp_mae",
+          "candidate": 19.695280127653923,
+          "reference": 18.457965062693823,
+          "threshold": 19.380863315828517,
+          "passed": false
+        }
+      ],
+      "cold_normalized_mse": 0.10774046011419189,
+      "v_epoch": 3,
+      "c_epoch": 4
+    },
+    {
+      "arm": "E1",
+      "seed": 3407,
+      "eligible": false,
+      "gate": [
+        {
+          "target": "Wind",
+          "metric": "mae",
+          "candidate": 190.83062516980138,
+          "reference": 176.184613213489,
+          "threshold": 184.99384387416345,
+          "passed": false
+        },
+        {
+          "target": "PV",
+          "metric": "mae",
+          "candidate": 43.25449769958289,
+          "reference": 42.69608559794092,
+          "threshold": 44.83088987783797,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "mae",
+          "candidate": 78.06423905476198,
+          "reference": 73.48196760183956,
+          "threshold": 77.15606598193153,
+          "passed": false
+        },
+        {
+          "target": "Wind",
+          "metric": "rmse",
+          "candidate": 239.0257477981302,
+          "reference": 221.8352002675282,
+          "threshold": 232.9269602809046,
+          "passed": false
+        },
+        {
+          "target": "PV",
+          "metric": "rmse",
+          "candidate": 70.29836147549972,
+          "reference": 68.82564572022666,
+          "threshold": 72.26692800623799,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "rmse",
+          "candidate": 102.24430741952403,
+          "reference": 95.86868525024396,
+          "threshold": 100.66211951275616,
+          "passed": false
+        },
+        {
+          "target": "Wind",
+          "metric": "ramp_mae",
+          "candidate": 32.6875870892442,
+          "reference": 33.038877546663336,
+          "threshold": 34.6908214239965,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "ramp_mae",
+          "candidate": 8.856614362146315,
+          "reference": 9.154876707489448,
+          "threshold": 9.61262054286392,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "ramp_mae",
+          "candidate": 25.583944083675934,
+          "reference": 25.436769334173334,
+          "threshold": 26.708607800882003,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_mae",
+          "candidate": 97.56600831439636,
+          "reference": 92.5732495639555,
+          "threshold": 97.20191204215328,
+          "passed": false
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_rmse",
+          "candidate": 113.7653106417082,
+          "reference": 111.2007897416164,
+          "threshold": 116.76082922869723,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_ramp_mae",
+          "candidate": 18.47475866725819,
+          "reference": 18.431886356736122,
+          "threshold": 19.35348067457293,
+          "passed": true
+        }
+      ],
+      "cold_normalized_mse": 0.12137101391962858,
+      "v_epoch": 5,
+      "c_epoch": 6
+    },
+    {
+      "arm": "E2",
+      "seed": 42,
+      "eligible": false,
+      "gate": [
+        {
+          "target": "Wind",
+          "metric": "mae",
+          "candidate": 174.20085820938525,
+          "reference": 150.3725254466159,
+          "threshold": 157.8911517189467,
+          "passed": false
+        },
+        {
+          "target": "PV",
+          "metric": "mae",
+          "candidate": 39.53404159144894,
+          "reference": 40.88601374930535,
+          "threshold": 42.930314436770615,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "mae",
+          "candidate": 68.48816015826262,
+          "reference": 81.89110397437624,
+          "threshold": 85.98565917309506,
+          "passed": true
+        },
+        {
+          "target": "Wind",
+          "metric": "rmse",
+          "candidate": 230.78636378272614,
+          "reference": 214.76091166775583,
+          "threshold": 225.49895725114362,
+          "passed": false
+        },
+        {
+          "target": "PV",
+          "metric": "rmse",
+          "candidate": 65.78318123579048,
+          "reference": 65.72455919675623,
+          "threshold": 69.01078715659405,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "rmse",
+          "candidate": 93.76259635113634,
+          "reference": 113.41660810210921,
+          "threshold": 119.08743850721467,
+          "passed": true
+        },
+        {
+          "target": "Wind",
+          "metric": "ramp_mae",
+          "candidate": 28.09864076824241,
+          "reference": 29.942548842039894,
+          "threshold": 31.43967628414189,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "ramp_mae",
+          "candidate": 7.931716565677362,
+          "reference": 9.141996713671489,
+          "threshold": 9.599096549355064,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "ramp_mae",
+          "candidate": 25.200753245126293,
+          "reference": 25.91398395202745,
+          "threshold": 27.209683149628823,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_mae",
+          "candidate": 89.30203667638712,
+          "reference": 91.98673002316531,
+          "threshold": 96.58606652432357,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_rmse",
+          "candidate": 107.20829892564761,
+          "reference": 106.53914264552644,
+          "threshold": 111.86609977780276,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_ramp_mae",
+          "candidate": 17.417253340342207,
+          "reference": 18.457965062693823,
+          "threshold": 19.380863315828517,
+          "passed": true
+        }
+      ],
+      "cold_normalized_mse": 0.08455609000362475,
+      "v_epoch": 15,
+      "c_epoch": 15
+    },
+    {
+      "arm": "E2",
+      "seed": 3407,
+      "eligible": false,
+      "gate": [
+        {
+          "target": "Wind",
+          "metric": "mae",
+          "candidate": 154.8462945194363,
+          "reference": 176.184613213489,
+          "threshold": 184.99384387416345,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "mae",
+          "candidate": 43.392071180474225,
+          "reference": 42.69608559794092,
+          "threshold": 44.83088987783797,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "mae",
+          "candidate": 79.26046109890255,
+          "reference": 73.48196760183956,
+          "threshold": 77.15606598193153,
+          "passed": false
+        },
+        {
+          "target": "Wind",
+          "metric": "rmse",
+          "candidate": 194.17516418415636,
+          "reference": 221.8352002675282,
+          "threshold": 232.9269602809046,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "rmse",
+          "candidate": 72.52933151491642,
+          "reference": 68.82564572022666,
+          "threshold": 72.26692800623799,
+          "passed": false
+        },
+        {
+          "target": "Load",
+          "metric": "rmse",
+          "candidate": 102.69555031255636,
+          "reference": 95.86868525024396,
+          "threshold": 100.66211951275616,
+          "passed": false
+        },
+        {
+          "target": "Wind",
+          "metric": "ramp_mae",
+          "candidate": 27.737006292360107,
+          "reference": 33.038877546663336,
+          "threshold": 34.6908214239965,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "ramp_mae",
+          "candidate": 9.266759897402249,
+          "reference": 9.154876707489448,
+          "threshold": 9.61262054286392,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "ramp_mae",
+          "candidate": 25.049900864671066,
+          "reference": 25.436769334173334,
+          "threshold": 26.708607800882003,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_mae",
+          "candidate": 96.96125039986924,
+          "reference": 92.5732495639555,
+          "threshold": 97.20191204215328,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_rmse",
+          "candidate": 117.83445044841223,
+          "reference": 111.2007897416164,
+          "threshold": 116.76082922869723,
+          "passed": false
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_ramp_mae",
+          "candidate": 18.838543147575614,
+          "reference": 18.431886356736122,
+          "threshold": 19.35348067457293,
+          "passed": true
+        }
+      ],
+      "cold_normalized_mse": 0.12193155767917489,
+      "v_epoch": 6,
+      "c_epoch": 6
+    },
+    {
+      "arm": "E3",
+      "seed": 42,
+      "eligible": true,
+      "gate": [
+        {
+          "target": "Wind",
+          "metric": "mae",
+          "candidate": 150.41510437287914,
+          "reference": 150.3725254466159,
+          "threshold": 157.8911517189467,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "mae",
+          "candidate": 40.66822392757228,
+          "reference": 40.88601374930535,
+          "threshold": 42.930314436770615,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "mae",
+          "candidate": 82.34316925904908,
+          "reference": 81.89110397437624,
+          "threshold": 85.98565917309506,
+          "passed": true
+        },
+        {
+          "target": "Wind",
+          "metric": "rmse",
+          "candidate": 214.6475854663303,
+          "reference": 214.76091166775583,
+          "threshold": 225.49895725114362,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "rmse",
+          "candidate": 65.1627068769301,
+          "reference": 65.72455919675623,
+          "threshold": 69.01078715659405,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "rmse",
+          "candidate": 114.06171399917056,
+          "reference": 113.41660810210921,
+          "threshold": 119.08743850721467,
+          "passed": true
+        },
+        {
+          "target": "Wind",
+          "metric": "ramp_mae",
+          "candidate": 30.02155342078086,
+          "reference": 29.942548842039894,
+          "threshold": 31.43967628414189,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "ramp_mae",
+          "candidate": 9.131152759175784,
+          "reference": 9.141996713671489,
+          "threshold": 9.599096549355064,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "ramp_mae",
+          "candidate": 26.003109205376923,
+          "reference": 25.91398395202745,
+          "threshold": 27.209683149628823,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_mae",
+          "candidate": 90.94742941893146,
+          "reference": 91.98673002316531,
+          "threshold": 96.58606652432357,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_rmse",
+          "candidate": 105.5791125365209,
+          "reference": 106.53914264552644,
+          "threshold": 111.86609977780276,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_ramp_mae",
+          "candidate": 18.36079387696562,
+          "reference": 18.457965062693823,
+          "threshold": 19.380863315828517,
+          "passed": true
+        }
+      ],
+      "cold_normalized_mse": 0.10538349490174434,
+      "v_epoch": 2,
+      "c_epoch": 15
+    },
+    {
+      "arm": "E3",
+      "seed": 3407,
+      "eligible": true,
+      "gate": [
+        {
+          "target": "Wind",
+          "metric": "mae",
+          "candidate": 177.24169670489027,
+          "reference": 176.184613213489,
+          "threshold": 184.99384387416345,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "mae",
+          "candidate": 42.2427536163797,
+          "reference": 42.69608559794092,
+          "threshold": 44.83088987783797,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "mae",
+          "candidate": 73.81533680789583,
+          "reference": 73.48196760183956,
+          "threshold": 77.15606598193153,
+          "passed": true
+        },
+        {
+          "target": "Wind",
+          "metric": "rmse",
+          "candidate": 221.88857341960983,
+          "reference": 221.8352002675282,
+          "threshold": 232.9269602809046,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "rmse",
+          "candidate": 68.53761102256507,
+          "reference": 68.82564572022666,
+          "threshold": 72.26692800623799,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "rmse",
+          "candidate": 96.31025025986429,
+          "reference": 95.86868525024396,
+          "threshold": 100.66211951275616,
+          "passed": true
+        },
+        {
+          "target": "Wind",
+          "metric": "ramp_mae",
+          "candidate": 33.23996497458905,
+          "reference": 33.038877546663336,
+          "threshold": 34.6908214239965,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "ramp_mae",
+          "candidate": 9.114580585963447,
+          "reference": 9.154876707489448,
+          "threshold": 9.61262054286392,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "ramp_mae",
+          "candidate": 25.432668180987093,
+          "reference": 25.436769334173334,
+          "threshold": 26.708607800882003,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_mae",
+          "candidate": 91.71349937591587,
+          "reference": 92.5732495639555,
+          "threshold": 97.20191204215328,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_rmse",
+          "candidate": 110.77160639556608,
+          "reference": 111.2007897416164,
+          "threshold": 116.76082922869723,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_ramp_mae",
+          "candidate": 18.384188343789447,
+          "reference": 18.431886356736122,
+          "threshold": 19.35348067457293,
+          "passed": true
+        }
+      ],
+      "cold_normalized_mse": 0.1135346981232921,
+      "v_epoch": 6,
+      "c_epoch": 6
+    },
+    {
+      "arm": "E4",
+      "seed": 42,
+      "eligible": true,
+      "gate": [
+        {
+          "target": "Wind",
+          "metric": "mae",
+          "candidate": 148.92948342976757,
+          "reference": 150.3725254466159,
+          "threshold": 157.8911517189467,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "mae",
+          "candidate": 40.57953735801414,
+          "reference": 40.88601374930535,
+          "threshold": 42.930314436770615,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "mae",
+          "candidate": 81.42073705249705,
+          "reference": 81.89110397437624,
+          "threshold": 85.98565917309506,
+          "passed": true
+        },
+        {
+          "target": "Wind",
+          "metric": "rmse",
+          "candidate": 213.17845815937852,
+          "reference": 214.76091166775583,
+          "threshold": 225.49895725114362,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "rmse",
+          "candidate": 65.26195066471833,
+          "reference": 65.72455919675623,
+          "threshold": 69.01078715659405,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "rmse",
+          "candidate": 112.93911005694258,
+          "reference": 113.41660810210921,
+          "threshold": 119.08743850721467,
+          "passed": true
+        },
+        {
+          "target": "Wind",
+          "metric": "ramp_mae",
+          "candidate": 29.973657901778456,
+          "reference": 29.942548842039894,
+          "threshold": 31.43967628414189,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "ramp_mae",
+          "candidate": 9.114192808423173,
+          "reference": 9.141996713671489,
+          "threshold": 9.599096549355064,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "ramp_mae",
+          "candidate": 25.903221121190885,
+          "reference": 25.91398395202745,
+          "threshold": 27.209683149628823,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_mae",
+          "candidate": 91.3421732659505,
+          "reference": 91.98673002316531,
+          "threshold": 96.58606652432357,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_rmse",
+          "candidate": 105.72523164140739,
+          "reference": 106.53914264552644,
+          "threshold": 111.86609977780276,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_ramp_mae",
+          "candidate": 18.389203545846886,
+          "reference": 18.457965062693823,
+          "threshold": 19.380863315828517,
+          "passed": true
+        }
+      ],
+      "cold_normalized_mse": 0.10462768613998047,
+      "v_epoch": 2,
+      "c_epoch": 15
+    },
+    {
+      "arm": "E4",
+      "seed": 3407,
+      "eligible": true,
+      "gate": [
+        {
+          "target": "Wind",
+          "metric": "mae",
+          "candidate": 175.20229620819654,
+          "reference": 176.184613213489,
+          "threshold": 184.99384387416345,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "mae",
+          "candidate": 42.63019154963898,
+          "reference": 42.69608559794092,
+          "threshold": 44.83088987783797,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "mae",
+          "candidate": 73.51153125966842,
+          "reference": 73.48196760183956,
+          "threshold": 77.15606598193153,
+          "passed": true
+        },
+        {
+          "target": "Wind",
+          "metric": "rmse",
+          "candidate": 220.64482179801337,
+          "reference": 221.8352002675282,
+          "threshold": 232.9269602809046,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "rmse",
+          "candidate": 68.84021034172542,
+          "reference": 68.82564572022666,
+          "threshold": 72.26692800623799,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "rmse",
+          "candidate": 95.99082419882279,
+          "reference": 95.86868525024396,
+          "threshold": 100.66211951275616,
+          "passed": true
+        },
+        {
+          "target": "Wind",
+          "metric": "ramp_mae",
+          "candidate": 33.00387044253323,
+          "reference": 33.038877546663336,
+          "threshold": 34.6908214239965,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "ramp_mae",
+          "candidate": 9.14641129000709,
+          "reference": 9.154876707489448,
+          "threshold": 9.61262054286392,
+          "passed": true
+        },
+        {
+          "target": "Load",
+          "metric": "ramp_mae",
+          "candidate": 25.434111943634683,
+          "reference": 25.436769334173334,
+          "threshold": 26.708607800882003,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_mae",
+          "candidate": 92.63359470701512,
+          "reference": 92.5732495639555,
+          "threshold": 97.20191204215328,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_rmse",
+          "candidate": 111.24919593630433,
+          "reference": 111.2007897416164,
+          "threshold": 116.76082922869723,
+          "passed": true
+        },
+        {
+          "target": "PV",
+          "metric": "pv_day_ramp_mae",
+          "candidate": 18.41978418164593,
+          "reference": 18.431886356736122,
+          "threshold": 19.35348067457293,
+          "passed": true
+        }
+      ],
+      "cold_normalized_mse": 0.11323020227748752,
+      "v_epoch": 7,
+      "c_epoch": 6
+    }
+  ]
+}

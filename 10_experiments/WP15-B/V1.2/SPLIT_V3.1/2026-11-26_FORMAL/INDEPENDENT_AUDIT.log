@@ -1,0 +1,11 @@
+PASS independent audit WP15B-V12-E0-S42
+PASS independent audit WP15B-V12-E0-S3407
+PASS independent audit WP15B-V12-E1-S42
+PASS independent audit WP15B-V12-E1-S3407
+PASS independent audit WP15B-V12-E2-S42
+PASS independent audit WP15B-V12-E2-S3407
+PASS independent audit WP15B-V12-E3-S42
+PASS independent audit WP15B-V12-E3-S3407
+PASS independent audit WP15B-V12-E4-S42
+PASS independent audit WP15B-V12-E4-S3407
+PASS selection, paired and mechanism outputs: E0
