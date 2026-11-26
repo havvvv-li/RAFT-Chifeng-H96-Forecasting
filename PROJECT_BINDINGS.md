@@ -22,3 +22,8 @@
 - 图件：196份真实PDF/1753页，180/180预测诊断图验收；E1两条独立分支轨迹未保存。真实PDF/预测NPZ/Checkpoint等按访问登记留在本机。
 - 当前无新增Fit/推理/Test访问授权；Final Test 2022-12-20—12-31 SEALED。
 - 下一步建议为研究者批准后的本机只读曲线诊断；未授权前不启动Codex工作。
+
+
+## 2026-11-27 · Cold-Val只读定量诊断授权覆盖层
+
+研究者已批准WP15-B V1.2现有Cold-Val数组只读诊断。仅允许本机读取10个Fit NPZ中的C/Cold-Val/dates、day、night、truth、raw；允许提交非可逆聚合统计、聚合指标图、报告、审计回执和代码供ChatGPT审阅。NPZ本体及逐点序列外传仍禁止。工作包：`06_workpackages/wp15b_v12/WP15B_COLDVAL_QUANT_DIAGNOSTIC_V1.0/START_HERE.md`。当前未执行；不训练、不推理、不预测、不访问Test，Final Test SEALED。

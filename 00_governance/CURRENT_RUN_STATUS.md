@@ -37,3 +37,8 @@ WP15-B V1.2正式运行与结果归档已由Codex只读审计：10/10 Fit PASS�
 ## 2026-11-26 · WP15-B曲线诊断任务准备状态
 
 本机只读曲线诊断工作包已提交：`06_workpackages/wp15b_v12/WP15B_V12_CURVE_DIAGNOSTIC_LOCAL_ONLY_V1.0/START_HERE.md`，输入HEAD `4dd10bd71732e88c6dd77a04353fffe4d91f4118`。研究者询问上传10份真实PDF至GitHub，因访问登记 `transfer_permission=none` 与数据访问政策禁止，未批准外传；不修改权限。替代方案为Codex本机只读审阅，原PDF和任何真实曲线派生图留本机，仅提交经审计的脱敏聚合报告。当前状态 `PREPARED_NOT_AUTHORIZED`，研究者尚未批准实际执行，故本机PDF尚不得开始读取/渲染。无Fit/推理/Test访问授权，Final Test SEALED。
+
+
+## 2026-11-27 · WP15B-COLDVAL-QUANT-DIAGNOSTIC-20261127
+
+研究者明确批准对WP15-B V1.2 E0–E4 × Seed42/3407的10个现有NPZ文件，仅本机只读访问C/Cold-Val的dates/day/night/truth/raw成员，开展定量诊断。允许上传经脱敏检查的聚合统计表、指标图、报告、审计回执和合法代码供当前ChatGPT分析。原始NPZ及逐点数据的transfer_permission=none保持不变。Codex工作包已提交，尚未执行。无新Fit、推理、预测或Test访问，Final Test SEALED。
