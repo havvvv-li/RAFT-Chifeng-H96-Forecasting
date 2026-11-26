@@ -5,7 +5,7 @@
 |R1-A/WP11/WP14|48/首12/9项完成（Codex回执）|
 |WP15-A|诊断完成，新Fit0|
 |WP15-B V1.1|SUPERSEDED，旧入口停用|
-|WP15-B V1.2|42/3407，10项冻结，核验时0启动；既往GO审阅，研究者手动启动；治理无新授权|
+|WP15-B V1.2|FIT_COMPLETE 10/10；200 Epoch、201,400已提交更新；正式选择E0 / NO_ENHANCEMENT；曲线诊断待完成|
 |WP15-C/D|候选路线，无新拟合授权|
 |Final Test|SEALED，仅已准时间几何|
 |科研历史|H01–08、决策和证据索引已合并；5项及原ZIP元数据待补|
@@ -56,3 +56,12 @@ WP15-B V1.2不是相似检索实验；E0为B0无检索，E1–E4为Level-Dynamic
 当前聚合指标支持的初步问题画像为Wind/Load Ramp响应弱、Load幅值与逐日稳定性不足、PV白天幅值偏小；尚未完成本机真实曲线视觉诊断，不能定根因。本轮无Persistence对照，不能判断E0绝对预测能力；Cold-Val为连续五日，不是独立事件泛化验证。
 
 下一步提议本机只读审阅10张C槽/Cold-Val/raw真实PDF（E0–E4×双Seed），不上传PDF/PNG/截图/NPZ/Checkpoint，访问清单为 `transfer_permission=none`。只将脱敏聚合文字诊断报告分享/提交。该诊断工作包尚待研究者确认，不授权新Fit/推理/Test。Final Test SEALED。日志：`04_journal/2026/11/2026-11-26/ChatGPT/WP15B-V12-CURVE-DIAGNOSTIC-PLAN.md`。
+
+
+## 2026-11-26 · WP15-B研究方向与归档纠偏
+
+WP15-B V1.2已完成10/10 Fit，200 Epoch、201,400次已提交更新，正式选择E0 / NO_ENHANCEMENT。V1.2不含检索，也无显式低温过程状态编码。当前聚合证据提示Wind/Load局部Ramp响应弱、PV白天幅值偏小；长时域动态信息损失和多目标负迁移仍是待验证假设。
+
+研究者提出的低温样本支持、低温过程表征、H96局部动态、多目标协同四类问题已记录；相似检索、C/R过程编码、部分共享/目标专属/动态路由均为候选研究方向，尚未形成新正式协议或Fit授权。
+
+真实预测PDF访问登记仍为transfer_permission=none；上轮直接上传建议已撤回。本轮未上传真实PDF/PNG/截图/NPZ/Checkpoint，未改变数据访问登记。下一步优先开发域曲线诊断，具体访问须遵循当前登记。无新增Fit、推理或Test访问，Final Test SEALED。日志：04_journal/2026/11/2026-11-26/ChatGPT/WP15B-RESEARCH-DIRECTION-AND-ARCHIVE-CORRECTION.md。
