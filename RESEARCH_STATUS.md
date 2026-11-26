@@ -144,3 +144,10 @@ WP15-B V1.2已完成10/10 Fit，200 Epoch、201,400次已提交更新，正式�
 - 不训练、不推理、不生成预测、不重选E0、不改V3.1/V1.2；Final Test SEALED。
 - 工作包：`06_workpackages/wp15b_v12/WP15B_COLDVAL_QUANT_DIAGNOSTIC_V1.0/START_HERE.md`。
 - 状态：AUTHORIZED_LOCAL_READ_ONLY / NOT_YET_EXECUTED。
+
+
+## 2026-11-27 · 完整实验资产上传与ChatGPT复核政策
+
+研究者已采纳长期归档政策：本RAFT私人仓库中符合范围的非Test开发实验，默认上传完整核心资产（NPZ、真值/逐点预测/残差、Checkpoint、真实图件、代码、配置、日志、指标、CSV/JSON复核包），不再逐实验申请相同类别的上传许可。政策见`00_governance/RESEARCH_DATA_ARCHIVE_AND_CHATGPT_REVIEW_POLICY_V1.0.md`。
+
+WP15-B V1.2当前授权覆盖资产登记276项：50 formal_run、196 real_figures、30既有PNG。新的访问登记已更新，Codex尚未完成本机资产核验和上传。当前Cold-Val诊断仍只读取C/Cold-Val指定成员。原始第三方输入数据需有再分发权；Final Test SEALED；无新Fit/推理/预测授权。

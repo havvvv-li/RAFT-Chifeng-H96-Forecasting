@@ -7,3 +7,8 @@
 6. 每次实验准备包含独立绘图脚本、输出接口、合成验收；完成包含真实结果图、指标与机制证据、FIGURE_MANIFEST。按正式任务实际全部日期/样本域和注册种子保留，不挑最佳。遵循00_governance/SCIENTIFIC_FIGURE_POLICY_V1.0.md；main按实验身份归档，集中12_figures与精选链接，不设独立绘图分支。
 7. 仓库Private。凭据、秘密、未授权原始/混合数据、封存测试不得外传；合法大型资产优先LFS/授权存储，未上传者登记。只有研究者授权新的真实拟合、测试解封或数据外传。缺权限/证据/提交失败须如实报告，不能假装已完成。旧窗口未提交内容不能自动恢复。
 8. 详细制度见00_governance/RESEARCH_COLLABORATION_PROTOCOL_V1.0.md、TURN_ARCHIVE_AND_CONTINUITY_PROTOCOL_V1.0.md、SCIENTIFIC_FIGURE_POLICY_V1.0.md、REPOSITORY_DIRECTORY_POLICY.md。逐轮闭环不是可选项。
+
+
+## 2026-11-27 · 长期完整科研资产归档规则（当前生效）
+
+本RAFT私人仓库已采用`00_governance/RESEARCH_DATA_ARCHIVE_AND_CHATGPT_REVIEW_POLICY_V1.0.md`。研究者已对符合范围的非Test开发实验核心资产授予长期归档和ChatGPT复核许可：原始实验NPZ、真值/逐点预测/残差、Checkpoint、真实科研图件、代码、配置、日志、指标和机器可读CSV/JSON复核包，均按政策默认上传，不再逐实验重复申请同类上传权限。新原始输入数据仍须核验再分发权；Final Test继续SEALED；秘密和个人敏感信息永不上传。每次上传前核验仓库Private、源SHA和远端回读。完整资产上传不自动授权新Fit/推理/预测。

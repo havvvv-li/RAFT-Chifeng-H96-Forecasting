@@ -175,3 +175,17 @@ P2是五个独立H96日预测的拼接图，不是H480单次预测。Cold-Val是
 权限：仅本机读取10个NPZ中的C/Cold-Val/dates、day、night、truth、raw成员；NPZ本体和逐点序列的transfer_permission=none保持不变。允许提交不可逆的聚合指标、配对统计、聚合图和报告。若NPZ成员无法隔离Cold-Val，Codex必须停止。禁止读取其他域、Checkpoint、原始数据或Test；不训练、不推理、不预测、不重选E0。Final Test SEALED。
 
 当前工作包已发布但尚未执行；Codex完成后由当前ChatGPT直接审阅GitHub派生结果，不需另开对话。详见[本轮日志](04_journal/2026/11/2026-11-27/ChatGPT/WP15B-COLDVAL-QUANT-DIAGNOSTIC-AUTHORIZATION-AND-WORKPACKAGE-20261127.md)。
+
+
+## 2026-11-27 · 完整科研资产归档与ChatGPT复核长期政策生效
+
+研究者明确批准：本RAFT私人仓库对符合政策范围的非Test开发实验，默认完整归档原始NPZ、真值/逐点预测/残差、模型Checkpoint、真实科研图件、代码、配置、日志、指标及ChatGPT可读CSV/JSON复核包，不再逐实验重复申请同类上传许可。
+
+- 长期政策：[RESEARCH_DATA_ARCHIVE_AND_CHATGPT_REVIEW_POLICY_V1.0](00_governance/RESEARCH_DATA_ARCHIVE_AND_CHATGPT_REVIEW_POLICY_V1.0.md)
+- WP15-B当前授权：[FULL_ARTIFACT_ARCHIVE_AUTHORIZATION_V1.1](05_decisions/2026-11-27_WP15B_FULL_ARTIFACT_ARCHIVE_AUTHORIZATION_V1.1.md)
+- 当前Codex入口：[WP15B Cold-Val诊断与完整资产归档V1.1](06_workpackages/wp15b_v12/WP15B_COLDVAL_QUANT_DIAGNOSTIC_V1.1/START_HERE.md)
+- 当前资产登记：[RESTRICTED_ASSET_ACCESS_REGISTER.csv](10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/RESTRICTED_ASSET_ACCESS_REGISTER.csv)
+
+当前登记276项：50项formal_run（完整NPZ、Checkpoint、SVG）、196项真实图件、30项既有PNG。研究者已授权本轮完整归档；资产本机SHA核验和Git上传尚待Codex执行。完整NPZ允许上传，但本轮分析仍只读C/Cold-Val指定成员。原始输入数据仍须有再分发权；Final Test SEALED；无新Fit/推理/预测授权。仓库已核验Private。
+
+V1.0旧工作包/数据政策及原访问登记均保留为历史版本，当前权限以新决策和长期政策为准。二进制NPZ/PT须配套CSV/JSON复核包，避免仅有二进制链接无法直接复算。

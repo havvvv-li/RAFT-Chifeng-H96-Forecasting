@@ -94,3 +94,8 @@ ChatGPT已从私人GitHub读取并逐张审阅获授权30张PNG，覆盖E0–E4 
 ## 2026-11-27 · WP15-B Cold-Val只读定量诊断授权与Codex工作包
 
 研究者明确批准既有Cold-Val数组本机只读定量诊断，并允许脱敏聚合统计、指标图、报告、回执和代码提交私人GitHub供ChatGPT审阅。新增授权决策、完整Codex工作包、10项NPZ输入身份/SHA清单和逐轮日志；更新HANDOFF、RESEARCH_STATUS。NPZ外传权限仍为none；仅允许C/Cold-Val指定成员读取。若数组成员不能隔离则停止。Codex尚未执行；新Fit/推理/预测/Test访问均为0，Final Test SEALED。
+
+
+## 2026-11-27 · 完整科研资产归档政策V1.0与WP15-B授权V1.1
+
+研究者明确批准本RAFT私人仓库对符合范围的非Test开发实验核心资产实行长期默认完整归档和ChatGPT复核，不再逐实验申请相同类别权限。新增长期政策、WP15-B完整资产上传授权决策、V1.1 Codex任务包、ChatGPT可读点值复核包规范；更新正式资产访问登记、WP15-B数据访问政策和旧工作包SUPERSEDED标记。当前登记276项：50 formal_run、196 real_figures、30既有PNG；50+196项获得新完整归档许可，30 PNG沿用既有许可。尚未由Codex上传。Final Test SEALED，原始第三方数据仍按再分发权管理。

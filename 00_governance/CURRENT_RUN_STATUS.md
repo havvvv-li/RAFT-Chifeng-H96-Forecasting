@@ -42,3 +42,10 @@ WP15-B V1.2正式运行与结果归档已由Codex只读审计：10/10 Fit PASS�
 ## 2026-11-27 · WP15B-COLDVAL-QUANT-DIAGNOSTIC-20261127
 
 研究者明确批准对WP15-B V1.2 E0–E4 × Seed42/3407的10个现有NPZ文件，仅本机只读访问C/Cold-Val的dates/day/night/truth/raw成员，开展定量诊断。允许上传经脱敏检查的聚合统计表、指标图、报告、审计回执和合法代码供当前ChatGPT分析。原始NPZ及逐点数据的transfer_permission=none保持不变。Codex工作包已提交，尚未执行。无新Fit、推理、预测或Test访问，Final Test SEALED。
+
+
+## 2026-11-27 · WP15-B完整资产归档授权状态
+
+研究者已授权将当前访问登记中的276项WP15-B非Test开发资产完整归档至私人GitHub并供ChatGPT复核：50项formal_run（NPZ/Checkpoint/SVG）、196项真实图件、30项既有PNG。长期政策：`RESEARCH_DATA_ARCHIVE_AND_CHATGPT_REVIEW_POLICY_V1.0.md`；执行工作包：`06_workpackages/wp15b_v12/WP15B_COLDVAL_QUANT_DIAGNOSTIC_V1.1/START_HERE.md`。
+
+授权已生效，Codex尚未执行源资产逐文件核验和上传。完整NPZ可整体上传，但当前Cold-Val定量分析仍只读取C/Cold-Val/dates/day/night/truth/raw。没有新Fit、推理或预测授权；Final Test继续SEALED。原始输入数据仅在拥有/取得再分发权时上传。

@@ -27,3 +27,10 @@
 ## 2026-11-27 · Cold-Val只读定量诊断授权覆盖层
 
 研究者已批准WP15-B V1.2现有Cold-Val数组只读诊断。仅允许本机读取10个Fit NPZ中的C/Cold-Val/dates、day、night、truth、raw；允许提交非可逆聚合统计、聚合指标图、报告、审计回执和代码供ChatGPT审阅。NPZ本体及逐点序列外传仍禁止。工作包：`06_workpackages/wp15b_v12/WP15B_COLDVAL_QUANT_DIAGNOSTIC_V1.0/START_HERE.md`。当前未执行；不训练、不推理、不预测、不访问Test，Final Test SEALED。
+
+
+## 2026-11-27 · 完整科研资产归档长期授权覆盖层
+
+本RAFT私人仓库现采用`00_governance/RESEARCH_DATA_ARCHIVE_AND_CHATGPT_REVIEW_POLICY_V1.0.md`：符合范围的非Test开发实验默认归档完整NPZ、真值/预测/残差点数组、Checkpoint、真实科研图件、代码、配置、日志、指标和ChatGPT可读CSV/JSON复核包；不再逐实验申请相同类别上传许可。新源数据仍须核验再分发权，Final Test继续SEALED，秘密/个人敏感信息不上传。
+
+WP15-B V1.2当前完整资产上传授权见`05_decisions/2026-11-27_WP15B_FULL_ARTIFACT_ARCHIVE_AUTHORIZATION_V1.1.md`，执行入口见`06_workpackages/wp15b_v12/WP15B_COLDVAL_QUANT_DIAGNOSTIC_V1.1/START_HERE.md`。访问登记276项，Codex上传尚未执行。完整NPZ归档许可不改变本轮Cold-Val分析读取范围。
