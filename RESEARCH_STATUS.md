@@ -109,3 +109,12 @@ WP15-B V1.2已完成10/10 Fit，200 Epoch、201,400次已提交更新，正式�
 ## WP15-B V1.2 · Cold-Val 曲线有限共享
 
 十份 C 槽 Cold-Val 原始 PDF 和三十张指定页面归档至 [真实图件目录](12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/README.md)，逐文件回读证据见 [Transfer Receipt](12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/ASSET_TRANSFER_RECEIPT.json)。此轮仅传递既有图件。正式实验结果和训练授权沿用既有记录，Final Test 保持 SEALED。
+
+
+## 2026-11-27 · WP15-B V1.2真实曲线视觉审阅首轮完成
+
+已从私人GitHub读取并审阅10份指定Cold-Val PDF对应的30张PNG（E0–E4 × Seed42/3407，C/Cold-Val/raw/all，2022-12-13至17；逐日H96、连续五日拼接、within-day Ramp）。远端Transfer Receipt核验10 PDF + 30 PNG，40/40 SHA通过，30/30 PNG可解码。
+
+首轮视觉诊断：模型可捕捉部分日级轮廓，但风光荷局部动态和高幅值Ramp明显被平滑；负荷最突出，风电有峰谷/Seed敏感性，光伏日周期较好但高出力日峰值收缩。E1–E4均未形成跨目标、跨Seed的稳定净增益，正式选择保持E0 / NO_ENHANCEMENT。P2为五个独立H96日预测拼接，不是H480预测；Cold-Val为连续五日窗口，无Persistence对照，不能宣称独立事件泛化或E0绝对优于持续性基线。详细报告：`11_reviews/2026-11-27_CHATGPT_WP15B_COLDVAL_CURVE_VISUAL_REVIEW.md`。
+
+本轮仅视觉审阅授权图件和已有汇总证据；无NPZ/Checkpoint/原始数据访问，无新Fit、预测、推理或指标重算。精确逐点/高Ramp尾部量化如有需要，须另行批准已有Cold-Val数组只读访问。Final Test SEALED。

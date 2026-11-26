@@ -140,3 +140,14 @@ PROJECT_BINDINGS / CURRENT_RUN_STATUS中的早期0/10记录保留为历史时点
 ## WP15-B V1.2 · Cold-Val 曲线有限共享
 
 十份 C 槽 Cold-Val 原始 PDF 和三十张指定页面归档至 [真实图件目录](12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/README.md)，逐文件回读证据见 [Transfer Receipt](12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/ASSET_TRANSFER_RECEIPT.json)。此轮仅传递既有图件。正式实验结果和训练授权沿用既有记录，Final Test 保持 SEALED。
+
+
+## 2026-11-27 · WP15-B V1.2 C槽Cold-Val真实曲线视觉审阅
+
+输入HEAD：`d2ea2f7fa2602d4eca7c371b73ed00c2c779e063`。已通过私人GitHub读取并逐张审阅10份PDF对应的30张180 dpi PNG（E0–E4 × Seed42/3407，C/Cold-Val/raw/all，2022-12-13至17；P1逐日H96、P2连续五日拼接、P4 signed within-day Ramp）。远端资产核验回执为10 PDF + 30 PNG，40/40 SHA通过，30/30 PNG可解码。
+
+**首轮视觉结论：** 风光荷日级/低频轮廓可部分捕捉，但局部快速变化、高幅值Ramp、阶跃和转折明显被平滑。负荷动态失配最突出；风电存在局部峰谷/相位偏差及Seed敏感性；光伏日周期较好，但高出力日峰值收缩和过渡Ramp偏差仍在。E2的Wind Ramp MAE双Seed降低约6.92%/15.91%，但极端Ramp仍未恢复，且Val保护失败2/4项；E3 Load幅值误差小幅改善但整体未胜E0；E1负荷机制指标双Seed恶化；E4整体近似E0。正式选择仍为 **E0 / NO_ENHANCEMENT**，不重选。
+
+P2是五个独立H96日预测的拼接图，不是H480单次预测。Cold-Val是连续五日窗口，不是五个独立事件；无Persistence对照，不能据此评价E0相对持续性基线的绝对优劣。完整报告：[首轮视觉审阅](`11_reviews/2026-11-27_CHATGPT_WP15B_COLDVAL_CURVE_VISUAL_REVIEW.md`)；逐轮日志：[本轮记录](`04_journal/2026/11/2026-11-27/ChatGPT/WP15B-COLDVAL-CURVE-VISUAL-REVIEW-20261127.md`)。
+
+下一步仅建议先整理目标×日期×Seed×误差类型诊断矩阵，优先负荷动态，其次风电快速变化和Seed敏感性，再看光伏峰值偏差。精确逐点/高Ramp尾部量化需另行批准已有Cold-Val数组只读访问。无新Fit、预测、推理、指标重算或Test访问；Final Test继续SEALED。

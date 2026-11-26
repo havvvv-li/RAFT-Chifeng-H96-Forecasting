@@ -79,3 +79,8 @@ WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。1
 ## WP15-B V1.2 · Cold-Val 曲线有限共享
 
 十份 C 槽 Cold-Val 原始 PDF 和三十张指定页面归档至 [真实图件目录](12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/README.md)，逐文件回读证据见 [Transfer Receipt](12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/ASSET_TRANSFER_RECEIPT.json)。此轮仅传递既有图件。正式实验结果和训练授权沿用既有记录，Final Test 保持 SEALED。
+
+
+## 2026-11-27 · WP15-B V1.2 C槽Cold-Val视觉审阅首轮
+
+ChatGPT已从私人GitHub读取并逐张审阅获授权30张PNG，覆盖E0–E4 × Seed42/3407。首轮发现日级轮廓可部分捕捉，但局部动态/高Ramp被平滑，负荷最突出；风电有峰谷与Seed敏感性，光伏日周期较好但峰值偏差。E1–E4无稳定跨目标、跨Seed净增益，正式选择仍为E0 / NO_ENHANCEMENT。新增视觉审阅报告和逐轮日志；未读取NPZ/Checkpoint/原始数据，无新Fit/预测/推理/指标重算，Final Test SEALED。
