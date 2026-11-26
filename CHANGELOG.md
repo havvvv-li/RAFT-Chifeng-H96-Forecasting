@@ -52,3 +52,7 @@ WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。1
 ## 2026-11-26 · 新 ChatGPT 窗口接续交接文件
 
 新增 01_background/CHATGPT_NEW_WINDOW_HANDOFF_20261126.md，系统记录项目身份、仓库及Commit锚点、首读文件清单、H01–H08历史专题、V3.1与WP15-B V1.2事实、E0选择结果、曲线诊断下一步、受限资产权限、Final Test封存、ChatGPT/Codex/研究者职责，以及逐轮GitHub归档制度。未改变正式协议、实验结果、授权或数据权限。详见对应逐轮日志。
+
+## 2026-11-26 · ChatGPT新窗口启动指令统一
+
+新增 01_background/CHATGPT_NEW_WINDOW_START_PROMPT_V1.1_20261126.md，以研究者的简明启动指令为主，补充完整首读文件、状态冲突审计、历史专题、权限、Codex任务书及每轮归档闭环；详细研究事实由 CHATGPT_NEW_WINDOW_HANDOFF_20261126.md 承载。新增逐轮科研日志。未改变实验协议、数据、结果、权限或授权。
