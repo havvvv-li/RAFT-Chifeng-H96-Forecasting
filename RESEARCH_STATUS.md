@@ -100,3 +100,8 @@ WP15-B V1.2已完成10/10 Fit，200 Epoch、201,400次已提交更新，正式�
 ## 2026-11-26 · PDF—GitHub—ChatGPT流转权限修订提案
 
 研究者建议开放真实预测曲线图件以打通ChatGPT/Codex科研协作。已实测GitHub连接读取PNG base64并成功传入当前ChatGPT视觉上下文；PDF可上传归档，但不能由当前GitHub读取接口直接渲染。推荐仅授权10份 E0–E4 × Seed42/3407、C/Cold-Val/raw/all PDF及其90页PNG；NPZ、Checkpoint、原始数据、其他图件和Final Test不自动开放。权限修改与上传尚待研究者确认范围；当前无资产上传、无Codex诊断执行，Final Test SEALED。日志：`04_journal/2026/11/2026-11-26/ChatGPT/WP15B-PDF-GITHUB-CHATGPT-TRANSFER-REVISION-PROPOSAL-20261126.md`。
+
+
+## 2026-11-26 · WP15-B真实曲线图件有限共享授权
+
+研究者已授权10份指定Cold-Val raw预测PDF及其第1、2、4页PNG进入私人GitHub并供当前ChatGPT视觉审阅。计划10 PDF + 30 PNG，不制作全部90张。状态：AUTHORIZED_READY_FOR_CODEX / TRANSFER_NOT_YET_EXECUTED。Codex仅做文件复制、页面渲染、哈希与提交；无新增Fit/推理/指标重算。其他186份PDF、未选60页PNG、NPZ、Checkpoint、原始气象/功率及Final Test不在授权范围。Final Test SEALED。

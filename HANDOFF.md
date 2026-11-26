@@ -127,3 +127,12 @@ PROJECT_BINDINGS / CURRENT_RUN_STATUS中的早期0/10记录保留为历史时点
 研究者提出真实科研曲线可提供给私人GitHub和当前ChatGPT，认为旧 `transfer_permission=none` 过于严格，阻碍科研协作。已验证当前ChatGPT可通过GitHub连接读取PNG的base64并将图像直接传入视觉上下文；PDF二进制本身不能由该接口直接渲染。因此推荐Codex上传选定PDF原件并逐页渲染PNG，ChatGPT再从GitHub读取PNG，无需研究者手工压缩上传。
 
 建议最小范围：10份 E0–E4 × Seed42/3407、C/Cold-Val/raw/all PDF（每份9页）及90张对应PNG。NPZ、Checkpoint、原始气象/功率、其他图件和Final Test不自动开放。当前仅为权限修订提案，待研究者确认具体范围；本轮未改访问登记、未上传文件、未启动Codex诊断。详细日志：[`04_journal/2026/11/2026-11-26/ChatGPT/WP15B-PDF-GITHUB-CHATGPT-TRANSFER-REVISION-PROPOSAL-20261126.md`](`04_journal/2026/11/2026-11-26/ChatGPT/WP15B-PDF-GITHUB-CHATGPT-TRANSFER-REVISION-PROPOSAL-20261126.md`)。Final Test SEALED。
+
+
+## 2026-11-26 · WP15-B真实曲线图件有限共享授权（10 PDF + 30 PNG）
+
+研究者已明确批准10份指定真实PDF进入私人GitHub并供当前ChatGPT视觉审阅。按绘图器9页结构，本轮只导出第1页逐日H96、第2页连续五日趋势、第4页日内Ramp，共30张PNG；不制作全部90张。10份PDF合计2,290,563 bytes（约2.18 MiB）。其余60页保留在PDF原件中；其他186份PDF、其他图件、NPZ、Checkpoint、原始数据和Final Test不在授权范围。
+
+授权决策：[05_decisions/2026-11-26_WP15B_REAL_FIGURE_TRANSFER_AUTHORIZATION_AND_POLICY_V1.1.md](05_decisions/2026-11-26_WP15B_REAL_FIGURE_TRANSFER_AUTHORIZATION_AND_POLICY_V1.1.md)。Codex任务包：[CODEX_TASK.md](06_workpackages/wp15b_v12/WP15B_V12_REAL_FIGURE_TRANSFER_V1.0/CODEX_TASK.md)，源PDF与页面清单同目录。访问登记仅更新10条PDF权限；30条PNG待Codex生成后登记SHA。
+
+状态：AUTHORIZED_READY_FOR_CODEX / TRANSFER_NOT_YET_EXECUTED。Codex仅执行既有文件核验、复制、3页/PDF渲染、提交和回读；无训练、推理、指标重算、NPZ/Checkpoint/原始数据读取。Final Test继续SEALED。逐轮日志：`04_journal/2026/11/2026-11-26/ChatGPT/WP15B-REAL-FIGURE-TRANSFER-AUTHORIZATION-AND-30-PAGE-SCOPE-20261126.md`。

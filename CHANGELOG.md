@@ -70,3 +70,8 @@ WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。1
 ## 2026-11-26 · 真实PDF流转权限修订提案与PNG连接验证
 
 记录研究者关于放宽真实曲线图件外传限制的意见。通过GitHub连接读取既有PNG的base64并成功向当前ChatGPT传递图像，确认可用“PDF归档 + PNG逐页预览”打通GitHub到ChatGPT的视觉审阅。建议最小授权仅覆盖10份指定Cold-Val PDF及其90页PNG，不扩展NPZ、Checkpoint、原始数据、其他图件或Final Test。权限变更和Codex上传仍待研究者确认；本轮未修改访问登记或上传资产。
+
+
+## 2026-11-26 · WP15-B真实曲线图件有限共享授权（10 PDF + 30 PNG）
+
+研究者明确授权10份E0–E4 × Seed42/3407、C/Cold-Val/raw/all真实PDF进入私人GitHub并供当前ChatGPT视觉审阅。按PDF页面结构，仅选择第1页逐日曲线、第2页连续趋势、第4页日内Ramp，每份3页，共30张PNG；不转换全部90页。10份PDF总计约2.18 MiB。新增权限V1.1决策、Codex任务包、10份源PDF身份清单和30页导出清单。访问登记仅更新10份PDF权限；30张PNG待Codex生成后登记实际SHA。无训练、推理、指标重算或Final Test访问。
