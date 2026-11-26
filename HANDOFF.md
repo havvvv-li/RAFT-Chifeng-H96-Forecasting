@@ -90,3 +90,11 @@ E0 C槽Cold-Val raw聚合指标初步显示：Wind/Load Ramp相关弱（约0.28�
 交接文件明确继承每轮科研日志、HANDOFF/状态/CHANGELOG更新、HEAD核对、真实Git提交与远端回读制度；ChatGPT负责科研分析/方案/审阅，Codex负责获准工程实施，研究者批准实验与权限。另提示PROJECT_BINDINGS和部分旧状态文件可能保留0/10初始化快照，须按日期和证据核验并提出同步，不静默覆盖历史。
 
 详见逐轮日志：04_journal/2026/11/2026-11-26/ChatGPT/NEW-CHAT-CONTINUATION-HANDOFF-20261126.md。
+
+## 2026-11-26 · ChatGPT新窗口启动指令比较与统一
+
+研究者比较简明启动指令与长篇项目交接指令。本轮依据 AGENTS、RESEARCH_RESUME_PROMPT、TURN_ARCHIVE_AND_CONTINUITY_PROTOCOL、RESEARCH_COLLABORATION_PROTOCOL、SCIENTIFIC_FIGURE_POLICY 及当前仓库状态核验后，确定：研究者的简明指令更适合作为新窗口主启动指令；长篇交接文件作为研究背景与阶段事实补充。新增统一主指令 [CHATGPT_NEW_WINDOW_START_PROMPT_V1.1_20261126.md](01_background/CHATGPT_NEW_WINDOW_START_PROMPT_V1.1_20261126.md)，详细背景仍见 [CHATGPT_NEW_WINDOW_HANDOFF_20261126.md](01_background/CHATGPT_NEW_WINDOW_HANDOFF_20261126.md)。
+
+主指令补入 PROJECT_BINDINGS、CURRENT_RUN_STATUS、协作协议、目录规范、决策台账、历史专题和专项交接的读取要求，并要求按日期/Commit/正式结果/机器回执核对旧状态快照。当前 PROJECT_BINDINGS 仍保留早期20 Epoch/0-of-10信息，CURRENT_RUN_STATUS顶部保留早期0/10快照，而后续结果记录及 RESEARCH_STATUS/HANDOFF 已记录 WP15-B V1.2 10/10、200 Epoch、E0正式选择；须保留历史，不静默覆盖。
+
+本轮只核验仓库制度并整合启动指令；未修改实验协议、结果、数据划分、权限或授权。无新增Fit/推理/Test访问授权，Final Test SEALED。逐轮日志见 [START-PROMPT-COMPARISON-AND-UNIFICATION-20261126.md](04_journal/2026/11/2026-11-26/ChatGPT/START-PROMPT-COMPARISON-AND-UNIFICATION-20261126.md)。
