@@ -164,3 +164,14 @@ P2是五个独立H96日预测的拼接图，不是H480单次预测。Cold-Val是
 **下一步建议（非授权）：** 先对既有Cold-Val逐点预测/真值资产做只读定量诊断，构建目标×日期×Seed×Lead矩阵，重点量化Load动态、Wind高Ramp和Seed差异、PV峰值/相位。当前授权仅覆盖指定PDF/PNG，不含NPZ、Checkpoint或原始数据；须研究者另行明确批准逐点数组只读访问后，才可建立Codex工作包。无新Fit、预测、推理或指标重算授权。WP16及检索重设计、C/R过程编码、多目标协同、第三Seed和Final Test均未获授权。
 
 本轮未实时查询研究者本机Runner/PowerShell，仓库中最后的机器状态记录不应冒充当前实时进程状态。可检索的旧窗口最新视觉审阅与仓库记录一致，未发现有证据支持的后续未提交决定；旧窗口本机未提交文件/未发送草稿无法自动读取，若存在须由研究者补充。详见 [本轮科研恢复日志](04_journal/2026/11/2026-11-27/ChatGPT/RESEARCH-CONTEXT-RESTORE-AND-CURRENT-STATE-20261127.md)。Final Test继续SEALED。
+
+
+## 2026-11-27 · WP15-B Cold-Val只读定量诊断已获批准并发布工作包
+
+研究者明确批准对既有WP15-B V1.2的Cold-Val预测/真值数组开展只读定量诊断，并允许将脱敏聚合统计、指标图、报告、审计回执及合法代码提交私人GitHub供当前ChatGPT审阅。
+
+工作包：[START_HERE](06_workpackages/wp15b_v12/WP15B_COLDVAL_QUANT_DIAGNOSTIC_V1.0/START_HERE.md)；[Codex完整任务书](06_workpackages/wp15b_v12/WP15B_COLDVAL_QUANT_DIAGNOSTIC_V1.0/CODEX_TASK.md)；[10项NPZ身份/SHA清单](06_workpackages/wp15b_v12/WP15B_COLDVAL_QUANT_DIAGNOSTIC_V1.0/INPUT_ASSET_MANIFEST.csv)；[授权决策](05_decisions/2026-11-27_WP15B_COLDVAL_QUANT_DIAGNOSTIC_AUTHORIZATION_V1.0.md)。工作包输入HEAD为`8ff38c1ed067f64c0b5265eeb7abf37840ed0076`，发布Commit为`8fcc75635ad868fdaf59f19dd81af1e9b0e73da8`。
+
+权限：仅本机读取10个NPZ中的C/Cold-Val/dates、day、night、truth、raw成员；NPZ本体和逐点序列的transfer_permission=none保持不变。允许提交不可逆的聚合指标、配对统计、聚合图和报告。若NPZ成员无法隔离Cold-Val，Codex必须停止。禁止读取其他域、Checkpoint、原始数据或Test；不训练、不推理、不预测、不重选E0。Final Test SEALED。
+
+当前工作包已发布但尚未执行；Codex完成后由当前ChatGPT直接审阅GitHub派生结果，不需另开对话。详见[本轮日志](04_journal/2026/11/2026-11-27/ChatGPT/WP15B-COLDVAL-QUANT-DIAGNOSTIC-AUTHORIZATION-AND-WORKPACKAGE-20261127.md)。

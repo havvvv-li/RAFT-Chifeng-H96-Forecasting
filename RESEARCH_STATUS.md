@@ -132,3 +132,15 @@ WP15-B V1.2已完成10/10 Fit，200 Epoch、201,400次已提交更新，正式�
 - 推荐下一步：经研究者另行批准后，对现有Cold-Val数组进行只读定量诊断；不重新预测、不训练、不使用Test。尚未获准，故本轮未创建Codex实验工作包。
 - 本轮未实时查询本机Runner；不宣称当前本机进程状态。旧窗口本机未提交材料无法自动恢复，需研究者补充。
 - 本轮新增日志：`04_journal/2026/11/2026-11-27/ChatGPT/RESEARCH-CONTEXT-RESTORE-AND-CURRENT-STATE-20261127.md`。本轮Fit=0、预测/推理=0、指标重算=0、Test访问=0。
+
+
+## 2026-11-27 · WP15-B Cold-Val定量诊断授权
+
+研究者已批准对现有Cold-Val预测/真值数组进行本机只读定量诊断，并允许提交经脱敏的聚合统计、指标图、报告、审计回执及合法代码供当前ChatGPT审阅。Codex工作包已发布，尚未执行。
+
+- 范围：E0–E4 × Seed42/3407；仅C/Cold-Val，2022-12-13至17。
+- 本机允许成员：dates、day、night、truth、raw；不读取其他NPZ成员。
+- 原始NPZ外传权限仍为none；不上传逐点值、残差、真实曲线、Checkpoint或原始数据。
+- 不训练、不推理、不生成预测、不重选E0、不改V3.1/V1.2；Final Test SEALED。
+- 工作包：`06_workpackages/wp15b_v12/WP15B_COLDVAL_QUANT_DIAGNOSTIC_V1.0/START_HERE.md`。
+- 状态：AUTHORIZED_LOCAL_READ_ONLY / NOT_YET_EXECUTED。

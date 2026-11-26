@@ -89,3 +89,8 @@ ChatGPT已从私人GitHub读取并逐张审阅获授权30张PNG，覆盖E0–E4 
 ## 2026-11-27 · ChatGPT新窗口科研上下文恢复
 
 核验输入 main HEAD `5f0c6e4271067ffb0fda1dc2857514a5c56e2f31`，读取六份核心治理/接续文件、项目绑定、决策台账、历史H01–H08、WP15-B V1.2/V3.1/双Seed协议、正式结果和最新视觉审阅证据。恢复当前阶段为WP15-B结果解释后的开发域误差结构诊断；确认10/10 Fit、200 Epoch、201,400次更新、70/70输出SHA，正式选择E0 / NO_ENHANCEMENT；30张授权PNG视觉审阅完成。记录局部动态压缩、Load最突出等结论及证据边界。建议经单独批准后只读量化现有Cold-Val数组；本轮未读取NPZ/Checkpoint/原始数据，未启动Fit/预测/推理/指标重算，Final Test SEALED。新增逐轮日志并更新HANDOFF/RESEARCH_STATUS；未修改冻结协议、数据、权限或授权。
+
+
+## 2026-11-27 · WP15-B Cold-Val只读定量诊断授权与Codex工作包
+
+研究者明确批准既有Cold-Val数组本机只读定量诊断，并允许脱敏聚合统计、指标图、报告、回执和代码提交私人GitHub供ChatGPT审阅。新增授权决策、完整Codex工作包、10项NPZ输入身份/SHA清单和逐轮日志；更新HANDOFF、RESEARCH_STATUS。NPZ外传权限仍为none；仅允许C/Cold-Val指定成员读取。若数组成员不能隔离则停止。Codex尚未执行；新Fit/推理/预测/Test访问均为0，Final Test SEALED。
