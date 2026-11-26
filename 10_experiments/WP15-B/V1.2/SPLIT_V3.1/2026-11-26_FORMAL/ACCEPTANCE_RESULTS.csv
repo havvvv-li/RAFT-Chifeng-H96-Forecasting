@@ -1,0 +1,20 @@
+item,status,evidence
+A01,PASS,指定输入 0d723ff，确认最新 main；任务内前序锚点 23795a0 为历史，用户指定当前输入优先
+A02,PASS,仅使用原始运行目录只读，70 个输出结束后再次验 SHA
+A03,PASS,FIT_AUDIT.csv 精确十项
+A04,PASS,COMPLETE 绑定原发行、准确 Fit 与同 Seed E0
+A05,PASS,200 Epoch，每项20个连续有限记录
+A06,PASS,OUTPUT_SHA256_AUDIT.csv 七项/每 Fit
+A07,PASS,SPLIT_AND_MASK_AUDIT.json；冻结窗口、开发日期、尺度及120个 mask
+A08,PASS,真值、日期、尺度、掩码精确配对
+A09,PASS,CHECKPOINT_SELECTION.csv；已存 raw nMSE、最早最低、V/C 权重、LAST
+A10,PASS,VAL_GUARDRAILS.csv 120 项含 E0 自检；两 Seed 均须通过
+A11,PASS,SELECTION_RECOMPUTED.json 与正式选择及配对/机制一致，E0 / NO_ENHANCEMENT
+A12,PASS,201400 已提交更新与 LAST 步数核验；物理重放次数无事件日志，明确未知
+A13,PASS,冻结 render.py 原接口执行；正式 FIGURE_RECEIPT 显示无新预测或 Test
+A14,PASS,180 个 forecast_dynamics 文件逐项 SHA、来源、页数和矩阵核验
+A15,PASS,10 收敛、4 机制、2 E1 日志；2 条未保存 E1 分支轨迹按缺项验收
+A16,PASS,RESTRICTED_ASSET_ACCESS_REGISTER.csv 有 246 项受限文件、SHA、大小、权限
+A17,PASS,远端实际路径和 SHA 以经过回读的本轮输出 Commit 为准
+A18,PASS,更新根与实况记录；Final Test SEALED
+A19,PASS,EXCEPTIONS.md 记录缺项，未补训

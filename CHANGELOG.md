@@ -22,3 +22,12 @@
 
 ## 2026-11-26 · WP15-B V1.2 结果归档任务
 新增正式结果归档工作包和验收矩阵、数据访问政策。仅用户报告完成，等待Codex本机证据审计；未宣称10/10 PASS，未训练/推理/访问Test。
+
+
+## 2026-11-26 · WP15B-V12-RESULTS-ARCHIVE-20261126
+
+WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。10/10、200 Epoch、201,400 已提交更新，70 个正式输出均核验。独立复算选 **E0 / NO_ENHANCEMENT**。真实 196 份 PDF 本机保留，180/180 预测项完整；E1 两条分支轨迹无保存。旧 V/C 定义、Seed 和冻结参数未改。无后续实验授权；Final Test SEALED。
+
+- [事实报告](13_reports/WP15-B_V1.2_FORMAL_RESULTS_20261126.md)
+- [正式结果与合法日志](10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL)
+- [真实图件索引](12_figures/wp15b_v12/REAL_RESULTS_20261126/README.md)

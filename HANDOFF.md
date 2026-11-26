@@ -27,3 +27,12 @@ WP15-B 独立后处理可从现有结果重绘，[接口及合成验收](12_figu
 
 ## 2026-11-26 · WP15-B V1.2 正式结果归档任务
 研究者报告10项正式Fit已运行完成，要求Codex上传并提交GitHub。此为用户报告，尚未核验本机回执；当前状态应为 RESULTS_REPORTED / AUDIT_PENDING，不预先宣称10/10 PASS或已完成归档。已建立完整Codex任务包 06_workpackages/wp15b_v12/WP15B_V12_RESULTS_ARCHIVE_20261126/START_HERE.md，验收矩阵及数据权限规则同目录。输入工作包前HEAD 23795a01f33e14681dcba61d33798515a98b9a76；任务包Commit 13a05561be088542bfb77ec3c71fb4a7406883df。要求只读核验10Fit、200Epoch、7输出SHA、V/C选模与双Seed保护、Cold-Val主排序；合法时运行冻结独立绘图器，不训练/不推理。真值预测NPZ、权重、混合图件本机留存，提交合法汇总、日志、回执、图件Manifest/Receipt及SHA。Final Test SEALED，Test读取/预测/指标均禁止。本轮不改冻结工程与实验协议。
+
+
+## 2026-11-26 · WP15B-V12-RESULTS-ARCHIVE-20261126
+
+WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。10/10、200 Epoch、201,400 已提交更新，70 个正式输出均核验。独立复算选 **E0 / NO_ENHANCEMENT**。真实 196 份 PDF 本机保留，180/180 预测项完整；E1 两条分支轨迹无保存。旧 V/C 定义、Seed 和冻结参数未改。无后续实验授权；Final Test SEALED。
+
+- [事实报告](13_reports/WP15-B_V1.2_FORMAL_RESULTS_20261126.md)
+- [正式结果与合法日志](10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL)
+- [真实图件索引](12_figures/wp15b_v12/REAL_RESULTS_20261126/README.md)

@@ -29,3 +29,12 @@
 
 ## 2026-11-26 WP15-B正式结果归档待审计
 研究者报告V1.2十项Fit运行完毕；Codex尚未核验本机正式回执，不能视为10/10验收通过。结果归档任务包：06_workpackages/wp15b_v12/WP15B_V12_RESULTS_ARCHIVE_20261126/START_HERE.md（Commit 13a05561be088542bfb77ec3c71fb4a7406883df）。待核验10 Fit/200 Epoch/输出SHA/选择规则/绘图。Final Test SEALED；无重训、额外推理或Test权限。
+
+
+## 2026-11-26 · WP15B-V12-RESULTS-ARCHIVE-20261126
+
+WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。10/10、200 Epoch、201,400 已提交更新，70 个正式输出均核验。独立复算选 **E0 / NO_ENHANCEMENT**。真实 196 份 PDF 本机保留，180/180 预测项完整；E1 两条分支轨迹无保存。旧 V/C 定义、Seed 和冻结参数未改。无后续实验授权；Final Test SEALED。
+
+- [事实报告](13_reports/WP15-B_V1.2_FORMAL_RESULTS_20261126.md)
+- [正式结果与合法日志](10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL)
+- [真实图件索引](12_figures/wp15b_v12/REAL_RESULTS_20261126/README.md)

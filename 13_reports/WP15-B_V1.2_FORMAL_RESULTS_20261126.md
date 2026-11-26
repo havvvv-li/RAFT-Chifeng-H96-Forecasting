@@ -36,3 +36,8 @@ E1 两 Seed 各失败 7 / 5 项，E2 各失败 2 / 4 项。E4 合格均值比 E0
 E1 Cold PV 去均值 MSE 两 Seed 均降低，Load 均增加，Wind 方向不一致。E2 Cold Wind、Load Ramp MAE 两 Seed 均下降，PV 白天为 −0.824000 / +0.048417。E3 冷域负荷逐日振幅比距 1 的均值减少 0.009679 / 0.004212，同时整体 nMSE 未胜 E0。E4 风电 raw nMSE 两 Seed 下降，PV 两 Seed 上升。以上为冻结开发域描述，不作独立测试结论或显著性推断。冷域五日不代表五个独立事件。
 
 [十项审计、训练日志与合法指标](../10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL)；图件由冻结独立后处理按同一开发合同生成，其阶段状态见图件索引及工程日志。受限数据、检查点与真实混合图保持本机；**Final Test SEALED**。
+
+
+## 2026-11-26 · WP15B-V12-RESULTS-ARCHIVE-20261126
+
+冻结绘图器实际生成 **196 份 PDF、1753 页**。其中 180/180 个预测诊断 PDF 均通过哈希及结构验收，另有 10 收敛、2 E1 日志、4 机制。E1 两个 Seed 均无独立分支轨迹保存。见 [真实图件索引](../12_figures/wp15b_v12/REAL_RESULTS_20261126/README.md) 和 [整体验收](../10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/ACCEPTANCE_RESULTS.csv)。

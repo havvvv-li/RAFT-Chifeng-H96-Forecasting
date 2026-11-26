@@ -1,0 +1,19 @@
+{
+  "types": {
+    "forecast_dynamics": 180,
+    "convergence": 10,
+    "E1_level_dynamic_logs": 2,
+    "E1_branch_trajectories": 2,
+    "mechanism": 4
+  },
+  "validated_actual_pdfs": 196,
+  "pdf_pages": 1753,
+  "forecast_figures": 180,
+  "restricted_files": 246,
+  "release": "77eac1601e0c949439e587ea68aa24a3d700dc7dbbb2fa2c3ca30c68daf77282",
+  "renderer": "07_src/wp15b_v12_figures/render.py",
+  "renderer_sha256": "bdc32cbf855c78c652bf39b66f6888b62bf7c094f358c90a8a67c026b70fe2b3",
+  "retained_original_formal_run_assets": 50,
+  "test_reads": 0,
+  "new_forecasts": 0
+}
