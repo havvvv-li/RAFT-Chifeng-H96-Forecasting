@@ -45,3 +45,14 @@ WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。1
 **撤回前一轮真实图件上传建议。** `RESTRICTED_ASSET_ACCESS_REGISTER.csv` 将真实图件标记 `transfer_permission=none`；`12_figures/wp15b_v12/REAL_RESULTS_20261126/README.md` 明确真实PDF含真实观测/逐点预测，标记 `REAL_RESTRICTED_LOCAL` 并保留本机。不得上传PDF、PNG转换件、截图、NPZ、Checkpoint或其他权限为none的资产。只提交被许可的非敏感汇总、索引、哈希和审计元数据；后续审阅须先确认合规访问路径。
 
 WP15-B事实基线不变：V1.2/V3.1 10/10 Fit、200 Epoch、201,400已提交更新，正式选择E0 / NO_ENHANCEMENT；真实196份PDF（1753页）本机保留，180/180预测图验收，两项E1分支轨迹缺项已登记。无新增训练/推理/Test访问，Final Test SEALED。详见 [逐轮日志](04_journal/2026/11/2026-11-26/ChatGPT/WP15B-REVIEW-ARCHIVE-CORRECTION.md)。后续继续严格执行逐轮归档闭环。
+
+
+## 2026-11-26 · WP15-B V1.2阶段判断与曲线诊断下一步
+
+WP15-B V1.2 **没有加入相似检索**：E0为B0无检索基线，E1–E4分别是Level-Dynamic、Ramp loss、amplitude loss、soft phase weighting；全臂均无Key-Value库/retrieval调用。检索与显式低温过程建模按协议留待基础预测研究后。
+
+正式结果仍为 E0 / NO_ENHANCEMENT。E4两Seed通过12项七日Val保护但Cold均值略差于E0（+0.052%）；E3略差（+0.538%）；E2 Cold均值虽低5.17%，但Seed42改善、Seed3407恶化且两Seed分别违反保护门槛2项/4项；E1均值差5.22%，保护失败7项/5项。不能只看E2均值宣布增益。
+
+E0 C槽Cold-Val raw聚合指标初步显示：Wind/Load Ramp相关弱（约0.28–0.31、0.145），Load幅值比约0.87–0.95且逐日不稳，PV白天幅值比约0.86–0.87但Ramp相关较好（约0.80），Wind峰值时刻误差约13–15个15min步。以上是聚合指标诊断，不等于已完成真实曲线视觉审阅；最终根因仍待分析。本轮无Persistence对照，不能判定E0绝对优劣；Cold-Val为连续五日而非五个独立事件。
+
+**下一步建议为本机只读曲线诊断，不是重训。** 图件Manifest中准确的10张首轮目标是E0–E4 × Seed42/3407，每Fit一张 `C__Cold-Val__all__raw` PDF，全部留在本机。依据 `DATA_ACCESS_AND_ARCHIVE_POLICY.md` 与访问清单 `transfer_permission=none`，不得上传GitHub或当前对话，也不得转PNG/截图规避。Codex可在本机查看并制作本地接触表；对外只提交无逐点序列/图像/NPZ/Checkpoint的聚合文本诊断报告。此工作包目前为建议，尚未执行/授权。详见 [逐轮日志](04_journal/2026/11/2026-11-26/ChatGPT/WP15B-V12-CURVE-DIAGNOSTIC-PLAN.md)。Final Test SEALED。

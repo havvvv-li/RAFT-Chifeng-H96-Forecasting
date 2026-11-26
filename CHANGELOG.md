@@ -36,3 +36,8 @@ WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。1
 ## 2026-11-26 · ChatGPT逐轮归档纠偏与图件权限纠正
 
 补记前一轮ChatGPT回复遗漏的逐轮科研归档，确认 `AGENTS.md` 与 `TURN_ARCHIVE_AND_CONTINUITY_PROTOCOL_V1.0.md` 仍为强制制度。撤回前一轮上传真实Cold-Val PDF/PNG的建议：访问清单规定真实图件 `transfer_permission=none`，按 `REAL_RESTRICTED_LOCAL` 留本机；不得通过格式转换规避。WP15-B V1.2正式结果与E0选择不变；无新增训练、推理或Test访问，Final Test SEALED。详见逐轮日志及HANDOFF补记。
+
+
+## 2026-11-26 · WP15B-V12-CURVE-DIAGNOSTIC-PLAN
+
+记录WP15-B V1.2科研解释：本轮无相似检索，E0为无检索基线，E1–E4为基础模型机制对照；正式选择E0 / NO_ENHANCEMENT。初步聚合指标显示Wind/Load Ramp弱、Load幅值/逐日稳定性不足、PV白天幅值偏小，曲线根因尚未完成视觉诊断。提议本机只读审阅10张C槽Cold-Val raw真实PDF，真实图按 `transfer_permission=none` 留本机；仅分享脱敏聚合文字报告。无新Fit、推理或Test授权，Final Test SEALED。详见逐轮日志。

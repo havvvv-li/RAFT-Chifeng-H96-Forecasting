@@ -47,3 +47,12 @@ WP15-B V1.2 / V3.1 现为 FIT_COMPLETE / FIGURES_COMPLETE_WITH_DECLARED_GAPS。1
 前一轮建议上传10份真实Cold-Val PDF及PNG预览，现根据 `RESTRICTED_ASSET_ACCESS_REGISTER.csv` 和图件README撤回：真实图件 `transfer_permission=none`、`REAL_RESTRICTED_LOCAL`，必须留在本机；不得通过转PNG/截图规避。仅归档明确许可的非敏感汇总和审计元数据。
 
 WP15-B V1.2结果基线不变：10/10 Fit、200 Epoch、201,400已提交更新，E0 / NO_ENHANCEMENT；Final Test SEALED。本轮无训练、推理、测试读取或新实验授权。日志：`04_journal/2026/11/2026-11-26/ChatGPT/WP15B-REVIEW-ARCHIVE-CORRECTION.md`。
+
+
+## 2026-11-26 · WP15-B V1.2结果解释与曲线诊断建议
+
+WP15-B V1.2不是相似检索实验；E0为B0无检索，E1–E4为Level-Dynamic/Ramp/amplitude/soft phase机制。正式选择E0 / NO_ENHANCEMENT：E3/E4通过七日Val保护但Cold均值未胜E0；E2均值虽低但Seed间方向相反且保护失败；E1更差且保护失败。
+
+当前聚合指标支持的初步问题画像为Wind/Load Ramp响应弱、Load幅值与逐日稳定性不足、PV白天幅值偏小；尚未完成本机真实曲线视觉诊断，不能定根因。本轮无Persistence对照，不能判断E0绝对预测能力；Cold-Val为连续五日，不是独立事件泛化验证。
+
+下一步提议本机只读审阅10张C槽/Cold-Val/raw真实PDF（E0–E4×双Seed），不上传PDF/PNG/截图/NPZ/Checkpoint，访问清单为 `transfer_permission=none`。只将脱敏聚合文字诊断报告分享/提交。该诊断工作包尚待研究者确认，不授权新Fit/推理/Test。Final Test SEALED。日志：`04_journal/2026/11/2026-11-26/ChatGPT/WP15B-V12-CURVE-DIAGNOSTIC-PLAN.md`。
