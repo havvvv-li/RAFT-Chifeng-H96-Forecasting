@@ -163,4 +163,4 @@ P2是五个独立H96日预测的拼接图，不是H480单次预测。Cold-Val是
 
 **下一步建议（非授权）：** 先对既有Cold-Val逐点预测/真值资产做只读定量诊断，构建目标×日期×Seed×Lead矩阵，重点量化Load动态、Wind高Ramp和Seed差异、PV峰值/相位。当前授权仅覆盖指定PDF/PNG，不含NPZ、Checkpoint或原始数据；须研究者另行明确批准逐点数组只读访问后，才可建立Codex工作包。无新Fit、预测、推理或指标重算授权。WP16及检索重设计、C/R过程编码、多目标协同、第三Seed和Final Test均未获授权。
 
-本轮未实时查询研究者本机Runner/PowerShell，仓库中最后的机器状态记录不应冒充当前实时进程状态。可检索的旧窗口最新视觉审阅与仓库记录一致，未发现有证据支持的后续未提交决定；旧窗口本机未提交文件/未发送草稿无法自动读取，若存在须由研究者补充。详见 [本轮科研恢复日志](`04_journal/2026/11/2026-11-27/ChatGPT/RESEARCH-CONTEXT-RESTORE-AND-CURRENT-STATE-20261127.md`)。Final Test继续SEALED。
+本轮未实时查询研究者本机Runner/PowerShell，仓库中最后的机器状态记录不应冒充当前实时进程状态。可检索的旧窗口最新视觉审阅与仓库记录一致，未发现有证据支持的后续未提交决定；旧窗口本机未提交文件/未发送草稿无法自动读取，若存在须由研究者补充。详见 [本轮科研恢复日志](04_journal/2026/11/2026-11-27/ChatGPT/RESEARCH-CONTEXT-RESTORE-AND-CURRENT-STATE-20261127.md)。Final Test继续SEALED。
