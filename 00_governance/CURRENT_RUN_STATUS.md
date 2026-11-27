@@ -66,3 +66,8 @@ WP15-B V1.2正式运行与结果归档已由Codex只读审计：10/10 Fit PASS�
 ## 2026-11-27 · ChatGPT独立定量审阅完成
 
 WP15-B V1.2.1已由ChatGPT基于GitHub实际审阅索引完成数值交叉复核和五张组合图视觉审阅。14,400点值、21,360指标记录及10 Fit一致性检查通过。正式选择仍为E0 / NO_ENHANCEMENT。该审阅没有启动模型、推理或新预测，也没有访问Final Test。完整审阅报告：`11_reviews/2026-11-27_CHATGPT_WP15B_V1.2.1_QUANTITATIVE_REVIEW.md`。Final Test SEALED。
+
+
+## 2026-11-27 · 目标专属动态建模方案讨论（非执行）
+
+已核验WP14/WP15-B PV训练输入/目标来自Phys非负及夜间归零版本。WP15-B raw输出训练/选模未使用物理投影，投影数组存在但V1.2.1定量审计未读取。提出Load/Wind/PV目标专属动态模块候选，状态仅为设计讨论；无新Fit、推理、预测或Final Test访问。V3.1、E0正式选择和Final Test封存不变。报告：`11_reviews/2026-11-27_CHATGPT_TARGET_SPECIFIC_DYNAMIC_MODELING_AND_PV_PHYSICS_REVIEW.md`。

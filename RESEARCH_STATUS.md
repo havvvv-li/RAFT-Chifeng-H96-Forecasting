@@ -168,3 +168,8 @@ WP15-B V1.2当前授权覆盖资产登记276项：50 formal_run、196 real_figur
 ## 2026-11-27 · WP15-B V1.2.1 ChatGPT独立定量审阅
 
 状态：COLDVAL_QUANT_REVIEWED / E0_NO_ENHANCEMENT_RETAINED。ChatGPT从实际索引读取完整点值与指标表，独立复算pooled/daily/macro-daily/Ramp指标并视觉审阅5张组合图。Wind/Load pooled R²存在跨日水平差异影响，局部Ramp能力不足；PV全天Ramp汇总掩盖日照/夜间/边界的不同误差。E1/E2未通过冻结Val保护，E3/E4未严格优于E0。审阅报告：`11_reviews/2026-11-27_CHATGPT_WP15B_V1.2.1_QUANTITATIVE_REVIEW.md`。无新增Fit/推理/预测，Final Test SEALED。
+
+
+## 2026-11-27 · 目标专属动态建模与PV物理约束讨论
+
+状态：RESEARCH_DESIGN_PROPOSAL / NOT_FROZEN / NO_NEW_FIT_AUTHORIZATION。WP14 V1.1.2和WP15-B V1.2正式训练PV输入/标签已使用非负及冻结夜间归零Phys数据；WP15-B raw模型输出训练损失和V/C选模仍未纳入PV物理投影，nonnegative/night_projected仅作训练后评价，且V1.2.1本轮未读取这两个成员。已提出Load局部多尺度动态残差、Wind多尺度天气条件动态/相位、PV物理约束输出与日照—过渡区动态。下一步建议先经许可只读复核现有投影数组，再做工程准备；6 Fit候选仅讨论，未授权。Final Test SEALED。报告：`11_reviews/2026-11-27_CHATGPT_TARGET_SPECIFIC_DYNAMIC_MODELING_AND_PV_PHYSICS_REVIEW.md`。

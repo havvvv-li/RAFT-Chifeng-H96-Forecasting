@@ -220,3 +220,8 @@ RAFT采用PRDFA通用标准V2.1（源Commit `3a7fa6db7811378d69f224205b1a863560e
 主要结论：E0 / NO_ENHANCEMENT保持；Wind/Load pooled R²掩盖逐日和Ramp动态不足，Load Ramp Pearson约0.145、Ramp幅值比约0.26–0.31、高Ramp尾部召回接近0；PV需分日照/夜间/边界分析，全天Ramp幅值比接近1掩盖日照Ramp低估、夜间伪波动和边界放大。E1/E2未通过冻结Val保护，E3/E4通过但未严格胜过E0。Cold-Val为连续五日、无Persistence对照，不能声称独立事件泛化或E0优于持续性基线。
 
 完整审阅报告：`11_reviews/2026-11-27_CHATGPT_WP15B_V1.2.1_QUANTITATIVE_REVIEW.md`。本轮无新增Fit、推理、预测或Final Test访问；Final Test SEALED。
+
+
+## 2026-11-27 · 目标专属动态建模与PV物理约束讨论
+
+已核验WP14 V1.1.2使用Phys-v1.1-PVnonneg，WP15-B V1.2使用Phys-V3.1开发物理数据；两批正式Fit的PV历史输入、目标和Train-only scaler均基于非负/夜间归零数据。当前未闭环的是模型raw输出在训练损失和V/C选模中仍无PV物理投影；nonnegative/night_projected仅在预测后评价。V1.2.1本轮定量复核未读取这两个投影数组。下一阶段候选：Load局部多尺度动态残差、Wind多尺度天气条件动态与实际峰值/转折相位、PV物理约束输出及日照/过渡区动态。先只读复核现有投影输出，再做工程准备；候选3机制×双Seed共6 Fit仅为讨论方案，未冻结、未授权。Final Test SEALED。详见 `11_reviews/2026-11-27_CHATGPT_TARGET_SPECIFIC_DYNAMIC_MODELING_AND_PV_PHYSICS_REVIEW.md`。

@@ -10,3 +10,10 @@
 [WP15-B V1.2.1 Cold-Val定量审阅与科研结论](../../../11_reviews/2026-11-27_CHATGPT_WP15B_V1.2.1_QUANTITATIVE_REVIEW.md)
 
 审阅锚点：`ed8a4e6520f3b6b6af23b00e17ed18a04dff183c`。包含逐点/指标独立复算、五张组合图视觉审阅、E1–E4对照及下一阶段研究建议。
+
+
+## 目标专属动态建模与PV物理约束讨论（2026-11-27）
+
+[研究方案与数据链路复核](../../../11_reviews/2026-11-27_CHATGPT_TARGET_SPECIFIC_DYNAMIC_MODELING_AND_PV_PHYSICS_REVIEW.md)
+
+状态：设计讨论稿，未冻结，未授权新Fit。
