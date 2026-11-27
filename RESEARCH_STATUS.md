@@ -185,3 +185,15 @@ WP15-B V1.2当前授权覆盖资产登记276项：50 formal_run、196 real_figur
 WP15-B：10 NPZ中C/Cold-Val七成员只读解析完成；PV投影配对结果见 `11_reviews/2026-11-27_CHATGPT_WP15B_PV_PROJECTION_FULL_METRIC_AUDIT.md`。夜间硬投影确保夜间零输出，但day MAE/Ramp不变且boundary Ramp宏平均增加。
 
 WP16-TSM：研究者授权三个独立模块LD-1/WD-1/PV-1完成工程准备和合成门禁后直接执行各Seed42/3407，共6个正式Fit。任务书/协议位于 `06_workpackages/wp16_target_specific_modules/WP16-TSM-V0.1-20261127/`。Codex本地工程执行未启动；当前不得将模块标为已实现或Fit完成。Final Test SEALED。
+
+
+## 2026-11-27 · WP16-TSM接续状态覆盖层
+
+- 本轮初始输入HEAD：`2afa78c3226b8298fda540b000089431b6f0ff86`。
+- WP15-B V1.2/V3.1：10/10 Fit完成；正式选择E0 / NO_ENHANCEMENT；Cold-Val定量与PV投影配对审计完成，最新PV夜间Ramp宏平均2.465。
+- WP16-TSM：研究者已授权LD-1/WD-1/PV-1 × Seed42/3407共6个Train-only Fit，但必须先通过模块工程门禁及科研协议完整性门禁。
+- Codex工程执行：PENDING；本轮未执行、未确认本机Runner状态。
+- 协议待核验：PV raw与投影输出Checkpoint/选模口径冲突、PV raw违规辅助项公式/权重与loss坐标未明确、Load趋势残差/Ramp损失参数待核、Wind条件输入和辅助损失参数待核。
+- 仅对门禁全部通过的模块按既有授权Fit；不得猜测参数。V3.1、L720/H96、Oracle-weather、Train-only统计不变。
+- Final Test 2022-12-20—12-31：SEALED；本轮Fit/预测/推理/Test访问均为0。
+- 本轮日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-TSM-CONTEXT-RESTORE-AND-CODEX-ENGINEERING-HANDOFF-20261127.md`；Codex补充：`06_workpackages/wp16_target_specific_modules/WP16-TSM-V0.1-20261127/CODEX_EXECUTION_ADDENDUM_20261127.md`。
