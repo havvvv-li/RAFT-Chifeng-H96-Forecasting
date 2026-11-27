@@ -1,6 +1,17 @@
 # WP16-TSM V0.1｜三个目标专属模块一体化工作包
 
-状态：RESEARCHER_AUTHORIZED_ENGINEERING_AND_FORMAL_CANDIDATE_RUNS / CODEX_EXECUTION_PENDING / FINAL_TEST_SEALED
+> **CURRENT EXECUTION AUTHORITY (2026-11-27): ENGINEERING PREPARATION ONLY.** Codex must not launch any formal Fit, training, formal inference, Val/Cold-Val evaluation or checkpoint selection. The researcher will personally run formal experiments using the PowerShell command Codex prepares. This clarification supersedes all contrary automatic-run language below and in earlier task files. See `05_decisions/2026-11-27_WP16_ENGINEERING_ONLY_HUMAN_RUN_CLARIFICATION.md`.
+
+## 2026-11-27执行权限与研究定位澄清（当前有效）
+
+- Codex只完成正式运行前工程准备；即使所有门禁通过，也只交付`ENGINEERING_READY / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO`。
+- 禁止Codex启动6个正式Fit，禁止正式Train拟合、Val/Cold-Val正式推理/评价和Checkpoint选择。
+- Codex必须提供唯一正式PowerShell启动命令、dry-run、恢复、状态查询、停止命令，由研究者本人手动执行。
+- WP16定位为“全天气Train训练、寒潮Cold-Val优先选择的目标专属动态预测模型”，不是寒潮专属或显式寒潮过程感知模型。
+- Cold-Val为12-13至17连续五日；七日Val由五个Cold-Val日和12-18/19两个Aux日组成，不得称为广泛普通天气验证。
+- 训练域、输入接口、三个模块设计、V3.1/L720/H96/Oracle-weather及Final Test SEALED不变。
+
+状态：ENGINEERING_PREPARATION_ONLY / HUMAN_RUN_REQUIRED / FIT_NOT_STARTED / FINAL_TEST_SEALED
 
 ## 目标
 
