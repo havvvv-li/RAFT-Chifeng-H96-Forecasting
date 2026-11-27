@@ -17,3 +17,10 @@
 [研究方案与数据链路复核](../../../11_reviews/2026-11-27_CHATGPT_TARGET_SPECIFIC_DYNAMIC_MODELING_AND_PV_PHYSICS_REVIEW.md)
 
 状态：设计讨论稿，未冻结，未授权新Fit。
+
+
+## WP15-B PV投影数组只读读取审计（2026-11-27）
+
+[10个NPZ投影数组只读审计与统计](../../../11_reviews/2026-11-27_CHATGPT_WP15B_PV_PROJECTION_ARRAY_READONLY_AUDIT.md)
+
+状态：20/20已授权数组解析；590/4800 PV预测位置在night_projected中被清零。未读取truth/raw/day/night等成员，精度审计待额外授权。

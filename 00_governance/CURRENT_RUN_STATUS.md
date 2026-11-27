@@ -71,3 +71,8 @@ WP15-B V1.2.1已由ChatGPT基于GitHub实际审阅索引完成数值交叉复核
 ## 2026-11-27 · 目标专属动态建模方案讨论（非执行）
 
 已核验WP14/WP15-B PV训练输入/目标来自Phys非负及夜间归零版本。WP15-B raw输出训练/选模未使用物理投影，投影数组存在但V1.2.1定量审计未读取。提出Load/Wind/PV目标专属动态模块候选，状态仅为设计讨论；无新Fit、推理、预测或Final Test访问。V3.1、E0正式选择和Final Test封存不变。报告：`11_reviews/2026-11-27_CHATGPT_TARGET_SPECIFIC_DYNAMIC_MODELING_AND_PV_PHYSICS_REVIEW.md`。
+
+
+## 2026-11-27 · WP15-B PV投影数组只读审计（已完成）
+
+10/10 NPZ存在；20/20授权成员已只读解析；PV新增清零590/4800（12.29%）。raw/truth/day/night/dates未读取，故准确性评价仍待额外授权。无Fit、推理、数据写入或Final Test访问。报告：`11_reviews/2026-11-27_CHATGPT_WP15B_PV_PROJECTION_ARRAY_READONLY_AUDIT.md`。

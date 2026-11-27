@@ -225,3 +225,8 @@ RAFT采用PRDFA通用标准V2.1（源Commit `3a7fa6db7811378d69f224205b1a863560e
 ## 2026-11-27 · 目标专属动态建模与PV物理约束讨论
 
 已核验WP14 V1.1.2使用Phys-v1.1-PVnonneg，WP15-B V1.2使用Phys-V3.1开发物理数据；两批正式Fit的PV历史输入、目标和Train-only scaler均基于非负/夜间归零数据。当前未闭环的是模型raw输出在训练损失和V/C选模中仍无PV物理投影；nonnegative/night_projected仅在预测后评价。V1.2.1本轮定量复核未读取这两个投影数组。下一阶段候选：Load局部多尺度动态残差、Wind多尺度天气条件动态与实际峰值/转折相位、PV物理约束输出及日照/过渡区动态。先只读复核现有投影输出，再做工程准备；候选3机制×双Seed共6 Fit仅为讨论方案，未冻结、未授权。Final Test SEALED。详见 `11_reviews/2026-11-27_CHATGPT_TARGET_SPECIFIC_DYNAMIC_MODELING_AND_PV_PHYSICS_REVIEW.md`。
+
+
+## 2026-11-27 · WP15-B PV投影数组只读读取审计
+
+研究者批准读取10个WP15-B V1.2 NPZ中的`C/Cold-Val/nonnegative.npy`和`C/Cold-Val/night_projected.npy`。GitHub main中10/10 NPZ存在，20/20指定成员成功解析，shape=(5,96,3)。10 Fit共4800个PV预测位置，590个正值在night_projected中被清零（12.29%）；E1 Seed42/3407分别36/187。仅读取授权的两个成员，未读取raw/truth/day/night/dates，因此尚不能评价投影后精度、日照误差或Ramp。无新Fit/推理/数据变更，Final Test SEALED。详见 `11_reviews/2026-11-27_CHATGPT_WP15B_PV_PROJECTION_ARRAY_READONLY_AUDIT.md`。

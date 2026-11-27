@@ -173,3 +173,8 @@ WP15-B V1.2当前授权覆盖资产登记276项：50 formal_run、196 real_figur
 ## 2026-11-27 · 目标专属动态建模与PV物理约束讨论
 
 状态：RESEARCH_DESIGN_PROPOSAL / NOT_FROZEN / NO_NEW_FIT_AUTHORIZATION。WP14 V1.1.2和WP15-B V1.2正式训练PV输入/标签已使用非负及冻结夜间归零Phys数据；WP15-B raw模型输出训练损失和V/C选模仍未纳入PV物理投影，nonnegative/night_projected仅作训练后评价，且V1.2.1本轮未读取这两个成员。已提出Load局部多尺度动态残差、Wind多尺度天气条件动态/相位、PV物理约束输出与日照—过渡区动态。下一步建议先经许可只读复核现有投影数组，再做工程准备；6 Fit候选仅讨论，未授权。Final Test SEALED。报告：`11_reviews/2026-11-27_CHATGPT_TARGET_SPECIFIC_DYNAMIC_MODELING_AND_PV_PHYSICS_REVIEW.md`。
+
+
+## 2026-11-27 · WP15-B PV投影数组只读读取审计
+
+状态：10/10 NPZ READ / 20/20 AUTHORIZED MEMBERS PARSED / NO MODEL EXECUTION。10个Fit中PV 4800个预测位置有590个正值在night_projected中被清零（12.29%）。E1 Seed42/3407分别36/187，提示输出对Seed敏感但不代表精度差异。仅读取nonnegative和night_projected，raw/truth/day/night/dates未读取，准确性复核等待额外授权。无Fit/推理/数据变更，Final Test SEALED。报告：`11_reviews/2026-11-27_CHATGPT_WP15B_PV_PROJECTION_ARRAY_READONLY_AUDIT.md`。
