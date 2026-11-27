@@ -67,3 +67,20 @@ PV专属段要求可微raw违规辅助项，但未给出明确公式、固定权
 ## 6. 最终回执
 
 报告Task ID、实际输入/输出Commit、branch、各模块工程/协议门禁、源码映射、固定配置、合成测试、真实只读前向、资源/恢复测试、正式Fit矩阵（如启动）、Val保护、Cold-Val指标、真实图件/FIGURE_MANIFEST、SHA远端回读、未完成项、Fit/推理/Test访问统计和Final Test状态。若只完成工程准备，明确写 `ENGINEERING_READY`、`FIT_COMPLETE=NO`。
+
+ 
+---
+
+# 2026-11-27最新研究者澄清｜本补充文件当前控制条款
+
+本节覆盖本文件前文、原`CODEX_TASK.md`、`START_HERE.md`及`PROTOCOL_V0.1.md`中任何允许Codex自动启动6个正式Fit的文字。
+
+**Codex只做工程准备。正式运行由研究者本人手动执行。** Codex不得启动正式训练、正式Fit、正式Val/Cold-Val推理评价或Checkpoint选择。工程门禁通过后必须停止，状态为`ENGINEERING_READY / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO`。
+
+允许：源码映射、模型实现、配置、单元测试、合成训练/反向/optimizer/save/resume、Train-only统计/窗口审计、有限Train只读前向接口冒烟、资源/恢复测试、绘图脚本/合成图验收、正式运行和恢复脚本编写、dry-run/preflight、命令文档及GitHub归档。
+
+禁止：任何正式Fit或训练；真实Val/Cold-Val正式推理、指标评价、模型选择；Test访问；后台/Actions/自动任务触发正式入口。有限真实Train前向不得Backward、Optimizer.step、保存正式预测或计算指标。
+
+Codex必须交付研究者本人运行的PowerShell正式启动命令、dry-run、恢复、状态查询和停止命令。正式启动命令只写入回执，Codex不得执行。
+
+WP16准确定位为“全天气Train训练、寒潮Cold-Val优先选择的目标专属动态预测”。不是寒潮专属/寒潮过程感知模型。七日Val由5个Cold-Val日和2个Aux日组成，不能称为广泛正常天气验证；Cold-Val五天是一个连续留出时段，不是五个独立寒潮事件。详见决策文件`05_decisions/2026-11-27_WP16_ENGINEERING_ONLY_HUMAN_RUN_CLARIFICATION.md`。
