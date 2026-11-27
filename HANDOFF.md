@@ -211,3 +211,12 @@ RAFT采用PRDFA通用标准V2.1（源Commit `3a7fa6db7811378d69f224205b1a863560e
 ## 2026-11-27 · WP15B Cold-Val定量诊断V1.2.1
 
 输入e818c268354ec5d71f2736f40a4bb24afc1ed9ac。276项源哈希通过；10份原始NPZ、30份必要权重归档。14,400行逐点表、21,360行指标长表与五张组合图完成。E0 / NO_ENHANCEMENT继续有效。报告与审阅索引位于 10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1。Wind/Load pooled与逐日指标及Ramp差异已量化。未新增Fit、推理或预测，Final Test SEALED。远端验收见本批AUDIT_RECEIPT。
+
+
+## 2026-11-27 · ChatGPT独立定量审阅 WP15-B V1.2.1
+
+已从实际审阅索引读取10 Fit的完整逐点表和统一指标长表，并独立复算pooled/daily/macro-daily/Ramp指标；14,400行无重复，残差恒等式、时间槽、跨Fit真值/掩码及关键指标全部一致（差异不超过1e-9）。五张组合图已视觉审阅。
+
+主要结论：E0 / NO_ENHANCEMENT保持；Wind/Load pooled R²掩盖逐日和Ramp动态不足，Load Ramp Pearson约0.145、Ramp幅值比约0.26–0.31、高Ramp尾部召回接近0；PV需分日照/夜间/边界分析，全天Ramp幅值比接近1掩盖日照Ramp低估、夜间伪波动和边界放大。E1/E2未通过冻结Val保护，E3/E4通过但未严格胜过E0。Cold-Val为连续五日、无Persistence对照，不能声称独立事件泛化或E0优于持续性基线。
+
+完整审阅报告：`11_reviews/2026-11-27_CHATGPT_WP15B_V1.2.1_QUANTITATIVE_REVIEW.md`。本轮无新增Fit、推理、预测或Final Test访问；Final Test SEALED。

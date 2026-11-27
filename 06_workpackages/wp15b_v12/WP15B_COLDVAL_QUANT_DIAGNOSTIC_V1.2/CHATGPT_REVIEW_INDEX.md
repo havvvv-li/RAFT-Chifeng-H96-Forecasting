@@ -3,3 +3,10 @@
 [完整索引](../../../10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/CHATGPT_REVIEW_INDEX.md)
 
 源输入e818c268354ec5d71f2736f40a4bb24afc1ed9ac。实际输出Commit见Git历史与本轮回执。完整逐文件SHA、size、复算入口见索引与SHA清单。
+
+
+## ChatGPT独立审阅报告（2026-11-27）
+
+[WP15-B V1.2.1 Cold-Val定量审阅与科研结论](../../../11_reviews/2026-11-27_CHATGPT_WP15B_V1.2.1_QUANTITATIVE_REVIEW.md)
+
+审阅锚点：`ed8a4e6520f3b6b6af23b00e17ed18a04dff183c`。包含逐点/指标独立复算、五张组合图视觉审阅、E1–E4对照及下一阶段研究建议。

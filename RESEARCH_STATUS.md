@@ -163,3 +163,8 @@ WP15-B V1.2当前授权覆盖资产登记276项：50 formal_run、196 real_figur
 ## 2026-11-27 · WP15B Cold-Val定量诊断V1.2.1
 
 输入e818c268354ec5d71f2736f40a4bb24afc1ed9ac。276项源哈希通过；10份原始NPZ、30份必要权重归档。14,400行逐点表、21,360行指标长表与五张组合图完成。E0 / NO_ENHANCEMENT继续有效。报告与审阅索引位于 10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1。Wind/Load pooled与逐日指标及Ramp差异已量化。未新增Fit、推理或预测，Final Test SEALED。远端验收见本批AUDIT_RECEIPT。
+
+
+## 2026-11-27 · WP15-B V1.2.1 ChatGPT独立定量审阅
+
+状态：COLDVAL_QUANT_REVIEWED / E0_NO_ENHANCEMENT_RETAINED。ChatGPT从实际索引读取完整点值与指标表，独立复算pooled/daily/macro-daily/Ramp指标并视觉审阅5张组合图。Wind/Load pooled R²存在跨日水平差异影响，局部Ramp能力不足；PV全天Ramp汇总掩盖日照/夜间/边界的不同误差。E1/E2未通过冻结Val保护，E3/E4未严格优于E0。审阅报告：`11_reviews/2026-11-27_CHATGPT_WP15B_V1.2.1_QUANTITATIVE_REVIEW.md`。无新增Fit/推理/预测，Final Test SEALED。
