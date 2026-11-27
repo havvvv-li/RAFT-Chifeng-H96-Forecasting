@@ -250,3 +250,12 @@ WP16-TSM已获研究者授权：LD-1、WD-1、PV-1分别Seed42/3407，共6 Fit�
 Codex原任务书输入Commit 0de0a55为历史工作包锚点，本轮实际输入HEAD为2afa78c。新增执行补充：`06_workpackages/wp16_target_specific_modules/WP16-TSM-V0.1-20261127/CODEX_EXECUTION_ADDENDUM_20261127.md`。Codex必须核对PV raw/projected选模冲突、PV raw违规辅助损失公式/权重、Load趋势残差与Ramp监督配置、Wind天气条件与辅助头权重。未在冻结协议/源码中找到唯一值时不得猜测，阻断受影响模块Fit。
 
 本轮未能通过ChatGPT侧Codex工作区接口确认本机工作区或Runner状态；不据此声称无Runner。未启动Codex、Fit、预测或推理；Final Test未访问。逐轮日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-TSM-CONTEXT-RESTORE-AND-CODEX-ENGINEERING-HANDOFF-20261127.md`。
+
+
+## 2026-11-27 · WP16人工运行权限纠正与寒潮目标定位
+
+研究者最新明确：WP16正式实验由研究者本人运行，Codex只完成工程准备和正式运行命令交付。Codex不得启动正式Fit/训练、正式Val/Cold-Val推理评价或Checkpoint选择；工程门禁通过后状态为ENGINEERING_READY / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO。该决定覆盖此前允许Codex自动运行6 Fit的文字。决策：`05_decisions/2026-11-27_WP16_ENGINEERING_ONLY_HUMAN_RUN_CLARIFICATION.md`。
+
+WP16研究定位为“全天气Train训练、寒潮Cold-Val优先选择的目标专属动态预测”。Train 344天全域窗口拟合，标签台账含12个ECF阳性日、328个阴性日、4个未知日；不做寒潮加权/子集训练，没有显式寒潮事件/严重度/阶段编码。Cold-Val为12-13至17连续五天；七日Val=5个Cold-Val日+2个Aux日，不是广泛正常天气验证；五天不是五个独立寒潮事件。故不得称寒潮专属或跨事件寒潮泛化模型。科研审阅：`11_reviews/2026-11-27_CHATGPT_WP16_COLD_PRIORITY_SCOPE_REVIEW.md`。
+
+WP16 START_HERE/CODEX_TASK/PROTOCOL/CODEX_EXECUTION_ADDENDUM均已增加人工运行覆盖条款。本轮未启动Codex或任何正式实验，未访问Final Test；Final Test SEALED。逐轮日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-HUMAN-RUN-ONLY-AND-COLD-PRIORITY-CLARIFICATION-20261127.md`。
