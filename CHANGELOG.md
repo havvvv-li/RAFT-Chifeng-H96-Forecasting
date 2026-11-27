@@ -172,3 +172,7 @@ ChatGPT建议暂不冻结/运行上一轮V0.2六Fit，先将一般动态与低�
 
 ## 2026-11-27 · 极端低温过程感知下一阶段总体研究方案
 研究者明确支持连续严重度加权、时变低温过程编码、条件化动态预测，方向已确认但具体方案/执行未批准。新候选 06_workpackages/wp17_cold_process_aware/WP17-CPA-RESEARCH-V0.1-20261127/RESEARCH_PLAN_V0.1.md，方向记录 05_decisions/2026-11-27_COLD_PROCESS_CENTRIC_RESEARCH_DIRECTION.md，逐轮日志 04_journal/2026/11/2026-11-27/ChatGPT/WP17-COLD-PROCESS-RESEARCH-PLAN-20261127.md。建议WP17（暂定编号）以I/C/R/持续/恢复状态序列、有界Train-only权重、保留时间轴的D动态基座、S-add与FiLM条件化对照为主，五新臂×双Seed=10 Fit仅建议；V3.1、E0历史正式选择不改，旧WP16建议暂缓、证据保留。下一步一次性P0只读审计须明确授权，随后冻结唯一协议；Codex只工程准备，研究者手动正式运行。当前无新执行授权，Final Test SEALED。
+
+
+## 2026-11-28 · WP17三项研究内容驱动的实验协议与Codex任务书V0.2
+研究者指出V0.1五臂矩阵没有充分对应内容一（多尺度过程量化/状态编码）、内容二（连续严重度加权）、内容三（低温条件化动态预测）。ChatGPT已核验WP15-B E0正式结果及B0源码，决定V0.2不另设D一般动态基座，统一以正式E0为共同基线。新矩阵：E0、P-F、P-E、P-M-S、P-M-T、W-B、W-C、P-M-T-W-C；E0复用，新增7组×Seed42/3407=14 Fit。详细候选协议：06_workpackages/wp17_cold_process_aware/WP17-CPA-V0.2-20261128/RESEARCH_EXPERIMENT_PROTOCOL_CANDIDATE_V0.2.md；Codex P0只读任务书：06_workpackages/wp17_cold_process_aware/WP17-CPA-V0.2-20261128/CODEX_P0_READONLY_TASKBOOK_V0.2.md；入口：06_workpackages/wp17_cold_process_aware/WP17-CPA-V0.2-20261128/START_HERE.md；阶段门禁与图件合同同目录。状态PROTOCOL_CANDIDATE / NOT_FROZEN / P0_NOT_AUTHORIZED / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO。当前仅准备工作包，未执行P0、Codex、Fit、真实模型前向或Test访问。V3.1及E0正式结果不变，Final Test SEALED。逐轮日志：04_journal/2026/11/2026-11-28/ChatGPT/WP17-EXPERIMENT-PROTOCOL-AND-CODEX-TASKBOOK-V0.2.md。
