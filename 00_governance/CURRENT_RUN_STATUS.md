@@ -104,3 +104,12 @@ Codex仅允许合成训练测试和有限Train只读前向冒烟；不得保存�
 
 输入787f1d984007f8b354712b550a9cef1f8d734e97。LD/WD/PV协议均有未冻结定义，PV另有raw/projected选择冲突。公共接口、真实B0与Train-only预检见13_reports/wp16/ENGINEERING_20261127。完整模块与正式Runner标记FIT_BLOCKED_PROTOCOL_GAP；不能宣称ENGINEERING_READY。六项矩阵保持，正式Fit=0、真实Backward/更新=0、Val/Cold正式评价=0，Final Test SEALED。后续由研究者冻结缺项后继续工程准备，正式运行仍只由研究者本人执行。
 
+
+
+## 2026-11-27 · WP16工程准备独立审阅覆盖层
+
+输入main HEAD：`c34c64eca7ca1884cf39afa7c8c13c6d15eb7b5c`。Codex报告的公共B0预检通过，但LD/WD/PV新增网络/损失未实现，模块级验收和资源预算未完成。当前状态仍为`ENGINEERING PARTIALLY COMPLETE / FIT_BLOCKED_PROTOCOL_GAP / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO`。正式Fit=0，真实Backward/Optimizer.step=0，Val/Cold-Val正式推理=0，Final Test SEALED。
+
+`Run-WP16.ps1 -Mode status`为静态状态输出，不检查实时进程；`-Mode formal/resume`当前由Python入口拒绝。无需重复运行已通过的preflight。WP15-B历史10 Fit约5:23:04，WP16六Fit若同速约3:00–3:27，新增模块开销未测；实现后应以合成张量短benchmark估算并预留4–5小时。
+
+审阅报告：`11_reviews/2026-11-27_CHATGPT_WP16_ENGINEERING_READINESS_REVIEW_AND_FREEZE_PROPOSAL.md`；日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-ENGINEERING-READINESS-REVIEW-20261127.md`。协议候选尚未获研究者冻结，不得运行正式Fit。
