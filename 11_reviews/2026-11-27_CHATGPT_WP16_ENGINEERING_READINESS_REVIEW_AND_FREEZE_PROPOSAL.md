@@ -79,11 +79,10 @@ WP15-B V1.2真实历史回执：10个Fit共约5:23:04；单Fit约29.95–34.55�
 
 - 仅对Load未来真值做监督分解，不把未来标签送入模型输入；
 - 固定17点（4.25小时）对称盒式移动平均，边界使用reflect padding，得到`y_trend`；`y_resid=y-y_trend`；
-- B0 Load输出监督`y_trend`，Load残差分支监督`y_resid`；
-- 最终预测仍为`yhat_load=base_load+delta_load`；
-- 其他两目标维持原B0点损失；
-- 辅助Ramp损失定义为H96内部95个相邻差分误差，除以Train-only Load Ramp SD后平方均值，系数0.1（沿用WP15-B E2已有Ramp系数作为固定起点）；
-- 趋势/残差分支损失各自按normalized MSE计算，建议各系数0.1；不再增加其他频带或多尺度损失。
+- B0 Load输出监督`y_trend`，Load残差分支监督`y_resid`；最终预测`yhat_load=base_load+delta_load`。
+- 主损失仍保留三目标最终输出的等权normalized point MSE：`L_point=mean_t MSE(yhat_t,y_t)`，避免Load因拆成两项而相对Wind/PV失权。
+- 另加`0.1*MSE(base_load,y_trend)+0.1*MSE(delta_load,y_resid)`作为职责分离辅助监督；所有项均在Train-only标准化空间计算。
+- Ramp辅助损失定义为H96内部95个相邻差分误差，除以Train-only Load Ramp SD后平方均值，系数0.1（沿用WP15-B E2已有Ramp系数作为固定起点）；不再增加其他频带或多尺度损失。
 
 ### WD-1建议定义
 
