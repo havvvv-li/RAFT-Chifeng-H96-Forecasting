@@ -43,5 +43,1033 @@
     "seconds": 119.989,
     "command": "python -B 09_tests/wp15b_v12_diagnostics/test_diagnostics.py"
   },
-  "post_analysis_source_hashes_verified": 276
+  "post_analysis_source_hashes_verified": 276,
+  "asset_output_commit": "a5d28073fb234d9565bef74305dad502f1439ae6",
+  "remote_verification": {
+    "private": true,
+    "branch": "main",
+    "verified_head": "a5d28073fb234d9565bef74305dad502f1439ae6",
+    "method": "GitHub blob bytes and authenticated Git LFS download, SHA256 and actual sizes",
+    "files_verified": 127,
+    "lfs_payloads_verified": 30,
+    "files": [
+      {
+        "path": "02_data/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/TRAIN_SCALER_AUDIT.csv",
+        "bytes": 673,
+        "sha256": "58edc8fa5f3b2ffc1c2af41ac2109bf236b81099887ca3f6b48465da645f74a0",
+        "git_blob": "ba79375776e41fac84a1d620ec6cbb7199a05b2f",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "03_protocols/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/01_WP15_B_PROTOCOL_V1.2.md",
+        "bytes": 11408,
+        "sha256": "b4b61714788cb72782ebc8043c24d9b2a1eea979a77c6823c08d0808517b0997",
+        "git_blob": "16f7161f831b94eb89b55a3af032a61968884e93",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "03_protocols/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/SOURCE_SPLIT_V3_1/FINAL_DATA_SPLIT_PROTOCOL_V3_1.md",
+        "bytes": 2004,
+        "sha256": "f160fa7628a390009f7a08de1ae990ad9cdd7747cbca153d12dbe3926a7a2974",
+        "git_blob": "1800b8024293177e1dc454d2a0e1fdd9f51dd8f2",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "07_src/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/SOURCE_SPLIT_V3_1/freeze_v31.py",
+        "bytes": 13280,
+        "sha256": "67a4d886ceba4d0300a89b0b018431851cfb31c15a9e417aea21f5dfc75287df",
+        "git_blob": "7fde9b7b8bc87158ffb668890bd9ffd6eb960f56",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "07_src/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/SOURCE_SPLIT_V3_1/seal_review.py",
+        "bytes": 4004,
+        "sha256": "f7933b06b2c12f3f375944481ee7c5d8090aa42dcb249ed9c224ef9f3bcff639",
+        "git_blob": "6669b934eb160f15d1730d184646c71c9edcd9d3",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "07_src/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/campaign.py",
+        "bytes": 12315,
+        "sha256": "11e91902d91472515cc4694f250a289d8b4b1290fa8da40f3766e7942761b9e1",
+        "git_blob": "7a930361115d83b4a59284efbe89d4781f4f2344",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "07_src/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/campaign_base.py",
+        "bytes": 7095,
+        "sha256": "d16a23dd4ef57d8f39cbae5c329b75faeed597fbe8970f9a55fadbf027dfb40c",
+        "git_blob": "dd7fd7d335a07ed7c6aafda5eebcfcca853f37f6",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "07_src/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/derive.py",
+        "bytes": 7116,
+        "sha256": "ac61e990501269d29f86646262db375eb87026855de639db448823cb93ef6548",
+        "git_blob": "54ed1b5c4d07b59c8b309f94509cb56b5cbb281d",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "07_src/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/development_v31.py",
+        "bytes": 3839,
+        "sha256": "d5539225fc1ffeb221b4928cf5074f70bba7c45b38e7b472fe3a371c9631b0fe",
+        "git_blob": "3af7beac2b07cd30f6fff61fe0459a6c22b97308",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "07_src/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/migrate_v11.py",
+        "bytes": 2075,
+        "sha256": "e4b5264ff820a302bf50107cf5b4f3f7ae549083dba18b2859b3bd0b6b8d4351",
+        "git_blob": "29eb38a7887dcee0d9ce1c2090753d8aa1fc5839",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "07_src/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/model.py",
+        "bytes": 3558,
+        "sha256": "552ed953de0159b84d6e871d6f7209beba47feca1d13b97bfd506adfd004f7b9",
+        "git_blob": "2c3ca5507a093754f42bd8a585b3b3f5d9cf649e",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "07_src/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/package_v12.py",
+        "bytes": 10509,
+        "sha256": "43716dba28cc01bb322be539f75fa3656049f153b7ab20dbcdf804ad7bcd7454",
+        "git_blob": "e86eeb59cc7e850aff123c9ce55cb591468cb05d",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "07_src/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/plot_cold.py",
+        "bytes": 575,
+        "sha256": "e0b655b690786114d60d19cef70173e013798f800e5d73161329cfa1ede7577e",
+        "git_blob": "2e800bee018542953a013d0750db168aebe590ce",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "07_src/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/validate_v12.py",
+        "bytes": 8844,
+        "sha256": "b6a3638f4742cb4281283831a8360dec5bc138a91556cf43677938c4b628f3ff",
+        "git_blob": "681b1b600c83533da953429e67b7b06bc7da98b3",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "07_src/wp15b_v12_diagnostics/diagnose.py",
+        "bytes": 19604,
+        "sha256": "383831a20ba5cf7d71c1f6abbe8c9866ba4b2ffe2ea9d61a9158dca09504893a",
+        "git_blob": "cd41354513df4ab9d31cc9e88832fed5ab46547a",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "07_src/wp15b_v12_diagnostics/verify_remote.py",
+        "bytes": 4916,
+        "sha256": "afd2ec5d1dfa294ce36f1070241e28f4ebe42251ecf64b2c704bd42882a42777",
+        "git_blob": "d4ab68c853c83879c114546a76c23cb1eedb5eb1",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "07_src/wp15b_v12_figures/render.py",
+        "bytes": 21742,
+        "sha256": "bdc32cbf855c78c652bf39b66f6888b62bf7c094f358c90a8a67c026b70fe2b3",
+        "git_blob": "5ca80fb2e8453f310ec09418868a3ead1786c689",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "07_src/wp15b_v12_figures/transfer_selected_pdf_pages.py",
+        "bytes": 10067,
+        "sha256": "3c9d2078936dd93d8eda18574c2c38da0a09aaf203b8d26604a3c03a6f5d6e18",
+        "git_blob": "771febc7bbaa2aaf1e8dd0eb55fda23fab45ac0b",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "09_tests/wp15b_v12_diagnostics/test_diagnostics.py",
+        "bytes": 4579,
+        "sha256": "6f8d5ea674fe075480b6feae1a373c433ab764f702c2ca80863d078909b9d063",
+        "git_blob": "13c4a3aa966b6a876bfd3af65f25587b9fb27cb8",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/ARTIFACT_MANIFEST.csv",
+        "bytes": 123938,
+        "sha256": "022fb7e6b4ec3a79ff50e8a6dadbecb916cea018499bd27b25a9b55c65ee332b",
+        "git_blob": "dca8e5f42d321618f96540b4dbbab364ba9a200d",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/CHATGPT_REVIEW_INDEX.md",
+        "bytes": 2639,
+        "sha256": "e25522fcf6f8267b9e94bc2436f256245dae26e40506d0446af981fc01a7c3c1",
+        "git_blob": "f9b9de5a5ac069c38322a614840389a1ec0b7473",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/COLDVAL_DIAGNOSTIC_METRICS_LONG.csv",
+        "bytes": 2819199,
+        "sha256": "69a49ec46d48147c4df1d680b3e930f0fcc1c11ba0caf8de55cf3313014028bb",
+        "git_blob": "da40c87df2fe88ee35cf5d78137a6997adb601f8",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/COLDVAL_POINTWISE_ALL_FITS.csv",
+        "bytes": 1536485,
+        "sha256": "af0ccd8d296ff9eae73d9fd030f41c4dbb6a5556486c0cbda40ecbe1422496da",
+        "git_blob": "2d3ca4e4ec4a54116a019d7c91290612fa69d7ec",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/ENVIRONMENT.json",
+        "bytes": 142,
+        "sha256": "a5d5fb74e0c6aa31bb947dcea3b2daf5968d6ca98dfebd13d4761bf6a0d55fa5",
+        "git_blob": "71aa668e5133dc7715de4403f7e9ccca70943c7b",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/FIGURE_MANIFEST.csv",
+        "bytes": 94254,
+        "sha256": "b891df3fd181b6fef8103aae366dab0125e44e5fa752178be3847ed286eccc40",
+        "git_blob": "217c973c4694f4bbe8338f2cc58221f7f75a1cb2",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/NPZ_MEMBER_MANIFEST.csv",
+        "bytes": 43152,
+        "sha256": "bbf7ab5dabfa7ae46f7037935a998b4949a0789322cac4fb12e314bb82309497",
+        "git_blob": "0287d76c055e00b4d7af3fbf7b7088cea2dfb249",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/RESULTS_SUMMARY.md",
+        "bytes": 6813,
+        "sha256": "deb09913f7a2221a3e17e7be4d98676733eca2aff2f3b89c7c25aebc17163a1c",
+        "git_blob": "847b4e2d977bfbc39ba70d6e0399a949ae3e8515",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/RUN_MANIFEST.csv",
+        "bytes": 15303,
+        "sha256": "89d549e0fc5971451cc5f234e7c8741e3e62f2e0e494fb6fa6f2791d6ee75b50",
+        "git_blob": "1db609e944a208c75c07447a64437a3ddb024974",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E0-S3407/C.pt",
+        "bytes": 170072,
+        "sha256": "890b97740b7f97b0eafd07fe3ab49d42a536e598220564751b075ecfeace06e3",
+        "git_blob": "693bd375e6fd5ace1b5d99f85568cab92c1f926e",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E0-S3407/DEVELOPMENT_PREDICTIONS.npz",
+        "bytes": 243257,
+        "sha256": "87168fd119934c7ecfd2fb578538d2ced60b29f37e5873156e87e89e482576cf",
+        "git_blob": "81be01462575a249454dffb3a092858a8bbe53e0",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E0-S3407/LAST.pt",
+        "bytes": 768793,
+        "sha256": "643f6dd8e39ee094483e9835bab0fa265e2b9c49e018acf8cb17c8cadba7b738",
+        "git_blob": "d6139abeeca59880cd326f61590104ec2364dc3a",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E0-S3407/V.pt",
+        "bytes": 170072,
+        "sha256": "70c234f28e6d3d37b46eef723f20fa7905e77598ccf87434be0db1be5d89baa6",
+        "git_blob": "06350cd2e074f482fd2a83ebb1ecf83d13e08dac",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E0-S42/C.pt",
+        "bytes": 170072,
+        "sha256": "285466194e67b448576559ece74bb36c62ffa021a0fc82976936ffc8e058c453",
+        "git_blob": "427ee9ea8f221f38512f431ad44b4fd914855e23",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E0-S42/DEVELOPMENT_PREDICTIONS.npz",
+        "bytes": 243721,
+        "sha256": "51cb803afe2275ea3c7d5a1b1f17fa3fe113f47d0c35cc7cddafc5527bc3ad4a",
+        "git_blob": "3c8335ad482b832f774d7a47f7ffaccdac04ea86",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E0-S42/LAST.pt",
+        "bytes": 768793,
+        "sha256": "34e2f6b59cabdcc2d8ade7557c3d212a2ebda43783e9f9e51e0cbf909e7861c4",
+        "git_blob": "76b6fd15835846fe24d018bb868995a4ec7f369f",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E0-S42/V.pt",
+        "bytes": 170072,
+        "sha256": "9c2f2668d83dd40e4584451e7c63aa1b813e8670d0255a3bcb8bd9b06ad7a15c",
+        "git_blob": "e400f5e2d05c2d7d63c21060dd3f5cce578f92e5",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E1-S3407/C.pt",
+        "bytes": 173644,
+        "sha256": "465602933f68e4bc8114af587f1cac9c586e2be0f6d04f92568a1eab4bd48a85",
+        "git_blob": "b8e8d97beaf2aebe6b3dda8b309bd5fae56ccdf2",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E1-S3407/DEVELOPMENT_PREDICTIONS.npz",
+        "bytes": 246360,
+        "sha256": "9dabb0c53786125a3c82072e6d421f2926ffaaed491d2e4112633bf8dd34ef2b",
+        "git_blob": "ce34c166f73da50decc25747551c0256487d60ca",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E1-S3407/LAST.pt",
+        "bytes": 806773,
+        "sha256": "5cb59b0a8095521d85ca5c4dfc9d78728464d83a38b0a07976cdcbd09ab009f4",
+        "git_blob": "ad0af76252b316a53e97bd274921688e664efd02",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E1-S3407/V.pt",
+        "bytes": 173644,
+        "sha256": "b9394d246afa9011539085710807f149436152f19fb1bde93373c231ec6c6e7e",
+        "git_blob": "4f8fd16dd77c7910823f02db4cf2a001ef2cf565",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E1-S42/C.pt",
+        "bytes": 173644,
+        "sha256": "109ca9572d269d43d86ffcf4d77f6ac1560945f0fd7704407c06bb96ecc39624",
+        "git_blob": "f7ada0edbbe1428cf4a017ae348fbcc2d651ee9f",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E1-S42/DEVELOPMENT_PREDICTIONS.npz",
+        "bytes": 240897,
+        "sha256": "9cf535cf20888cbba052976e69f93a5749519d88fa259964cd3290f0a637652f",
+        "git_blob": "f0e1f74e00bf0ff92f65162ece0756f94bec67ce",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E1-S42/LAST.pt",
+        "bytes": 806773,
+        "sha256": "09cce59aa0a2c60d09981a9706f3b2c279afa7175ad2999cef9419e6e536b377",
+        "git_blob": "4b2fdd821d9da4abc7978544f92164088ec44b08",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E1-S42/V.pt",
+        "bytes": 173644,
+        "sha256": "4da1f71050d70a196ba5f52a4f69f3bb7f9361db967367e24d907ec9589afac8",
+        "git_blob": "9a012c8a1a8b67aa2ffd3746157ca5833be987a2",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E2-S3407/C.pt",
+        "bytes": 170200,
+        "sha256": "e08c1ab968ea4ce9eac0d993f8f6f8c7ccda617b4a2c251e97d1773fe5816f8e",
+        "git_blob": "1cbb87c3d5c0f6be733debd11ecc1557bd5402e0",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E2-S3407/DEVELOPMENT_PREDICTIONS.npz",
+        "bytes": 244298,
+        "sha256": "297b2337c57bf80a464fc6d04f7a1603ea6b99f4f5876659ad9c65193dca7184",
+        "git_blob": "13d6ebed5c938ed560ae67d849a40476b42700dd",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E2-S3407/LAST.pt",
+        "bytes": 769177,
+        "sha256": "42f58736c5cc414766c6e4df983f4826477b389127a9dfdaf9fa67a11697ed3a",
+        "git_blob": "0aa85a831e3d731a6f8965fc8b0739f8973d4cf2",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E2-S3407/V.pt",
+        "bytes": 170200,
+        "sha256": "6498ed58e34d6db1894497c81b2c8de85dfa40cdeaf16f8f6efcd972168111c6",
+        "git_blob": "d203f03c2a4c01520e4eb4191e2cdcc7b19759dd",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E2-S42/C.pt",
+        "bytes": 170200,
+        "sha256": "759ee142ea6e1afe7051141b2b37319cdb02d33e717f26ab3cd87f0b942d2455",
+        "git_blob": "8403ac7b63bf0fd5ac80ad555b154de6a80cff6d",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E2-S42/DEVELOPMENT_PREDICTIONS.npz",
+        "bytes": 240248,
+        "sha256": "9e72f00a6b31db2870c89a810c048f625786eb1a328293473b9351d090a65679",
+        "git_blob": "5b20e11d268cf6fa31f34f3e18e2d88eba0699aa",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E2-S42/LAST.pt",
+        "bytes": 769177,
+        "sha256": "01ec732a1bf82a73dcc94f53e9621529d476eca2aa748828834092cfbf8ce32a",
+        "git_blob": "cbd7eaa639a678624a92047b17330f70b604d300",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E2-S42/V.pt",
+        "bytes": 170200,
+        "sha256": "102510ec26673c8dc4b325423fdd47aa7094b1069619c1794d4432f93ff3e19e",
+        "git_blob": "5f458e63c6554310b54945f52672dbc8250c48de",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E3-S3407/C.pt",
+        "bytes": 170200,
+        "sha256": "58ddd85d916ef26232ef3427299d55114b1ab762be8d38d081d79c7b56efc101",
+        "git_blob": "8e079346a5b46b1bb7978ac967926288e79011b3",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E3-S3407/DEVELOPMENT_PREDICTIONS.npz",
+        "bytes": 242514,
+        "sha256": "17e036dda58d6bf9b4e83226a2e4dac8a93b1d4b2ae6fec0626c2d950cafa4dd",
+        "git_blob": "6a2d1d81fdcb6e1bf16e3d07d03fa0fca0f0bb4e",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E3-S3407/LAST.pt",
+        "bytes": 769177,
+        "sha256": "cd7e16417f8906cd7bf30a22e6846220fa82d33ed8713f8de604edff05dcf0cc",
+        "git_blob": "bd7be4b36b169530ea53019ea98c43e6fb4abfca",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E3-S3407/V.pt",
+        "bytes": 170200,
+        "sha256": "5e95b8a6b3611291a822d2f4bf8f84373376feff6cc8302069af912f9b4f75a1",
+        "git_blob": "f4563e1193127299aa4aee8b9000466ee60cc004",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E3-S42/C.pt",
+        "bytes": 170200,
+        "sha256": "9c727002bd9cdef5ca49a5341c152bce7d023a44c853dda9154f3b66c5739e2e",
+        "git_blob": "6b0182686b65a664f9328774642592c2a5afa49a",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E3-S42/DEVELOPMENT_PREDICTIONS.npz",
+        "bytes": 243778,
+        "sha256": "1644f711ed17e9ce936214a38e34b1d22f40844da8043e624a9ecbd182d73f80",
+        "git_blob": "a60ae2204fcd1363b1c6a3685fca48270a00eaff",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E3-S42/LAST.pt",
+        "bytes": 769177,
+        "sha256": "6aef29c0831ba1e7da1832dfa86564da537d183fa9c450cf704e70e23be411ab",
+        "git_blob": "26cec7ea8e7b179c8884addd33ee52b193283ccc",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E3-S42/V.pt",
+        "bytes": 170200,
+        "sha256": "72ed90c47bedfb9ce39b729785cb005550b29d72a114681fc6772c9f1a444834",
+        "git_blob": "4e0ed9a6a01183ed8070d499b65a4acb12d57bd1",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E4-S3407/C.pt",
+        "bytes": 170200,
+        "sha256": "64516f35dc02e46a5248f6c2eb9b42ac2baa310c00c27fefba67d63c50d93890",
+        "git_blob": "f17ae27abb281dc504f48c3547a5d565224996c9",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E4-S3407/DEVELOPMENT_PREDICTIONS.npz",
+        "bytes": 243280,
+        "sha256": "9ed8bf746bc603c58d3986c42201947de2148f99ecf4e59c632d6a19b6801a5e",
+        "git_blob": "f6cbfe905276f05d4c346ec099f92d46e155a3ef",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E4-S3407/LAST.pt",
+        "bytes": 768857,
+        "sha256": "80ea6f1fde2bbfc442c519223a386edce45f4d8f7c972c8048d0b5932c404435",
+        "git_blob": "f872c3a2ffa8239324222f8742cb1fc009675809",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E4-S3407/V.pt",
+        "bytes": 170200,
+        "sha256": "c0dcec726973c6f71f3e31f5387c51459af11e054d0275d2ad63b7134c5d6711",
+        "git_blob": "8ba22346740b86722071d81c9e373bf3550160a7",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E4-S42/C.pt",
+        "bytes": 170200,
+        "sha256": "08c6ae92fc7f397c918f0c0375a2c22c8f37d86815db132fbd245e86989a6c7a",
+        "git_blob": "78eefe9f58c02dee3ba959a6b31a41abb0fc12dc",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E4-S42/DEVELOPMENT_PREDICTIONS.npz",
+        "bytes": 243839,
+        "sha256": "30ea818250dff51e09dbb337ae75cef4758d9a1458740a232d89b957ad2518d1",
+        "git_blob": "3879aa1cf8651fb6861e3abfd4a17a18a83b8d98",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E4-S42/LAST.pt",
+        "bytes": 768857,
+        "sha256": "e69f3494938ab4f3b85265ee88c6ca85e1cbd845b0cb17f4503d9847dd11fc18",
+        "git_blob": "fe6157519e5f10e3f25279edaa404da1e814d903",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/assets/WP15B-V12-E4-S42/V.pt",
+        "bytes": 170200,
+        "sha256": "ea4989bf63f3b7c3ae2b4ac46ad82617f2a9f370b6ca000579dee98d76a97347",
+        "git_blob": "62b49286177f5694aa0d5f246e1c11cbdfc56f10",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": true
+      },
+      {
+        "path": "12_figures/wp15b_v12/COLDVAL_QUANT_V1.2.1/AMPLITUDE_PHASE.png",
+        "bytes": 301418,
+        "sha256": "d2004801b0c7ae1aaf71b51e627db894e58be4109b7ba9fe9906c6ba184408b4",
+        "git_blob": "1216e4fd7e1f4177725be2284bcabd66ae5534e3",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/COLDVAL_QUANT_V1.2.1/DAILY_ERRORS.png",
+        "bytes": 196511,
+        "sha256": "65019808d3bbdf8cac95cd3a54b7d0cffce498b5795a3f18238e5932139f96d2",
+        "git_blob": "06c3f67dea389bbb13a8e7bb19921ad0f465db13",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/COLDVAL_QUANT_V1.2.1/ERROR_DECOMPOSITION.png",
+        "bytes": 297281,
+        "sha256": "20c4c41a66ae14fe363cdc1f8505019bb60572c2506b14cd47300b649c27b172",
+        "git_blob": "1378c73a0c7fc3c56852853453afb47988878bde",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/COLDVAL_QUANT_V1.2.1/FIGURE_MANIFEST.csv",
+        "bytes": 1414,
+        "sha256": "2e6bf3cf339dd93174fe0fc3112746abb7ff9c8c3d6af78e99f8a24f03367d6f",
+        "git_blob": "0c6aebd974852fe84a6a467fc0fa21a97c4c82a3",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/COLDVAL_QUANT_V1.2.1/LEAD_HEATMAP.png",
+        "bytes": 228185,
+        "sha256": "f31a94f3c577a1c6ee5ff0a814aa3d1cb0c6679162aa0a292c25fb1c18aca3cc",
+        "git_blob": "a09c6ff46f740550c48da4ae8343fab7afd80c9c",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/COLDVAL_QUANT_V1.2.1/RAMP_TAIL.png",
+        "bytes": 192056,
+        "sha256": "784825c35469f89d6443f36aa506e510534bb411892147e19b19d728eedf2206",
+        "git_blob": "d3c11b699b0fc6182afeae7e0b877f330cf65e53",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/pdf/WP15B-V12-E0-S3407__C__Cold-Val__all__raw__forecast_dynamics.pdf",
+        "bytes": 198586,
+        "sha256": "881396bebf9fbaf4c067ba7c914ee031ad430a1b32eb7e99b51142b6669d8575",
+        "git_blob": "c25c679fa72ddaf382c06e48316844c309d26bb6",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/pdf/WP15B-V12-E0-S42__C__Cold-Val__all__raw__forecast_dynamics.pdf",
+        "bytes": 198512,
+        "sha256": "29b49f827d51a69acdf274b7a624d6c5b3ffec3921990316c56173210f6164e3",
+        "git_blob": "a43e2702bbf2a397255a3ab3884ab9ee35d84cbd",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/pdf/WP15B-V12-E1-S3407__C__Cold-Val__all__raw__forecast_dynamics.pdf",
+        "bytes": 239439,
+        "sha256": "d56662af53a28a2d1ba06667076be256dd4f230161d92645b8fb57a418abf3c0",
+        "git_blob": "76585a5616add1602652bbc9a977fb1b7bca2c81",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/pdf/WP15B-V12-E1-S42__C__Cold-Val__all__raw__forecast_dynamics.pdf",
+        "bytes": 239554,
+        "sha256": "e14ed1e4cdc6b14471041d3b1b472c81cc0b09e47b49b1d8d92dbf57533ca825",
+        "git_blob": "97deb6880860569122f9401211578bb8eb3b1122",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/pdf/WP15B-V12-E2-S3407__C__Cold-Val__all__raw__forecast_dynamics.pdf",
+        "bytes": 237242,
+        "sha256": "7254330103f5e39b80568636a700b2044585105d248a3ee02ab5e1d02204dfb8",
+        "git_blob": "badda96de9c828225498cab350aa7e3971472722",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/pdf/WP15B-V12-E2-S42__C__Cold-Val__all__raw__forecast_dynamics.pdf",
+        "bytes": 237809,
+        "sha256": "5adead58fe75143653156d6690977e8c02b89e5610da4fcd6c1f95392ab3beac",
+        "git_blob": "f9c6820ebd60e20291514d0253fed33f9dd8fe02",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/pdf/WP15B-V12-E3-S3407__C__Cold-Val__all__raw__forecast_dynamics.pdf",
+        "bytes": 236070,
+        "sha256": "8c8b74941f2c36883b28d3eba8635b0325a60e129316c107c6a08ee9a1319abd",
+        "git_blob": "6a1f9d02314c36c5d21749605c168850bca073ac",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/pdf/WP15B-V12-E3-S42__C__Cold-Val__all__raw__forecast_dynamics.pdf",
+        "bytes": 235442,
+        "sha256": "d3eff1e2597099b452e8f6bec1655a06f0472f4287cb69429c1d4f19ca1e46a0",
+        "git_blob": "1f301ccb1f8feff304489f6079294eccbf344b0c",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/pdf/WP15B-V12-E4-S3407__C__Cold-Val__all__raw__forecast_dynamics.pdf",
+        "bytes": 233333,
+        "sha256": "b9091a93d66e6b28221eb27ce1e95c3e4c46fb78a41e8fe82e63542710fe74cf",
+        "git_blob": "c6845783a233f7f4b67728e9f328f4568c2f96c3",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/pdf/WP15B-V12-E4-S42__C__Cold-Val__all__raw__forecast_dynamics.pdf",
+        "bytes": 234576,
+        "sha256": "fbffa9b8ecde22af70a54ff87e46f1a5fec19d30e246d486c4af0367cd61db45",
+        "git_blob": "2446a1d13f64f2e9208f1c19917c446542e46759",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E0-S3407__C__Cold-Val__all__raw__forecast_dynamics__P01__daily_h96.png",
+        "bytes": 326668,
+        "sha256": "495558eea4975c94cfc3781f0684d7491c6ef108a00c30127321d638b95043bc",
+        "git_blob": "7bb5dcfb8d31f70b301d9af8f58d4b7af1572755",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E0-S3407__C__Cold-Val__all__raw__forecast_dynamics__P02__consecutive_5day_trend.png",
+        "bytes": 202917,
+        "sha256": "45778902cb53dcf07c6a894a8c1550bdcec7b7a1f3b800230448bc4aa75081a1",
+        "git_blob": "16e1975449c9ee20793df1f5c93fd8cec618ac8e",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E0-S3407__C__Cold-Val__all__raw__forecast_dynamics__P04__within_day_ramp.png",
+        "bytes": 279643,
+        "sha256": "5c3797953920bada510ac8bd5f204b7b2bf124657f36c2dbe552e955f685b71d",
+        "git_blob": "3a8ce1b53f1d3c2bad30bbfe81bde34db81c0a60",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E0-S42__C__Cold-Val__all__raw__forecast_dynamics__P01__daily_h96.png",
+        "bytes": 327334,
+        "sha256": "9d676a0f750f9b69ef98834cb8641a5faa544c30c03fbd9d45bcf229e2e29437",
+        "git_blob": "a9d2398c4451c404fef166632deb0a80a7009901",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E0-S42__C__Cold-Val__all__raw__forecast_dynamics__P02__consecutive_5day_trend.png",
+        "bytes": 202856,
+        "sha256": "6753f41765d57f8b429241b534840716a3760a68bd9901ff3241655563d72510",
+        "git_blob": "dfa67b80f104bca70a58973768cf9c5213509859",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E0-S42__C__Cold-Val__all__raw__forecast_dynamics__P04__within_day_ramp.png",
+        "bytes": 290524,
+        "sha256": "769ebb056ad021967517f0e98267df02dc4d94e5283500c8c3f44dbfe45cfdef",
+        "git_blob": "57e58c15d1578fa25828ec5936e960f3de25a4ce",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E1-S3407__C__Cold-Val__all__raw__forecast_dynamics__P01__daily_h96.png",
+        "bytes": 404552,
+        "sha256": "e196be87b75dcab805e20d9df074824c824fc8fc82c23c465663155bf96379ed",
+        "git_blob": "f7494031407d6eed80b1774e1118a1ec2cd235d1",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E1-S3407__C__Cold-Val__all__raw__forecast_dynamics__P02__consecutive_5day_trend.png",
+        "bytes": 259485,
+        "sha256": "3d4b78e6d3ad880f3e4a585ad4872bc5cf91693a85763616951d337130961d5f",
+        "git_blob": "de6fe620f13aedc4ef01349ab760ee38098572ad",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E1-S3407__C__Cold-Val__all__raw__forecast_dynamics__P04__within_day_ramp.png",
+        "bytes": 331670,
+        "sha256": "b5d5027e05835bffd8523ad83ae0ce76b2da6f81d07b95f188eda7f6e6c31f22",
+        "git_blob": "bc9562181cdea60c404da5b72408e563acc80219",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E1-S42__C__Cold-Val__all__raw__forecast_dynamics__P01__daily_h96.png",
+        "bytes": 412209,
+        "sha256": "321f7912e5c857ba6dca8bb49a7ba4a4359707ce356fe7d435424ba553efd514",
+        "git_blob": "82ecfdd8565822df54a1fad477a9d86f57b0a73d",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E1-S42__C__Cold-Val__all__raw__forecast_dynamics__P02__consecutive_5day_trend.png",
+        "bytes": 256742,
+        "sha256": "f6316608edb6d90c434969fd2a7f499b8fb239a8ecedbd179117affd08621ae9",
+        "git_blob": "d2e06de7808fa2f902901cf89d897175e1f60340",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E1-S42__C__Cold-Val__all__raw__forecast_dynamics__P04__within_day_ramp.png",
+        "bytes": 346949,
+        "sha256": "8a839e288ff83db2bbcb3860f290243d71739934a8cc6ad05b4beaaf6b16416b",
+        "git_blob": "4cab2496953af80a430aeaef7b611bb85e6183b7",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E2-S3407__C__Cold-Val__all__raw__forecast_dynamics__P01__daily_h96.png",
+        "bytes": 394838,
+        "sha256": "defad352f693d14ee44009c33b8806f3ca65f7e5b577290e21208355c21c6f1d",
+        "git_blob": "35912ad191204c0dc8d86a37115b50528a17b91f",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E2-S3407__C__Cold-Val__all__raw__forecast_dynamics__P02__consecutive_5day_trend.png",
+        "bytes": 249593,
+        "sha256": "222f6c9347efa49b059734be4aab1d453af5f0afd049c127a29f1a1b35e689ac",
+        "git_blob": "b1586eea23bc8472219ec60e162ba316d2b332f8",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E2-S3407__C__Cold-Val__all__raw__forecast_dynamics__P04__within_day_ramp.png",
+        "bytes": 318642,
+        "sha256": "f6df8752a78a17749236c91ad470c699b8fd9cef31b490094299a11a175fe7fb",
+        "git_blob": "9e43c2e72a7dac05c21c9308199531951989f4db",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E2-S42__C__Cold-Val__all__raw__forecast_dynamics__P01__daily_h96.png",
+        "bytes": 402585,
+        "sha256": "df831a83a148a598b0378a7ae6fb54d42b475c1f91c8386d41d01e665c8743e0",
+        "git_blob": "fe0160eb952b3d69db41403d976f3873301e9dda",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E2-S42__C__Cold-Val__all__raw__forecast_dynamics__P02__consecutive_5day_trend.png",
+        "bytes": 255199,
+        "sha256": "1d34d2d573ec0ea951e9a3dc5a711586d0dab6114d7b2934a2e7e81eedf89936",
+        "git_blob": "d5f164423b0497fcd2024f0c7abd126992606c94",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E2-S42__C__Cold-Val__all__raw__forecast_dynamics__P04__within_day_ramp.png",
+        "bytes": 333482,
+        "sha256": "becef52de3c28d7216bd7c6d9fa5add701ba7b180119176e1bd706fd200c735e",
+        "git_blob": "294dd91bdbfb0ccb450deeed067cbc9a67bd4841",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E3-S3407__C__Cold-Val__all__raw__forecast_dynamics__P01__daily_h96.png",
+        "bytes": 365565,
+        "sha256": "85d1803be257f0d6b931607bc073255a2d8b1541de2e425eef898029a7d5a717",
+        "git_blob": "f7697c2e9fc3182b8fc1425edb16f46923fdda36",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E3-S3407__C__Cold-Val__all__raw__forecast_dynamics__P02__consecutive_5day_trend.png",
+        "bytes": 228430,
+        "sha256": "50f834f658e52af7332d2e5d4a1528ef15e3391fe7150841d8f9bf137a792ba1",
+        "git_blob": "b35315ad82e9f1778de8748fac6965177fbfcb95",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E3-S3407__C__Cold-Val__all__raw__forecast_dynamics__P04__within_day_ramp.png",
+        "bytes": 307591,
+        "sha256": "2813adf65a28554f7beecfbcfb9f35319714978341e8a0864b7f0fb26bcc46d9",
+        "git_blob": "d83c97c079dfc366a202a94fad2f8c2c46a77392",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E3-S42__C__Cold-Val__all__raw__forecast_dynamics__P01__daily_h96.png",
+        "bytes": 364892,
+        "sha256": "347e86c2cbce6381e1b5f65f9d781f370d17e94b7c3c1a1c6ec00dd0aedc8198",
+        "git_blob": "6973253be87958fe4885ae4c1247911ccf7f8361",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E3-S42__C__Cold-Val__all__raw__forecast_dynamics__P02__consecutive_5day_trend.png",
+        "bytes": 226539,
+        "sha256": "fb5f18c2eb1a76273f7bbd61eda2c42a0be32d12d1e1dcd35db35e45a0990bfc",
+        "git_blob": "5a61b46e2c51d9ae4fb234cc9737cd828832172a",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E3-S42__C__Cold-Val__all__raw__forecast_dynamics__P04__within_day_ramp.png",
+        "bytes": 320886,
+        "sha256": "5bec36b3af461bfe32d3221e2d0f089d89b8eb79b36f77a5726d7841e4481df3",
+        "git_blob": "e705dd83d3ac2826aabcb1cc72dfdd95cfe142a0",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E4-S3407__C__Cold-Val__all__raw__forecast_dynamics__P01__daily_h96.png",
+        "bytes": 348911,
+        "sha256": "b0c559e427211c06440291ddcf343dcd631f23314c52671de261bca12611038f",
+        "git_blob": "74d9082ea92113137f00668d72180835b9b64dc1",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E4-S3407__C__Cold-Val__all__raw__forecast_dynamics__P02__consecutive_5day_trend.png",
+        "bytes": 218954,
+        "sha256": "4037e19d684c6e767ec838564078364c4f20364e8684f69141126cf69b5cced6",
+        "git_blob": "620d36148b1113f3c4297c1e66e0f1fdffa2515f",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E4-S3407__C__Cold-Val__all__raw__forecast_dynamics__P04__within_day_ramp.png",
+        "bytes": 292232,
+        "sha256": "cb43aa5364391881587d1f31020cc0dd3fcf4d95c06f465dc09b74077a204f86",
+        "git_blob": "8827328788b25216f86a61711f5930336a89026b",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E4-S42__C__Cold-Val__all__raw__forecast_dynamics__P01__daily_h96.png",
+        "bytes": 357746,
+        "sha256": "26b6f105ef392ca7414c9c98d73b9c9d969f6a912347559b6565bf36eac52a59",
+        "git_blob": "5a315d087fb8ce2348ac6d5e44f82fc65209d7e9",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E4-S42__C__Cold-Val__all__raw__forecast_dynamics__P02__consecutive_5day_trend.png",
+        "bytes": 223943,
+        "sha256": "1a92a17fbd54154f0bb7b80c0c7c4b298e5fb73493b8e35db647db23d7556ae8",
+        "git_blob": "e624955286f34babcea37d9ce24023e987d8a72c",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "12_figures/wp15b_v12/REAL_RESULTS_20261126/CHATGPT_VISUAL_REVIEW/png/WP15B-V12-E4-S42__C__Cold-Val__all__raw__forecast_dynamics__P04__within_day_ramp.png",
+        "bytes": 311478,
+        "sha256": "3b4f8a47cbf6accaea3f4e273db09a1d287471e2436ddd526b9d4cb64c534a71",
+        "git_blob": "e63e8b2b2a95c2e88620ded87cd30ca285ec6ca7",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/FIT_REGISTRY.csv",
+        "bytes": 277,
+        "sha256": "8e93d6cb19baf95336c0209291580d24807455e318bcba85d3e6c052894a7f1f",
+        "git_blob": "5530f3feac7cffe498686346365e8d1e58fa0315",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/RELEASE_BINDING.json",
+        "bytes": 3078,
+        "sha256": "77eac1601e0c949439e587ea68aa24a3d700dc7dbbb2fa2c3ca30c68daf77282",
+        "git_blob": "d58534bfe9d0df80046016cd978db9e368955dc1",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/RUN_CONFIG.json",
+        "bytes": 605,
+        "sha256": "37c7d9522bd62ceeeeb16f12622c8a8321651feae92f73f30625d4d6e419af32",
+        "git_blob": "8ff0b0bfbee6b6862247db1da4a001d2dd747268",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_B_PREP_V12_SPLIT_V31_20261125/V1.2_DUAL_SEED_ADDENDUM.md",
+        "bytes": 1083,
+        "sha256": "fdfc0f3ac59c9599df2c9e0f4842c077dc7637c15f1318c321f68569593767b3",
+        "git_blob": "ae2ff40bee3f3ca48a2d0678957ad45a30cb0bb9",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "00_governance/CURRENT_RUN_STATUS.md",
+        "bytes": 6585,
+        "sha256": "be88f6320cea73abb18db9634379e34466bd3fcb81c325ac9b8550e5d85a56c9",
+        "git_blob": "a1d51686d9c0535652417b25ea1046e451be79e1",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "04_journal/2026/11/2026-11-27/Codex/WP15B-COLDVAL-QUANT-DIAGNOSTIC-V1.2.1.md",
+        "bytes": 1047,
+        "sha256": "1bd3525f86de26a27d6ccd19801a20fc9688faa6f3748e80578ad0c8ab90ae21",
+        "git_blob": "2c8016c4cf37d6cd396932408e29e7186c47af60",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "06_workpackages/wp15b_v12/WP15B_COLDVAL_QUANT_DIAGNOSTIC_V1.2/CHATGPT_REVIEW_INDEX.md",
+        "bytes": 336,
+        "sha256": "cd494ee2d3273f08ded807b394683fb21362c5959e796f1fb6939a3897103742",
+        "git_blob": "fd6c508713890ce9dfda8a76b3c6abc217d666b5",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/AUDIT_RECEIPT.json",
+        "bytes": 1430,
+        "sha256": "ad85ebe4f3d6c086725abd291d67a2317efe2a2bb8b6d559a80c1a743d4e8354",
+        "git_blob": "0cbc197e00afd531635b0be348515fe57c7084dc",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1/SHA256_MANIFEST.txt",
+        "bytes": 21937,
+        "sha256": "63215f70d9af1208fb27967f208cf21f99b10253eb58075d77af49cd6f2acda9",
+        "git_blob": "ecb6b09159dd410eb96546bc2b730f1f6ccb5a85",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/RESTRICTED_ASSET_ACCESS_REGISTER.csv",
+        "bytes": 191366,
+        "sha256": "c585044440f9fdf603d527d5070b7a1a0ed82c0035eed8b7b2b59ec625d30e70",
+        "git_blob": "2def10f83cbbc7d3074667cd2cda270e72ade82b",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "CHANGELOG.md",
+        "bytes": 13439,
+        "sha256": "2fd91da01b71f30503279bc704656ba248da96c6dff97798e430ab0db2ecaf43",
+        "git_blob": "ee140fe9ac69622de79dfee88cf7ecf75b0c38b5",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "HANDOFF.md",
+        "bytes": 32452,
+        "sha256": "75004c36fe1bc1dcad2d8aaa8a59ac76c6970825dec4106eea7b9f1933c3fad1",
+        "git_blob": "64c45fbcf80f5dd5a63c758f8e8fac8e7c9b970a",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      },
+      {
+        "path": "RESEARCH_STATUS.md",
+        "bytes": 17951,
+        "sha256": "e37af9d48e84f7d0cbd968f710b226bfb53250d469e71714055975cb7760bc24",
+        "git_blob": "2f9ff1518943478f93569dd6dc0246976a495041",
+        "remote_payload_verified": true,
+        "lfs_payload_verified": false
+      }
+    ]
+  },
+  "receipt_commit_note": "Receipt is committed after verification; final HEAD is reported separately to avoid self-reference."
 }
