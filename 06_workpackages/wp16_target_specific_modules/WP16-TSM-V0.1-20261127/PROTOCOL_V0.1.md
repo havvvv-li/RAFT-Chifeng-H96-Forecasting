@@ -109,3 +109,32 @@ AGENTS.md、HANDOFF.md、RESEARCH_STATUS.md、PROJECT_BINDINGS.md、00_governanc
 
 ## 最终回执必须包含
 Task ID；输入/输出Commit；每模块工程门禁；合成测试；正式Fit完成矩阵；Seed/Checkpoint/epochs/updates；Val保护逐项结果；Cold-Val关键指标；真实图件；SHA远端核验；未完成项；Fit/推理/Test访问统计；Final Test封存状态；一条可复现PowerShell入口和恢复命令。
+
+ 
+---
+
+# 2026-11-27执行授权与研究目标澄清（当前有效覆盖条款）
+
+本节只修正Codex执行权限及研究定位，不改变前述模型结构、数据划分、输入输出合同或科学超参数。
+
+## A. 人工正式运行
+
+研究者本人负责启动WP16正式运行。Codex只完成正式运行前的工程准备，不得启动正式Fit、正式训练、正式Val/Cold-Val推理评价或Checkpoint选择。即使工程与协议门禁全部通过，Codex也必须停止在`ENGINEERING_READY / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO`。
+
+Codex应交付唯一正式PowerShell启动命令、dry-run/preflight、恢复、状态查询和停止命令。正式命令不得在Codex工程验收过程中调用；只有研究者本人手动执行后，才进入正式Fit阶段。
+
+## B. 真实数据准备边界
+
+允许合成数据完整训练/反向/优化器/保存恢复测试。允许在Train数据上进行有限只读、无梯度前向冒烟测试，只检查接口、shape、finite和资源，不保存正式预测、不计算指标、不运行正式推理。禁止Val/Cold-Val正式模型推理、评价或选模；禁止Final Test任何访问。
+
+## C. WP16科学定位
+
+WP16当前为“全天气Train训练、寒潮Cold-Val优先选择的目标专属动态预测模型”。Train使用全部344天合法窗口，其中冻结标签台账记录12个ECF阳性日、328个阴性日、4个未知日；不进行寒潮子集训练或寒潮重加权。输入包含历史功率/天气、未来Oracle天气和日历，没有显式ECF/GB事件标签、寒潮严重度或低温过程阶段编码。
+
+Cold-Val为2022-12-13至17连续五日。七日Val为12-13至19，其中五日Cold-Val、两日12-18/19 Aux；不得把这两日或整个七日Val表述为广泛正常天气验证。Cold-Val五天属于一个连续留出时段，不是五个独立寒潮事件。
+
+因此WP16能检验目标专属动态模块对Cold-Val预测的改善，不足以证明寒潮过程感知、跨独立寒潮事件泛化或广泛正常天气非劣化。后续如需寒潮专属机制，应在WP16结果审阅后另立阶段，不临时改变本工作包。
+
+## D. 不变项
+
+V3.1、L720/H96、15min、Oracle-weather、Train-only统计、Seed42/3407、LD-1/WD-1/PV-1模型设计和Final Test SEALED保持不变。
