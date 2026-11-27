@@ -159,3 +159,7 @@ WP15-B V1.2当前授权覆盖资产登记276项：50 formal_run、196 real_figur
 
 ## 2026-11-27 · 资产授权和最小产物政策
 状态：STANDING_ASSET_UPLOAD_AND_CHATGPT_REVIEW_AUTHORIZED / MINIMAL_CORE_OUTPUT_REQUIRED / WP15B_V1.2.1_READY_NOT_EXECUTED。所有用户拥有的RAFT项目科研资产均可提交私人GitHub并供ChatGPT审阅，无逐文件审批。必要核心文件全部提交；重复/临时文件最小化并在远端核验后清理。科学边界不变：Cold-Val白名单只读、无新Fit/推理/预测、Final Test SEALED。
+
+## 2026-11-27 · WP15B Cold-Val定量诊断V1.2.1
+
+输入e818c268354ec5d71f2736f40a4bb24afc1ed9ac。276项源哈希通过；10份原始NPZ、30份必要权重归档。14,400行逐点表、21,360行指标长表与五张组合图完成。E0 / NO_ENHANCEMENT继续有效。报告与审阅索引位于 10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1。Wind/Load pooled与逐日指标及Ramp差异已量化。未新增Fit、推理或预测，Final Test SEALED。远端验收见本批AUDIT_RECEIPT。

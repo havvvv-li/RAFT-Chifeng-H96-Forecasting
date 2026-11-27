@@ -57,3 +57,7 @@ WP15-B V1.2正式运行与结果归档已由Codex只读审计：10/10 Fit PASS�
 
 ## 2026-11-27 · WP15-B V1.2.1执行方式
 当前执行补充`06_workpackages/wp15b_v12/WP15B_COLDVAL_QUANT_DIAGNOSTIC_V1.2/ARCHIVE_EXECUTION_ADDENDUM_V1.2.1.md`。研究者已常设授权所有用户拥有的项目资产提交GitHub并供ChatGPT审阅；无需逐文件审批。任务目标为最小完整核心证据包，全部核心资产提交并远端SHA核验，临时/重复/可重建文件安全清理。当前尚未执行Cold-Val诊断；不训练/拟合/推理/预测，Final Test SEALED。
+
+## 2026-11-27 · WP15B Cold-Val定量诊断V1.2.1
+
+输入e818c268354ec5d71f2736f40a4bb24afc1ed9ac。276项源哈希通过；10份原始NPZ、30份必要权重归档。14,400行逐点表、21,360行指标长表与五张组合图完成。E0 / NO_ENHANCEMENT继续有效。报告与审阅索引位于 10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1。Wind/Load pooled与逐日指标及Ramp差异已量化。未新增Fit、推理或预测，Final Test SEALED。远端验收见本批AUDIT_RECEIPT。

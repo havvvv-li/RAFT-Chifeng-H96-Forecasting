@@ -207,3 +207,7 @@ RAFT采用PRDFA通用标准V2.1（源Commit `3a7fa6db7811378d69f224205b1a863560e
 
 ## 2026-11-27 · 常设资产授权与WP15-B V1.2.1
 研究者已对RAFT私人仓库中全部用户拥有的项目科研资产授予GitHub提交及ChatGPT审阅常设授权，无需逐文件审批。当前资产登记是审计清单而非权限门禁。采用本地政策V1.2和WP15-B执行补充V1.2.1。Codex只生成最小完整证据包，必要核心文件全部提交，远端SHA核验后清理重复/临时/可重建文件。Final Test仍SEALED；不新增Fit/推理/预测。
+
+## 2026-11-27 · WP15B Cold-Val定量诊断V1.2.1
+
+输入e818c268354ec5d71f2736f40a4bb24afc1ed9ac。276项源哈希通过；10份原始NPZ、30份必要权重归档。14,400行逐点表、21,360行指标长表与五张组合图完成。E0 / NO_ENHANCEMENT继续有效。报告与审阅索引位于 10_experiments/WP15-B/V1.2/SPLIT_V3.1/2026-11-26_FORMAL/COLDVAL_QUANT_V1.2.1。Wind/Load pooled与逐日指标及Ramp差异已量化。未新增Fit、推理或预测，Final Test SEALED。远端验收见本批AUDIT_RECEIPT。

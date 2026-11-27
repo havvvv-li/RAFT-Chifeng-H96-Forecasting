@@ -1,0 +1,541 @@
+fit_id,member,shape,dtype,fortran_order,compressed_bytes,npy_bytes,content_read
+WP15B-V12-E0-S42,V/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7358,8192,False
+WP15B-V12-E0-S42,V/Val/raw.npy,"(7, 96, 3)",float64,False,15321,16256,False
+WP15B-V12-E0-S42,V/Val/nonnegative.npy,"(7, 96, 3)",float64,False,13281,16256,False
+WP15B-V12-E0-S42,V/Val/night_projected.npy,"(7, 96, 3)",float64,False,12490,16256,False
+WP15B-V12-E0-S42,V/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E0-S42,V/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E0-S42,V/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E0-S42,V/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E0-S42,V/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E0-S42,V/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5290,5888,False
+WP15B-V12-E0-S42,V/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10954,11648,False
+WP15B-V12-E0-S42,V/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9639,11648,False
+WP15B-V12-E0-S42,V/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8938,11648,False
+WP15B-V12-E0-S42,V/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,False
+WP15B-V12-E0-S42,V/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,False
+WP15B-V12-E0-S42,V/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,False
+WP15B-V12-E0-S42,V/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,False
+WP15B-V12-E0-S42,V/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E0-S42,V/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2192,2432,False
+WP15B-V12-E0-S42,V/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4477,4736,False
+WP15B-V12-E0-S42,V/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3749,4736,False
+WP15B-V12-E0-S42,V/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3660,4736,False
+WP15B-V12-E0-S42,V/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E0-S42,V/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E0-S42,V/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E0-S42,V/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E0-S42,V/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E0-S42,C/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7339,8192,False
+WP15B-V12-E0-S42,C/Val/raw.npy,"(7, 96, 3)",float64,False,15293,16256,False
+WP15B-V12-E0-S42,C/Val/nonnegative.npy,"(7, 96, 3)",float64,False,13266,16256,False
+WP15B-V12-E0-S42,C/Val/night_projected.npy,"(7, 96, 3)",float64,False,12398,16256,False
+WP15B-V12-E0-S42,C/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E0-S42,C/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E0-S42,C/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E0-S42,C/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E0-S42,C/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E0-S42,C/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5293,5888,False
+WP15B-V12-E0-S42,C/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10965,11648,True
+WP15B-V12-E0-S42,C/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9412,11648,False
+WP15B-V12-E0-S42,C/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8904,11648,False
+WP15B-V12-E0-S42,C/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,True
+WP15B-V12-E0-S42,C/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,True
+WP15B-V12-E0-S42,C/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,True
+WP15B-V12-E0-S42,C/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,True
+WP15B-V12-E0-S42,C/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E0-S42,C/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2174,2432,False
+WP15B-V12-E0-S42,C/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4444,4736,False
+WP15B-V12-E0-S42,C/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3962,4736,False
+WP15B-V12-E0-S42,C/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3602,4736,False
+WP15B-V12-E0-S42,C/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E0-S42,C/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E0-S42,C/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E0-S42,C/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E0-S42,C/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E0-S3407,V/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7365,8192,False
+WP15B-V12-E0-S3407,V/Val/raw.npy,"(7, 96, 3)",float64,False,15340,16256,False
+WP15B-V12-E0-S3407,V/Val/nonnegative.npy,"(7, 96, 3)",float64,False,13237,16256,False
+WP15B-V12-E0-S3407,V/Val/night_projected.npy,"(7, 96, 3)",float64,False,12520,16256,False
+WP15B-V12-E0-S3407,V/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E0-S3407,V/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E0-S3407,V/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E0-S3407,V/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E0-S3407,V/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E0-S3407,V/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5289,5888,False
+WP15B-V12-E0-S3407,V/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10978,11648,False
+WP15B-V12-E0-S3407,V/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9363,11648,False
+WP15B-V12-E0-S3407,V/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8952,11648,False
+WP15B-V12-E0-S3407,V/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,False
+WP15B-V12-E0-S3407,V/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,False
+WP15B-V12-E0-S3407,V/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,False
+WP15B-V12-E0-S3407,V/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,False
+WP15B-V12-E0-S3407,V/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E0-S3407,V/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2200,2432,False
+WP15B-V12-E0-S3407,V/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4462,4736,False
+WP15B-V12-E0-S3407,V/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3980,4736,False
+WP15B-V12-E0-S3407,V/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3674,4736,False
+WP15B-V12-E0-S3407,V/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E0-S3407,V/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E0-S3407,V/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E0-S3407,V/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E0-S3407,V/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E0-S3407,C/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7375,8192,False
+WP15B-V12-E0-S3407,C/Val/raw.npy,"(7, 96, 3)",float64,False,15347,16256,False
+WP15B-V12-E0-S3407,C/Val/nonnegative.npy,"(7, 96, 3)",float64,False,12868,16256,False
+WP15B-V12-E0-S3407,C/Val/night_projected.npy,"(7, 96, 3)",float64,False,12482,16256,False
+WP15B-V12-E0-S3407,C/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E0-S3407,C/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E0-S3407,C/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E0-S3407,C/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E0-S3407,C/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E0-S3407,C/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5288,5888,False
+WP15B-V12-E0-S3407,C/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10986,11648,True
+WP15B-V12-E0-S3407,C/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9121,11648,False
+WP15B-V12-E0-S3407,C/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8921,11648,False
+WP15B-V12-E0-S3407,C/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,True
+WP15B-V12-E0-S3407,C/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,True
+WP15B-V12-E0-S3407,C/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,True
+WP15B-V12-E0-S3407,C/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,True
+WP15B-V12-E0-S3407,C/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E0-S3407,C/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2209,2432,False
+WP15B-V12-E0-S3407,C/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4468,4736,False
+WP15B-V12-E0-S3407,C/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3847,4736,False
+WP15B-V12-E0-S3407,C/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3665,4736,False
+WP15B-V12-E0-S3407,C/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E0-S3407,C/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E0-S3407,C/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E0-S3407,C/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E0-S3407,C/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E1-S42,V/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7367,8192,False
+WP15B-V12-E1-S42,V/Val/raw.npy,"(7, 96, 3)",float64,False,15363,16256,False
+WP15B-V12-E1-S42,V/Val/nonnegative.npy,"(7, 96, 3)",float64,False,12559,16256,False
+WP15B-V12-E1-S42,V/Val/night_projected.npy,"(7, 96, 3)",float64,False,12354,16256,False
+WP15B-V12-E1-S42,V/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E1-S42,V/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E1-S42,V/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E1-S42,V/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E1-S42,V/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E1-S42,V/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5298,5888,False
+WP15B-V12-E1-S42,V/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10994,11648,False
+WP15B-V12-E1-S42,V/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9080,11648,False
+WP15B-V12-E1-S42,V/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8878,11648,False
+WP15B-V12-E1-S42,V/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,False
+WP15B-V12-E1-S42,V/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,False
+WP15B-V12-E1-S42,V/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,False
+WP15B-V12-E1-S42,V/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,False
+WP15B-V12-E1-S42,V/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E1-S42,V/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2193,2432,False
+WP15B-V12-E1-S42,V/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4489,4736,False
+WP15B-V12-E1-S42,V/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3582,4736,False
+WP15B-V12-E1-S42,V/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3582,4736,False
+WP15B-V12-E1-S42,V/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E1-S42,V/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E1-S42,V/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E1-S42,V/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E1-S42,V/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E1-S42,C/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7359,8192,False
+WP15B-V12-E1-S42,C/Val/raw.npy,"(7, 96, 3)",float64,False,15368,16256,False
+WP15B-V12-E1-S42,C/Val/nonnegative.npy,"(7, 96, 3)",float64,False,12627,16256,False
+WP15B-V12-E1-S42,C/Val/night_projected.npy,"(7, 96, 3)",float64,False,12350,16256,False
+WP15B-V12-E1-S42,C/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E1-S42,C/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E1-S42,C/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E1-S42,C/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E1-S42,C/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E1-S42,C/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5295,5888,False
+WP15B-V12-E1-S42,C/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10997,11648,True
+WP15B-V12-E1-S42,C/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9151,11648,False
+WP15B-V12-E1-S42,C/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8875,11648,False
+WP15B-V12-E1-S42,C/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,True
+WP15B-V12-E1-S42,C/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,True
+WP15B-V12-E1-S42,C/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,True
+WP15B-V12-E1-S42,C/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,True
+WP15B-V12-E1-S42,C/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E1-S42,C/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2188,2432,False
+WP15B-V12-E1-S42,C/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4484,4736,False
+WP15B-V12-E1-S42,C/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3572,4736,False
+WP15B-V12-E1-S42,C/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3572,4736,False
+WP15B-V12-E1-S42,C/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E1-S42,C/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E1-S42,C/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E1-S42,C/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E1-S42,C/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E1-S3407,V/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7383,8192,False
+WP15B-V12-E1-S3407,V/Val/raw.npy,"(7, 96, 3)",float64,False,15308,16256,False
+WP15B-V12-E1-S3407,V/Val/nonnegative.npy,"(7, 96, 3)",float64,False,13431,16256,False
+WP15B-V12-E1-S3407,V/Val/night_projected.npy,"(7, 96, 3)",float64,False,12530,16256,False
+WP15B-V12-E1-S3407,V/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E1-S3407,V/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E1-S3407,V/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E1-S3407,V/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E1-S3407,V/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E1-S3407,V/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5291,5888,False
+WP15B-V12-E1-S3407,V/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10964,11648,False
+WP15B-V12-E1-S3407,V/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9652,11648,False
+WP15B-V12-E1-S3407,V/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8996,11648,False
+WP15B-V12-E1-S3407,V/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,False
+WP15B-V12-E1-S3407,V/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,False
+WP15B-V12-E1-S3407,V/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,False
+WP15B-V12-E1-S3407,V/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,False
+WP15B-V12-E1-S3407,V/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E1-S3407,V/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2214,2432,False
+WP15B-V12-E1-S3407,V/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4457,4736,False
+WP15B-V12-E1-S3407,V/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3893,4736,False
+WP15B-V12-E1-S3407,V/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3646,4736,False
+WP15B-V12-E1-S3407,V/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E1-S3407,V/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E1-S3407,V/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E1-S3407,V/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E1-S3407,V/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E1-S3407,C/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7380,8192,False
+WP15B-V12-E1-S3407,C/Val/raw.npy,"(7, 96, 3)",float64,False,15300,16256,False
+WP15B-V12-E1-S3407,C/Val/nonnegative.npy,"(7, 96, 3)",float64,False,14193,16256,False
+WP15B-V12-E1-S3407,C/Val/night_projected.npy,"(7, 96, 3)",float64,False,12545,16256,False
+WP15B-V12-E1-S3407,C/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E1-S3407,C/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E1-S3407,C/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E1-S3407,C/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E1-S3407,C/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E1-S3407,C/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5296,5888,False
+WP15B-V12-E1-S3407,C/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10943,11648,True
+WP15B-V12-E1-S3407,C/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,10337,11648,False
+WP15B-V12-E1-S3407,C/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8991,11648,False
+WP15B-V12-E1-S3407,C/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,True
+WP15B-V12-E1-S3407,C/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,True
+WP15B-V12-E1-S3407,C/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,True
+WP15B-V12-E1-S3407,C/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,True
+WP15B-V12-E1-S3407,C/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E1-S3407,C/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2204,2432,False
+WP15B-V12-E1-S3407,C/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4463,4736,False
+WP15B-V12-E1-S3407,C/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3964,4736,False
+WP15B-V12-E1-S3407,C/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3659,4736,False
+WP15B-V12-E1-S3407,C/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E1-S3407,C/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E1-S3407,C/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E1-S3407,C/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E1-S3407,C/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E2-S42,V/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7304,8192,False
+WP15B-V12-E2-S42,V/Val/raw.npy,"(7, 96, 3)",float64,False,15320,16256,False
+WP15B-V12-E2-S42,V/Val/nonnegative.npy,"(7, 96, 3)",float64,False,12575,16256,False
+WP15B-V12-E2-S42,V/Val/night_projected.npy,"(7, 96, 3)",float64,False,12309,16256,False
+WP15B-V12-E2-S42,V/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E2-S42,V/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E2-S42,V/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E2-S42,V/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E2-S42,V/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E2-S42,V/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5267,5888,False
+WP15B-V12-E2-S42,V/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10969,11648,False
+WP15B-V12-E2-S42,V/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9021,11648,False
+WP15B-V12-E2-S42,V/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8822,11648,False
+WP15B-V12-E2-S42,V/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,False
+WP15B-V12-E2-S42,V/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,False
+WP15B-V12-E2-S42,V/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,False
+WP15B-V12-E2-S42,V/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,False
+WP15B-V12-E2-S42,V/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E2-S42,V/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2170,2432,False
+WP15B-V12-E2-S42,V/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4465,4736,False
+WP15B-V12-E2-S42,V/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3658,4736,False
+WP15B-V12-E2-S42,V/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3584,4736,False
+WP15B-V12-E2-S42,V/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E2-S42,V/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E2-S42,V/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E2-S42,V/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E2-S42,V/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E2-S42,C/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7304,8192,False
+WP15B-V12-E2-S42,C/Val/raw.npy,"(7, 96, 3)",float64,False,15320,16256,False
+WP15B-V12-E2-S42,C/Val/nonnegative.npy,"(7, 96, 3)",float64,False,12575,16256,False
+WP15B-V12-E2-S42,C/Val/night_projected.npy,"(7, 96, 3)",float64,False,12309,16256,False
+WP15B-V12-E2-S42,C/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E2-S42,C/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E2-S42,C/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E2-S42,C/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E2-S42,C/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E2-S42,C/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5267,5888,False
+WP15B-V12-E2-S42,C/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10969,11648,True
+WP15B-V12-E2-S42,C/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9021,11648,False
+WP15B-V12-E2-S42,C/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8822,11648,False
+WP15B-V12-E2-S42,C/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,True
+WP15B-V12-E2-S42,C/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,True
+WP15B-V12-E2-S42,C/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,True
+WP15B-V12-E2-S42,C/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,True
+WP15B-V12-E2-S42,C/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E2-S42,C/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2170,2432,False
+WP15B-V12-E2-S42,C/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4465,4736,False
+WP15B-V12-E2-S42,C/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3658,4736,False
+WP15B-V12-E2-S42,C/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3584,4736,False
+WP15B-V12-E2-S42,C/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E2-S42,C/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E2-S42,C/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E2-S42,C/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E2-S42,C/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E2-S3407,V/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7340,8192,False
+WP15B-V12-E2-S3407,V/Val/raw.npy,"(7, 96, 3)",float64,False,15327,16256,False
+WP15B-V12-E2-S3407,V/Val/nonnegative.npy,"(7, 96, 3)",float64,False,13415,16256,False
+WP15B-V12-E2-S3407,V/Val/night_projected.npy,"(7, 96, 3)",float64,False,12423,16256,False
+WP15B-V12-E2-S3407,V/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E2-S3407,V/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E2-S3407,V/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E2-S3407,V/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E2-S3407,V/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E2-S3407,V/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5285,5888,False
+WP15B-V12-E2-S3407,V/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10999,11648,False
+WP15B-V12-E2-S3407,V/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9322,11648,False
+WP15B-V12-E2-S3407,V/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8920,11648,False
+WP15B-V12-E2-S3407,V/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,False
+WP15B-V12-E2-S3407,V/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,False
+WP15B-V12-E2-S3407,V/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,False
+WP15B-V12-E2-S3407,V/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,False
+WP15B-V12-E2-S3407,V/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E2-S3407,V/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2184,2432,False
+WP15B-V12-E2-S3407,V/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4440,4736,False
+WP15B-V12-E2-S3407,V/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,4206,4736,False
+WP15B-V12-E2-S3407,V/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3628,4736,False
+WP15B-V12-E2-S3407,V/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E2-S3407,V/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E2-S3407,V/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E2-S3407,V/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E2-S3407,V/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E2-S3407,C/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7340,8192,False
+WP15B-V12-E2-S3407,C/Val/raw.npy,"(7, 96, 3)",float64,False,15327,16256,False
+WP15B-V12-E2-S3407,C/Val/nonnegative.npy,"(7, 96, 3)",float64,False,13415,16256,False
+WP15B-V12-E2-S3407,C/Val/night_projected.npy,"(7, 96, 3)",float64,False,12423,16256,False
+WP15B-V12-E2-S3407,C/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E2-S3407,C/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E2-S3407,C/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E2-S3407,C/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E2-S3407,C/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E2-S3407,C/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5285,5888,False
+WP15B-V12-E2-S3407,C/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10999,11648,True
+WP15B-V12-E2-S3407,C/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9322,11648,False
+WP15B-V12-E2-S3407,C/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8920,11648,False
+WP15B-V12-E2-S3407,C/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,True
+WP15B-V12-E2-S3407,C/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,True
+WP15B-V12-E2-S3407,C/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,True
+WP15B-V12-E2-S3407,C/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,True
+WP15B-V12-E2-S3407,C/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E2-S3407,C/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2184,2432,False
+WP15B-V12-E2-S3407,C/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4440,4736,False
+WP15B-V12-E2-S3407,C/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,4206,4736,False
+WP15B-V12-E2-S3407,C/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3628,4736,False
+WP15B-V12-E2-S3407,C/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E2-S3407,C/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E2-S3407,C/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E2-S3407,C/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E2-S3407,C/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E3-S42,V/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7365,8192,False
+WP15B-V12-E3-S42,V/Val/raw.npy,"(7, 96, 3)",float64,False,15337,16256,False
+WP15B-V12-E3-S42,V/Val/nonnegative.npy,"(7, 96, 3)",float64,False,13285,16256,False
+WP15B-V12-E3-S42,V/Val/night_projected.npy,"(7, 96, 3)",float64,False,12522,16256,False
+WP15B-V12-E3-S42,V/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E3-S42,V/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E3-S42,V/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E3-S42,V/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E3-S42,V/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E3-S42,V/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5297,5888,False
+WP15B-V12-E3-S42,V/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10964,11648,False
+WP15B-V12-E3-S42,V/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9644,11648,False
+WP15B-V12-E3-S42,V/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8964,11648,False
+WP15B-V12-E3-S42,V/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,False
+WP15B-V12-E3-S42,V/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,False
+WP15B-V12-E3-S42,V/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,False
+WP15B-V12-E3-S42,V/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,False
+WP15B-V12-E3-S42,V/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E3-S42,V/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2187,2432,False
+WP15B-V12-E3-S42,V/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4485,4736,False
+WP15B-V12-E3-S42,V/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3741,4736,False
+WP15B-V12-E3-S42,V/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3667,4736,False
+WP15B-V12-E3-S42,V/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E3-S42,V/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E3-S42,V/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E3-S42,V/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E3-S42,V/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E3-S42,C/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7340,8192,False
+WP15B-V12-E3-S42,C/Val/raw.npy,"(7, 96, 3)",float64,False,15297,16256,False
+WP15B-V12-E3-S42,C/Val/nonnegative.npy,"(7, 96, 3)",float64,False,13239,16256,False
+WP15B-V12-E3-S42,C/Val/night_projected.npy,"(7, 96, 3)",float64,False,12396,16256,False
+WP15B-V12-E3-S42,C/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E3-S42,C/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E3-S42,C/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E3-S42,C/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E3-S42,C/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E3-S42,C/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5296,5888,False
+WP15B-V12-E3-S42,C/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10962,11648,True
+WP15B-V12-E3-S42,C/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9385,11648,False
+WP15B-V12-E3-S42,C/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8897,11648,False
+WP15B-V12-E3-S42,C/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,True
+WP15B-V12-E3-S42,C/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,True
+WP15B-V12-E3-S42,C/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,True
+WP15B-V12-E3-S42,C/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,True
+WP15B-V12-E3-S42,C/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E3-S42,C/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2169,2432,False
+WP15B-V12-E3-S42,C/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4453,4736,False
+WP15B-V12-E3-S42,C/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3961,4736,False
+WP15B-V12-E3-S42,C/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3605,4736,False
+WP15B-V12-E3-S42,C/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E3-S42,C/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E3-S42,C/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E3-S42,C/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E3-S42,C/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E3-S3407,V/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7372,8192,False
+WP15B-V12-E3-S3407,V/Val/raw.npy,"(7, 96, 3)",float64,False,15331,16256,False
+WP15B-V12-E3-S3407,V/Val/nonnegative.npy,"(7, 96, 3)",float64,False,12887,16256,False
+WP15B-V12-E3-S3407,V/Val/night_projected.npy,"(7, 96, 3)",float64,False,12484,16256,False
+WP15B-V12-E3-S3407,V/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E3-S3407,V/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E3-S3407,V/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E3-S3407,V/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E3-S3407,V/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E3-S3407,V/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5286,5888,False
+WP15B-V12-E3-S3407,V/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10977,11648,False
+WP15B-V12-E3-S3407,V/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9132,11648,False
+WP15B-V12-E3-S3407,V/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8920,11648,False
+WP15B-V12-E3-S3407,V/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,False
+WP15B-V12-E3-S3407,V/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,False
+WP15B-V12-E3-S3407,V/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,False
+WP15B-V12-E3-S3407,V/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,False
+WP15B-V12-E3-S3407,V/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E3-S3407,V/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2207,2432,False
+WP15B-V12-E3-S3407,V/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4474,4736,False
+WP15B-V12-E3-S3407,V/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3860,4736,False
+WP15B-V12-E3-S3407,V/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3667,4736,False
+WP15B-V12-E3-S3407,V/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E3-S3407,V/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E3-S3407,V/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E3-S3407,V/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E3-S3407,V/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E3-S3407,C/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7372,8192,False
+WP15B-V12-E3-S3407,C/Val/raw.npy,"(7, 96, 3)",float64,False,15331,16256,False
+WP15B-V12-E3-S3407,C/Val/nonnegative.npy,"(7, 96, 3)",float64,False,12887,16256,False
+WP15B-V12-E3-S3407,C/Val/night_projected.npy,"(7, 96, 3)",float64,False,12484,16256,False
+WP15B-V12-E3-S3407,C/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E3-S3407,C/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E3-S3407,C/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E3-S3407,C/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E3-S3407,C/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E3-S3407,C/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5286,5888,False
+WP15B-V12-E3-S3407,C/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10977,11648,True
+WP15B-V12-E3-S3407,C/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9132,11648,False
+WP15B-V12-E3-S3407,C/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8920,11648,False
+WP15B-V12-E3-S3407,C/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,True
+WP15B-V12-E3-S3407,C/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,True
+WP15B-V12-E3-S3407,C/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,True
+WP15B-V12-E3-S3407,C/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,True
+WP15B-V12-E3-S3407,C/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E3-S3407,C/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2207,2432,False
+WP15B-V12-E3-S3407,C/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4474,4736,False
+WP15B-V12-E3-S3407,C/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3860,4736,False
+WP15B-V12-E3-S3407,C/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3667,4736,False
+WP15B-V12-E3-S3407,C/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E3-S3407,C/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E3-S3407,C/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E3-S3407,C/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E3-S3407,C/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E4-S42,V/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7355,8192,False
+WP15B-V12-E4-S42,V/Val/raw.npy,"(7, 96, 3)",float64,False,15340,16256,False
+WP15B-V12-E4-S42,V/Val/nonnegative.npy,"(7, 96, 3)",float64,False,13309,16256,False
+WP15B-V12-E4-S42,V/Val/night_projected.npy,"(7, 96, 3)",float64,False,12515,16256,False
+WP15B-V12-E4-S42,V/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E4-S42,V/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E4-S42,V/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E4-S42,V/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E4-S42,V/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E4-S42,V/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5299,5888,False
+WP15B-V12-E4-S42,V/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10970,11648,False
+WP15B-V12-E4-S42,V/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9652,11648,False
+WP15B-V12-E4-S42,V/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8951,11648,False
+WP15B-V12-E4-S42,V/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,False
+WP15B-V12-E4-S42,V/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,False
+WP15B-V12-E4-S42,V/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,False
+WP15B-V12-E4-S42,V/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,False
+WP15B-V12-E4-S42,V/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E4-S42,V/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2182,2432,False
+WP15B-V12-E4-S42,V/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4479,4736,False
+WP15B-V12-E4-S42,V/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3757,4736,False
+WP15B-V12-E4-S42,V/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3668,4736,False
+WP15B-V12-E4-S42,V/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E4-S42,V/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E4-S42,V/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E4-S42,V/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E4-S42,V/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E4-S42,C/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7326,8192,False
+WP15B-V12-E4-S42,C/Val/raw.npy,"(7, 96, 3)",float64,False,15287,16256,False
+WP15B-V12-E4-S42,C/Val/nonnegative.npy,"(7, 96, 3)",float64,False,13290,16256,False
+WP15B-V12-E4-S42,C/Val/night_projected.npy,"(7, 96, 3)",float64,False,12388,16256,False
+WP15B-V12-E4-S42,C/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E4-S42,C/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E4-S42,C/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E4-S42,C/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E4-S42,C/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E4-S42,C/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5287,5888,False
+WP15B-V12-E4-S42,C/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10949,11648,True
+WP15B-V12-E4-S42,C/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9422,11648,False
+WP15B-V12-E4-S42,C/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8886,11648,False
+WP15B-V12-E4-S42,C/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,True
+WP15B-V12-E4-S42,C/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,True
+WP15B-V12-E4-S42,C/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,True
+WP15B-V12-E4-S42,C/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,True
+WP15B-V12-E4-S42,C/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E4-S42,C/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2170,2432,False
+WP15B-V12-E4-S42,C/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4450,4736,False
+WP15B-V12-E4-S42,C/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3976,4736,False
+WP15B-V12-E4-S42,C/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3611,4736,False
+WP15B-V12-E4-S42,C/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E4-S42,C/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E4-S42,C/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E4-S42,C/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E4-S42,C/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E4-S3407,V/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7365,8192,False
+WP15B-V12-E4-S3407,V/Val/raw.npy,"(7, 96, 3)",float64,False,15338,16256,False
+WP15B-V12-E4-S3407,V/Val/nonnegative.npy,"(7, 96, 3)",float64,False,13240,16256,False
+WP15B-V12-E4-S3407,V/Val/night_projected.npy,"(7, 96, 3)",float64,False,12518,16256,False
+WP15B-V12-E4-S3407,V/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E4-S3407,V/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E4-S3407,V/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E4-S3407,V/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E4-S3407,V/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E4-S3407,V/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5290,5888,False
+WP15B-V12-E4-S3407,V/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10986,11648,False
+WP15B-V12-E4-S3407,V/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9375,11648,False
+WP15B-V12-E4-S3407,V/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8950,11648,False
+WP15B-V12-E4-S3407,V/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,False
+WP15B-V12-E4-S3407,V/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,False
+WP15B-V12-E4-S3407,V/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,False
+WP15B-V12-E4-S3407,V/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,False
+WP15B-V12-E4-S3407,V/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E4-S3407,V/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2197,2432,False
+WP15B-V12-E4-S3407,V/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4457,4736,False
+WP15B-V12-E4-S3407,V/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3978,4736,False
+WP15B-V12-E4-S3407,V/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3679,4736,False
+WP15B-V12-E4-S3407,V/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E4-S3407,V/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E4-S3407,V/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E4-S3407,V/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E4-S3407,V/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E4-S3407,C/Val/normalized_raw.npy,"(7, 96, 3)",float32,False,7374,8192,False
+WP15B-V12-E4-S3407,C/Val/raw.npy,"(7, 96, 3)",float64,False,15342,16256,False
+WP15B-V12-E4-S3407,C/Val/nonnegative.npy,"(7, 96, 3)",float64,False,12870,16256,False
+WP15B-V12-E4-S3407,C/Val/night_projected.npy,"(7, 96, 3)",float64,False,12483,16256,False
+WP15B-V12-E4-S3407,C/Val/truth.npy,"(7, 96, 3)",float64,False,9634,16256,False
+WP15B-V12-E4-S3407,C/Val/day.npy,"(7, 96)",bool,False,90,800,False
+WP15B-V12-E4-S3407,C/Val/night.npy,"(7, 96)",bool,False,91,800,False
+WP15B-V12-E4-S3407,C/Val/dates.npy,"(7,)",<U28,False,112,912,False
+WP15B-V12-E4-S3407,C/Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E4-S3407,C/Cold-Val/normalized_raw.npy,"(5, 96, 3)",float32,False,5290,5888,False
+WP15B-V12-E4-S3407,C/Cold-Val/raw.npy,"(5, 96, 3)",float64,False,10987,11648,True
+WP15B-V12-E4-S3407,C/Cold-Val/nonnegative.npy,"(5, 96, 3)",float64,False,9132,11648,False
+WP15B-V12-E4-S3407,C/Cold-Val/night_projected.npy,"(5, 96, 3)",float64,False,8931,11648,False
+WP15B-V12-E4-S3407,C/Cold-Val/truth.npy,"(5, 96, 3)",float64,False,7071,11648,True
+WP15B-V12-E4-S3407,C/Cold-Val/day.npy,"(5, 96)",bool,False,87,608,True
+WP15B-V12-E4-S3407,C/Cold-Val/night.npy,"(5, 96)",bool,False,88,608,True
+WP15B-V12-E4-S3407,C/Cold-Val/dates.npy,"(5,)",<U28,False,105,688,True
+WP15B-V12-E4-S3407,C/Cold-Val/train_sd.npy,"(3,)",float64,False,94,152,False
+WP15B-V12-E4-S3407,C/Val-Aux/normalized_raw.npy,"(2, 96, 3)",float32,False,2209,2432,False
+WP15B-V12-E4-S3407,C/Val-Aux/raw.npy,"(2, 96, 3)",float64,False,4462,4736,False
+WP15B-V12-E4-S3407,C/Val-Aux/nonnegative.npy,"(2, 96, 3)",float64,False,3843,4736,False
+WP15B-V12-E4-S3407,C/Val-Aux/night_projected.npy,"(2, 96, 3)",float64,False,3664,4736,False
+WP15B-V12-E4-S3407,C/Val-Aux/truth.npy,"(2, 96, 3)",float64,False,3123,4736,False
+WP15B-V12-E4-S3407,C/Val-Aux/day.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E4-S3407,C/Val-Aux/night.npy,"(2, 96)",bool,False,82,320,False
+WP15B-V12-E4-S3407,C/Val-Aux/dates.npy,"(2,)",<U28,False,94,352,False
+WP15B-V12-E4-S3407,C/Val-Aux/train_sd.npy,"(3,)",float64,False,94,152,False

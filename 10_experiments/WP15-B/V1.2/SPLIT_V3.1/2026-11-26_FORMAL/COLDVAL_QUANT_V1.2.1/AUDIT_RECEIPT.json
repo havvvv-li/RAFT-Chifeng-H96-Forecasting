@@ -1,0 +1,47 @@
+{
+  "task_id": "WP15B-COLDVAL-QUANT-DIAGNOSTIC-20261127-V1.2.1",
+  "input_commit": "e818c268354ec5d71f2736f40a4bb24afc1ed9ac",
+  "synthetic_tests": {
+    "status": "PASS",
+    "checks": [
+      "bias_decomposition",
+      "zero_variance_NA",
+      "correlation",
+      "no_midnight_ramps",
+      "ramp_identity",
+      "amplitude",
+      "first_index_ties"
+    ],
+    "tolerance": "rtol=1e-10, atol=1e-10; ratio denominator epsilon=1e-12"
+  },
+  "npz_count": 10,
+  "checkpoint_count": 30,
+  "artifact_audit_count": 276,
+  "pdf_verified": 196,
+  "figure_records": 198,
+  "missing_branch_trajectories": 2,
+  "pointwise_rows": 14400,
+  "metric_rows": 21360,
+  "decoded_members": [
+    "C/Cold-Val/dates",
+    "C/Cold-Val/day",
+    "C/Cold-Val/night",
+    "C/Cold-Val/truth",
+    "C/Cold-Val/raw"
+  ],
+  "other_member_access": "NPY header metadata only",
+  "new_fit": 0,
+  "inference": 0,
+  "new_prediction": 0,
+  "final_test_access": 0,
+  "final_test": "SEALED",
+  "cleanup": "No task temporary files retained. Original 196 PDF and 10 SVG preserved; no unique originals deleted.",
+  "source_integrity": "All 276 source hashes verified before analysis or copying",
+  "regression_tests": {
+    "status": "PASS",
+    "tests_run": 10,
+    "seconds": 119.989,
+    "command": "python -B 09_tests/wp15b_v12_diagnostics/test_diagnostics.py"
+  },
+  "post_analysis_source_hashes_verified": 276
+}
