@@ -271,3 +271,8 @@ WP16 START_HERE/CODEX_TASK/PROTOCOL/CODEX_EXECUTION_ADDENDUM均已增加人工�
 最新审阅输入HEAD：`c34c64eca7ca1884cf39afa7c8c13c6d15eb7b5c`。当前不可正式Fit：LD/WD/PV科学定义未冻结，新增网络未实现；公共B0测试不等于模块验收。状态维持`ENGINEERING PARTIALLY COMPLETE / FIT_BLOCKED_PROTOCOL_GAP / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO`。审阅报告：`11_reviews/2026-11-27_CHATGPT_WP16_ENGINEERING_READINESS_REVIEW_AND_FREEZE_PROPOSAL.md`；逐轮日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-ENGINEERING-READINESS-REVIEW-20261127.md`。
 
 安全status命令只输出静态状态，不检查实时进程；formal/resume当前被拒绝。WP15-B 10 Fit约5:23:04，单Fit约30–35分钟；WP16六Fit若同速约3:00–3:27，模块开销未知，暂预留4–5小时并要求完成模块后做100–200步合成benchmark。第6节协议候选仍为PROPOSAL ONLY / NOT FROZEN，不能由Codex自行冻结。下一步先由研究者确认/修改协议候选，再让Codex清理文档冲突并实现模块。Final Test SEALED。
+
+
+## 2026-11-27 · WP16机制与极端低温研究主线再审阅
+研究者质疑轻量WP16仅为目标残差/特征拼接/损失修改，且寒潮侧重仅体现于验证。复核B0实际源码、WP15-B定量诊断及H05/H07：B0已具备扩张TCN、未来天气编码和目标专属decoder；新池化残差模板可能再次丢失时间位置，WD无专属相位建模，PV物理投影非低温特有；E2 Ramp MAE下降但幅值收缩加剧。旧WP15-A有62/68普通日Load幅值压缩，不能与V3.1直接配对，当前Cold-Val连续五日、Aux两日非独立普通域。当前WP15-B/WP16没有显式低温过程输入或加权，历史天气检索曾尝试但不是已证实低温专属机制。
+ChatGPT建议暂不冻结/运行上一轮V0.2六Fit，先将一般动态与低温过程条件化作为可辨识的研究轴，考虑保留H96时间轴的目标动态解码和共享C/R过程状态；E0/D/C/D+C仅为候选，未获批准，不修改冻结协议。既有预检/历史结果保留；当前ENGINEERING_PARTIALLY_COMPLETE / FIT_BLOCKED_PROTOCOL_GAP / HUMAN_RUN_REQUIRED，Fit=0（本轮），Final Test SEALED。详细审阅：`11_reviews/2026-11-27_CHATGPT_WP16_COLD_CENTRIC_MECHANISM_REASSESSMENT.md`；日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-COLD-CENTRIC-MECHANISM-REASSESSMENT-20261127.md`。

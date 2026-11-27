@@ -163,3 +163,8 @@ RAFT采用PRDFA V2.1，新增本地归档政策V1.1和WP15-B V1.2精选归档工
 ## 2026-11-27 · WP16工程准备独立审阅与协议冻结候选
 
 复核Codex输出HEAD c34c64e。确认当前为公共B0准备部分完成，三个新增模块实际网络/损失/模块级测试/资源预算/正式Runner未完成；Fit=0、真实更新=0、Val/Cold-Val推理=0、Test SEALED。确认status命令仅静态输出，formal/resume入口拒绝，旧协议文件仍残留自动Fit语句。新增独立审阅报告与逐轮日志，给出LD/WD/PV最小协议冻结候选，标记PROPOSAL ONLY，等待研究者确认，不改变正式协议。报告：`11_reviews/2026-11-27_CHATGPT_WP16_ENGINEERING_READINESS_REVIEW_AND_FREEZE_PROPOSAL.md`；日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-ENGINEERING-READINESS-REVIEW-20261127.md`。
+
+
+## 2026-11-27 · WP16机制与极端低温研究主线再审阅
+研究者质疑轻量WP16仅为目标残差/特征拼接/损失修改，且寒潮侧重仅体现于验证。复核B0实际源码、WP15-B定量诊断及H05/H07：B0已具备扩张TCN、未来天气编码和目标专属decoder；新池化残差模板可能再次丢失时间位置，WD无专属相位建模，PV物理投影非低温特有；E2 Ramp MAE下降但幅值收缩加剧。旧WP15-A有62/68普通日Load幅值压缩，不能与V3.1直接配对，当前Cold-Val连续五日、Aux两日非独立普通域。当前WP15-B/WP16没有显式低温过程输入或加权，历史天气检索曾尝试但不是已证实低温专属机制。
+ChatGPT建议暂不冻结/运行上一轮V0.2六Fit，先将一般动态与低温过程条件化作为可辨识的研究轴，考虑保留H96时间轴的目标动态解码和共享C/R过程状态；E0/D/C/D+C仅为候选，未获批准，不修改冻结协议。既有预检/历史结果保留；当前ENGINEERING_PARTIALLY_COMPLETE / FIT_BLOCKED_PROTOCOL_GAP / HUMAN_RUN_REQUIRED，Fit=0（本轮），Final Test SEALED。详细审阅：`11_reviews/2026-11-27_CHATGPT_WP16_COLD_CENTRIC_MECHANISM_REASSESSMENT.md`；日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-COLD-CENTRIC-MECHANISM-REASSESSMENT-20261127.md`。
