@@ -47,3 +47,22 @@ Cold-Val为2022-12-13至17五个连续日。七日Val为12-13至19，其中五�
 ## 5. 下一步
 
 Codex按更新后的工作包一次性完成三模块正式运行前工程准备，提交工程/协议门禁回执和用户手动运行命令。研究者审阅后自行启动正式Fit。Codex后续负责结果审计、绘图、归档和科研状态更新。
+
+
+## 6. 远端归档核验
+
+本轮状态更新与工作包修订已逐文件回读。完成上述归档后的main HEAD为`ffbef9ec40936a266d20c245c8c0189d5c1fd9f2`。关键提交：
+- 决策：`9a8737d40770380393a7aa76ca62f63f0ee44808`
+- 寒潮目标定位审阅：`dcd41f61878f42474e3403f5e966a5143adb681c`
+- WP16 START_HERE：`86a6495f395f917d7152caf5bfff16d9402a993d`
+- WP16 CODEX_TASK：`51c314a0267a818c1188813cf0ca0687fd38b387`
+- WP16 PROTOCOL：`c12ae5a2bf46ba32b8ed3b4641bde1237fe351f8`
+- WP16执行补充：`95898dcc1e52a62962f6794591449aac2f7d56dc`
+- 本轮日志初次提交：`d6e2f7b5390f8d60bf7d5b446d6ab56524f89047`
+- HANDOFF：`e2aaef47fa13b20142fec713ebbbf1ebd9ecd135`
+- RESEARCH_STATUS：`bffb577c8a26033db2d39e9283e946e0913adf1a`
+- PROJECT_BINDINGS：`73d48a3e08b1500f2dd25bd85ae52792d57594ff`
+- CURRENT_RUN_STATUS：`437f7aa245cb2ea76d1dce0611d681016f16c9ad`
+- CHANGELOG：`ffbef9ec40936a266d20c245c8c0189d5c1fd9f2`
+
+上述HEAD时点，WP16正式Fit/训练/正式推理/Val-Cold-Val评价均未启动，Final Test未访问并继续SEALED。
