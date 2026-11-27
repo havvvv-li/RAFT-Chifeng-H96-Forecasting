@@ -1,6 +1,25 @@
-# Codex单次执行任务｜WP16-TSM 三目标专属模块工程准备 + 正式Fit
 
-输入main Commit：`0de0a55bef41e9199a0fdd6862370790c2c41501`
+> **SUPERSEDING EXECUTION INSTRUCTION (2026-11-27): CODEX ENGINEERING PREPARATION ONLY — HUMAN RUN REQUIRED.** Do not launch any formal Fit, training, formal inference, Val/Cold-Val evaluation or checkpoint selection, even if all gates pass. The researcher personally runs the formal experiment. The original instructions below that say “directly execute 6 Fits” are superseded. See `05_decisions/2026-11-27_WP16_ENGINEERING_ONLY_HUMAN_RUN_CLARIFICATION.md` and `CODEX_EXECUTION_ADDENDUM_20261127.md`.
+
+## 当前任务范围（强制覆盖下文旧执行步骤）
+
+Codex完成三模块全部正式运行前准备：源码映射、独立实现、配置、单元/合成测试、Train-only统计与窗口合同审计、有限真实Train只读前向冒烟、资源与恢复测试、绘图脚本与合成图验收、运行注册表和正式启动/恢复脚本。
+
+**不允许**运行6个正式Fit、正式训练、真实Val/Cold-Val推理评价、Checkpoint选择或任何Test访问。真实Train前向仅允许小批次接口冒烟，不得保存正式预测、计算指标或执行Backward/Optimizer.step。
+
+最终必须交付：
+1. `ENGINEERING_READY / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO`或逐模块明确阻断状态；
+2. 一条正式PowerShell启动命令（仅写入回执，不执行）；
+3. dry-run/preflight命令；
+4. 中断恢复、状态查询和安全停止命令；
+5. 运行前冻结清单、预计资源/时间、输出结构、图件合同和完整审计回执。
+
+Codex完成后停止并等待研究者本人审阅及手动运行，不得以后台、Actions或其他方式自动触发正式入口。
+
+**研究定位：**全天气Train训练、寒潮Cold-Val优先选择的目标专属动态预测。不是寒潮专属模型；七日Val=五个Cold-Val日+两个Aux日，不是广泛正常天气验证。详见当前决策文件。
+# Codex单次执行任务｜WP16-TSM三目标专属模块工程准备（正式运行由研究者本人执行）
+
+输入main Commit：执行前必须读取main实时HEAD；本次澄清形成于决策Commit 9a8737d40770380393a7aa76ca62f63f0ee44808及审阅Commit dcd41f61878f42474e3403f5e966a5143adb681c
 仓库：`havvvv-li/RAFT-Chifeng-H96-Forecasting`
 工作包：`06_workpackages/wp16_target_specific_modules/WP16-TSM-V0.1-20261127/`
 任务ID：`WP16-TSM-ENGINEERING-AND-6-FITS-20261127`
