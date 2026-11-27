@@ -259,3 +259,8 @@ Codex原任务书输入Commit 0de0a55为历史工作包锚点，本轮实际输�
 WP16研究定位为“全天气Train训练、寒潮Cold-Val优先选择的目标专属动态预测”。Train 344天全域窗口拟合，标签台账含12个ECF阳性日、328个阴性日、4个未知日；不做寒潮加权/子集训练，没有显式寒潮事件/严重度/阶段编码。Cold-Val为12-13至17连续五天；七日Val=5个Cold-Val日+2个Aux日，不是广泛正常天气验证；五天不是五个独立寒潮事件。故不得称寒潮专属或跨事件寒潮泛化模型。科研审阅：`11_reviews/2026-11-27_CHATGPT_WP16_COLD_PRIORITY_SCOPE_REVIEW.md`。
 
 WP16 START_HERE/CODEX_TASK/PROTOCOL/CODEX_EXECUTION_ADDENDUM均已增加人工运行覆盖条款。本轮未启动Codex或任何正式实验，未访问Final Test；Final Test SEALED。逐轮日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-HUMAN-RUN-ONLY-AND-COLD-PRIORITY-CLARIFICATION-20261127.md`。
+
+## 2026-11-27 · WP16工程准备核验
+
+输入787f1d984007f8b354712b550a9cef1f8d734e97。LD/WD/PV协议均有未冻结定义，PV另有raw/projected选择冲突。公共接口、真实B0与Train-only预检见13_reports/wp16/ENGINEERING_20261127。完整模块与正式Runner标记FIT_BLOCKED_PROTOCOL_GAP；不能宣称ENGINEERING_READY。六项矩阵保持，正式Fit=0、真实Backward/更新=0、Val/Cold正式评价=0，Final Test SEALED。后续由研究者冻结缺项后继续工程准备，正式运行仍只由研究者本人执行。
+

@@ -1,0 +1,82 @@
+{
+  "input_commit": "787f1d984007f8b354712b550a9cef1f8d734e97",
+  "tests": [
+    "B0 shape finite eval determinism",
+    "PV projection physical units night-zero transition-positive gradient",
+    "Train footprint and Test sentinel",
+    "Synthetic B0 backward AdamW checkpoint optimizer restore interrupted-write",
+    "One Train-only B0 batch, no gradients metrics or saved prediction"
+  ],
+  "protocol_gaps": {
+    "LD-1": [
+      "low-pass kernel/window/cutoff and padding",
+      "trend/residual loss formulas and weights",
+      "Ramp head and auxiliary weight",
+      "local TCN depth/dilations and fusion dimensions"
+    ],
+    "WD-1": [
+      "direction/amplitude supervision formulas and weights",
+      "conditioning and local-path topology",
+      "phase diagnostic definition"
+    ],
+    "PV-1": [
+      "projected versus raw checkpoint rule (protocol lines 46/53)",
+      "raw violation penalty formula, weight and normalization",
+      "local day-transition path topology"
+    ]
+  },
+  "status": "ENGINEERING_PARTIAL / FIT_BLOCKED_PROTOCOL_GAP / HUMAN_RUN_REQUIRED",
+  "module_tests": "BLOCKED: actual module architectures/losses not frozen; baseline contracts only",
+  "fit_complete": false,
+  "formal_fits_started": 0,
+  "real_backward": 0,
+  "real_optimizer_step": 0,
+  "val_cold_inference": 0,
+  "final_test": "SEALED",
+  "train_smoke_batches": 1,
+  "train_prefix_only": true,
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "torch": "2.2.2+cu121",
+  "cuda": "12.1",
+  "python": "3.10.18 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:08:55) [MSC v.1929 64 bit (AMD64)]",
+  "baseline_parameters": 28416,
+  "baseline_smoke_seconds": 0.10894439999538008,
+  "baseline_peak_allocated": 22634496,
+  "baseline_peak_reserved": 48234496,
+  "config": {
+    "arms": [
+      "E0",
+      "E1",
+      "E2",
+      "E3",
+      "E4"
+    ],
+    "seeds": [
+      42,
+      3407
+    ],
+    "history": 720,
+    "horizon": 96,
+    "target": "Phys-v1.1-PVnonneg",
+    "weather_future": "Oracle",
+    "periods": [
+      4,
+      2,
+      1
+    ],
+    "k": 20,
+    "temperature": 0.1,
+    "width": 12,
+    "dropout": 0.05,
+    "batch": 32,
+    "epochs": 20,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "minimum_learning_rate": 3e-05,
+    "weight_decay": 0.0001,
+    "gradient_clip_l2": 1.0,
+    "schedule": "epochwise cosine",
+    "checkpoint_every_epochs": 1,
+    "ordinary_limit": 1.05
+  }
+}

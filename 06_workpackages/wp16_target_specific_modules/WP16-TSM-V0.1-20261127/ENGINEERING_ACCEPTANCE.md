@@ -1,0 +1,3 @@
+# WP16工程验收
+
+本轮状态为PARTIAL / FIT_BLOCKED_PROTOCOL_GAP，三模块逐项见[核验报告](../../../13_reports/wp16/ENGINEERING_20261127/READINESS_AND_BLOCKERS.md)。正式Fit未启动，科研定义未擅自补全。输入787f1d984007f8b354712b550a9cef1f8d734e97。
