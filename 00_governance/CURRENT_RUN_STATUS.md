@@ -90,3 +90,12 @@ GitHub main初始输入HEAD：`2afa78c3226b8298fda540b000089431b6f0ff86`。WP16�
 ChatGPT侧Codex工作区状态读取返回内部错误；本轮没有获得本机进程、dirty状态或资源实况，不将其解释为无Runner。Codex执行时必须自行核验。
 
 协议门禁重点：PV raw C槽与物理投影选模口径冲突；PV raw违规辅助损失定义/权重和主损失坐标未明确；Load趋势残差/Ramp监督参数、Wind天气条件与辅助头权重需对照源码确认。未有唯一冻结值时阻断受影响模块Fit，不得猜测。Final Test继续SEALED。
+
+
+## 2026-11-27 · WP16人工运行权限纠正
+
+研究者明确：Codex仅完成工程准备并交付正式PowerShell运行命令；不得启动正式Fit、训练、Val/Cold-Val正式推理评价或Checkpoint选择。研究者本人运行。工程准备完成后状态为`ENGINEERING_READY / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO`。该决定覆盖此前自动运行授权表述。
+
+WP16定位为全天气Train训练、寒潮Cold-Val优先选择的目标专属动态模型。Train全部344天窗口拟合，包含ECF阳性/阴性/未知日，不做寒潮加权；没有显式寒潮事件标签或过程编码。Cold-Val为12-13至17连续五日；七日Val由5个Cold-Val日和2个Aux日组成，不是广泛普通天气验证。不得声称寒潮专属或跨独立事件泛化。
+
+Codex仅允许合成训练测试和有限Train只读前向冒烟；不得保存正式预测/指标。Final Test继续SEALED。本轮未启动Codex或正式实验。决策：`05_decisions/2026-11-27_WP16_ENGINEERING_ONLY_HUMAN_RUN_CLARIFICATION.md`；日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-HUMAN-RUN-ONLY-AND-COLD-PRIORITY-CLARIFICATION-20261127.md`。
