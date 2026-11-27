@@ -34,3 +34,7 @@
 本RAFT私人仓库现采用`00_governance/RESEARCH_DATA_ARCHIVE_AND_CHATGPT_REVIEW_POLICY_V1.0.md`：符合范围的非Test开发实验默认归档完整NPZ、真值/预测/残差点数组、Checkpoint、真实科研图件、代码、配置、日志、指标和ChatGPT可读CSV/JSON复核包；不再逐实验申请相同类别上传许可。新源数据仍须核验再分发权，Final Test继续SEALED，秘密/个人敏感信息不上传。
 
 WP15-B V1.2当前完整资产上传授权见`05_decisions/2026-11-27_WP15B_FULL_ARTIFACT_ARCHIVE_AUTHORIZATION_V1.1.md`，执行入口见`06_workpackages/wp15b_v12/WP15B_COLDVAL_QUANT_DIAGNOSTIC_V1.1/START_HERE.md`。访问登记276项，Codex上传尚未执行。完整NPZ归档许可不改变本轮Cold-Val分析读取范围。
+
+
+## 2026-11-27 · 通用科研归档标准V2.1
+RAFT采用PRDFA V2.1，源版本见`00_governance/UNIVERSAL_RESEARCH_STANDARD_V2.1_ADOPTION.md`；本地政策V1.1。批次级结构化结果、精选图件、复现状态和临时文件默认不入库按V2.1执行。WP15-B当前V1.2工作包。

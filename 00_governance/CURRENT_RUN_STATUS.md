@@ -49,3 +49,7 @@ WP15-B V1.2正式运行与结果归档已由Codex只读审计：10/10 Fit PASS�
 研究者已授权将当前访问登记中的276项WP15-B非Test开发资产完整归档至私人GitHub并供ChatGPT复核：50项formal_run（NPZ/Checkpoint/SVG）、196项真实图件、30项既有PNG。长期政策：`RESEARCH_DATA_ARCHIVE_AND_CHATGPT_REVIEW_POLICY_V1.0.md`；执行工作包：`06_workpackages/wp15b_v12/WP15B_COLDVAL_QUANT_DIAGNOSTIC_V1.1/START_HERE.md`。
 
 授权已生效，Codex尚未执行源资产逐文件核验和上传。完整NPZ可整体上传，但当前Cold-Val定量分析仍只读取C/Cold-Val/dates/day/night/truth/raw。没有新Fit、推理或预测授权；Final Test继续SEALED。原始输入数据仅在拥有/取得再分发权时上传。
+
+
+## 2026-11-27 · WP15-B V1.2精选归档状态
+当前入口`06_workpackages/wp15b_v12/WP15B_COLDVAL_QUANT_DIAGNOSTIC_V1.2/START_HERE.md`。10 NPZ保留；Checkpoint/SVG审计后精选；196 PDF逐项审计但不批量上传；既有10 PDF+30 PNG核验不重复；Cold-Val一份合并CSV、一份指标长表、5类组合图。AUTHORIZED / NOT_YET_EXECUTED。无新Fit/推理/预测/Test访问，Final Test SEALED。

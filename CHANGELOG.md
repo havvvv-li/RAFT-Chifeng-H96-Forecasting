@@ -109,3 +109,7 @@ ChatGPT已从私人GitHub读取并逐张审阅获授权30张PNG，覆盖E0–E4 
 ## 2026-11-27 · WP15-B V1.1最终发布基线
 
 V1.1完整资产授权、长期政策、276项资产登记、Cold-Val定量诊断任务、ChatGPT逐点CSV规范、独立指标规范和绘图合同均已提交。工作包发布Commit：`0f98c5ff63129dbe7af669218a81de1e732e7a1f`。Codex执行时同步最新main。未执行本机资产上传或定量诊断。
+
+
+## 2026-11-27 · 通用标准与WP15-B V1.2
+RAFT采用PRDFA V2.1，新增本地归档政策V1.1和WP15-B V1.2精选归档工作包；V1.1全量上传要求被取代，访问登记修正。10 NPZ保留，Checkpoint/SVG审计，196 PDF精选，既有10 PDF+30 PNG不重复上传，逐点CSV/指标表合并，核心图件精选。Final Test SEALED。
