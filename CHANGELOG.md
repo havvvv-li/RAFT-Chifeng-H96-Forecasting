@@ -141,3 +141,10 @@ RAFT采用PRDFA V2.1，新增本地归档政策V1.1和WP15-B V1.2精选归档工
 ## 2026-11-27 · WP15-B PV完整分区审计与WP16授权
 
 完成10 Fit的Cold-Val PV raw/nonnegative/night_projected配对评价。投影显著降低夜间/负值误差，不改善day动态，并可能增加昼夜边界Ramp。研究者授权WP16三个目标专属模块工程准备通过后执行6个正式Fit（3模块×2 Seed）；工作包已归档，等待Codex工程执行。Final Test SEALED。
+
+
+## 2026-11-27 · WP16-TSM上下文恢复与Codex工程接续
+
+核验main初始HEAD `2afa78c3226b8298fda540b000089431b6f0ff86`，读取核心治理文件、当前状态、WP15-B V1.2.1审阅及PV投影审计、WP16三份工作包文件。确认WP15-B正式选择E0 / NO_ENHANCEMENT，Wind/Load局部动态不足，PV需联合处理物理输出和昼夜边界。研究者已授权LD-1/WD-1/PV-1 × Seed42/3407在工程与协议门禁通过后执行6 Fit。
+
+新增WP16 Codex执行补充和本轮科研日志，明确旧CODEX_TASK输入锚点已过时，并列出PV选模口径冲突、未定义辅助损失权重及Load/Wind参数待核验事项。未启动Codex、Fit、预测或推理，未访问Test；Final Test SEALED。
