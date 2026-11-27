@@ -1,0 +1,104 @@
+{
+  "input_commit": "787f1d984007f8b354712b550a9cef1f8d734e97",
+  "asset_commit": "fcc022602802ee088969636fb52ac0a840218903",
+  "files": [
+    {
+      "path": "00_governance/CURRENT_RUN_STATUS.md",
+      "sha256": "7abda85f1959b4c8dddf7bee3dc99a89cdb4243edfd2b19f09405e5f21849211",
+      "bytes": 10949,
+      "git_blob": "9220e25e072929926cf71eb5b42cd9822c4282cb"
+    },
+    {
+      "path": "04_journal/2026/11/2026-11-27/Codex/WP16-ENGINEERING.md",
+      "sha256": "a6fc2bb3abe91cd449baeeaa72a5d066a4de66fedadf4b45fd0be00be6effda9",
+      "bytes": 759,
+      "git_blob": "3b3960a8a190508645517ec7f276fe29835bff66"
+    },
+    {
+      "path": "06_workpackages/wp16_target_specific_modules/WP16-TSM-V0.1-20261127/ENGINEERING_ACCEPTANCE.md",
+      "sha256": "fd83c4fae6d97ecb15d4b2c2358a2b7c076a66fe0325c6a3bd5c9faee25c05fa",
+      "bytes": 284,
+      "git_blob": "d1287dd53481611dc57751cf6767341450b3d55f"
+    },
+    {
+      "path": "07_src/wp16/Run-WP16.ps1",
+      "sha256": "8e357c3240ea24f168125d8b4ba61a548010782b485e8250bb829ea9c63d8d17",
+      "bytes": 682,
+      "git_blob": "bb610337ab26678c8e63e175a2173ac17d6a83d6"
+    },
+    {
+      "path": "07_src/wp16/prepare.py",
+      "sha256": "37d4995e5abacdfb3cf046da66a75d286ed90755d483030bdf7d11c83a46b233",
+      "bytes": 9505,
+      "git_blob": "bd691272ea8088426fd33761f4d487756a412652"
+    },
+    {
+      "path": "12_figures/wp16/FIGURE_MANIFEST.json",
+      "sha256": "63d2b583cd690bc035b0fd3997082a616bded10ee2aac27dd89d8ef0d22c4c3e",
+      "bytes": 276,
+      "git_blob": "ca9f9dcc7198b9db2fc8e19426bdc509397c2b10"
+    },
+    {
+      "path": "12_figures/wp16/SYNTHETIC_CONTRACT.png",
+      "sha256": "d8e656ee3d3054bb0807bc2d03efcca4d882dab67659d28a48af3051c6cb621d",
+      "bytes": 120269,
+      "git_blob": "455cdfb633f532024fae68f5cd2bcf27725eceba"
+    },
+    {
+      "path": "13_reports/wp16/ENGINEERING_20261127/FIT_REGISTRY.csv",
+      "sha256": "3e8409942b5ae5ef012fcfb8dbe2546e39cce227e82c7bb96903b9658275f458",
+      "bytes": 482,
+      "git_blob": "5b0eb71588fa7297113dbbe0b2c3aa0aee7de580"
+    },
+    {
+      "path": "13_reports/wp16/ENGINEERING_20261127/PREFLIGHT_RECEIPT.json",
+      "sha256": "db6ff097ae0ae076b2b800de53bbf6ec79a2415960862940807e3234a9a2f69d",
+      "bytes": 2492,
+      "git_blob": "4cc963507db9ce01eb4ddd531680701d7b3ee273"
+    },
+    {
+      "path": "13_reports/wp16/ENGINEERING_20261127/READINESS_AND_BLOCKERS.md",
+      "sha256": "29a8952a87d686d125cc45d774657791108573130d285b645672caea6c843c9f",
+      "bytes": 5152,
+      "git_blob": "6a3e400170125d719cfe4c6986e8ce63be063dc8"
+    },
+    {
+      "path": "13_reports/wp16/ENGINEERING_20261127/SHA256_MANIFEST.txt",
+      "sha256": "db167148751a221fbbba4fad052ecece52d40443f03135c006d4b9ebb7eef30a",
+      "bytes": 896,
+      "git_blob": "a279dd5f865fbd900414bdb6725a4d4b10d5bd50"
+    },
+    {
+      "path": "13_reports/wp16/ENGINEERING_20261127/TRAIN_STATISTICS.json",
+      "sha256": "f2325e8169e7983a5ecac81aee1071594c03adee12dbbce16c6221191566550d",
+      "bytes": 822,
+      "git_blob": "1549de1cf7c2725409e715b7feef5a4ebe1490e1"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "da6bb3de5442f516ea198f639dbd3d4eae9fa9283e2a3234e161b28335dad999",
+      "bytes": 16966,
+      "git_blob": "41b7b8dca44c7e60bada6ed05fc9867badee8fc5"
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "687f54f2afd0014b3345bf45a20b11d8767215b4171cdfb1c6790ad0ab32d8aa",
+      "bytes": 39472,
+      "git_blob": "625ef289e3ae491f3354a5df57e4ccda9ac75bd6"
+    },
+    {
+      "path": "PROJECT_BINDINGS.md",
+      "sha256": "3baefe54f50db8c698d8bd920a7be6e520ff7d131b38674d1f4d0b538ef0a5eb",
+      "bytes": 7238,
+      "git_blob": "150a4306431c57c574b48b520f7fdbaaee4613f7"
+    },
+    {
+      "path": "RESEARCH_STATUS.md",
+      "sha256": "bf6f734735b0028802f5ecc9322285c08d2298c993714a77c67559d7a8a89a1d",
+      "bytes": 23674,
+      "git_blob": "1bce23b26a0012b0eedb3fa4efc3b6f3abd2f031"
+    }
+  ],
+  "private": true,
+  "final_test": "SEALED"
+}
