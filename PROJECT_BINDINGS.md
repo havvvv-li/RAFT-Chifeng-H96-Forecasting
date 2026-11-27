@@ -38,3 +38,15 @@ WP15-B V1.2当前完整资产上传授权见`05_decisions/2026-11-27_WP15B_FULL_
 
 ## 2026-11-27 · 通用科研归档标准V2.1
 RAFT采用PRDFA V2.1，源版本见`00_governance/UNIVERSAL_RESEARCH_STANDARD_V2.1_ADOPTION.md`；本地政策V1.1。批次级结构化结果、精选图件、复现状态和临时文件默认不入库按V2.1执行。WP15-B当前V1.2工作包。
+
+
+## 2026-11-27 · WP16-TSM当前执行绑定
+
+- 本轮初始main执行锚点：`2afa78c3226b8298fda540b000089431b6f0ff86`（Codex执行时仍须再次同步HEAD）。
+- WP16工作包：`06_workpackages/wp16_target_specific_modules/WP16-TSM-V0.1-20261127/`。
+- Codex任务ID：`WP16-TSM-ENGINEERING-AND-6-FITS-20261127`。
+- 模块：LD-1 / WD-1 / PV-1；注册Seed：42、3407；总计6 Fit。
+- 研究者授权条件：模块工程准备、合成测试、真实数据只读前向及协议门禁通过后，按原授权执行；不得重复索要逐模块许可，也不得自行填补未冻结科研参数。
+- 发现协议歧义时标记受影响模块FIT_BLOCKED_PROTOCOL_GAP；不得启动该模块正式Fit。
+- 继承：V3.1、L720/H96、15min、Train-only scaler/差分统计、Oracle-weather；Final Test SEALED。
+- 执行补充：`06_workpackages/wp16_target_specific_modules/WP16-TSM-V0.1-20261127/CODEX_EXECUTION_ADDENDUM_20261127.md`。
