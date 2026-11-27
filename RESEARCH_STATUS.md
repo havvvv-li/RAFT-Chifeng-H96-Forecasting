@@ -197,3 +197,16 @@ WP16-TSM：研究者授权三个独立模块LD-1/WD-1/PV-1完成工程准备和�
 - 仅对门禁全部通过的模块按既有授权Fit；不得猜测参数。V3.1、L720/H96、Oracle-weather、Train-only统计不变。
 - Final Test 2022-12-20—12-31：SEALED；本轮Fit/预测/推理/Test访问均为0。
 - 本轮日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-TSM-CONTEXT-RESTORE-AND-CODEX-ENGINEERING-HANDOFF-20261127.md`；Codex补充：`06_workpackages/wp16_target_specific_modules/WP16-TSM-V0.1-20261127/CODEX_EXECUTION_ADDENDUM_20261127.md`。
+
+
+## 2026-11-27 · WP16当前执行权限与研究定位（覆盖此前状态）
+
+- 当前执行权限：ENGINEERING_PREPARATION_ONLY；Codex不得启动任何正式Fit、正式训练、Val/Cold-Val正式推理评价或Checkpoint选择。
+- 正式运行：HUMAN_RUN_REQUIRED；由研究者本人手动执行Codex交付的PowerShell命令。
+- Codex交付状态：待工程准备；预期`ENGINEERING_READY / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO`。
+- WP16科学定位：全天气Train训练、寒潮Cold-Val优先选择的目标专属动态预测，不是寒潮专属/显式寒潮过程感知模型。
+- Train：344天全部合法窗口；冻结台账12个ECF阳性日、328个阴性日、4个未知日；不做寒潮重加权。
+- Cold-Val：12-13至17连续五天；七日Val含5 Cold-Val+2 Aux，不代表广泛正常天气；Cold-Val五天不是五个独立事件。
+- 不变：V3.1、L720/H96、15min、Oracle-weather、Train-only统计、Seed42/3407、Final Test SEALED。
+- 决策：`05_decisions/2026-11-27_WP16_ENGINEERING_ONLY_HUMAN_RUN_CLARIFICATION.md`；科研审阅：`11_reviews/2026-11-27_CHATGPT_WP16_COLD_PRIORITY_SCOPE_REVIEW.md`；逐轮日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-HUMAN-RUN-ONLY-AND-COLD-PRIORITY-CLARIFICATION-20261127.md`。
+- 本轮未启动Codex/正式Fit/预测/推理，未访问Test。
