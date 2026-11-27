@@ -26,3 +26,7 @@ Input main HEAD：2ddadd0645e56774a16cca54899da8ed887e8066
 
 ## 同位置机制对照修订 V0.2.1
 复核P-F/P-E/P-M机制对照后发现，若P-E在Decoder输入拼接而P-M在Decoder输出调制，会同时改变接入位置与运算方式，产生结构混杂。已新增RESEARCH_EXPERIMENT_PROTOCOL_CANDIDATE_V0.2.1.md：P-F、P-E、P-M-S、P-M-T统一在B0目标Decoder输出隐藏特征之后、原预测头之前接入；P-F/P-E拼接+1×1投影，P-M使用FiLM调制。V0.2原件保留。Codex P0任务书与START_HERE改为引用V0.2.1。未执行P0或任何模型实验。
+
+
+## V0.2.2正文一致性修订
+检查远端V0.2.1时发现正文4.3/6.1仍残留“P-E拼接到Decoder输入”的旧表述，与修订说明冲突。已新建V0.2.2完整候选文本，正文统一P-F/P-E/P-M-S/P-M-T在Decoder输出隐藏特征之后、预测头之前接入。V0.2/V0.2.1保留历史。P0任务书与START_HERE同步指向V0.2.2。未运行P0或任何模型实验。

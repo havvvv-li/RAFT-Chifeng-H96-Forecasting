@@ -4,7 +4,7 @@ Task ID：WP17-CPA-P0-READONLY-AUDIT-20261128
 输入Commit：2ddadd0645e56774a16cca54899da8ed887e8066  
 目标分支：main  
 工作包：06_workpackages/wp17_cold_process_aware/WP17-CPA-V0.2-20261128/  
-上位方案：06_workpackages/wp17_cold_process_aware/WP17-CPA-V0.2-20261128/RESEARCH_EXPERIMENT_PROTOCOL_CANDIDATE_V0.2.1.md  
+上位方案：06_workpackages/wp17_cold_process_aware/WP17-CPA-V0.2-20261128/RESEARCH_EXPERIMENT_PROTOCOL_CANDIDATE_V0.2.2.md  
 权限状态：PREPARED / NOT_YET_AUTHORIZED / READ_ONLY_ONLY
 
 ## 1. 任务目标
@@ -170,3 +170,7 @@ Codex须：
 
 ## V0.2.1结构对照补充
 后续P1工程设计必须遵循同一隐藏特征接入位置：P-F人工8维状态拼接+1×1投影、P-E编码Z拼接+1×1投影、P-M-S共享FiLM、P-M-T目标专属FiLM，均位于B0目标Decoder输出与原预测头之间。P0只读阶段不得实现/运行模型，只需核查此接口与参数预算可行性。
+
+
+## V0.2.2同位置接口约束
+P0只审计接口可行性，不实现模型。后续P1必须让P-F、P-E、P-M-S、P-M-T统一在B0目标Decoder输出隐藏特征后、原预测头前接入：P-F人工8维状态拼接+1×1投影；P-E编码Z拼接+1×1投影；P-M-S共享FiLM；P-M-T目标专属FiLM。不得将P-E放在Decoder输入而P-M放在Decoder输出，以免混入接入位置差异。

@@ -87,3 +87,7 @@ ChatGPT建议暂不冻结/运行上一轮V0.2六Fit，先将一般动态与低�
 
 ## 2026-11-28 · WP17 V0.2.1同位置机制对照修订
 发现P-E若在Decoder输入拼接、P-M若在Decoder输出调制，会同时改变机制和接入位置，产生结构混杂。V0.2.1统一P-F/P-E/P-M-S/P-M-T在B0目标Decoder输出隐藏特征之后、原预测头之前接入；P-F/P-E使用拼接+1×1投影，P-M使用FiLM调制。V0.2原件保留，当前入口和Codex P0任务书改为引用V0.2.1。状态仍为PROTOCOL_CANDIDATE / NOT_FROZEN / P0_NOT_AUTHORIZED / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO。无P0、Fit、模型前向或Test访问。详情见04_journal/2026/11/2026-11-28/ChatGPT/WP17-EXPERIMENT-PROTOCOL-AND-CODEX-TASKBOOK-V0.2.md。
+
+
+## 2026-11-28 · WP17 V0.2.2正文一致性修订
+核验V0.2.1时发现正文仍有旧的Decoder输入拼接表述，与同位置修订说明冲突。V0.2.2已统一P-F/P-E/P-M-S/P-M-T在B0目标Decoder输出隐藏特征之后、原预测头之前接入；P-F/P-E拼接+1×1投影，P-M使用FiLM。V0.2和V0.2.1保留历史；当前推荐协议及P0任务书入口指向V0.2.2。状态仍为PROTOCOL_CANDIDATE / NOT_FROZEN / P0_NOT_AUTHORIZED / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO。未执行P0、Fit、模型前向或Test访问。详见04_journal/2026/11/2026-11-28/ChatGPT/WP17-EXPERIMENT-PROTOCOL-AND-CODEX-TASKBOOK-V0.2.md。
