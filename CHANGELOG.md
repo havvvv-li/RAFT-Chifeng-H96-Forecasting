@@ -148,3 +148,8 @@ RAFT采用PRDFA V2.1，新增本地归档政策V1.1和WP15-B V1.2精选归档工
 核验main初始HEAD `2afa78c3226b8298fda540b000089431b6f0ff86`，读取核心治理文件、当前状态、WP15-B V1.2.1审阅及PV投影审计、WP16三份工作包文件。确认WP15-B正式选择E0 / NO_ENHANCEMENT，Wind/Load局部动态不足，PV需联合处理物理输出和昼夜边界。研究者已授权LD-1/WD-1/PV-1 × Seed42/3407在工程与协议门禁通过后执行6 Fit。
 
 新增WP16 Codex执行补充和本轮科研日志，明确旧CODEX_TASK输入锚点已过时，并列出PV选模口径冲突、未定义辅助损失权重及Load/Wind参数待核验事项。未启动Codex、Fit、预测或推理，未访问Test；Final Test SEALED。
+
+
+## 2026-11-27 · WP16执行权限纠正：Codex工程准备，研究者本人运行
+
+研究者明确正式Fit由本人手动运行，Codex仅完成全部工程准备并交付PowerShell启动/恢复命令。撤销此前“门禁通过后Codex自动运行6 Fit”的执行解释；Codex不得正式训练、正式预测、Val/Cold-Val评价或Checkpoint选择。更新WP16 START_HERE、CODEX_TASK、PROTOCOL和执行补充，新增决策文件及寒潮目标定位审阅。WP16定位澄清为全天气Train训练、寒潮Cold-Val优先选择的目标专属动态预测；非寒潮专属/过程感知模型。七日Val含5 Cold-Val+2 Aux，不是广泛正常天气验证；Cold-Val五天为同一连续时段。未启动Codex或正式实验，Final Test SEALED。逐轮日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-HUMAN-RUN-ONLY-AND-COLD-PRIORITY-CLARIFICATION-20261127.md`。
