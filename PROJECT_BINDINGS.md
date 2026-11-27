@@ -50,3 +50,13 @@ RAFT采用PRDFA V2.1，源版本见`00_governance/UNIVERSAL_RESEARCH_STANDARD_V2
 - 发现协议歧义时标记受影响模块FIT_BLOCKED_PROTOCOL_GAP；不得启动该模块正式Fit。
 - 继承：V3.1、L720/H96、15min、Train-only scaler/差分统计、Oracle-weather；Final Test SEALED。
 - 执行补充：`06_workpackages/wp16_target_specific_modules/WP16-TSM-V0.1-20261127/CODEX_EXECUTION_ADDENDUM_20261127.md`。
+
+
+## 2026-11-27 · WP16人工运行绑定（当前有效）
+
+- 执行权限：Codex工程准备Only；研究者本人负责正式Fit运行。
+- Codex禁止：正式训练/Fit、Val/Cold-Val正式推理与评价、Checkpoint选择、Test访问、后台/Actions自动启动。
+- Codex必须交付：工程门禁、合成测试、有限Train只读前向、资源/恢复审计、绘图脚本、正式PowerShell启动命令、dry-run、恢复/状态/停止命令。
+- 完成状态：`ENGINEERING_READY / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO`。
+- WP16研究定位：全天气训练、Cold-Val优先选择；非寒潮专属过程感知模型。
+- 当前决策：`05_decisions/2026-11-27_WP16_ENGINEERING_ONLY_HUMAN_RUN_CLARIFICATION.md`；审阅：`11_reviews/2026-11-27_CHATGPT_WP16_COLD_PRIORITY_SCOPE_REVIEW.md`；日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-HUMAN-RUN-ONLY-AND-COLD-PRIORITY-CLARIFICATION-20261127.md`。
