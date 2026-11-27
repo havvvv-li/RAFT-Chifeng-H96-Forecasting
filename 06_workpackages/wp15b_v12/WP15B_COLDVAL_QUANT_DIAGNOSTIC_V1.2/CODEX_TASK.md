@@ -23,3 +23,10 @@
 ## 4. 禁止与验收
 不训练/拟合/推理/新预测；不改V3.1/V1.2、10 Fit、Seed42/3407、200 Epoch、E0/NO_ENHANCEMENT；不访问Final Test；不上传无再分发权第三方输入、秘密或个人敏感信息。写前核对最新HEAD，非强推提交，更新HANDOFF/状态/CHANGELOG/逐轮日志，提交后远端逐文件回读核SHA。
 回执报告10 NPZ上传、Checkpoint选择理由、SVG处理、196 PDF审计统计、10 PDF+30 PNG核验、CSV行数/字段/SHA、指标表、5图SHA、LOCAL_ONLY清单、合成测试、Fit/推理/预测/Test访问均0、输入/输出Commit和未完成项。
+
+
+---
+
+## V1.2.1强制执行补充
+
+V1.2.1补充优先于本任务书任何逐文件审批、186 PDF默认LOCAL_ONLY或因权限而不提交Checkpoint/SVG的表述。执行前必须阅读同目录`ARCHIVE_EXECUTION_ADDENDUM_V1.2.1.md`。研究者已对全部用户拥有的RAFT项目科研资产授予私人GitHub提交和ChatGPT审阅常设授权；资产登记只用于审计和归档决策，不是权限门禁。必须只生成最小完整核心产物、提交所有核心文件、远端SHA核验，并在安全条件满足后清理重复/临时/可重建文件。Final Test科学封存和不新增Fit/推理/预测边界不变。
