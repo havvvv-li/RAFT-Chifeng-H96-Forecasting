@@ -155,3 +155,7 @@ WP15-B V1.2当前授权覆盖资产登记276项：50 formal_run、196 real_figur
 
 ## 2026-11-27 · 归档精选治理状态
 采用PRDFA Universal Research Standard V2.1；RAFT本地政策V1.1。WP15-B V1.1全量上传方案由V1.2取代。状态AUTHORIZED / NOT_YET_EXECUTED：10 NPZ保留，Checkpoint/SVG用途审计，196 PDF分类精选，既有10 PDF+30 PNG只核验不重复上传，1份合并CSV、1份指标长表、5类组合图。Codex尚未执行本机审计/上传。无新Fit/推理/预测，Final Test SEALED。
+
+
+## 2026-11-27 · 资产授权和最小产物政策
+状态：STANDING_ASSET_UPLOAD_AND_CHATGPT_REVIEW_AUTHORIZED / MINIMAL_CORE_OUTPUT_REQUIRED / WP15B_V1.2.1_READY_NOT_EXECUTED。所有用户拥有的RAFT项目科研资产均可提交私人GitHub并供ChatGPT审阅，无逐文件审批。必要核心文件全部提交；重复/临时文件最小化并在远端核验后清理。科学边界不变：Cold-Val白名单只读、无新Fit/推理/预测、Final Test SEALED。

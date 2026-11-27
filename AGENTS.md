@@ -16,3 +16,7 @@
 
 ## 2026-11-27 · 通用标准V2.1与精选归档
 采用PRDFA V2.1，固定引用见`00_governance/UNIVERSAL_RESEARCH_STANDARD_V2.1_ADOPTION.md`；RAFT实施细则见`00_governance/RESEARCH_DATA_ARCHIVE_AND_CHATGPT_REVIEW_POLICY_V1.1.md`。Codex不得按文件数/图片数验收；按科研问题、证据完整、独立复算、重点呈现验收。临时/重复文件默认不入库，历史证据不删除。
+
+
+## 2026-11-27 · 常设资产授权与最小核心产物
+研究者已授权本RAFT私人仓库内所有用户拥有的项目科研数据及生成资产提交GitHub并供ChatGPT审阅，无需逐文件审批。执行`00_governance/RESEARCH_DATA_ARCHIVE_AND_CHATGPT_REVIEW_POLICY_V1.2.md`。资产登记仅用于身份/SHA/用途/归档动作，不是权限门禁。仅排除真实凭据、无关个人敏感信息和确有法律/合同禁止的个别第三方资产。Codex只生成最小完整核心证据包，全部核心文件提交并远端SHA核验；临时/重复/可重建文件验证后清理。存储授权不改变实验权限和Final Test SEALED。
