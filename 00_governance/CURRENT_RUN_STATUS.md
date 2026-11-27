@@ -81,3 +81,12 @@ WP15-B V1.2.1已由ChatGPT基于GitHub实际审阅索引完成数值交叉复核
 ## 2026-11-27 · 当前科研任务
 
 WP15-B PV分区配对审计完成（10/10 NPZ，70/70成员）。WP16-TSM三个目标专属模块已获研究者正式候选运行授权：LD-1/WD-1/PV-1 × Seed42/3407，共6 Fit；工作包路径 `06_workpackages/wp16_target_specific_modules/WP16-TSM-V0.1-20261127/`。状态：AUTHORIZED / CODEX_EXECUTION_PENDING；尚无模块工程实现或正式Fit回执。Final Test SEALED。
+
+
+## 2026-11-27 · WP16-TSM接续状态
+
+GitHub main初始输入HEAD：`2afa78c3226b8298fda540b000089431b6f0ff86`。WP16工作包已提交，研究者已授权三个模块通过工程/合成/协议门禁后执行6个正式Train-only Fit（LD-1/WD-1/PV-1 × Seed42/3407）。本轮未启动Codex，未运行Fit，未产生新预测/推理，未访问Final Test。
+
+ChatGPT侧Codex工作区状态读取返回内部错误；本轮没有获得本机进程、dirty状态或资源实况，不将其解释为无Runner。Codex执行时必须自行核验。
+
+协议门禁重点：PV raw C槽与物理投影选模口径冲突；PV raw违规辅助损失定义/权重和主损失坐标未明确；Load趋势残差/Ramp监督参数、Wind天气条件与辅助头权重需对照源码确认。未有唯一冻结值时阻断受影响模块Fit，不得猜测。Final Test继续SEALED。
