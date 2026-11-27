@@ -178,3 +178,10 @@ WP15-B V1.2当前授权覆盖资产登记276项：50 formal_run、196 real_figur
 ## 2026-11-27 · WP15-B PV投影数组只读读取审计
 
 状态：10/10 NPZ READ / 20/20 AUTHORIZED MEMBERS PARSED / NO MODEL EXECUTION。10个Fit中PV 4800个预测位置有590个正值在night_projected中被清零（12.29%）。E1 Seed42/3407分别36/187，提示输出对Seed敏感但不代表精度差异。仅读取nonnegative和night_projected，raw/truth/day/night/dates未读取，准确性复核等待额外授权。无Fit/推理/数据变更，Final Test SEALED。报告：`11_reviews/2026-11-27_CHATGPT_WP15B_PV_PROJECTION_ARRAY_READONLY_AUDIT.md`。
+
+
+## 2026-11-27 · WP15-B PV全分区审计完成 / WP16-TSM获正式候选运行授权
+
+WP15-B：10 NPZ中C/Cold-Val七成员只读解析完成；PV投影配对结果见 `11_reviews/2026-11-27_CHATGPT_WP15B_PV_PROJECTION_FULL_METRIC_AUDIT.md`。夜间硬投影确保夜间零输出，但day MAE/Ramp不变且boundary Ramp宏平均增加。
+
+WP16-TSM：研究者授权三个独立模块LD-1/WD-1/PV-1完成工程准备和合成门禁后直接执行各Seed42/3407，共6个正式Fit。任务书/协议位于 `06_workpackages/wp16_target_specific_modules/WP16-TSM-V0.1-20261127/`。Codex本地工程执行未启动；当前不得将模块标为已实现或Fit完成。Final Test SEALED。

@@ -24,3 +24,12 @@
 [10个NPZ投影数组只读审计与统计](../../../11_reviews/2026-11-27_CHATGPT_WP15B_PV_PROJECTION_ARRAY_READONLY_AUDIT.md)
 
 状态：20/20已授权数组解析；590/4800 PV预测位置在night_projected中被清零。未读取truth/raw/day/night等成员，精度审计待额外授权。
+
+
+## 2026-11-27 · PV全分区配对审计
+
+PV raw/nonnegative/night_projected分区MAE及Ramp配对审计：`11_reviews/2026-11-27_CHATGPT_WP15B_PV_PROJECTION_FULL_METRIC_AUDIT.md`。
+
+## 2026-11-27 · WP16-TSM三目标专属模块工作包
+
+研究者已授权LD-1/WD-1/PV-1工程准备通过后执行6 Fit。入口：`06_workpackages/wp16_target_specific_modules/WP16-TSM-V0.1-20261127/START_HERE.md`；Codex任务：`06_workpackages/wp16_target_specific_modules/WP16-TSM-V0.1-20261127/CODEX_TASK.md`；冻结候选协议：`06_workpackages/wp16_target_specific_modules/WP16-TSM-V0.1-20261127/PROTOCOL_V0.1.md`。

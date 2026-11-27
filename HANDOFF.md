@@ -230,3 +230,10 @@ RAFT采用PRDFA通用标准V2.1（源Commit `3a7fa6db7811378d69f224205b1a863560e
 ## 2026-11-27 · WP15-B PV投影数组只读读取审计
 
 研究者批准读取10个WP15-B V1.2 NPZ中的`C/Cold-Val/nonnegative.npy`和`C/Cold-Val/night_projected.npy`。GitHub main中10/10 NPZ存在，20/20指定成员成功解析，shape=(5,96,3)。10 Fit共4800个PV预测位置，590个正值在night_projected中被清零（12.29%）；E1 Seed42/3407分别36/187。仅读取授权的两个成员，未读取raw/truth/day/night/dates，因此尚不能评价投影后精度、日照误差或Ramp。无新Fit/推理/数据变更，Final Test SEALED。详见 `11_reviews/2026-11-27_CHATGPT_WP15B_PV_PROJECTION_ARRAY_READONLY_AUDIT.md`。
+
+
+## 2026-11-27 · PV全分区配对审计与WP16三目标专属模块正式授权
+
+研究者授权读取10个NPZ的C/Cold-Val raw/truth/day/night/dates。10/10 NPZ、70/70授权成员解析，未访问其他域/Test。PV宏平均MAE raw/nonnegative/night_projected：全天39.837/33.526/32.699；day84.937/84.937/84.937；transition25.024/22.048/22.048；night12.223/1.454/0；dayRamp19.958/19.958/19.958；night-transition boundary Ramp8.694/6.007/9.697。结论：后处理修复夜间/负值，但不改善day动态，硬night mask可能恶化边界Ramp。审计见 `11_reviews/2026-11-27_CHATGPT_WP15B_PV_PROJECTION_FULL_METRIC_AUDIT.md`。
+
+研究者同时明确授权WP16-TSM三个目标专属模块工程准备通过后，直接运行LD-1、WD-1、PV-1各Seed42/3407共6个正式Train-only Fit；不需逐模块重复批准。工作包：`06_workpackages/wp16_target_specific_modules/WP16-TSM-V0.1-20261127/`。Codex工作区尚未可用，故工程实现/Fit尚未启动；本轮不宣称运行完成。Final Test SEALED。

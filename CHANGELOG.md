@@ -136,3 +136,8 @@ RAFT采用PRDFA V2.1，新增本地归档政策V1.1和WP15-B V1.2精选归档工
 ## 2026-11-27 · WP15-B PV投影数组只读审计
 
 完成10个NPZ中20个已授权Cold-Val PV投影数组读取；新增清零590/4800（12.29%）。仅读取指定成员，未触及其他NPZ成员、训练、推理或Final Test。精度复核待额外授权。
+
+
+## 2026-11-27 · WP15-B PV完整分区审计与WP16授权
+
+完成10 Fit的Cold-Val PV raw/nonnegative/night_projected配对评价。投影显著降低夜间/负值误差，不改善day动态，并可能增加昼夜边界Ramp。研究者授权WP16三个目标专属模块工程准备通过后执行6个正式Fit（3模块×2 Seed）；工作包已归档，等待Codex工程执行。Final Test SEALED。
