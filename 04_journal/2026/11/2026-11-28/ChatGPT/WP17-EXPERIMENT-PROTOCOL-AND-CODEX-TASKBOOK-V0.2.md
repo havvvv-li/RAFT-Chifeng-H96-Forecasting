@@ -22,3 +22,7 @@ Input main HEAD：2ddadd0645e56774a16cca54899da8ed887e8066
 
 ## 权限与未完成事项
 本轮未执行P0、未启动Codex、未训练、未真实模型前向、未预测/推理/指标重算、未访问Final Test。P0任务书尚未获执行批准。协议候选尚未冻结；需研究者确认E0共同基线、8组矩阵和P0只读审计。Final Test SEALED。
+
+
+## 同位置机制对照修订 V0.2.1
+复核P-F/P-E/P-M机制对照后发现，若P-E在Decoder输入拼接而P-M在Decoder输出调制，会同时改变接入位置与运算方式，产生结构混杂。已新增RESEARCH_EXPERIMENT_PROTOCOL_CANDIDATE_V0.2.1.md：P-F、P-E、P-M-S、P-M-T统一在B0目标Decoder输出隐藏特征之后、原预测头之前接入；P-F/P-E拼接+1×1投影，P-M使用FiLM调制。V0.2原件保留。Codex P0任务书与START_HERE改为引用V0.2.1。未执行P0或任何模型实验。

@@ -239,3 +239,7 @@ ChatGPT建议暂不冻结/运行上一轮V0.2六Fit，先将一般动态与低�
 
 ## 2026-11-28 · WP17三项研究内容驱动的实验协议与Codex任务书V0.2
 研究者指出V0.1五臂矩阵没有充分对应内容一（多尺度过程量化/状态编码）、内容二（连续严重度加权）、内容三（低温条件化动态预测）。ChatGPT已核验WP15-B E0正式结果及B0源码，决定V0.2不另设D一般动态基座，统一以正式E0为共同基线。新矩阵：E0、P-F、P-E、P-M-S、P-M-T、W-B、W-C、P-M-T-W-C；E0复用，新增7组×Seed42/3407=14 Fit。详细候选协议：06_workpackages/wp17_cold_process_aware/WP17-CPA-V0.2-20261128/RESEARCH_EXPERIMENT_PROTOCOL_CANDIDATE_V0.2.md；Codex P0只读任务书：06_workpackages/wp17_cold_process_aware/WP17-CPA-V0.2-20261128/CODEX_P0_READONLY_TASKBOOK_V0.2.md；入口：06_workpackages/wp17_cold_process_aware/WP17-CPA-V0.2-20261128/START_HERE.md；阶段门禁与图件合同同目录。状态PROTOCOL_CANDIDATE / NOT_FROZEN / P0_NOT_AUTHORIZED / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO。当前仅准备工作包，未执行P0、Codex、Fit、真实模型前向或Test访问。V3.1及E0正式结果不变，Final Test SEALED。逐轮日志：04_journal/2026/11/2026-11-28/ChatGPT/WP17-EXPERIMENT-PROTOCOL-AND-CODEX-TASKBOOK-V0.2.md。
+
+
+## 2026-11-28 · WP17 V0.2.1同位置机制对照修订
+发现P-E若在Decoder输入拼接、P-M若在Decoder输出调制，会同时改变机制和接入位置，产生结构混杂。V0.2.1统一P-F/P-E/P-M-S/P-M-T在B0目标Decoder输出隐藏特征之后、原预测头之前接入；P-F/P-E使用拼接+1×1投影，P-M使用FiLM调制。V0.2原件保留，当前入口和Codex P0任务书改为引用V0.2.1。状态仍为PROTOCOL_CANDIDATE / NOT_FROZEN / P0_NOT_AUTHORIZED / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO。无P0、Fit、模型前向或Test访问。详情见04_journal/2026/11/2026-11-28/ChatGPT/WP17-EXPERIMENT-PROTOCOL-AND-CODEX-TASKBOOK-V0.2.md。

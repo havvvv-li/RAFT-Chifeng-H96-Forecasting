@@ -4,7 +4,7 @@ Task ID：WP17-CPA-P0-READONLY-AUDIT-20261128
 输入Commit：2ddadd0645e56774a16cca54899da8ed887e8066  
 目标分支：main  
 工作包：06_workpackages/wp17_cold_process_aware/WP17-CPA-V0.2-20261128/  
-上位方案：06_workpackages/wp17_cold_process_aware/WP17-CPA-V0.2-20261128/RESEARCH_EXPERIMENT_PROTOCOL_CANDIDATE_V0.2.md  
+上位方案：06_workpackages/wp17_cold_process_aware/WP17-CPA-V0.2-20261128/RESEARCH_EXPERIMENT_PROTOCOL_CANDIDATE_V0.2.1.md  
 权限状态：PREPARED / NOT_YET_AUTHORIZED / READ_ONLY_ONLY
 
 ## 1. 任务目标
@@ -166,3 +166,7 @@ Codex须：
 - 报告输入Commit、输出Commit、文件路径、实际访问范围、未完成事项。
 
 本任务不授权任何模型训练、真实模型前向、正式预测或Test访问。P0完成不等于协议冻结。P0后由ChatGPT提出V0.3正式协议，研究者确认后才允许Codex做P1工程准备；正式Fit始终由研究者本人手动运行。
+
+
+## V0.2.1结构对照补充
+后续P1工程设计必须遵循同一隐藏特征接入位置：P-F人工8维状态拼接+1×1投影、P-E编码Z拼接+1×1投影、P-M-S共享FiLM、P-M-T目标专属FiLM，均位于B0目标Decoder输出与原预测头之间。P0只读阶段不得实现/运行模型，只需核查此接口与参数预算可行性。
