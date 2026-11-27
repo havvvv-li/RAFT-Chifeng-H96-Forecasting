@@ -237,3 +237,16 @@ RAFT采用PRDFA通用标准V2.1（源Commit `3a7fa6db7811378d69f224205b1a863560e
 研究者授权读取10个NPZ的C/Cold-Val raw/truth/day/night/dates。10/10 NPZ、70/70授权成员解析，未访问其他域/Test。PV宏平均MAE raw/nonnegative/night_projected：全天39.837/33.526/32.699；day84.937/84.937/84.937；transition25.024/22.048/22.048；night12.223/1.454/0；dayRamp19.958/19.958/19.958；night-transition boundary Ramp8.694/6.007/9.697。结论：后处理修复夜间/负值，但不改善day动态，硬night mask可能恶化边界Ramp。审计见 `11_reviews/2026-11-27_CHATGPT_WP15B_PV_PROJECTION_FULL_METRIC_AUDIT.md`。
 
 研究者同时明确授权WP16-TSM三个目标专属模块工程准备通过后，直接运行LD-1、WD-1、PV-1各Seed42/3407共6个正式Train-only Fit；不需逐模块重复批准。工作包：`06_workpackages/wp16_target_specific_modules/WP16-TSM-V0.1-20261127/`。Codex工作区尚未可用，故工程实现/Fit尚未启动；本轮不宣称运行完成。Final Test SEALED。
+
+
+## 2026-11-27 · WP16-TSM新窗口恢复与Codex执行接续
+
+本轮初始main HEAD：`2afa78c3226b8298fda540b000089431b6f0ff86`。已读取核心治理/接续文件、PROJECT_BINDINGS、CURRENT_RUN_STATUS、PRDFA V2.1采用说明、RAFT归档政策V1.2、WP16 START_HERE/CODEX_TASK/PROTOCOL及WP15-B最新诊断审阅。
+
+WP15-B V1.2/V3.1仍为10/10 Fit完成、正式选择E0 / NO_ENHANCEMENT。Wind/Load局部Ramp能力不足，PV存在日照/夜间/边界差异；PV投影审计最新修正的夜间Ramp宏平均为2.465。
+
+WP16-TSM已获研究者授权：LD-1、WD-1、PV-1分别Seed42/3407，共6 Fit；前提是工程门禁和协议门禁通过。Final Test SEALED，不允许超参搜索、追加Seed或自动组合。
+
+Codex原任务书输入Commit 0de0a55为历史工作包锚点，本轮实际输入HEAD为2afa78c。新增执行补充：`06_workpackages/wp16_target_specific_modules/WP16-TSM-V0.1-20261127/CODEX_EXECUTION_ADDENDUM_20261127.md`。Codex必须核对PV raw/projected选模冲突、PV raw违规辅助损失公式/权重、Load趋势残差与Ramp监督配置、Wind天气条件与辅助头权重。未在冻结协议/源码中找到唯一值时不得猜测，阻断受影响模块Fit。
+
+本轮未能通过ChatGPT侧Codex工作区接口确认本机工作区或Runner状态；不据此声称无Runner。未启动Codex、Fit、预测或推理；Final Test未访问。逐轮日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-TSM-CONTEXT-RESTORE-AND-CODEX-ENGINEERING-HANDOFF-20261127.md`。
