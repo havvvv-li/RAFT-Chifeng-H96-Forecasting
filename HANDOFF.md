@@ -199,3 +199,7 @@ V1.1工作包已补充独立`METRIC_SPEC_V1.0.md`与`PLOT_OUTPUT_CONTRACT_V1.0.m
 ## 2026-11-27 · WP15-B V1.1最终发布Commit
 
 完整资产授权、长期归档政策、更新后的276项访问登记及V1.1诊断工作包/指标/绘图合同已完成远端提交。V1.1工作包发布Commit：`0f98c5ff63129dbe7af669218a81de1e732e7a1f`。执行时仍须同步最新main并记录实际输入HEAD。资产上传和定量诊断尚未由Codex执行。
+
+
+## 2026-11-27 · 通用标准采用与WP15-B V1.2
+RAFT采用PRDFA通用标准V2.1（源Commit `3a7fa6db7811378d69f224205b1a863560e5a9aa`，blob `0034fae799b6e8ca2d0df271f46037204957b067`），不重复创建V2.2。WP15-B V1.1已由V1.2精选归档工作包取代：`06_workpackages/wp15b_v12/WP15B_COLDVAL_QUANT_DIAGNOSTIC_V1.2/START_HERE.md`。10 NPZ全保留；Checkpoint/SVG按用途审计；196 PDF全部审计但不批量上传；既有10 PDF+30 PNG核验不重复；Cold-Val一份CSV、一份指标长表、默认5类组合图。V3.1/V1.2/10 Fit/Seed/E0不变，无新Fit/推理/预测授权，Final Test SEALED。

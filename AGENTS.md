@@ -12,3 +12,7 @@
 ## 2026-11-27 · 长期完整科研资产归档规则（当前生效）
 
 本RAFT私人仓库已采用`00_governance/RESEARCH_DATA_ARCHIVE_AND_CHATGPT_REVIEW_POLICY_V1.0.md`。研究者已对符合范围的非Test开发实验核心资产授予长期归档和ChatGPT复核许可：原始实验NPZ、真值/逐点预测/残差、Checkpoint、真实科研图件、代码、配置、日志、指标和机器可读CSV/JSON复核包，均按政策默认上传，不再逐实验重复申请同类上传权限。新原始输入数据仍须核验再分发权；Final Test继续SEALED；秘密和个人敏感信息永不上传。每次上传前核验仓库Private、源SHA和远端回读。完整资产上传不自动授权新Fit/推理/预测。
+
+
+## 2026-11-27 · 通用标准V2.1与精选归档
+采用PRDFA V2.1，固定引用见`00_governance/UNIVERSAL_RESEARCH_STANDARD_V2.1_ADOPTION.md`；RAFT实施细则见`00_governance/RESEARCH_DATA_ARCHIVE_AND_CHATGPT_REVIEW_POLICY_V1.1.md`。Codex不得按文件数/图片数验收；按科研问题、证据完整、独立复算、重点呈现验收。临时/重复文件默认不入库，历史证据不删除。

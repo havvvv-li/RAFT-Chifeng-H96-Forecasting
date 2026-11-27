@@ -11,3 +11,7 @@
 旧窗口上下文突然超限也可直接发送A/B；仅已提交事实可自动恢复，未提交部分需核对补录。连接器权限不能通过文本自动授予。
 
 历史入口：13_reports/research-history/V1.0/README.md；授权及实况以最新HEAD与实际回执为准，不使用过期运行状态。
+
+
+## 当前归档标准补充（2026-11-27）
+新窗口读取`00_governance/UNIVERSAL_RESEARCH_STANDARD_V2.1_ADOPTION.md`、`00_governance/RESEARCH_DATA_ARCHIVE_AND_CHATGPT_REVIEW_POLICY_V1.1.md`及V1.2工作包。V1.1已SUPERSEDED。Codex按科研问题、关键证据、独立复算和核心成果清晰度验收，不按文件数量验收。Final Test SEALED。
