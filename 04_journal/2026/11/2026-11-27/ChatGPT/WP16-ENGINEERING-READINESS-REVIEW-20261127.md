@@ -41,3 +41,8 @@ WP15-B V1.2历史10 Fit总时长约5:23:04，单Fit约29.95–34.55分钟。WP16
 ## 5. 下一步
 
 研究者确认或修改第6节候选；形成唯一Protocol Freeze Decision。随后Codex清理旧矛盾文字、按冻结协议实现三模块、做模块级合成/恢复/资源测试、短时合成benchmark，交付人工正式运行命令并停止。Final Test持续SEALED。
+
+
+## 6. 最终远端归档核验
+
+协议冻结候选中LD主损失已明确保留三目标等权point MSE，趋势/残差两项各作为0.1辅助监督，避免Load任务权重意外下降。报告修订Commit：`0bce36a35535768a5b3a700fb654b562bc884d73`。本轮最终main HEAD：`0bce36a35535768a5b3a700fb654b562bc884d73`。该修订仍为PROPOSAL ONLY，不改变正式协议或运行授权。
