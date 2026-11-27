@@ -118,3 +118,7 @@ Codex仅允许合成训练测试和有限Train只读前向冒烟；不得保存�
 ## 2026-11-27 · WP16机制与极端低温研究主线再审阅
 研究者质疑轻量WP16仅为目标残差/特征拼接/损失修改，且寒潮侧重仅体现于验证。复核B0实际源码、WP15-B定量诊断及H05/H07：B0已具备扩张TCN、未来天气编码和目标专属decoder；新池化残差模板可能再次丢失时间位置，WD无专属相位建模，PV物理投影非低温特有；E2 Ramp MAE下降但幅值收缩加剧。旧WP15-A有62/68普通日Load幅值压缩，不能与V3.1直接配对，当前Cold-Val连续五日、Aux两日非独立普通域。当前WP15-B/WP16没有显式低温过程输入或加权，历史天气检索曾尝试但不是已证实低温专属机制。
 ChatGPT建议暂不冻结/运行上一轮V0.2六Fit，先将一般动态与低温过程条件化作为可辨识的研究轴，考虑保留H96时间轴的目标动态解码和共享C/R过程状态；E0/D/C/D+C仅为候选，未获批准，不修改冻结协议。既有预检/历史结果保留；当前ENGINEERING_PARTIALLY_COMPLETE / FIT_BLOCKED_PROTOCOL_GAP / HUMAN_RUN_REQUIRED，Fit=0（本轮），Final Test SEALED。详细审阅：`11_reviews/2026-11-27_CHATGPT_WP16_COLD_CENTRIC_MECHANISM_REASSESSMENT.md`；日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-COLD-CENTRIC-MECHANISM-REASSESSMENT-20261127.md`。
+
+
+## 2026-11-27 · 极端低温过程感知下一阶段总体研究方案
+研究者明确支持连续严重度加权、时变低温过程编码、条件化动态预测，方向已确认但具体方案/执行未批准。新候选 06_workpackages/wp17_cold_process_aware/WP17-CPA-RESEARCH-V0.1-20261127/RESEARCH_PLAN_V0.1.md，方向记录 05_decisions/2026-11-27_COLD_PROCESS_CENTRIC_RESEARCH_DIRECTION.md，逐轮日志 04_journal/2026/11/2026-11-27/ChatGPT/WP17-COLD-PROCESS-RESEARCH-PLAN-20261127.md。建议WP17（暂定编号）以I/C/R/持续/恢复状态序列、有界Train-only权重、保留时间轴的D动态基座、S-add与FiLM条件化对照为主，五新臂×双Seed=10 Fit仅建议；V3.1、E0历史正式选择不改，旧WP16建议暂缓、证据保留。下一步一次性P0只读审计须明确授权，随后冻结唯一协议；Codex只工程准备，研究者手动正式运行。当前无新执行授权，Final Test SEALED。
