@@ -264,3 +264,7 @@ WP16 START_HERE/CODEX_TASK/PROTOCOL/CODEX_EXECUTION_ADDENDUM均已增加人工�
 
 输入787f1d984007f8b354712b550a9cef1f8d734e97。LD/WD/PV协议均有未冻结定义，PV另有raw/projected选择冲突。公共接口、真实B0与Train-only预检见13_reports/wp16/ENGINEERING_20261127。完整模块与正式Runner标记FIT_BLOCKED_PROTOCOL_GAP；不能宣称ENGINEERING_READY。六项矩阵保持，正式Fit=0、真实Backward/更新=0、Val/Cold正式评价=0，Final Test SEALED。后续由研究者冻结缺项后继续工程准备，正式运行仍只由研究者本人执行。
 
+
+## 2026-11-28 · WP17-CPA V1.0 接续受阻（本机记录，远端未同步）
+
+本机输入 c34c64eca7ca1884cf39afa7c8c13c6d15eb7b5c；ls-remote观察远端main为92ee022f053d8fe6489ed62ddc5abc70c25adc5a，但两次fetch均curl52失败，尚未合并远端事实。本机缺少WP17正式工作包，P0仓库/任务绑定BLOCKED，其余审计未执行；协议未冻结，P1未启动，不宣称ENGINEERING_READY。详见04_journal/2026/11/2026-11-28/Codex/WP17-CPA-V1.0-RECOVERY-BLOCKED.md。用户已授权P0及全PASS后P1；正式六Fit仍由研究者另行手动启动，Codex未启动；Final Test SEALED。本段是独立本地失败检查点，恢复同步后须与远端新事实合并再推送，不能当作远端归档成功。
