@@ -3,7 +3,8 @@
 Task ID：WP17-CPA-P0-READONLY-AUDIT-V1.0  
 仓库：havvvv-li/RAFT-Chifeng-H96-Forecasting  
 Branch：main  
-输入Commit：74f4fa6e17ae3a7aafd62dbc74db79038fc08872  
+设计依据Commit：74f4fa6e17ae3a7aafd62dbc74db79038fc08872  
+Codex执行输入Commit：执行时重新读取main HEAD；本任务书签发时main HEAD为22ae89e9c33ddaa39868ecc85f5bc386a5ce0ee4。该值是当前执行锚点，不要求未来HEAD仍等于此值。  
 唯一协议候选：06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/RESEARCH_EXPERIMENT_PROTOCOL_V1.0_CANDIDATE.md
 
 ## 1. 授权与任务目标
@@ -23,7 +24,7 @@ P0不是模型实验，不是预测，不是训练，不是正式Fit。严禁：
 ## 2. P0核验范围
 
 ### A. 仓库与本机绑定
-1. 读取最新main HEAD，核对与任务输入Commit一致；检查工作区分支、dirty/untracked和正在运行的正式任务。不得覆盖未提交内容或活跃冻结目录。
+1. 读取执行时实际最新main HEAD，将其记录为P0 InputCommit；确认该HEAD包含本V1.0工作包和当前治理覆盖层。74f4fa6e为设计依据Commit，不是Codex执行时必须匹配的HEAD。若当前HEAD缺少任务书或存在未合并冲突，先停止并报告。检查工作区分支、dirty/untracked和正在运行的正式任务。不得覆盖未提交内容或活跃冻结目录。
 2. 读取AGENTS、HANDOFF、RESEARCH_STATUS、PROJECT_BINDINGS、CURRENT_RUN_STATUS、WP15-B V1.2协议、V3.1 split、V1.2 dual-seed addendum、V1.2 RUN_CONFIG、release binding和本工作包。
 3. 确认WP15-B正式源码路径、V3.1开发资产路径、Python环境、PyTorch/CUDA/GPU信息。只读查询，不安装/升级依赖。
 4. 对本协议引用的历史源文件和资产核对SHA；不得修改或重新序列化。
