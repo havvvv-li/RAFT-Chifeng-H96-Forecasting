@@ -196,3 +196,7 @@ ChatGPT建议暂不冻结/运行上一轮V0.2六Fit，先将一般动态与低�
 
 ## 2026-11-28 · WP17 P0任务书执行HEAD澄清
 P0任务书区分设计依据Commit与Codex执行时的实际main HEAD，避免将历史设计锚点误作执行HEAD。Codex须以执行时最新main为InputCommit并验证V1.0工作包完整。
+
+
+## 2026-11-28 · WP17 V1.0 Codex一键执行提示
+新增06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/CODEX_EXECUTION_PROMPT.md，整合P0→P1连续工程准备指令，P0 PASS后方可P1，禁止正式Fit/Test访问，防止Codex偏离完整机制或擅自简化。

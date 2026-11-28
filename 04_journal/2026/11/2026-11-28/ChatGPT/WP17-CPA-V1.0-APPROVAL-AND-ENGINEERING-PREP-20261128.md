@@ -34,3 +34,7 @@ P0只读审计与P1工程准备已获批准。Codex不得真实模型forward/bac
 
 ## P0任务书执行锚点澄清
 修正P0任务书中设计依据Commit与Codex实际执行InputCommit的区别：74f4fa6e为研究设计依据；Codex执行时必须读取当时最新main HEAD。本任务书签发时HEAD为22ae89e9，修订后的最新HEAD为93a7f026。不得要求执行时HEAD等于设计依据Commit；须确认实际HEAD包含当前V1.0工作包和治理覆盖层。
+
+
+## Codex一键执行提示
+新增CODEX_EXECUTION_PROMPT.md，供研究者一次性提交Codex执行P0只读审计与P0 PASS后的P1工程准备。明确六Fit矩阵、完整机制不可简化、真实模型forward/backward/正式Fit/Test访问禁止，P1通过后由研究者手动启动。
