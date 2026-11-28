@@ -30,3 +30,7 @@ P0只读审计与P1工程准备已获批准。Codex不得真实模型forward/bac
 
 ## 本轮执行状态
 本轮仅读取GitHub文本/代码与提交新协议工作包；未执行P0本机数据审计、Codex工程、真实模型前向/反向、Fit或Test访问。Codex工作区连接未能通过本轮workspace_info核验，因此不声称Codex已启动或工程已完成。
+
+
+## P0任务书执行锚点澄清
+修正P0任务书中设计依据Commit与Codex实际执行InputCommit的区别：74f4fa6e为研究设计依据；Codex执行时必须读取当时最新main HEAD。本任务书签发时HEAD为22ae89e9，修订后的最新HEAD为93a7f026。不得要求执行时HEAD等于设计依据Commit；须确认实际HEAD包含当前V1.0工作包和治理覆盖层。

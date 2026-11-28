@@ -192,3 +192,7 @@ ChatGPT建议暂不冻结/运行上一轮V0.2六Fit，先将一般动态与低�
 
 ## 2026-11-28 · WP17-CPA V1.0研究者批准与Codex工程准备授权
 研究者批准完整低温过程感知研究主线及第一阶段D/D+S/W×Seed42/3407共6个新增Fit，E0复用WP15-B V1.2正式结果；RAFT保留为后续方向。批准Codex执行P0只读审计和P1工程准备；正式Fit由研究者手动启动，Codex不得启动。V1.0工作包路径：06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md。协议包含I/C/R/D/U八维状态、全局15分钟相位对齐、480状态槽因果编码、连续严重度权重、233历史Tokens与未来96 Query Cross-Attention、状态条件Query及目标专属FiLM。不得简化机制或擅自改变矩阵；P0/P1遇冲突必须阻断。Final Test SEALED。逐轮日志：04_journal/2026/11/2026-11-28/ChatGPT/WP17-CPA-V1.0-APPROVAL-AND-ENGINEERING-PREP-20261128.md。
+
+
+## 2026-11-28 · WP17 P0任务书执行HEAD澄清
+P0任务书区分设计依据Commit与Codex执行时的实际main HEAD，避免将历史设计锚点误作执行HEAD。Codex须以执行时最新main为InputCommit并验证V1.0工作包完整。
