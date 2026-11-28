@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "records": [
+    {
+      "arm": "D",
+      "status": "PASS",
+      "synthetic_epochs": 2,
+      "synthetic_updates": 4,
+      "production_batch32_tail17": true,
+      "real_forward": 0,
+      "export_metrics_protection_diagnostics": true
+    },
+    {
+      "arm": "D+S",
+      "status": "PASS",
+      "synthetic_epochs": 2,
+      "synthetic_updates": 4,
+      "production_batch32_tail17": true,
+      "real_forward": 0,
+      "export_metrics_protection_diagnostics": true
+    },
+    {
+      "arm": "W",
+      "status": "PASS",
+      "synthetic_epochs": 2,
+      "synthetic_updates": 4,
+      "production_batch32_tail17": true,
+      "real_forward": 0,
+      "export_metrics_protection_diagnostics": true
+    }
+  ],
+  "registry": "exact six fits",
+  "paired_metrics": "PASS with synthetic E0 fixtures and two seeds",
+  "real_model_forward": 0,
+  "real_backward": 0,
+  "formal_fits": 0,
+  "test_payload_reads": 0
+}

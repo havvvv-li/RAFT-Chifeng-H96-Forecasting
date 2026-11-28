@@ -1,0 +1,41 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "arms": [
+    {
+      "arm": "D",
+      "synthetic": true,
+      "batch": 32,
+      "steps": 100,
+      "parameters": 30603,
+      "seconds_per_step": 0.13926640899997436,
+      "peak_allocated": 263779328,
+      "peak_reserved": 352321536,
+      "estimated_two_fits_training_seconds": 5609.650954518967
+    },
+    {
+      "arm": "D+S",
+      "synthetic": true,
+      "batch": 32,
+      "steps": 100,
+      "parameters": 35718,
+      "seconds_per_step": 0.19137491200002843,
+      "peak_allocated": 306989056,
+      "peak_reserved": 396361728,
+      "estimated_two_fits_training_seconds": 7708.581455361145
+    },
+    {
+      "arm": "W",
+      "synthetic": true,
+      "batch": 32,
+      "steps": 100,
+      "parameters": 28416,
+      "seconds_per_step": 0.11212391600012779,
+      "peak_allocated": 242468352,
+      "peak_reserved": 396361728,
+      "estimated_two_fits_training_seconds": 4516.351336485148
+    }
+  ],
+  "total_six_fits_training_seconds": 17834.58374636526,
+  "note": "training estimate only; validation/checkpoint/plot overhead additional; no real model execution"
+}

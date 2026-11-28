@@ -1,0 +1,18 @@
+{
+  "formal_fit": "HUMAN_RUN_REQUIRED",
+  "final_test": "SEALED",
+  "last_transaction": "LAST.pt with optimizer/RNG/epoch",
+  "fit_id": "FROM_CANONICAL_REGISTRY",
+  "initialization_streams": "seed / seed+170000 / seed+270000",
+  "seed": "42|3407",
+  "checkpoint_slots": [
+    "V",
+    "C"
+  ],
+  "data_sha256": "d160ac1906707dd57b8b6f86cf0df8ece3316da7404240565846a92e9369f0ab",
+  "release_sha256": "REQUIRED_LITERAL",
+  "input_commit": "9658216940e516d80bb280f69a066b7ca7446659",
+  "environment": "BOUND_IN_RELEASE",
+  "arm": "D|D+S|W",
+  "initial_tensor_sha256": "PER_TENSOR_ACTUAL"
+}

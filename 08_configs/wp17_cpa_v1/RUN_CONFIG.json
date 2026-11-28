@@ -1,0 +1,37 @@
+{
+  "arms": [
+    "D",
+    "D+S",
+    "W"
+  ],
+  "seeds": [
+    42,
+    3407
+  ],
+  "history": 720,
+  "horizon": 96,
+  "width": 12,
+  "dropout": 0.05,
+  "batch": 32,
+  "epochs": 20,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0003,
+  "minimum_learning_rate": 3e-05,
+  "weight_decay": 0.0001,
+  "gradient_clip_l2": 1.0,
+  "schedule": "epochwise cosine",
+  "train_windows": 32209,
+  "steps_per_epoch": 1007,
+  "updates_per_fit": 20140,
+  "alpha": 2,
+  "token_patches": [
+    4,
+    16,
+    96
+  ],
+  "attention_heads": 3,
+  "head_dimension": 4,
+  "formal_launch": "HUMAN_ONLY",
+  "final_test": "SEALED",
+  "p0_commit": "9658216940e516d80bb280f69a066b7ca7446659"
+}

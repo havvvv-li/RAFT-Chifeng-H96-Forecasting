@@ -1,0 +1,17 @@
+﻿test,status
+seed42 exact common B0 and D initialization,PASS
+D seed42 synthetic shape causal partial-patch and mechanism gradients,PASS
+D+S seed42 synthetic shape causal partial-patch and mechanism gradients,PASS
+W seed42 synthetic shape causal partial-patch and mechanism gradients,PASS
+seed3407 exact common B0 and D initialization,PASS
+D seed3407 synthetic shape causal partial-patch and mechanism gradients,PASS
+D+S seed3407 synthetic shape causal partial-patch and mechanism gradients,PASS
+W seed3407 synthetic shape causal partial-patch and mechanism gradients,PASS
+atomic interruption optimizer Torch CUDA NumPy Python RNG exact resume identity and lock,PASS
+independent earliest V/C slots and nonfinite rejection,PASS
+all96 state phases causal physical features Train boundaries occurrence normalization batch invariance,PASS
+D synthetic100step full Batch32 benchmark,PASS
+D+S synthetic100step full Batch32 benchmark,PASS
+W synthetic100step full Batch32 benchmark,PASS
+runner update/predict/export/protection/diagnostics integration (synthetic),PASS
+"development index audit, no model execution",PASS

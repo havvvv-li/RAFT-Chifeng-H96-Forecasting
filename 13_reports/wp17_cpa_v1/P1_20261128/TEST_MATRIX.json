@@ -1,0 +1,58 @@
+[
+  {
+    "test": "seed42 exact common B0 and D initialization",
+    "status": "PASS"
+  },
+  {
+    "test": "D seed42 synthetic shape causal partial-patch and mechanism gradients",
+    "status": "PASS"
+  },
+  {
+    "test": "D+S seed42 synthetic shape causal partial-patch and mechanism gradients",
+    "status": "PASS"
+  },
+  {
+    "test": "W seed42 synthetic shape causal partial-patch and mechanism gradients",
+    "status": "PASS"
+  },
+  {
+    "test": "seed3407 exact common B0 and D initialization",
+    "status": "PASS"
+  },
+  {
+    "test": "D seed3407 synthetic shape causal partial-patch and mechanism gradients",
+    "status": "PASS"
+  },
+  {
+    "test": "D+S seed3407 synthetic shape causal partial-patch and mechanism gradients",
+    "status": "PASS"
+  },
+  {
+    "test": "W seed3407 synthetic shape causal partial-patch and mechanism gradients",
+    "status": "PASS"
+  },
+  {
+    "test": "atomic interruption optimizer Torch CUDA NumPy Python RNG exact resume identity and lock",
+    "status": "PASS"
+  },
+  {
+    "test": "independent earliest V/C slots and nonfinite rejection",
+    "status": "PASS"
+  },
+  {
+    "test": "all96 state phases causal physical features Train boundaries occurrence normalization batch invariance",
+    "status": "PASS"
+  },
+  {
+    "test": "D synthetic100step full Batch32 benchmark",
+    "status": "PASS"
+  },
+  {
+    "test": "D+S synthetic100step full Batch32 benchmark",
+    "status": "PASS"
+  },
+  {
+    "test": "W synthetic100step full Batch32 benchmark",
+    "status": "PASS"
+  }
+]

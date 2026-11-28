@@ -116,3 +116,9 @@ ChatGPT建议暂不冻结/运行上一轮V0.2六Fit，先将一般动态与低�
 
 ## 2026-11-28 · WP17-CPA V1.0研究者批准与Codex工程准备授权
 研究者批准完整低温过程感知研究主线及第一阶段D/D+S/W×Seed42/3407共6个新增Fit，E0复用WP15-B V1.2正式结果；RAFT保留为后续方向。批准Codex执行P0只读审计和P1工程准备；正式Fit由研究者手动启动，Codex不得启动。V1.0工作包路径：06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md。协议包含I/C/R/D/U八维状态、全局15分钟相位对齐、480状态槽因果编码、连续严重度权重、233历史Tokens与未来96 Query Cross-Attention、状态条件Query及目标专属FiLM。不得简化机制或擅自改变矩阵；P0/P1遇冲突必须阻断。Final Test SEALED。逐轮日志：04_journal/2026/11/2026-11-28/ChatGPT/WP17-CPA-V1.0-APPROVAL-AND-ENGINEERING-PREP-20261128.md。
+
+## 2026-11-28 · WP17 P1工程验收与人工运行交接（当前有效）
+
+恢复前b64d88be39610c14c16ee1798ca2d7c432b402b4已备份并作为合并祖先保留，原失败报告字节不变。远端输入d2a06c87b42b0cb497f3aca63e87237083c42861；合并b5a308bf3d3a0ef285317543c9783bb03ad2ab57；P0检查点9658216940e516d80bb280f69a066b7ca7446659已推送回读。P0 A–G PASS，协议冻结标记已绑定未改正文。P1 D/D+S/W完整机制、六Fit身份及初始化、训练/恢复/评价/诊断/绘图接口完成；合成机制、梯度、因果边界、原子恢复及三臂各100步Batch32 Benchmark完成。完整验收与范围见13_reports/wp17_cpa_v1/P1_20261128/ENGINEERING_ACCEPTANCE_REPORT.md，最终发布核验见同目录RELEASE_VERIFICATION.json；命令见RUN_COMMANDS.md；源码07_src/wp17_cpa_v1，配置08_configs/wp17_cpa_v1，测试09_tests/wp17_cpa_v1，合成图与清单12_figures/wp17_cpa_v1/SYNTHETIC。最终Output Commit以Git回执为准。
+
+状态ENGINEERING_READY / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO。六Fit纯训练合成估算约4.95小时，验证/Probe/保存/绘图另计，建议预留8小时；峰值分配显存约293MiB。正式Fit启动仍仅限研究者本人；Codex未执行formal或resume命令。真实Train/Val模型forward/backward/Optimizer.step=0；Final Test持续SEALED、载荷读取=0。未生成正式预测曲线。历史WP16及早期同步阻断状态不覆盖本段当前事实。
