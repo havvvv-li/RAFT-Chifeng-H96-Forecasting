@@ -1,3 +1,19 @@
+# CURRENT RUN STATUS OVERLAY · 2026-11-28
+
+| 项目 | 当前状态 |
+|---|---|
+| WP17研究设计/六Fit矩阵 | 研究者已批准；新增Fit计划数6，实际完成0 |
+| P0只读审计 | 已授权，尚未执行/未收到Codex回执 |
+| P1工程准备 | 已授权，须P0 PASS后执行；尚未执行/未收到Codex回执 |
+| Codex本机工作区/Runner | 本轮ChatGPT连接未能核验Codex workspace；实际本机进程状态未知，不推断空闲或运行 |
+| WP17真实模型forward/backward/Optimizer updates | 本轮0 |
+| WP17正式Fit | 0/6，未启动 |
+| Final Test载荷读取/预测 | 0，本阶段禁止，SEALED |
+
+当前唯一任务包：06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md。Codex P0/P1仅按任务书执行；P1通过后状态应为ENGINEERING_READY / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO。正式运行仍由研究者手动启动。
+
+---
+
 # 当前运行事实
 
 核验日期 2026-11-25（香港时区）。本机 Win32_Process 查询未发现匹配 RAFT 的正式拟合 Python Runner。此结论针对当前机器和检查时点。

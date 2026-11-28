@@ -1,3 +1,13 @@
+# CURRENT ACTIVE PROJECT BINDING · 2026-11-28
+
+- 当前研究工作包：WP17-CPA V1.0，唯一入口 06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md。
+- 研究主线：多尺度极端低温过程表征＋连续严重度感知学习＋低温过程条件化的多尺度动态协同预测；RAFT保留为后续低温知识检索增强方向。
+- 第一阶段：E0复用WP15-B V1.2正式Seed42/3407结果；新增D、D+S、W各Seed42/3407，共6 Fit。Fit注册表见WP17 V1.0/FIT_REGISTRY_V1.0.csv。
+- P0只读审计、P1工程准备已授权；Codex不得启动正式Fit。P1通过后由研究者本人手动运行6 Fit。Final Test SEALED。
+- 数据/训练基础合同仍继承V3.1与WP15-B V1.2；不得将WP17候选误认为已运行或已证明有效。
+
+---
+
 # 项目绑定表
 
 - 项目：RAFT 赤峰 2022 风电、光伏、负荷 H96 日前预测。

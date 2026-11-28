@@ -1,3 +1,15 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-28 · WP17-CPA V1.0
+
+**当前主线：** 多尺度极端低温过程表征＋连续严重度感知学习＋低温过程条件化的多尺度动态协同预测；RAFT保留为后续低温知识检索增强方向。
+
+**当前唯一WP17入口：** [WP17-CPA V1.0 START_HERE](06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md)。研究者已批准第一阶段D、D+S、W各Seed42/3407共6个新增Fit；E0复用WP15-B V1.2两个正式Seed。V0.2系列及V0.3均为历史版本，不再作为Codex执行依据。
+
+**当前授权：** P0只读审计和P1工程准备已授权；正式Fit由研究者本人手动启动，Codex不得启动。P0/P1不得真实模型forward/backward/Optimizer.step/预测/Checkpoint选择，不得访问Final Test载荷。P1通过后才交付唯一人工PowerShell启动命令。Final Test 2022-12-20至12-31持续SEALED。
+
+**底层数据/训练合同仍继承：** V3.1、WP15-B V1.2及双Seed补充（L720/H96、15分钟、32209 Train窗、Oracle-weather、Batch32、20 Epoch、V/C选模和12项1.05保护）。E0已完成且不得重训。最新main HEAD以GitHub实时分支为准；本覆盖层后接历史HANDOFF，不删除旧事实。
+
+---
+
 # RAFT 赤峰 H96 科研总 HANDOFF
 ## 先读
 [AGENTS](AGENTS.md)、[项目绑定](PROJECT_BINDINGS.md)、[状态](RESEARCH_STATUS.md)、[接续](RESEARCH_RESUME_PROMPT.md)、[历史H01–H08](13_reports/research-history/V1.0/README.md)、[决策台账](05_decisions/2026-11-25_RAFT_DECISION_REGISTER.md)、[审阅](11_reviews/2026-11-25_CHATGPT_WP_GITHUB_INIT_REMOTE_REVIEW.md)。本轮输入 b15eea4003fcef9dca3794ec17a62f4be691077d；输出以Git记录为准。工程事实见 [CURRENT_RUN_STATUS](00_governance/CURRENT_RUN_STATUS.md)，原清单和证据索引保留。
