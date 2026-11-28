@@ -1,5 +1,12 @@
 # CURRENT ACTIVE PROJECT BINDING · 2026-11-28
 
+## WP17接续运行覆盖层 · 2026-11-28
+- Codex本机同步阻断：本机Input c34c64e；远端main经ChatGPT连接器核验为92ee022；本机fetch因DNS/curl52失败，WP17工作包未落地本机。
+- P0-A：BLOCKED_REPOSITORY_SYNC；P0-B–G：NOT_EXECUTED；P1：NOT_STARTED。远端工作包本身存在且已由ChatGPT连接器读取。
+- Codex本机失败检查点b64d88b据报告未推送；必须备份并与远端main安全整合，禁止强推/重置。
+- P0/P1授权保留；正式Fit 0/6、由研究者手动启动；Final Test SEALED。
+
+
 - 当前研究工作包：WP17-CPA V1.0，唯一入口 06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md。
 - 研究主线：多尺度极端低温过程表征＋连续严重度感知学习＋低温过程条件化的多尺度动态协同预测；RAFT保留为后续低温知识检索增强方向。
 - 第一阶段：E0复用WP15-B V1.2正式Seed42/3407结果；新增D、D+S、W各Seed42/3407，共6 Fit。Fit注册表见WP17 V1.0/FIT_REGISTRY_V1.0.csv。

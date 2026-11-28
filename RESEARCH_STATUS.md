@@ -1,5 +1,15 @@
 # CURRENT ACTIVE STATUS · 2026-11-28
 
+| WP17当前执行门禁 | 状态 |
+|---|---|
+| Codex本机同步最新main | BLOCKED：本机c34c64e，远端main 92ee022，fetch传输失败 |
+| P0-A | BLOCKED_REPOSITORY_SYNC；缺少本机正式工作包 |
+| P0-B–G | NOT_EXECUTED，不代表审计失败 |
+| P1 | NOT_STARTED；等待P0 A–G全部PASS |
+| 正式Fit | 0/6；研究者手动启动，Codex不得启动 |
+| Final Test | SEALED；载荷未访问 |
+
+
 | 工作项 | 当前状态 |
 |---|---|
 | WP17-CPA研究主线 | 研究者已批准：多尺度极端低温过程表征＋连续严重度感知学习＋低温过程条件化的多尺度动态协同预测 |

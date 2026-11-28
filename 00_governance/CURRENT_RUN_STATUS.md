@@ -1,5 +1,18 @@
 # CURRENT RUN STATUS OVERLAY · 2026-11-28
 
+| 项目 | 最新核验状态 |
+|---|---|
+| 远端 main | 92ee022f053d8fe6489ed62ddc5abc70c25adc5a（ChatGPT GitHub连接器可读） |
+| Codex本机 main | c34c64eca7ca1884cf39afa7c8c13c6d15eb7b5c（落后；fetch失败） |
+| P0-A | BLOCKED_REPOSITORY_SYNC |
+| P0-B–G | NOT_EXECUTED |
+| P1 | NOT_STARTED |
+| Codex本机检查点 | b64d88b据报告未推送；待安全整合 |
+| WP17正式Fit | 0/6；未启动 |
+| 真实Train/Val模型计算 | 本轮0；未进行 |
+| Final Test | SEALED；载荷未访问 |
+
+
 | 项目 | 当前状态 |
 |---|---|
 | WP17研究设计/六Fit矩阵 | 研究者已批准；新增Fit计划数6，实际完成0 |

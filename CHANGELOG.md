@@ -200,3 +200,8 @@ P0任务书区分设计依据Commit与Codex执行时的实际main HEAD，避免�
 
 ## 2026-11-28 · WP17 V1.0 Codex一键执行提示
 新增06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/CODEX_EXECUTION_PROMPT.md，整合P0→P1连续工程准备指令，P0 PASS后方可P1，禁止正式Fit/Test访问，防止Codex偏离完整机制或擅自简化。
+
+
+## 2026-11-28 · WP17 P0仓库同步阻断诊断
+
+归档Codex新窗口本机接续失败证据：本机main c34c64e，远端main 92ee022；本机fetch出现DNS解析失败及curl52，远端工作包未同步。ChatGPT GitHub连接器本轮已成功读取远端WP17入口与P0任务书，故不是远端工作包缺失或科研设计失败。P0-A BLOCKED_REPOSITORY_SYNC；B–G NOT_EXECUTED；P1 NOT_STARTED。Codex本机b64d88b失败检查点据报告未推送，须保留并安全整合，禁止强推/重置。正式Fit 0/6，Final Test SEALED。详情见04_journal/2026/11/2026-11-28/ChatGPT/WP17-P0-REPOSITORY-SYNC-BLOCK-DIAGNOSIS-20261128.md。

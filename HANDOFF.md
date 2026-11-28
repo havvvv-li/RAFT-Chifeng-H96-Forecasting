@@ -1,5 +1,22 @@
 # CURRENT ACTIVE OVERLAY · 2026-11-28 · WP17-CPA V1.0
 
+## 2026-11-28 · WP17-CPA V1.0 P0接续阻断（仓库同步故障，非科研审计失败）
+
+Codex新窗口本机接续报告（文件暂存于其本机，未推送）：初始本机工作区位于`D:/codex code/RAFT-Chifeng-H96-Forecasting`，分支main，Input Commit `c34c64eca7ca1884cf39afa7c8c13c6d15eb7b5c`，初始工作树干净；本机origin/main仍指向c34c64e。Codex通过`git ls-remote`观察到远端main为`92ee022f053d8fe6489ed62ddc5abc70c25adc5a`，但fetch未成功，因此远端Git对象未下载，WP17 V1.0工作包在本机缺失。
+
+已记录的传输失败：默认fetch先出现`Could not resolve host: github.com`；后续fetch出现`curl 52 / Empty reply from server`；强制HTTP/1.1重试仍失败。一次ls-remote成功仅获得远端引用，不代表fetch完成。Codex运行环境中的GitHub连接器调用返回`Unknown tool github.fetch_file`，未取得远端正文；该错误不能证明仓库权限被拒绝。Win32_Process CIM检查失败，Get-Process限定查询未发现匹配进程，但不足以证明所有Runner均不存在；未停止或修改任何进程。
+
+本轮ChatGPT另通过已连接的GitHub账户实时核验：main仍为`92ee022f053d8fe6489ed62ddc5abc70c25adc5a`，并成功读取WP17 V1.0的START_HERE、CODEX_EXECUTION_PROMPT及P0任务书。故远端工作包存在且当前连接器可读；故障定位在Codex本机Git传输/其连接器调用链，而非工作包缺失或科研设计失败。
+
+审计状态：P0-A因最新仓库/工作包未同步而BLOCKED；P0-B–G均NOT_EXECUTED（不是审计失败）；协议未冻结；P1 NOT_STARTED。不得根据聊天概述代替正式P0任务书，不得自行补造数据统计或PASS。
+
+本机失败检查点报告称Output Commit `b64d88b`（完整SHA须由Codex本机核实）尚未推送，且基于旧Input Commit c34c64e。它不是远端事实，不得直接强推或覆盖main；恢复同步后须先备份本机分支/提交，fetch最新main，比较提交图与差异，再以非破坏方式合并/移植失败日志和必要状态更新。不得reset、force-push或覆盖冻结目录。
+
+授权未变：P0只读审计已授权；仅P0 A–G全部PASS后自动继续P1工程准备。正式六Fit仍由研究者手动启动，Codex不得启动；WP17正式Fit 0/6，未执行真实Train/Val模型forward/backward/Optimizer更新/预测/Checkpoint选择；Final Test 2022-12-20至12-31持续SEALED，未访问载荷。
+
+下一步：先恢复Codex本机GitHub HTTPS/DNS/代理/网络传输并成功fetch最新main；若连接器继续报Unknown tool，应使用Codex环境中实际可用的GitHub动作或本机Git传输，不再调用不存在的动作名。同步完成后读取完整WP17 V1.0工作包，保留本机失败检查点，重新执行P0 A–G；P0 PASS后按既有授权进入P1。
+
+
 **当前主线：** 多尺度极端低温过程表征＋连续严重度感知学习＋低温过程条件化的多尺度动态协同预测；RAFT保留为后续低温知识检索增强方向。
 
 **当前唯一WP17入口：** [WP17-CPA V1.0 START_HERE](06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md)。研究者已批准第一阶段D、D+S、W各Seed42/3407共6个新增Fit；E0复用WP15-B V1.2两个正式Seed。V0.2系列及V0.3均为历史版本，不再作为Codex执行依据。
