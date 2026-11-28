@@ -1,3 +1,5 @@
+> **SUPERSEDED / DO NOT EXECUTE：** 本任务书已被WP17-CPA V0.3取代。不得执行本任务书中的P0任务。当前唯一推荐设计入口为 06_workpackages/wp17_cold_process_aware/WP17-CPA-V0.3-20261128/START_HERE.md。研究者尚未批准V0.3的P0执行。
+
 # WP17-CPA P0｜Codex只读科研审计任务书 V0.2
 
 Task ID：WP17-CPA-P0-READONLY-AUDIT-20261128  
