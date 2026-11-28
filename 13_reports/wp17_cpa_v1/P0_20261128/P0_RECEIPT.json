@@ -1,0 +1,161 @@
+{
+  "input_commit": "b5a308bf3d3a0ef285317543c9783bb03ad2ab57",
+  "remote_input_commit": "d2a06c87b42b0cb497f3aca63e87237083c42861",
+  "checks": [
+    {
+      "section": "A",
+      "check": "frozen release hashes",
+      "status": "PASS",
+      "detail": "[{'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\campaign.py', 'sha256': '11e91902d91472515cc4694f250a289d8b4b1290fa8da40f3766e7942761b9e1', 'expected': '11e91902d91472515cc4694f250a289d8b4b1290fa8da40f3766e7942761b9e1'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\campaign_base.py', 'sha256': 'd16a23dd4ef57d8f39cbae5c329b75faeed597fbe8970f9a55fadbf027dfb40c', 'expected': 'd16a23dd4ef57d8f39cbae5c329b75faeed597fbe8970f9a55fadbf027dfb40c'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\development_v31.py', 'sha256': 'd5539225fc1ffeb221b4928cf5074f70bba7c45b38e7b472fe3a371c9631b0fe', 'expected': 'd5539225fc1ffeb221b4928cf5074f70bba7c45b38e7b472fe3a371c9631b0fe'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\derive.py', 'sha256': 'ac61e990501269d29f86646262db375eb87026855de639db448823cb93ef6548', 'expected': 'ac61e990501269d29f86646262db375eb87026855de639db448823cb93ef6548'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\model.py', 'sha256': '552ed953de0159b84d6e871d6f7209beba47feca1d13b97bfd506adfd004f7b9', 'expected': '552ed953de0159b84d6e871d6f7209beba47feca1d13b97bfd506adfd004f7b9'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\plot_cold.py', 'sha256': 'e0b655b690786114d60d19cef70173e013798f800e5d73161329cfa1ede7577e', 'expected': 'e0b655b690786114d60d19cef70173e013798f800e5d73161329cfa1ede7577e'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\FIT_REGISTRY.csv', 'sha256': '8e93d6cb19baf95336c0209291580d24807455e318bcba85d3e6c052894a7f1f', 'expected': '8e93d6cb19baf95336c0209291580d24807455e318bcba85d3e6c052894a7f1f'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\RUN_CONFIG.json', 'sha256': '37c7d9522bd62ceeeeb16f12622c8a8321651feae92f73f30625d4d6e419af32', 'expected': '37c7d9522bd62ceeeeb16f12622c8a8321651feae92f73f30625d4d6e419af32'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\TRAIN_SCALER_AUDIT.csv', 'sha256': '58edc8fa5f3b2ffc1c2af41ac2109bf236b81099887ca3f6b48465da645f74a0', 'expected': '58edc8fa5f3b2ffc1c2af41ac2109bf236b81099887ca3f6b48465da645f74a0'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\WINDOW_INDEX_AUDIT.csv', 'sha256': '70b1c7f4a2feee3a3ca1df6b5aac8b9be428d9bce39c3ac51740e947986d2645', 'expected': '70b1c7f4a2feee3a3ca1df6b5aac8b9be428d9bce39c3ac51740e947986d2645'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\V1.2_DUAL_SEED_ADDENDUM.md', 'sha256': 'fdfc0f3ac59c9599df2c9e0f4842c077dc7637c15f1318c321f68569593767b3', 'expected': 'fdfc0f3ac59c9599df2c9e0f4842c077dc7637c15f1318c321f68569593767b3'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\SOURCE_SPLIT_V3_1\\\\COMMON_SPLIT_MANIFEST.csv', 'sha256': '1d7bf93fc4c6792538703794ef062733098f64a05a50b4e232d33995ba97a892', 'expected': '1d7bf93fc4c6792538703794ef062733098f64a05a50b4e232d33995ba97a892'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\SOURCE_SPLIT_V3_1\\\\DAILY_ECF_B2_ASSIGNMENT.csv', 'sha256': '4d083b34cdf6f25e7428dd2a93ec0ff2c8db3d9e4f5542681ad1a4998244ffe3', 'expected': '4d083b34cdf6f25e7428dd2a93ec0ff2c8db3d9e4f5542681ad1a4998244ffe3'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\01_WP15_B_PROTOCOL_V1.2.md', 'sha256': 'b4b61714788cb72782ebc8043c24d9b2a1eea979a77c6823c08d0808517b0997', 'expected': 'b4b61714788cb72782ebc8043c24d9b2a1eea979a77c6823c08d0808517b0997'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\DEVELOPMENT_ASSET_MANIFEST.json', 'sha256': '75380c135ee15dec397c939ada6fc127db49f4e8e4cb3f99c80840a96f5fb6c7', 'expected': '75380c135ee15dec397c939ada6fc127db49f4e8e4cb3f99c80840a96f5fb6c7'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\PHYS_V31_DEVELOPMENT.npz', 'sha256': 'd160ac1906707dd57b8b6f86cf0df8ece3316da7404240565846a92e9369f0ab', 'expected': 'd160ac1906707dd57b8b6f86cf0df8ece3316da7404240565846a92e9369f0ab'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\..\\\\WP12_PRE_WP14_V121_20261124\\\\assets.py', 'sha256': '7ffe630cf012b92d5b18de14d59bf6dd1f976aa8cbdd5a74061dfd325703b22b', 'expected': '7ffe630cf012b92d5b18de14d59bf6dd1f976aa8cbdd5a74061dfd325703b22b'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\..\\\\WP14_FIT_V10_20261124\\\\V1_1\\\\V1_1_1\\\\V1_1_2\\\\core.py', 'sha256': '9065bcc877e1ff4a1c2d1bcd1020b42ea0b8d05e5910082b7610921ca4706717', 'expected': '9065bcc877e1ff4a1c2d1bcd1020b42ea0b8d05e5910082b7610921ca4706717'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\..\\\\WP14_FIT_V10_20261124\\\\V1_1\\\\V1_1_1\\\\V1_1_2\\\\runner.py', 'sha256': '4db6c62cd9e8d540c8d42b1a28154bfc8b537f18469d5fad440223d400da5476', 'expected': '4db6c62cd9e8d540c8d42b1a28154bfc8b537f18469d5fad440223d400da5476'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\..\\\\WP14_FIT_V10_20261124\\\\V1_1\\\\V1_1_1\\\\V1_1_2\\\\cache.py', 'sha256': 'e8a2c392b778b7c49f864a7cb9e6aee19a09f1060a8b1b5ecccc134b24ee350b', 'expected': 'e8a2c392b778b7c49f864a7cb9e6aee19a09f1060a8b1b5ecccc134b24ee350b'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\..\\\\WP14_FIT_V10_20261124\\\\V1_1\\\\V1_1_1\\\\V1_1_2\\\\multiscale.py', 'sha256': '210049b11e7f0627182bbe69de9b1b919851dde4087101927cc35fac3aa7d041', 'expected': '210049b11e7f0627182bbe69de9b1b919851dde4087101927cc35fac3aa7d041'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\..\\\\WP14_FIT_V10_20261124\\\\V1_1\\\\V1_1_1\\\\V1_1_2\\\\identity.py', 'sha256': '7f90dbd73fdca325798fb057337e364ecfb697a20d32e952c72791f5df8bb196', 'expected': '7f90dbd73fdca325798fb057337e364ecfb697a20d32e952c72791f5df8bb196'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\..\\\\WP14_FIT_V10_20261124\\\\V1_1\\\\V1_1_1\\\\V1_1_2\\\\official_adapter.py', 'sha256': '68dbe725bb378df394a6cad13a6400b9871c438e56824890624b7a2597ac10bf', 'expected': '68dbe725bb378df394a6cad13a6400b9871c438e56824890624b7a2597ac10bf'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\..\\\\WP12_PRE_WP14_V121_20261124\\\\retrieval.py', 'sha256': '5491ffc1858c15577e08c44d40259b93943ec33d07846e371f98c8d46283b1db', 'expected': '5491ffc1858c15577e08c44d40259b93943ec33d07846e371f98c8d46283b1db'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\..\\\\WP11_20261123\\\\wp11_runner.py', 'sha256': '38be7b954673cffd0e3d40ab3e2b32c1c7aebb9a1448bbd2c48b982a20960bd0', 'expected': '38be7b954673cffd0e3d40ab3e2b32c1c7aebb9a1448bbd2c48b982a20960bd0'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\..\\\\WP14_FIT_V10_20261124\\\\V1_1\\\\V1_1_1\\\\V1_1_2\\\\B0_B1_B2_CONFIG.yaml', 'sha256': '6bb975e28071a7b3d4183f5a166bb6bb3bdcfbd3c4065832f2d3d8211a31e153', 'expected': '6bb975e28071a7b3d4183f5a166bb6bb3bdcfbd3c4065832f2d3d8211a31e153'}, {'path': 'D:\\\\codex code\\\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\\\WP15_B_PREP_V12_SPLIT_V31_20261125\\\\..\\\\WP14_FIT_V10_20261124\\\\V1_1\\\\V1_1_1\\\\V1_1_2\\\\B0_B1_B2_TASK_REGISTRY.csv', 'sha256': '401926c781c474e12d9774768482a9af8898b73d8f6bc538f0e804de248265c6', 'expected': '401926c781c474e12d9774768482a9af8898b73d8f6bc538f0e804de248265c6'}]"
+    },
+    {
+      "section": "A",
+      "check": "WP17 remote package",
+      "status": "PASS",
+      "detail": "[{'path': '06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/CODEX_EXECUTION_PROMPT.md', 'sha256': '521c8bd8a6dec609605991b2ae036a360932cc22b5bfdcf27a104751372bb3f3', 'remote_git_blob_sha256': 'da048aec6047a452b83fba3fb6eebcf3436dcce4d16dfa2d905a63fb89f7ee2b', 'text_equal': True}, {'path': '06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/FIT_REGISTRY_V1.0.csv', 'sha256': 'de02b9d4e2201d7dcdc1f44f1eb2555426b0ebe7e44aff55a58a4bd5393e1874', 'remote_git_blob_sha256': '011b88742de24cc60a40eff8b7639f9147b9751ff5e1bd00d0f9d1791c7f1c27', 'text_equal': True}, {'path': '06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/MECHANISM_EVIDENCE_AND_FIGURE_CONTRACT_V1.0.md', 'sha256': '462fab7de4e067af5d9b19e35ac39ca72f7d20828acb09d24ba78ecdcee04617', 'remote_git_blob_sha256': '1b191811ec2224d30496be951a382579a3bcaf4b633063d83065b336d3bf4380', 'text_equal': True}, {'path': '06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/P0_READONLY_AUDIT_TASKBOOK_V1.0.md', 'sha256': '0148908f9b7bf2aba0e06e103f29e58782232ca55ba7a8b7f7b57e7d368c116d', 'remote_git_blob_sha256': 'd2282ba978dd925d24a0d2477f3e07da17d8a591ae4e319d3ea88b1efe2d5112', 'text_equal': True}, {'path': '06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/P1_ENGINEERING_TASKBOOK_V1.0.md', 'sha256': '6f0a29ab74e7950a4a9b399d9e58ebe0cdda48270979d97595000691eb00b2d7', 'remote_git_blob_sha256': '82603cbfd4d8064bba53d95682f11b46df4e8d2410e687628257bba332f3fa48', 'text_equal': True}, {'path': '06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/RAFT_REENTRY_NOTE.md', 'sha256': '3ab02ebded7d5847a4f5576a592a67395e34625022e3fba1fc0b241f6de6f487', 'remote_git_blob_sha256': '81ef81ac8aabfc5c46a1ddb7c395a43af46bb02758bf8829b8618b5bb23d85a2', 'text_equal': True}, {'path': '06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/RESEARCH_EXPERIMENT_PROTOCOL_V1.0_CANDIDATE.md', 'sha256': '9bb582d4d74f62ef0b8426eed07fb085119a68b81fcb2ef836aeeb2c9495be12', 'remote_git_blob_sha256': 'a00b3d892ea51ac4555f291afe8a2074fc0187a7ffbaa76af1bc4c485caf1a05', 'text_equal': True}, {'path': '06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md', 'sha256': '601815a7c605b916c285e71bed615033469cdf5214782744f08346c591a04793', 'remote_git_blob_sha256': 'd2e85fa09d3cd2275b3e87b8d05d0b64a7afa2e85148c7e29c6ab7832a8c932a', 'text_equal': True}]"
+    },
+    {
+      "section": "B",
+      "check": "shape",
+      "status": "PASS",
+      "detail": "[(33888, 3), (33888, 8), (33888, 13)]"
+    },
+    {
+      "section": "B",
+      "check": "finite",
+      "status": "PASS",
+      "detail": "development only"
+    },
+    {
+      "section": "B",
+      "check": "global timeline",
+      "status": "PASS",
+      "detail": "2022-12-19T23:45"
+    },
+    {
+      "section": "B",
+      "check": "hour repetition",
+      "status": "PASS",
+      "detail": "all 8256 Train hours, global midnight anchor"
+    },
+    {
+      "section": "C",
+      "check": "temperature scales",
+      "status": "PASS",
+      "detail": "[-13.2555930931257, -6.98005281285406, 6.937269001765834, 13.58882259659734]"
+    },
+    {
+      "section": "C",
+      "check": "P90 positive scales",
+      "status": "PASS",
+      "detail": "[0.4633892206194859, 0.39877074855187616, 0.5605679725395871, 0.23142249794876896]"
+    },
+    {
+      "section": "C",
+      "check": "state nondegeneracy",
+      "status": "PASS",
+      "detail": "[{'variable': 'Tstar', 'count': 33024, 'positive': 17640, 'zero_fraction': 0.0, 'min': -2.3044559098394966, 'mean': -1.2393187251629654e-16, 'sd': 0.9999999999999999, 'max': 1.9040574395499594, 'p90_positive': 1.4184864223908418}, {'variable': 'I', 'count': 33024, 'positive': 3304, 'zero_fraction': 0.8999515503875969, 'min': 0.0, 'mean': 0.02444644789972038, 'sd': 0.09020638913766546, 'max': 0.8184653502197209, 'p90_positive': 0.4633892206194859}, {'variable': 'C24', 'count': 32928, 'positive': 3432, 'zero_fraction': 0.8957725947521866, 'min': 0.0, 'mean': 0.017395944207246855, 'sd': 0.07796290162627582, 'max': 0.9340052952792818, 'p90_positive': 0.39877074855187616}, {'variable': 'C48', 'count': 32832, 'positive': 3348, 'zero_fraction': 0.8980263157894737, 'min': 0.0, 'mean': 0.0236370416243647, 'sd': 0.10409243785516806, 'max': 1.344100677076574, 'p90_positive': 0.5605679725395871}, {'variable': 'R24', 'count': 32929, 'positive': 5852, 'zero_fraction': 0.8222843086640955, 'min': 0.0, 'mean': 0.024468686528265247, 'sd': 0.07050609630873836, 'max': 0.4944102630541778, 'p90_positive': 0.29331940975920534}, {'variable': 'R72', 'count': 32737, 'positive': 6466, 'zero_fraction': 0.8024864831841647, 'min': 0.0, 'mean': 0.024345275983700298, 'sd': 0.0635084822906383, 'max': 0.42971758843995567, 'p90_positive': 0.23142249794876896}, {'variable': 'D', 'count': 33024, 'positive': 3304, 'zero_fraction': 0.8999515503875969, 'min': 0.0, 'mean': 0.015139242167312661, 'sd': 0.06731544277857153, 'max': 0.9583333333333334, 'p90_positive': 0.2986111111111111}, {'variable': 'U', 'count': 32736, 'positive': 3572, 'zero_fraction': 0.8908846529814272, 'min': 0.0, 'mean': 0.0029300249086982354, 'sd': 0.014488653975163879, 'max': 0.27080480259753403, 'p90_positive': 0.05964905128436441}]"
+    },
+    {
+      "section": "C",
+      "check": "explicit lag rolling duration recovery boundaries",
+      "status": "PASS",
+      "detail": "direct formulas at first/last/phase boundaries; D reset/cap all slots"
+    },
+    {
+      "section": "C",
+      "check": "causal state perturbation",
+      "status": "PASS",
+      "detail": "future perturbation after slot1199"
+    },
+    {
+      "section": "C",
+      "check": "all state indices",
+      "status": "PASS",
+      "detail": "384 history +96 future; warmup288; total672 <=720"
+    },
+    {
+      "section": "B",
+      "check": "96 phases 32209 windows",
+      "status": "PASS",
+      "detail": "phase=(start+719)%96"
+    },
+    {
+      "section": "D",
+      "check": "weight occurrences",
+      "status": "PASS",
+      "detail": "{'normalizer': 1.24045877391971, 'min': 0.8061533531179861, 'mean': 1.0, 'max': 2.4184600593539582, 'ESS': 2569519.384969907, 'ESS_over_N': 0.8310045927153858, 'N': 3092064, 'P50': 0.8061533531179861, 'P90': 1.8153055872876134, 'P95': 2.2823770920776494, 'P99': 2.4184600593539582}"
+    },
+    {
+      "section": "D",
+      "check": "severity support",
+      "status": "PASS",
+      "detail": "alpha2; full severity and bounded weights reported; no new concentration cutoff invented"
+    },
+    {
+      "section": "E",
+      "check": "patch 4",
+      "status": "PASS",
+      "detail": "[180, (716, 720)]"
+    },
+    {
+      "section": "E",
+      "check": "patch 16",
+      "status": "PASS",
+      "detail": "[45, (704, 720)]"
+    },
+    {
+      "section": "E",
+      "check": "patch 96",
+      "status": "PASS",
+      "detail": "[8, (672, 720)]"
+    },
+    {
+      "section": "E",
+      "check": "233 tokens",
+      "status": "PASS",
+      "detail": "all valid lengths; mean excludes padding; fixed positions from actual centers"
+    },
+    {
+      "section": "F",
+      "check": "E0 42 slots",
+      "status": "PASS",
+      "detail": "{'selection': {'arm': 'E0', 'seed': 42, 'eligible': True, 'gate': [{'target': 'Wind', 'metric': 'mae', 'candidate': 150.37252544661584, 'reference': 150.37252544661584, 'threshold': 157.89115171894665, 'passed': True}, {'target': 'PV', 'metric': 'mae', 'candidate': 40.88601374930531, 'reference': 40.88601374930531, 'threshold': 42.93031443677058, 'passed': True}, {'target': 'Load', 'metric': 'mae', 'candidate': 81.89110397437626, 'reference': 81.89110397437626, 'threshold': 85.98565917309509, 'passed': True}, {'target': 'Wind', 'metric': 'rmse', 'candidate': 214.76091166775578, 'reference': 214.76091166775578, 'threshold': 225.49895725114357, 'passed': True}, {'target': 'PV', 'metric': 'rmse', 'candidate': 65.72455919675626, 'reference': 65.72455919675626, 'threshold': 69.01078715659408, 'passed': True}, {'target': 'Load', 'metric': 'rmse', 'candidate': 113.41660810210927, 'reference': 113.41660810210927, 'threshold': 119.08743850721473, 'passed': True}, {'target': 'Wind', 'metric': 'ramp_mae', 'candidate': 29.942548842039905, 'reference': 29.942548842039905, 'threshold': 31.4396762841419, 'passed': True}, {'target': 'PV', 'metric': 'ramp_mae', 'candidate': 9.141996713671489, 'reference': 9.141996713671489, 'threshold': 9.599096549355064, 'passed': True}, {'target': 'Load', 'metric': 'ramp_mae', 'candidate': 25.913983952027458, 'reference': 25.913983952027458, 'threshold': 27.20968314962883, 'passed': True}, {'target': 'PV', 'metric': 'pv_day_mae', 'candidate': 91.98673002316531, 'reference': 91.98673002316531, 'threshold': 96.58606652432357, 'passed': True}, {'target': 'PV', 'metric': 'pv_day_rmse', 'candidate': 106.53914264552644, 'reference': 106.53914264552644, 'threshold': 111.86609977780276, 'passed': True}, {'target': 'PV', 'metric': 'pv_day_ramp_mae', 'candidate': 18.457965062693823, 'reference': 18.457965062693823, 'threshold': 19.380863315828517, 'passed': True}], 'cold_normalized_mse': 0.10478944534216122, 'v_epoch': 2, 'c_epoch': 15}, 'last_log': {'epoch': 20, 'updates': 1007, 'lr': 3e-05, 'V_normalized_mse': 0.14003436557107862, 'C_normalized_mse': 0.1097183759030054, 'seconds': 92.13970620004693, 'loss': 0.07142630606688939, 'point': 0.07142630606688939}}"
+    },
+    {
+      "section": "F",
+      "check": "E0 42 data pairing",
+      "status": "PASS",
+      "detail": "C/Val truth dates sd day night match frozen development"
+    },
+    {
+      "section": "F",
+      "check": "E0 3407 slots",
+      "status": "PASS",
+      "detail": "{'selection': {'arm': 'E0', 'seed': 3407, 'eligible': True, 'gate': [{'target': 'Wind', 'metric': 'mae', 'candidate': 176.184613213489, 'reference': 176.184613213489, 'threshold': 184.99384387416345, 'passed': True}, {'target': 'PV', 'metric': 'mae', 'candidate': 42.69608559794095, 'reference': 42.69608559794095, 'threshold': 44.830889877838, 'passed': True}, {'target': 'Load', 'metric': 'mae', 'candidate': 73.48196760183949, 'reference': 73.48196760183949, 'threshold': 77.15606598193146, 'passed': True}, {'target': 'Wind', 'metric': 'rmse', 'candidate': 221.8352002675282, 'reference': 221.8352002675282, 'threshold': 232.9269602809046, 'passed': True}, {'target': 'PV', 'metric': 'rmse', 'candidate': 68.82564572022673, 'reference': 68.82564572022673, 'threshold': 72.26692800623807, 'passed': True}, {'target': 'Load', 'metric': 'rmse', 'candidate': 95.86868525024398, 'reference': 95.86868525024398, 'threshold': 100.66211951275619, 'passed': True}, {'target': 'Wind', 'metric': 'ramp_mae', 'candidate': 33.038877546663365, 'reference': 33.038877546663365, 'threshold': 34.69082142399653, 'passed': True}, {'target': 'PV', 'metric': 'ramp_mae', 'candidate': 9.154876707489453, 'reference': 9.154876707489453, 'threshold': 9.612620542863926, 'passed': True}, {'target': 'Load', 'metric': 'ramp_mae', 'candidate': 25.436769334173334, 'reference': 25.436769334173334, 'threshold': 26.708607800882003, 'passed': True}, {'target': 'PV', 'metric': 'pv_day_mae', 'candidate': 92.5732495639555, 'reference': 92.5732495639555, 'threshold': 97.20191204215328, 'passed': True}, {'target': 'PV', 'metric': 'pv_day_rmse', 'candidate': 111.2007897416164, 'reference': 111.2007897416164, 'threshold': 116.76082922869723, 'passed': True}, {'target': 'PV', 'metric': 'pv_day_ramp_mae', 'candidate': 18.431886356736122, 'reference': 18.431886356736122, 'threshold': 19.35348067457293, 'passed': True}], 'cold_normalized_mse': 0.11295630269334503, 'v_epoch': 7, 'c_epoch': 6}, 'last_log': {'epoch': 20, 'updates': 1007, 'lr': 3e-05, 'V_normalized_mse': 0.14506657168768458, 'C_normalized_mse': 0.14552119593759388, 'seconds': 83.15149399999063, 'loss': 0.07231329933996472, 'point': 0.07231329933996472}}"
+    },
+    {
+      "section": "F",
+      "check": "E0 3407 data pairing",
+      "status": "PASS",
+      "detail": "C/Val truth dates sd day night match frozen development"
+    },
+    {
+      "section": "F",
+      "check": "E0 all output SHA",
+      "status": "PASS",
+      "detail": "14"
+    },
+    {
+      "section": "G",
+      "check": "training configuration",
+      "status": "PASS",
+      "detail": "{'arms': ['E0', 'E1', 'E2', 'E3', 'E4'], 'seeds': [42, 3407], 'history': 720, 'horizon': 96, 'target': 'Phys-v1.1-PVnonneg', 'weather_future': 'Oracle', 'periods': [4, 2, 1], 'k': 20, 'temperature': 0.1, 'width': 12, 'dropout': 0.05, 'batch': 32, 'epochs': 20, 'optimizer': 'AdamW', 'learning_rate': 0.0003, 'minimum_learning_rate': 3e-05, 'weight_decay': 0.0001, 'gradient_clip_l2': 1.0, 'schedule': 'epochwise cosine', 'checkpoint_every_epochs': 1, 'ordinary_limit': 1.05}"
+    }
+  ],
+  "forward": 0,
+  "backward": 0,
+  "optimizer_updates": 0,
+  "test_payload_reads": 0,
+  "formal_fits": 0
+}

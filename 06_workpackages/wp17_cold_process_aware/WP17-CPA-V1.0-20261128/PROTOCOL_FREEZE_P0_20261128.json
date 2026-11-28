@@ -1,0 +1,10 @@
+{
+  "sha256": "9bb582d4d74f62ef0b8426eed07fb085119a68b81fcb2ef836aeeb2c9495be12",
+  "final_test": "SEALED",
+  "protocol": "RESEARCH_EXPERIMENT_PROTOCOL_V1.0_CANDIDATE.md",
+  "p0_report": "13_reports\\wp17_cpa_v1\\P0_20261128\\P0_READONLY_AUDIT_REPORT.md",
+  "formal_fits_authorized_for_codex": false,
+  "scientific_changes": false,
+  "status": "FROZEN",
+  "remote_input": "d2a06c87b42b0cb497f3aca63e87237083c42861"
+}

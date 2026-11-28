@@ -336,3 +336,7 @@ ChatGPT建议暂不冻结/运行上一轮V0.2六Fit，先将一般动态与低�
 ## 2026-11-28 · WP17-CPA V1.0 接续受阻（本机记录，远端未同步）
 
 本机输入 c34c64eca7ca1884cf39afa7c8c13c6d15eb7b5c；ls-remote观察远端main为92ee022f053d8fe6489ed62ddc5abc70c25adc5a，但两次fetch均curl52失败，尚未合并远端事实。本机缺少WP17正式工作包，P0仓库/任务绑定BLOCKED，其余审计未执行；协议未冻结，P1未启动，不宣称ENGINEERING_READY。详见04_journal/2026/11/2026-11-28/Codex/WP17-CPA-V1.0-RECOVERY-BLOCKED.md。用户已授权P0及全PASS后P1；正式六Fit仍由研究者另行手动启动，Codex未启动；Final Test SEALED。本段是独立本地失败检查点，恢复同步后须与远端新事实合并再推送，不能当作远端归档成功。
+
+## 2026-11-28 · WP17恢复与P0通过（当前覆盖层）
+
+通过临时使用系统本机代理恢复Git。已整合远端d2a06c87b42b0cb497f3aca63e87237083c42861与本机b64d88b，合并Commit b5a308bf3d3a0ef285317543c9783bb03ad2ab57；原失败报告及备份分支保留。八份正式WP17文件核验一致。P0 A–G PASS，详见13_reports/wp17_cpa_v1/P0_20261128/P0_READONLY_AUDIT_REPORT.md及SHA清单。冻结标记位于V1.0工作包PROTOCOL_FREEZE_P0_20261128.json，候选正文未修改。P1按原授权接续，尚未验收完成；正式Fit=0，真实模型forward/backward/更新=0，Final Test SEALED。此前同步阻断记录为历史事实，现已解除。

@@ -1,0 +1,50 @@
+[
+  {
+    "path": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/CODEX_EXECUTION_PROMPT.md",
+    "sha256": "521c8bd8a6dec609605991b2ae036a360932cc22b5bfdcf27a104751372bb3f3",
+    "remote_git_blob_sha256": "da048aec6047a452b83fba3fb6eebcf3436dcce4d16dfa2d905a63fb89f7ee2b",
+    "text_equal": true
+  },
+  {
+    "path": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/FIT_REGISTRY_V1.0.csv",
+    "sha256": "de02b9d4e2201d7dcdc1f44f1eb2555426b0ebe7e44aff55a58a4bd5393e1874",
+    "remote_git_blob_sha256": "011b88742de24cc60a40eff8b7639f9147b9751ff5e1bd00d0f9d1791c7f1c27",
+    "text_equal": true
+  },
+  {
+    "path": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/MECHANISM_EVIDENCE_AND_FIGURE_CONTRACT_V1.0.md",
+    "sha256": "462fab7de4e067af5d9b19e35ac39ca72f7d20828acb09d24ba78ecdcee04617",
+    "remote_git_blob_sha256": "1b191811ec2224d30496be951a382579a3bcaf4b633063d83065b336d3bf4380",
+    "text_equal": true
+  },
+  {
+    "path": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/P0_READONLY_AUDIT_TASKBOOK_V1.0.md",
+    "sha256": "0148908f9b7bf2aba0e06e103f29e58782232ca55ba7a8b7f7b57e7d368c116d",
+    "remote_git_blob_sha256": "d2282ba978dd925d24a0d2477f3e07da17d8a591ae4e319d3ea88b1efe2d5112",
+    "text_equal": true
+  },
+  {
+    "path": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/P1_ENGINEERING_TASKBOOK_V1.0.md",
+    "sha256": "6f0a29ab74e7950a4a9b399d9e58ebe0cdda48270979d97595000691eb00b2d7",
+    "remote_git_blob_sha256": "82603cbfd4d8064bba53d95682f11b46df4e8d2410e687628257bba332f3fa48",
+    "text_equal": true
+  },
+  {
+    "path": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/RAFT_REENTRY_NOTE.md",
+    "sha256": "3ab02ebded7d5847a4f5576a592a67395e34625022e3fba1fc0b241f6de6f487",
+    "remote_git_blob_sha256": "81ef81ac8aabfc5c46a1ddb7c395a43af46bb02758bf8829b8618b5bb23d85a2",
+    "text_equal": true
+  },
+  {
+    "path": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/RESEARCH_EXPERIMENT_PROTOCOL_V1.0_CANDIDATE.md",
+    "sha256": "9bb582d4d74f62ef0b8426eed07fb085119a68b81fcb2ef836aeeb2c9495be12",
+    "remote_git_blob_sha256": "a00b3d892ea51ac4555f291afe8a2074fc0187a7ffbaa76af1bc4c485caf1a05",
+    "text_equal": true
+  },
+  {
+    "path": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md",
+    "sha256": "601815a7c605b916c285e71bed615033469cdf5214782744f08346c591a04793",
+    "remote_git_blob_sha256": "d2e85fa09d3cd2275b3e87b8d05d0b64a7afa2e85148c7e29c6ab7832a8c932a",
+    "text_equal": true
+  }
+]
