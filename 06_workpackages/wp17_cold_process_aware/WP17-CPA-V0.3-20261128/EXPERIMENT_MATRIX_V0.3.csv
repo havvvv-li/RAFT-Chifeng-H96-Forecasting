@@ -1,0 +1,6 @@
+Arm,Research_Content,Architecture,Cold_Process_State,Training_Weight,Main_Comparison,Seeds,New_Fits,Execution_Gate
+E0,Reference,Existing WP15-B V1.2 B0 no-retrieval,No,Uniform,Formal baseline reused,42;3407,0,Existing formal result
+D,Content III temporal control,B0 plus multiscale history tokens and future-query cross-attention,No,Uniform,D vs E0 general dynamic gain,42;3407,2,Stage 1
+D+S,Content I plus Content III cold-conditioned model,D plus shared multiscale cold process encoder; state-conditioned target queries and target-specific FiLM,Yes,Uniform,D+S vs D cold-process incremental gain; representation probes,42;3407,2,Stage 1
+W,Content II,Unchanged B0,Physical continuous severity S=max(fI,fC24,fC48,fR72),Pointwise continuous w=1+2S globally normalized,W vs E0 independent weighting gain,42;3407,2,Stage 1
+D+S+W,Integrated,Full D+S,Yes,Same continuous severity weighting,Only if D+S and W independently show stable gain; compare vs D+S,42;3407,2,Conditional Stage 2

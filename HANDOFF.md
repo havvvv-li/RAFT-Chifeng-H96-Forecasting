@@ -1,3 +1,32 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-28 · WP17-CPA V1.0
+
+## 2026-11-28 · WP17-CPA V1.0 P0接续阻断（仓库同步故障，非科研审计失败）
+
+Codex新窗口本机接续报告（文件暂存于其本机，未推送）：初始本机工作区位于`D:/codex code/RAFT-Chifeng-H96-Forecasting`，分支main，Input Commit `c34c64eca7ca1884cf39afa7c8c13c6d15eb7b5c`，初始工作树干净；本机origin/main仍指向c34c64e。Codex通过`git ls-remote`观察到远端main为`92ee022f053d8fe6489ed62ddc5abc70c25adc5a`，但fetch未成功，因此远端Git对象未下载，WP17 V1.0工作包在本机缺失。
+
+已记录的传输失败：默认fetch先出现`Could not resolve host: github.com`；后续fetch出现`curl 52 / Empty reply from server`；强制HTTP/1.1重试仍失败。一次ls-remote成功仅获得远端引用，不代表fetch完成。Codex运行环境中的GitHub连接器调用返回`Unknown tool github.fetch_file`，未取得远端正文；该错误不能证明仓库权限被拒绝。Win32_Process CIM检查失败，Get-Process限定查询未发现匹配进程，但不足以证明所有Runner均不存在；未停止或修改任何进程。
+
+本轮ChatGPT另通过已连接的GitHub账户实时核验：main仍为`92ee022f053d8fe6489ed62ddc5abc70c25adc5a`，并成功读取WP17 V1.0的START_HERE、CODEX_EXECUTION_PROMPT及P0任务书。故远端工作包存在且当前连接器可读；故障定位在Codex本机Git传输/其连接器调用链，而非工作包缺失或科研设计失败。
+
+审计状态：P0-A因最新仓库/工作包未同步而BLOCKED；P0-B–G均NOT_EXECUTED（不是审计失败）；协议未冻结；P1 NOT_STARTED。不得根据聊天概述代替正式P0任务书，不得自行补造数据统计或PASS。
+
+本机失败检查点报告称Output Commit `b64d88b`（完整SHA须由Codex本机核实）尚未推送，且基于旧Input Commit c34c64e。它不是远端事实，不得直接强推或覆盖main；恢复同步后须先备份本机分支/提交，fetch最新main，比较提交图与差异，再以非破坏方式合并/移植失败日志和必要状态更新。不得reset、force-push或覆盖冻结目录。
+
+授权未变：P0只读审计已授权；仅P0 A–G全部PASS后自动继续P1工程准备。正式六Fit仍由研究者手动启动，Codex不得启动；WP17正式Fit 0/6，未执行真实Train/Val模型forward/backward/Optimizer更新/预测/Checkpoint选择；Final Test 2022-12-20至12-31持续SEALED，未访问载荷。
+
+下一步：先恢复Codex本机GitHub HTTPS/DNS/代理/网络传输并成功fetch最新main；若连接器继续报Unknown tool，应使用Codex环境中实际可用的GitHub动作或本机Git传输，不再调用不存在的动作名。同步完成后读取完整WP17 V1.0工作包，保留本机失败检查点，重新执行P0 A–G；P0 PASS后按既有授权进入P1。
+
+
+**当前主线：** 多尺度极端低温过程表征＋连续严重度感知学习＋低温过程条件化的多尺度动态协同预测；RAFT保留为后续低温知识检索增强方向。
+
+**当前唯一WP17入口：** [WP17-CPA V1.0 START_HERE](06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md)。研究者已批准第一阶段D、D+S、W各Seed42/3407共6个新增Fit；E0复用WP15-B V1.2两个正式Seed。V0.2系列及V0.3均为历史版本，不再作为Codex执行依据。
+
+**当前授权：** P0只读审计和P1工程准备已授权；正式Fit由研究者本人手动启动，Codex不得启动。P0/P1不得真实模型forward/backward/Optimizer.step/预测/Checkpoint选择，不得访问Final Test载荷。P1通过后才交付唯一人工PowerShell启动命令。Final Test 2022-12-20至12-31持续SEALED。
+
+**底层数据/训练合同仍继承：** V3.1、WP15-B V1.2及双Seed补充（L720/H96、15分钟、32209 Train窗、Oracle-weather、Batch32、20 Epoch、V/C选模和12项1.05保护）。E0已完成且不得重训。最新main HEAD以GitHub实时分支为准；本覆盖层后接历史HANDOFF，不删除旧事实。
+
+---
+
 # RAFT 赤峰 H96 科研总 HANDOFF
 ## 先读
 [AGENTS](AGENTS.md)、[项目绑定](PROJECT_BINDINGS.md)、[状态](RESEARCH_STATUS.md)、[接续](RESEARCH_RESUME_PROMPT.md)、[历史H01–H08](13_reports/research-history/V1.0/README.md)、[决策台账](05_decisions/2026-11-25_RAFT_DECISION_REGISTER.md)、[审阅](11_reviews/2026-11-25_CHATGPT_WP_GITHUB_INIT_REMOTE_REVIEW.md)。本轮输入 b15eea4003fcef9dca3794ec17a62f4be691077d；输出以Git记录为准。工程事实见 [CURRENT_RUN_STATUS](00_governance/CURRENT_RUN_STATUS.md)，原清单和证据索引保留。
@@ -264,6 +293,45 @@ WP16 START_HERE/CODEX_TASK/PROTOCOL/CODEX_EXECUTION_ADDENDUM均已增加人工�
 
 输入787f1d984007f8b354712b550a9cef1f8d734e97。LD/WD/PV协议均有未冻结定义，PV另有raw/projected选择冲突。公共接口、真实B0与Train-only预检见13_reports/wp16/ENGINEERING_20261127。完整模块与正式Runner标记FIT_BLOCKED_PROTOCOL_GAP；不能宣称ENGINEERING_READY。六项矩阵保持，正式Fit=0、真实Backward/更新=0、Val/Cold正式评价=0，Final Test SEALED。后续由研究者冻结缺项后继续工程准备，正式运行仍只由研究者本人执行。
 
+
+
+## 2026-11-27 · WP16工程准备独立审阅
+
+最新审阅输入HEAD：`c34c64eca7ca1884cf39afa7c8c13c6d15eb7b5c`。当前不可正式Fit：LD/WD/PV科学定义未冻结，新增网络未实现；公共B0测试不等于模块验收。状态维持`ENGINEERING PARTIALLY COMPLETE / FIT_BLOCKED_PROTOCOL_GAP / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO`。审阅报告：`11_reviews/2026-11-27_CHATGPT_WP16_ENGINEERING_READINESS_REVIEW_AND_FREEZE_PROPOSAL.md`；逐轮日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-ENGINEERING-READINESS-REVIEW-20261127.md`。
+
+安全status命令只输出静态状态，不检查实时进程；formal/resume当前被拒绝。WP15-B 10 Fit约5:23:04，单Fit约30–35分钟；WP16六Fit若同速约3:00–3:27，模块开销未知，暂预留4–5小时并要求完成模块后做100–200步合成benchmark。第6节协议候选仍为PROPOSAL ONLY / NOT FROZEN，不能由Codex自行冻结。下一步先由研究者确认/修改协议候选，再让Codex清理文档冲突并实现模块。Final Test SEALED。
+
+
+## 2026-11-27 · WP16机制与极端低温研究主线再审阅
+研究者质疑轻量WP16仅为目标残差/特征拼接/损失修改，且寒潮侧重仅体现于验证。复核B0实际源码、WP15-B定量诊断及H05/H07：B0已具备扩张TCN、未来天气编码和目标专属decoder；新池化残差模板可能再次丢失时间位置，WD无专属相位建模，PV物理投影非低温特有；E2 Ramp MAE下降但幅值收缩加剧。旧WP15-A有62/68普通日Load幅值压缩，不能与V3.1直接配对，当前Cold-Val连续五日、Aux两日非独立普通域。当前WP15-B/WP16没有显式低温过程输入或加权，历史天气检索曾尝试但不是已证实低温专属机制。
+ChatGPT建议暂不冻结/运行上一轮V0.2六Fit，先将一般动态与低温过程条件化作为可辨识的研究轴，考虑保留H96时间轴的目标动态解码和共享C/R过程状态；E0/D/C/D+C仅为候选，未获批准，不修改冻结协议。既有预检/历史结果保留；当前ENGINEERING_PARTIALLY_COMPLETE / FIT_BLOCKED_PROTOCOL_GAP / HUMAN_RUN_REQUIRED，Fit=0（本轮），Final Test SEALED。详细审阅：`11_reviews/2026-11-27_CHATGPT_WP16_COLD_CENTRIC_MECHANISM_REASSESSMENT.md`；日志：`04_journal/2026/11/2026-11-27/ChatGPT/WP16-COLD-CENTRIC-MECHANISM-REASSESSMENT-20261127.md`。
+
+
+## 2026-11-27 · 极端低温过程感知下一阶段总体研究方案
+研究者明确支持连续严重度加权、时变低温过程编码、条件化动态预测，方向已确认但具体方案/执行未批准。新候选 06_workpackages/wp17_cold_process_aware/WP17-CPA-RESEARCH-V0.1-20261127/RESEARCH_PLAN_V0.1.md，方向记录 05_decisions/2026-11-27_COLD_PROCESS_CENTRIC_RESEARCH_DIRECTION.md，逐轮日志 04_journal/2026/11/2026-11-27/ChatGPT/WP17-COLD-PROCESS-RESEARCH-PLAN-20261127.md。建议WP17（暂定编号）以I/C/R/持续/恢复状态序列、有界Train-only权重、保留时间轴的D动态基座、S-add与FiLM条件化对照为主，五新臂×双Seed=10 Fit仅建议；V3.1、E0历史正式选择不改，旧WP16建议暂缓、证据保留。下一步一次性P0只读审计须明确授权，随后冻结唯一协议；Codex只工程准备，研究者手动正式运行。当前无新执行授权，Final Test SEALED。
+
+
+## 2026-11-28 · WP17三项研究内容驱动的实验协议与Codex任务书V0.2
+研究者指出V0.1五臂矩阵没有充分对应内容一（多尺度过程量化/状态编码）、内容二（连续严重度加权）、内容三（低温条件化动态预测）。ChatGPT已核验WP15-B E0正式结果及B0源码，决定V0.2不另设D一般动态基座，统一以正式E0为共同基线。新矩阵：E0、P-F、P-E、P-M-S、P-M-T、W-B、W-C、P-M-T-W-C；E0复用，新增7组×Seed42/3407=14 Fit。详细候选协议：06_workpackages/wp17_cold_process_aware/WP17-CPA-V0.2-20261128/RESEARCH_EXPERIMENT_PROTOCOL_CANDIDATE_V0.2.md；Codex P0只读任务书：06_workpackages/wp17_cold_process_aware/WP17-CPA-V0.2-20261128/CODEX_P0_READONLY_TASKBOOK_V0.2.md；入口：06_workpackages/wp17_cold_process_aware/WP17-CPA-V0.2-20261128/START_HERE.md；阶段门禁与图件合同同目录。状态PROTOCOL_CANDIDATE / NOT_FROZEN / P0_NOT_AUTHORIZED / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO。当前仅准备工作包，未执行P0、Codex、Fit、真实模型前向或Test访问。V3.1及E0正式结果不变，Final Test SEALED。逐轮日志：04_journal/2026/11/2026-11-28/ChatGPT/WP17-EXPERIMENT-PROTOCOL-AND-CODEX-TASKBOOK-V0.2.md。
+
+
+## 2026-11-28 · WP17 V0.2.1同位置机制对照修订
+发现P-E若在Decoder输入拼接、P-M若在Decoder输出调制，会同时改变机制和接入位置，产生结构混杂。V0.2.1统一P-F/P-E/P-M-S/P-M-T在B0目标Decoder输出隐藏特征之后、原预测头之前接入；P-F/P-E使用拼接+1×1投影，P-M使用FiLM调制。V0.2原件保留，当前入口和Codex P0任务书改为引用V0.2.1。状态仍为PROTOCOL_CANDIDATE / NOT_FROZEN / P0_NOT_AUTHORIZED / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO。无P0、Fit、模型前向或Test访问。详情见04_journal/2026/11/2026-11-28/ChatGPT/WP17-EXPERIMENT-PROTOCOL-AND-CODEX-TASKBOOK-V0.2.md。
+
+
+## 2026-11-28 · WP17 V0.2.2正文一致性修订
+核验V0.2.1时发现正文仍有旧的Decoder输入拼接表述，与同位置修订说明冲突。V0.2.2已统一P-F/P-E/P-M-S/P-M-T在B0目标Decoder输出隐藏特征之后、原预测头之前接入；P-F/P-E拼接+1×1投影，P-M使用FiLM。V0.2和V0.2.1保留历史；当前推荐协议及P0任务书入口指向V0.2.2。状态仍为PROTOCOL_CANDIDATE / NOT_FROZEN / P0_NOT_AUTHORIZED / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO。未执行P0、Fit、模型前向或Test访问。详见04_journal/2026/11/2026-11-28/ChatGPT/WP17-EXPERIMENT-PROTOCOL-AND-CODEX-TASKBOOK-V0.2.md。
+
+
+## 2026-11-28 · WP17 V0.3研究设计重构与RAFT状态澄清
+研究者指出V0.2.2的14-Fit简单递进矩阵偏离此前三项研究内容，且遗漏多尺度历史tokens、未来Query Cross-Attention与低温条件化动态响应。V0.3已重构为E0复用、D、D+S、W第一阶段共6 Fit，若D+S与W均稳定增益再做D+S+W×2 Fit；不做简单序列拼接和二元寒潮权重。RAFT未放弃，旧WP14/WP15-A通用检索在旧划分整体未优于B0；原RAFT没有显式低温过程状态，可能是原因之一但不是唯一原因。完整V1.4.1 R1/R2仍未正式完成，建议在低温感知基线稳定后单独研究faithful/cold-aware retrieval。V0.2.2及旧P0任务书已取代，不得执行。V0.3仅为候选，未授权P0/P1/Fit/Test。详情见04_journal/2026/11/2026-11-28/ChatGPT/WP17-V0.3-RESEARCH-DESIGN-AND-RAFT-STATUS-20261128.md。
+
+
+## 2026-11-28 · WP17-CPA V1.0研究者批准与Codex工程准备授权
+研究者批准完整低温过程感知研究主线及第一阶段D/D+S/W×Seed42/3407共6个新增Fit，E0复用WP15-B V1.2正式结果；RAFT保留为后续方向。批准Codex执行P0只读审计和P1工程准备；正式Fit由研究者手动启动，Codex不得启动。V1.0工作包路径：06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md。协议包含I/C/R/D/U八维状态、全局15分钟相位对齐、480状态槽因果编码、连续严重度权重、233历史Tokens与未来96 Query Cross-Attention、状态条件Query及目标专属FiLM。不得简化机制或擅自改变矩阵；P0/P1遇冲突必须阻断。Final Test SEALED。逐轮日志：04_journal/2026/11/2026-11-28/ChatGPT/WP17-CPA-V1.0-APPROVAL-AND-ENGINEERING-PREP-20261128.md。
+
+
+<!-- Preserved local historical recovery checkpoint b64d88b; superseded by subsequent recovery receipt. -->
 
 ## 2026-11-28 · WP17-CPA V1.0 接续受阻（本机记录，远端未同步）
 

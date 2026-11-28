@@ -1,0 +1,9 @@
+Arm,Research_Content,Process_Input,Weighting,Process_Use,Seeds,New_Fits,Primary_Comparison
+E0,Reference,Existing B0 none,Uniform,Original B0,42;3407,0,Formal WP15-B baseline
+P-F,Content I,Engineered 8D time-aligned process sequence,Uniform,Direct aligned decoder input,42;3407,2,P-F vs E0
+P-E,Content I,Shared multiscale causal process encoder Z[B,96,12],Uniform,Concatenate Z to each target decoder input,42;3407,2,P-E vs P-F
+P-M-S,Content III,Same shared process encoder,Uniform,Shared FiLM modulation before target heads,42;3407,2,P-M-S vs P-E
+P-M-T,Content III,Same shared process encoder,Uniform,Three target-specific FiLM generators,42;3407,2,P-M-T vs P-M-S
+W-B,Content II,None,ECF binary weight positive=3 negative=1 unknown=1 then global mean normalize,Original B0,42;3407,2,W-B vs E0
+W-C,Content II,None,Continuous severity weight 1+2S then global mean normalize,Original B0,42;3407,2,W-C vs W-B and E0
+P-M-T-W-C,Integrated,Same shared process encoder,Continuous severity weight,Target-specific FiLM,42;3407,2,Integrated vs P-M-T W-C E0

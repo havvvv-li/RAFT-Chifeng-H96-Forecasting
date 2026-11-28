@@ -1,0 +1,7 @@
+fit_id,arm,seed,role,architecture,loss,baseline_ref,formal_fit
+WP17CPA-V1-D-S42,D,42,new_fit,B0+multiscale_history_tokens+future_cross_attention,uniform_point_normalized_mse,WP15B-V12-E0-S42,YES
+WP17CPA-V1-D-S3407,D,3407,new_fit,B0+multiscale_history_tokens+future_cross_attention,uniform_point_normalized_mse,WP15B-V12-E0-S3407,YES
+WP17CPA-V1-DS-S42,D+S,42,new_fit,D+multiscale_cold_state_encoder+conditioned_query+target_specific_FiLM,uniform_point_normalized_mse,WP15B-V12-E0-S42,YES
+WP17CPA-V1-DS-S3407,D+S,3407,new_fit,D+multiscale_cold_state_encoder+conditioned_query+target_specific_FiLM,uniform_point_normalized_mse,WP15B-V12-E0-S3407,YES
+WP17CPA-V1-W-S42,W,42,new_fit,B0_only,continuous_severity_pointwise_weighted_mse,WP15B-V12-E0-S42,YES
+WP17CPA-V1-W-S3407,W,3407,new_fit,B0_only,continuous_severity_pointwise_weighted_mse,WP15B-V12-E0-S3407,YES
