@@ -348,3 +348,7 @@ ChatGPT建议暂不冻结/运行上一轮V0.2六Fit，先将一般动态与低�
 ## 2026-11-28 · 每轮归档规则再次确认
 
 已实时核验远端main输入0b8ffc696feecee313ade605cea7a72b22ddbeb9，上一轮WP17 P0/P1成果已推送归档。每轮工作及回复（含简短确认）均须科研日志、HANDOFF/必要状态更新、实际提交和远端回读；规则持续有效。本轮确认日志：04_journal/2026/11/2026-11-28/Codex/WP17-ARCHIVE-CONFIRMATION.md。当前仍ENGINEERING_READY / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO；未新增实验执行，Final Test SEALED。
+
+
+## 2026-11-28 · WP17 V1.0 ChatGPT正式运行前审阅
+已核验远端81dfca0、P0冻结标记、P1源码与合成证据；核心D/DS/W训练方案符合协议，建议研究者本人使用原f73040e2… release启动六Fit（先status核验），Codex不得启动。无新增Fit/协议/release修改。C槽Probe与最后训练epoch在线统计错配、E0严重度分层配对缺项及敏感性摘要需要正式运行后补证，非训练阻断，不重训；Cold-Val严重度均值.9830、Aux=1，分层解释受限。纯训练合成估计4.95h，预留8h。11_reviews/2026-11-28_CHATGPT_WP17_V1.0_PRELAUNCH_REVIEW.md；04_journal/2026/11/2026-11-28/ChatGPT/WP17-V1.0-PRELAUNCH-REVIEW-20261128.md。当前未启动，Fit=0/6按Codex报告，Final Test SEALED。

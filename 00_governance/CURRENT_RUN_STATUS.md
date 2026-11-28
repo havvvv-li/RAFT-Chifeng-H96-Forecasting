@@ -180,3 +180,6 @@ ChatGPT建议暂不冻结/运行上一轮V0.2六Fit，先将一般动态与低�
 恢复前b64d88be39610c14c16ee1798ca2d7c432b402b4已备份并作为合并祖先保留，原失败报告字节不变。远端输入d2a06c87b42b0cb497f3aca63e87237083c42861；合并b5a308bf3d3a0ef285317543c9783bb03ad2ab57；P0检查点9658216940e516d80bb280f69a066b7ca7446659已推送回读。P0 A–G PASS，协议冻结标记已绑定未改正文。P1 D/D+S/W完整机制、六Fit身份及初始化、训练/恢复/评价/诊断/绘图接口完成；合成机制、梯度、因果边界、原子恢复及三臂各100步Batch32 Benchmark完成。完整验收与范围见13_reports/wp17_cpa_v1/P1_20261128/ENGINEERING_ACCEPTANCE_REPORT.md，最终发布核验见同目录RELEASE_VERIFICATION.json；命令见RUN_COMMANDS.md；源码07_src/wp17_cpa_v1，配置08_configs/wp17_cpa_v1，测试09_tests/wp17_cpa_v1，合成图与清单12_figures/wp17_cpa_v1/SYNTHETIC。最终Output Commit以Git回执为准。
 
 状态ENGINEERING_READY / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO。六Fit纯训练合成估算约4.95小时，验证/Probe/保存/绘图另计，建议预留8小时；峰值分配显存约293MiB。正式Fit启动仍仅限研究者本人；Codex未执行formal或resume命令。真实Train/Val模型forward/backward/Optimizer.step=0；Final Test持续SEALED、载荷读取=0。未生成正式预测曲线。历史WP16及早期同步阻断状态不覆盖本段当前事实。
+
+## 2026-11-28 · WP17 V1.0 ChatGPT正式运行前审阅
+已核验远端81dfca0、P0冻结标记、P1源码与合成证据；核心D/DS/W训练方案符合协议，建议研究者本人使用原f73040e2… release启动六Fit（先status核验），Codex不得启动。无新增Fit/协议/release修改。C槽Probe与最后训练epoch在线统计错配、E0严重度分层配对缺项及敏感性摘要需要正式运行后补证，非训练阻断，不重训；Cold-Val严重度均值.9830、Aux=1，分层解释受限。纯训练合成估计4.95h，预留8h。11_reviews/2026-11-28_CHATGPT_WP17_V1.0_PRELAUNCH_REVIEW.md；04_journal/2026/11/2026-11-28/ChatGPT/WP17-V1.0-PRELAUNCH-REVIEW-20261128.md。当前未启动，Fit=0/6按Codex报告，Final Test SEALED。
