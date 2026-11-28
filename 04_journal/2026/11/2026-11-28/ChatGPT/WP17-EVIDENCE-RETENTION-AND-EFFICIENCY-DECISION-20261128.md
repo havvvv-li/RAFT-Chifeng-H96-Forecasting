@@ -1,0 +1,4 @@
+# WP17六Fit前证据保全与效率判断
+Task WP17-V1-EVIDENCE-RETENTION-AND-EFFICIENCY-DECISION
+Input bb043f09a46d05fdb6010f63ccd95f28dbe14d03
+用户询问五项已发现问题是否现在修复、会否白跑及优化的时间收益。远端未见修复提交，本机实际进程未核验。决定建议保持原冻结release与六Fit，不重跑P0/P1；训练后使用冻结C/V、原始E0预测、机制数组和Train-only状态做独立补证，已预登记任务清单。当前不更改严重度映射；Cold-Val近饱和为局限，未截断状态用于描述。纯训练估计4.95h，8h为规划；优化差值未测，按120840步计算1ms约2.014min、10ms约20.14min；无证据为此重发release。详细见11_reviews/2026-11-28_CHATGPT_WP17_POSTFIT_EVIDENCE_AND_EFFICIENCY_DECISION.md。正式Fit仅研究者手动启动，后处理真实开发前向待授权，Final Test SEALED。本轮未修改训练代码或运行模型。

@@ -183,3 +183,7 @@ ChatGPT建议暂不冻结/运行上一轮V0.2六Fit，先将一般动态与低�
 
 ## 2026-11-28 · WP17 V1.0 ChatGPT正式运行前审阅
 已核验远端81dfca0、P0冻结标记、P1源码与合成证据；核心D/DS/W训练方案符合协议，建议研究者本人使用原f73040e2… release启动六Fit（先status核验），Codex不得启动。无新增Fit/协议/release修改。C槽Probe与最后训练epoch在线统计错配、E0严重度分层配对缺项及敏感性摘要需要正式运行后补证，非训练阻断，不重训；Cold-Val严重度均值.9830、Aux=1，分层解释受限。纯训练合成估计4.95h，预留8h。11_reviews/2026-11-28_CHATGPT_WP17_V1.0_PRELAUNCH_REVIEW.md；04_journal/2026/11/2026-11-28/ChatGPT/WP17-V1.0-PRELAUNCH-REVIEW-20261128.md。当前未启动，Fit=0/6按Codex报告，Final Test SEALED。
+
+
+## 2026-11-28 · WP17证据保全与效率判断
+本轮核验远端bb043f09a46d05fdb6010f63ccd95f28dbe14d03，未见五项诊断修复新提交；本机实际运行状态未知。建议不改冻结release、不重做P0/P1；先status，研究者本人按既有命令启动/恢复。保留C/V/LAST、E0预测、逐点预测及完整机制数组。正式运行后集中补证任务已登记（固定C槽Train-only Probe、E0分层配对、严格条件路径依赖诊断、未截断低温状态分析、双Seed证据矩阵），独立路径不改原完成回执；待研究者授权执行真实开发编码/推理，无新增Fit。提速收益未测，4.95h纯训练为合成估计，8h为规划，不因猜测修改release。11_reviews/2026-11-28_CHATGPT_WP17_POSTFIT_EVIDENCE_AND_EFFICIENCY_DECISION.md；04_journal/2026/11/2026-11-28/ChatGPT/WP17-EVIDENCE-RETENTION-AND-EFFICIENCY-DECISION-20261128.md。Final Test SEALED。
