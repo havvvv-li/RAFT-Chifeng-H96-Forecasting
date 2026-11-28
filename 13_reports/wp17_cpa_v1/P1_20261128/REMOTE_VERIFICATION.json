@@ -1,0 +1,525 @@
+{
+  "status": "PASS",
+  "verified_output_commit": "3e3c710c44dee94015f6f357cdeaf6cebb828220",
+  "remote_readback_commit": "3e3c710c44dee94015f6f357cdeaf6cebb828220",
+  "independent_filtered_repository": "D:\\codex code\\tmp\\WP17_REMOTE_READBACK_20261128_V1",
+  "files_verified": 73,
+  "verification": "Remote Git archive from independently cloned promisor repository; local Git canonical bytes compared exactly. Filesystem CRLF identities recorded separately.",
+  "test_payload_paths_requested": 0,
+  "formal_fit_started": 0,
+  "original_failure_report_preserved": true,
+  "rows": [
+    {
+      "path": "00_governance/CURRENT_RUN_STATUS.md",
+      "remote_git_blob_sha256": "6d3eb662555b5bcd8210e69cdb54ae4f1da9932b26aaf650cd51ff7edca858bb",
+      "local_git_blob_sha256": "6d3eb662555b5bcd8210e69cdb54ae4f1da9932b26aaf650cd51ff7edca858bb",
+      "local_filesystem_sha256": "6d3eb662555b5bcd8210e69cdb54ae4f1da9932b26aaf650cd51ff7edca858bb",
+      "status": "PASS"
+    },
+    {
+      "path": "04_journal/2026/11/2026-11-28/Codex/WP17-CPA-V1.0-RECOVERY-BLOCKED.md",
+      "remote_git_blob_sha256": "fac42029f4e997596acb4e9770d45ec0785f54dd436678240bb7e46bccc06c85",
+      "local_git_blob_sha256": "fac42029f4e997596acb4e9770d45ec0785f54dd436678240bb7e46bccc06c85",
+      "local_filesystem_sha256": "fac42029f4e997596acb4e9770d45ec0785f54dd436678240bb7e46bccc06c85",
+      "status": "PASS"
+    },
+    {
+      "path": "04_journal/2026/11/2026-11-28/Codex/WP17-P1-ENGINEERING-ACCEPTANCE.md",
+      "remote_git_blob_sha256": "f7c334f3acc29883fd750f477400efed199af45253d6cc3352462c8aba4ee2b4",
+      "local_git_blob_sha256": "f7c334f3acc29883fd750f477400efed199af45253d6cc3352462c8aba4ee2b4",
+      "local_filesystem_sha256": "f7c334f3acc29883fd750f477400efed199af45253d6cc3352462c8aba4ee2b4",
+      "status": "PASS"
+    },
+    {
+      "path": "04_journal/2026/11/2026-11-28/Codex/WP17-RECOVERY-AND-P0.md",
+      "remote_git_blob_sha256": "0482eafa49721a2fe00fa0b783b772b5ce0f7a6562931529fa06b23f964203be",
+      "local_git_blob_sha256": "0482eafa49721a2fe00fa0b783b772b5ce0f7a6562931529fa06b23f964203be",
+      "local_filesystem_sha256": "0482eafa49721a2fe00fa0b783b772b5ce0f7a6562931529fa06b23f964203be",
+      "status": "PASS"
+    },
+    {
+      "path": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/CODEX_EXECUTION_PROMPT.md",
+      "remote_git_blob_sha256": "da048aec6047a452b83fba3fb6eebcf3436dcce4d16dfa2d905a63fb89f7ee2b",
+      "local_git_blob_sha256": "da048aec6047a452b83fba3fb6eebcf3436dcce4d16dfa2d905a63fb89f7ee2b",
+      "local_filesystem_sha256": "521c8bd8a6dec609605991b2ae036a360932cc22b5bfdcf27a104751372bb3f3",
+      "status": "PASS"
+    },
+    {
+      "path": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/FIT_REGISTRY_V1.0.csv",
+      "remote_git_blob_sha256": "011b88742de24cc60a40eff8b7639f9147b9751ff5e1bd00d0f9d1791c7f1c27",
+      "local_git_blob_sha256": "011b88742de24cc60a40eff8b7639f9147b9751ff5e1bd00d0f9d1791c7f1c27",
+      "local_filesystem_sha256": "de02b9d4e2201d7dcdc1f44f1eb2555426b0ebe7e44aff55a58a4bd5393e1874",
+      "status": "PASS"
+    },
+    {
+      "path": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/MECHANISM_EVIDENCE_AND_FIGURE_CONTRACT_V1.0.md",
+      "remote_git_blob_sha256": "1b191811ec2224d30496be951a382579a3bcaf4b633063d83065b336d3bf4380",
+      "local_git_blob_sha256": "1b191811ec2224d30496be951a382579a3bcaf4b633063d83065b336d3bf4380",
+      "local_filesystem_sha256": "462fab7de4e067af5d9b19e35ac39ca72f7d20828acb09d24ba78ecdcee04617",
+      "status": "PASS"
+    },
+    {
+      "path": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/P0_READONLY_AUDIT_TASKBOOK_V1.0.md",
+      "remote_git_blob_sha256": "d2282ba978dd925d24a0d2477f3e07da17d8a591ae4e319d3ea88b1efe2d5112",
+      "local_git_blob_sha256": "d2282ba978dd925d24a0d2477f3e07da17d8a591ae4e319d3ea88b1efe2d5112",
+      "local_filesystem_sha256": "0148908f9b7bf2aba0e06e103f29e58782232ca55ba7a8b7f7b57e7d368c116d",
+      "status": "PASS"
+    },
+    {
+      "path": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/P1_ENGINEERING_TASKBOOK_V1.0.md",
+      "remote_git_blob_sha256": "82603cbfd4d8064bba53d95682f11b46df4e8d2410e687628257bba332f3fa48",
+      "local_git_blob_sha256": "82603cbfd4d8064bba53d95682f11b46df4e8d2410e687628257bba332f3fa48",
+      "local_filesystem_sha256": "6f0a29ab74e7950a4a9b399d9e58ebe0cdda48270979d97595000691eb00b2d7",
+      "status": "PASS"
+    },
+    {
+      "path": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/PROTOCOL_FREEZE_P0_20261128.json",
+      "remote_git_blob_sha256": "9783fe00dea879fbdf1ba8f54ba206f369345d69df55217dd6b0f5fd6d1e93f3",
+      "local_git_blob_sha256": "9783fe00dea879fbdf1ba8f54ba206f369345d69df55217dd6b0f5fd6d1e93f3",
+      "local_filesystem_sha256": "613bac0ef6f0d2a76aec5c03082c34741a2836f08f03cfb932a6f770aabdf743",
+      "status": "PASS"
+    },
+    {
+      "path": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/RAFT_REENTRY_NOTE.md",
+      "remote_git_blob_sha256": "81ef81ac8aabfc5c46a1ddb7c395a43af46bb02758bf8829b8618b5bb23d85a2",
+      "local_git_blob_sha256": "81ef81ac8aabfc5c46a1ddb7c395a43af46bb02758bf8829b8618b5bb23d85a2",
+      "local_filesystem_sha256": "3ab02ebded7d5847a4f5576a592a67395e34625022e3fba1fc0b241f6de6f487",
+      "status": "PASS"
+    },
+    {
+      "path": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/RESEARCH_EXPERIMENT_PROTOCOL_V1.0_CANDIDATE.md",
+      "remote_git_blob_sha256": "a00b3d892ea51ac4555f291afe8a2074fc0187a7ffbaa76af1bc4c485caf1a05",
+      "local_git_blob_sha256": "a00b3d892ea51ac4555f291afe8a2074fc0187a7ffbaa76af1bc4c485caf1a05",
+      "local_filesystem_sha256": "9bb582d4d74f62ef0b8426eed07fb085119a68b81fcb2ef836aeeb2c9495be12",
+      "status": "PASS"
+    },
+    {
+      "path": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md",
+      "remote_git_blob_sha256": "d2e85fa09d3cd2275b3e87b8d05d0b64a7afa2e85148c7e29c6ab7832a8c932a",
+      "local_git_blob_sha256": "d2e85fa09d3cd2275b3e87b8d05d0b64a7afa2e85148c7e29c6ab7832a8c932a",
+      "local_filesystem_sha256": "601815a7c605b916c285e71bed615033469cdf5214782744f08346c591a04793",
+      "status": "PASS"
+    },
+    {
+      "path": "07_src/wp17_cpa_v1/Run-WP17.ps1",
+      "remote_git_blob_sha256": "066caf722c47c3c89dfc6fdacb6ab1977f011e633cbcf71f19a828bb60d76c15",
+      "local_git_blob_sha256": "066caf722c47c3c89dfc6fdacb6ab1977f011e633cbcf71f19a828bb60d76c15",
+      "local_filesystem_sha256": "b88268a69335d636ccfa1c5e0056f718be2eb0f94c9f8b650fe9e389a3e19acd",
+      "status": "PASS"
+    },
+    {
+      "path": "07_src/wp17_cpa_v1/audit_p0.py",
+      "remote_git_blob_sha256": "ea546bb9adeaf4357764101c7a5ce1be799e7fa8a104174090ab05f799a3fd28",
+      "local_git_blob_sha256": "ea546bb9adeaf4357764101c7a5ce1be799e7fa8a104174090ab05f799a3fd28",
+      "local_filesystem_sha256": "080cbe3976a3bafe680197ed8cd5fd6a4a4ec31070674ea6063e1ce7202fa590",
+      "status": "PASS"
+    },
+    {
+      "path": "07_src/wp17_cpa_v1/build_release.py",
+      "remote_git_blob_sha256": "243524587a96716971d6ca8c692a95ebbf9c42a21baac6a91c2b84a9ac87cb2a",
+      "local_git_blob_sha256": "243524587a96716971d6ca8c692a95ebbf9c42a21baac6a91c2b84a9ac87cb2a",
+      "local_filesystem_sha256": "ed114cd27e0cea0ceb470efd2b22a369390b02d0ba9ea7f89bcb012da5e64005",
+      "status": "PASS"
+    },
+    {
+      "path": "07_src/wp17_cpa_v1/campaign_wp17.py",
+      "remote_git_blob_sha256": "c1ad34f6f984bc2ae2b8135a5ac5dff2a401f11314b2db9f5b802bb7de609aaa",
+      "local_git_blob_sha256": "c1ad34f6f984bc2ae2b8135a5ac5dff2a401f11314b2db9f5b802bb7de609aaa",
+      "local_filesystem_sha256": "2e7bf255deee3d2986f75205d7f5f96b59da9d2436acc8e2efb16502d3595676",
+      "status": "PASS"
+    },
+    {
+      "path": "07_src/wp17_cpa_v1/cpa.py",
+      "remote_git_blob_sha256": "4ad5bca3d30b2900cb7c8a0c6cf684225604fa84ed8c51a7e1f6b5cbd67be476",
+      "local_git_blob_sha256": "4ad5bca3d30b2900cb7c8a0c6cf684225604fa84ed8c51a7e1f6b5cbd67be476",
+      "local_filesystem_sha256": "1539653d5e02e5fa2f2d0e7669627470f622f0a8429212475a6e3f643d46d254",
+      "status": "PASS"
+    },
+    {
+      "path": "07_src/wp17_cpa_v1/diagnostics.py",
+      "remote_git_blob_sha256": "7886949bfacd9e1e028162fdb2ca2029fe51105dcb4ea2206fd0d55fe5862e23",
+      "local_git_blob_sha256": "7886949bfacd9e1e028162fdb2ca2029fe51105dcb4ea2206fd0d55fe5862e23",
+      "local_filesystem_sha256": "10dd653afa0ebac1ae8bf74ae38424a18ca79cdc6039cd945598d77422a0a785",
+      "status": "PASS"
+    },
+    {
+      "path": "07_src/wp17_cpa_v1/evaluation.py",
+      "remote_git_blob_sha256": "d945c50564df8d6eb874ef2672ae7aca43d51bc7249385ef8b2f0f0e1e2d89e3",
+      "local_git_blob_sha256": "d945c50564df8d6eb874ef2672ae7aca43d51bc7249385ef8b2f0f0e1e2d89e3",
+      "local_filesystem_sha256": "19eb1f73597c3d948f5927af1c5351c58c5633e40957c75d062f679ce0d12258",
+      "status": "PASS"
+    },
+    {
+      "path": "07_src/wp17_cpa_v1/figures.py",
+      "remote_git_blob_sha256": "06ca4442666c2b8b0492ca2710410b0d012a1bab61ae613dda34e06766db1e92",
+      "local_git_blob_sha256": "06ca4442666c2b8b0492ca2710410b0d012a1bab61ae613dda34e06766db1e92",
+      "local_filesystem_sha256": "7b2fb15c09ad035f435657b6f79ac09cdf12589ec3a7f7bf8b204d740ac9f876",
+      "status": "PASS"
+    },
+    {
+      "path": "07_src/wp17_cpa_v1/paired.py",
+      "remote_git_blob_sha256": "07c9c3000340884584dfe7cb0b9d5fcae83297cea91ea035fa4ccee39d7a7368",
+      "local_git_blob_sha256": "07c9c3000340884584dfe7cb0b9d5fcae83297cea91ea035fa4ccee39d7a7368",
+      "local_filesystem_sha256": "0bf7246cf11e56a59ead1935a7d7e16a10c3921b2ff4b3f4bd00a459653d508e",
+      "status": "PASS"
+    },
+    {
+      "path": "07_src/wp17_cpa_v1/process.py",
+      "remote_git_blob_sha256": "0eeeb782f060641b87025d6f7c39b6cb3be28cb9af5392917bf6cfb59b3e96ee",
+      "local_git_blob_sha256": "0eeeb782f060641b87025d6f7c39b6cb3be28cb9af5392917bf6cfb59b3e96ee",
+      "local_filesystem_sha256": "fe76dd0c180fb39ee80ab60cf1d2c68d3be0e23a29298d07518bf7f4f7d59765",
+      "status": "PASS"
+    },
+    {
+      "path": "07_src/wp17_cpa_v1/transactions.py",
+      "remote_git_blob_sha256": "78f3808bc44e3d2f95ac955319cce51f3d27879370ac10addd9a68c3256358d0",
+      "local_git_blob_sha256": "78f3808bc44e3d2f95ac955319cce51f3d27879370ac10addd9a68c3256358d0",
+      "local_filesystem_sha256": "2bb28230152f4969a14a318e5727c4acd33e6c99e84044f58339a1c2bf63a6d4",
+      "status": "PASS"
+    },
+    {
+      "path": "08_configs/wp17_cpa_v1/FIGURE_MANIFEST_TEMPLATE.csv",
+      "remote_git_blob_sha256": "fbce5e8d36fac30dee9f77866b9aa3b7d377d9772e87b89b1299057320041015",
+      "local_git_blob_sha256": "fbce5e8d36fac30dee9f77866b9aa3b7d377d9772e87b89b1299057320041015",
+      "local_filesystem_sha256": "00e6a115f2ffbf44d3a79d42188e3442ab468c2e13664317d31ad83b6296b699",
+      "status": "PASS"
+    },
+    {
+      "path": "08_configs/wp17_cpa_v1/INITIALIZATION_IDENTITIES.json",
+      "remote_git_blob_sha256": "33e7769d9abc7ab366e26414594e8b8bbdda702704cee3bad366f5da74d82a34",
+      "local_git_blob_sha256": "33e7769d9abc7ab366e26414594e8b8bbdda702704cee3bad366f5da74d82a34",
+      "local_filesystem_sha256": "74c708df728411550a8c55f2d7029032da66d976be4a96a1b34d43071affb717",
+      "status": "PASS"
+    },
+    {
+      "path": "08_configs/wp17_cpa_v1/RELEASE_MANIFEST.json",
+      "remote_git_blob_sha256": "56ae75a0a594848402d98cbdedb73e9d997e5823c5bc220099ccaaa126ba601c",
+      "local_git_blob_sha256": "56ae75a0a594848402d98cbdedb73e9d997e5823c5bc220099ccaaa126ba601c",
+      "local_filesystem_sha256": "f73040e2c30b301b4248b9181aa564ae7e70005dc021d27754305d7ad0c83b5d",
+      "status": "PASS"
+    },
+    {
+      "path": "08_configs/wp17_cpa_v1/RUN_CONFIG.json",
+      "remote_git_blob_sha256": "eed671a513f2a9fa64c223fc7e60e30541d4889081fecec07f78561a01b05593",
+      "local_git_blob_sha256": "eed671a513f2a9fa64c223fc7e60e30541d4889081fecec07f78561a01b05593",
+      "local_filesystem_sha256": "bdfecba92f6e36abd6c285f797bb7875c1f453cf0bd67efd48bc8ca426e68c87",
+      "status": "PASS"
+    },
+    {
+      "path": "08_configs/wp17_cpa_v1/RUN_MANIFEST_TEMPLATE.json",
+      "remote_git_blob_sha256": "741258d57c8da0cb98009a802ab8e68825bd2c9472ad3464e10cfdc0f79bd31e",
+      "local_git_blob_sha256": "741258d57c8da0cb98009a802ab8e68825bd2c9472ad3464e10cfdc0f79bd31e",
+      "local_filesystem_sha256": "0e427776d68969ed19ed06f2fb6bda48bd765ed48618216e37a83db4064ceeb2",
+      "status": "PASS"
+    },
+    {
+      "path": "09_tests/wp17_cpa_v1/index_audit.py",
+      "remote_git_blob_sha256": "e0c2e94cfaec25097029a7860aba9eaed766306a996556239c20c63564cff38d",
+      "local_git_blob_sha256": "e0c2e94cfaec25097029a7860aba9eaed766306a996556239c20c63564cff38d",
+      "local_filesystem_sha256": "d47f2665db43ad348d9cd2489756496fd32dd054c9e0a3f3d7ef6aee1e21c4ac",
+      "status": "PASS"
+    },
+    {
+      "path": "09_tests/wp17_cpa_v1/runner_integration.py",
+      "remote_git_blob_sha256": "6a492b68c654a26db0e93b9e9d1c8a80105e44c6545fe77de7373e5b99892a02",
+      "local_git_blob_sha256": "6a492b68c654a26db0e93b9e9d1c8a80105e44c6545fe77de7373e5b99892a02",
+      "local_filesystem_sha256": "879d1e0005ed891baf449018e9852afa8f43a53038bbdd9f66d095e255ce8720",
+      "status": "PASS"
+    },
+    {
+      "path": "09_tests/wp17_cpa_v1/synthetic_acceptance.py",
+      "remote_git_blob_sha256": "482c268d13e0bfef4f24e5e393a80f15a9f5fb35ae8b1f328131e2d65208cad3",
+      "local_git_blob_sha256": "482c268d13e0bfef4f24e5e393a80f15a9f5fb35ae8b1f328131e2d65208cad3",
+      "local_filesystem_sha256": "cddb690c07dfa58aa8f9f85eec09a529db728f9cb20850ae0b88325835bd2ceb",
+      "status": "PASS"
+    },
+    {
+      "path": "12_figures/wp17_cpa_v1/SYNTHETIC/FIGURE_MANIFEST.csv",
+      "remote_git_blob_sha256": "403b2daa4e846e659915cbb743636bfc49f6653bb94275b17003f8d4038c212c",
+      "local_git_blob_sha256": "403b2daa4e846e659915cbb743636bfc49f6653bb94275b17003f8d4038c212c",
+      "local_filesystem_sha256": "f5dfc6d9d7f0e1591d7ec524095676140556e456e95d92331afd3b2f33999e26",
+      "status": "PASS"
+    },
+    {
+      "path": "12_figures/wp17_cpa_v1/SYNTHETIC/all_dates_h96.png",
+      "remote_git_blob_sha256": "03e120c2c357ac479479a1a370409eb10421e05a93bdd7c45099e2a0d96730d8",
+      "local_git_blob_sha256": "03e120c2c357ac479479a1a370409eb10421e05a93bdd7c45099e2a0d96730d8",
+      "local_filesystem_sha256": "03e120c2c357ac479479a1a370409eb10421e05a93bdd7c45099e2a0d96730d8",
+      "status": "PASS"
+    },
+    {
+      "path": "12_figures/wp17_cpa_v1/SYNTHETIC/cold_process_and_severity.png",
+      "remote_git_blob_sha256": "4f76d1f986569bf8b26e1745baa25efcda31d8c26c3cb39d4b344e95d90db1df",
+      "local_git_blob_sha256": "4f76d1f986569bf8b26e1745baa25efcda31d8c26c3cb39d4b344e95d90db1df",
+      "local_filesystem_sha256": "4f76d1f986569bf8b26e1745baa25efcda31d8c26c3cb39d4b344e95d90db1df",
+      "status": "PASS"
+    },
+    {
+      "path": "12_figures/wp17_cpa_v1/SYNTHETIC/cold_trend_and_ramps.png",
+      "remote_git_blob_sha256": "f99d074419256165dcea02bf2ec357ad8652385aa212cbc716a33bff67ac9e9c",
+      "local_git_blob_sha256": "f99d074419256165dcea02bf2ec357ad8652385aa212cbc716a33bff67ac9e9c",
+      "local_filesystem_sha256": "f99d074419256165dcea02bf2ec357ad8652385aa212cbc716a33bff67ac9e9c",
+      "status": "PASS"
+    },
+    {
+      "path": "12_figures/wp17_cpa_v1/SYNTHETIC/history_cross_attention.png",
+      "remote_git_blob_sha256": "b432eefa0a7a612673ed7d2a039763eb583f5407eea987864ac56dcd1de8955b",
+      "local_git_blob_sha256": "b432eefa0a7a612673ed7d2a039763eb583f5407eea987864ac56dcd1de8955b",
+      "local_filesystem_sha256": "b432eefa0a7a612673ed7d2a039763eb583f5407eea987864ac56dcd1de8955b",
+      "status": "PASS"
+    },
+    {
+      "path": "12_figures/wp17_cpa_v1/SYNTHETIC/seven_day_protection.png",
+      "remote_git_blob_sha256": "f93bd5743f779f68216614b76b17585ed25831063bd0fbdcc3243dda92d95f2b",
+      "local_git_blob_sha256": "f93bd5743f779f68216614b76b17585ed25831063bd0fbdcc3243dda92d95f2b",
+      "local_filesystem_sha256": "f93bd5743f779f68216614b76b17585ed25831063bd0fbdcc3243dda92d95f2b",
+      "status": "PASS"
+    },
+    {
+      "path": "12_figures/wp17_cpa_v1/SYNTHETIC/state_probe_and_target_film.png",
+      "remote_git_blob_sha256": "058588adb5122155ed8a10b981b140648d587fe22d4e3ae9572f310991072af5",
+      "local_git_blob_sha256": "058588adb5122155ed8a10b981b140648d587fe22d4e3ae9572f310991072af5",
+      "local_filesystem_sha256": "058588adb5122155ed8a10b981b140648d587fe22d4e3ae9572f310991072af5",
+      "status": "PASS"
+    },
+    {
+      "path": "12_figures/wp17_cpa_v1/SYNTHETIC/training_metrics_and_pv.png",
+      "remote_git_blob_sha256": "a0f41ca82fc81f612bc0c1ff5069d6708ad940d541dea26218baa788a67dc5de",
+      "local_git_blob_sha256": "a0f41ca82fc81f612bc0c1ff5069d6708ad940d541dea26218baa788a67dc5de",
+      "local_filesystem_sha256": "a0f41ca82fc81f612bc0c1ff5069d6708ad940d541dea26218baa788a67dc5de",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P0_20261128/P0_CHECKS.json",
+      "remote_git_blob_sha256": "a2c02a67b2162967b9c571e078442b628bd171aed0e1f38b55d16b883901f652",
+      "local_git_blob_sha256": "a2c02a67b2162967b9c571e078442b628bd171aed0e1f38b55d16b883901f652",
+      "local_filesystem_sha256": "328494c5d5d89cc51bc09862d1abc6a634c9e477d2277153e64eb2ddcf208b28",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P0_20261128/P0_DATA_SUPPORT.csv",
+      "remote_git_blob_sha256": "a3747781b454f8c8e2a207490c6e4bb51eec5b4df6bb8f1e7a1bf92a407931e0",
+      "local_git_blob_sha256": "a3747781b454f8c8e2a207490c6e4bb51eec5b4df6bb8f1e7a1bf92a407931e0",
+      "local_filesystem_sha256": "edf40ee16e0dcf4b644ac20339ed586196a6f2ac743f30e30ad201cace1ebe52",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P0_20261128/P0_E0_BASELINE_BINDING.csv",
+      "remote_git_blob_sha256": "b2c72dc3acea54785f3092944830bc2c854820cae7671f483b3f58eb9167fcf4",
+      "local_git_blob_sha256": "b2c72dc3acea54785f3092944830bc2c854820cae7671f483b3f58eb9167fcf4",
+      "local_filesystem_sha256": "de9172fc9550911ec8d6e48f954ee13406d3b6ed8e59839698a9a4f183c208b8",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P0_20261128/P0_ENVIRONMENT.json",
+      "remote_git_blob_sha256": "505204728a4554d83ca9c4f621ff54195361dc9b9444a0c6eb40f3653f98a3c0",
+      "local_git_blob_sha256": "505204728a4554d83ca9c4f621ff54195361dc9b9444a0c6eb40f3653f98a3c0",
+      "local_filesystem_sha256": "753c5eb9bd3864db29e362ade8eb6dd706bc1abecea20de336dc3d95d8ca004c",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P0_20261128/P0_READONLY_AUDIT_REPORT.md",
+      "remote_git_blob_sha256": "a4ba7034468cbe2293a706f9b6a119beb51a989d8d4d5907a54a5f0a4d3c4db0",
+      "local_git_blob_sha256": "a4ba7034468cbe2293a706f9b6a119beb51a989d8d4d5907a54a5f0a4d3c4db0",
+      "local_filesystem_sha256": "ec4055741f1412930e2230e29d63bd18a19d35d776987da24dcaca87f4b75df3",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P0_20261128/P0_RECEIPT.json",
+      "remote_git_blob_sha256": "a7c8cf889841e34e2cde67b599bb36034a841683c30645fbc165285f8b5993bc",
+      "local_git_blob_sha256": "a7c8cf889841e34e2cde67b599bb36034a841683c30645fbc165285f8b5993bc",
+      "local_filesystem_sha256": "d71455dd24d100c988d30784c4398e410790c244804885cefc2646881accfbb5",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P0_20261128/P0_SOURCE_IDENTITIES.json",
+      "remote_git_blob_sha256": "9dc41e06d520b83416f4d105f7778d0744c51d94f18bb67f29647ed90c6fcdd5",
+      "local_git_blob_sha256": "9dc41e06d520b83416f4d105f7778d0744c51d94f18bb67f29647ed90c6fcdd5",
+      "local_filesystem_sha256": "bb16cee78703f8ab449f2b69c6c78fb383a2a2ad743010c2273a2f1f4f2aae44",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P0_20261128/P0_STATISTICS.json",
+      "remote_git_blob_sha256": "cac2920e6e27de56f6f96b8bb4c4c9ec7775fee63510c3edd38d7d94e4eb47cc",
+      "local_git_blob_sha256": "cac2920e6e27de56f6f96b8bb4c4c9ec7775fee63510c3edd38d7d94e4eb47cc",
+      "local_filesystem_sha256": "e1986cee1ebb51ed68e3eb295a91b07c026a015f4076bc43bcf79cf28bd136fa",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P0_20261128/P0_TOKEN_INDEX.csv",
+      "remote_git_blob_sha256": "5edffb628da73f48e4ba390c967098ab733105082416ba938e9ab9522dbd601b",
+      "local_git_blob_sha256": "5edffb628da73f48e4ba390c967098ab733105082416ba938e9ab9522dbd601b",
+      "local_filesystem_sha256": "3a160d95b61d40a3d1eb93bd65bee9720b88cd5108a8035399054d138624807c",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P0_20261128/P0_WEIGHT_DATE_CONTRIBUTION.csv",
+      "remote_git_blob_sha256": "0e174dba5fabb2303c77b55bd33ae7015c3026a8394ec5e5a0f6671452c8e609",
+      "local_git_blob_sha256": "0e174dba5fabb2303c77b55bd33ae7015c3026a8394ec5e5a0f6671452c8e609",
+      "local_filesystem_sha256": "c3e0252f617dc8fe0c31558dfbddbb651cc63675fdae092c0368cbfe4ce935ea",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P0_20261128/P0_WINDOW_ALIGNMENT_AUDIT.csv",
+      "remote_git_blob_sha256": "3eb40662eae6ccfac2f5e6a52d3ac9c5ea00ebaea51648cf174f46907a0c7db6",
+      "local_git_blob_sha256": "3eb40662eae6ccfac2f5e6a52d3ac9c5ea00ebaea51648cf174f46907a0c7db6",
+      "local_filesystem_sha256": "09860add1cb6690380dfed26193246c7d8335a3781ba80c166c99b4b638f05ad",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P0_20261128/SHA256_MANIFEST.txt",
+      "remote_git_blob_sha256": "862b5df715216ad9489c8f7ccb1d50d4b881147ce88df5fc417bc4a46e0a2978",
+      "local_git_blob_sha256": "862b5df715216ad9489c8f7ccb1d50d4b881147ce88df5fc417bc4a46e0a2978",
+      "local_filesystem_sha256": "a785f2abf7e3bba10af66ef75ade3b07cde809c9db2417ab1102bb05cbc8476b",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P0_20261128/WP17_PACKAGE_VERIFICATION.json",
+      "remote_git_blob_sha256": "c285695588e2446c9d75a7aac4c4ef37a612545a6bd5a264d69590a5194d4337",
+      "local_git_blob_sha256": "c285695588e2446c9d75a7aac4c4ef37a612545a6bd5a264d69590a5194d4337",
+      "local_filesystem_sha256": "2e416b98464d346c0affa11b0eca423d06e7fbc06c7207d9b557f692d9b35415",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P1_20261128/ARTIFACT_MANIFEST.csv",
+      "remote_git_blob_sha256": "0fe5d29cd1dabc67f9c0e6e1f38f30cff720b157ad426fa5a3a6d532ce52b529",
+      "local_git_blob_sha256": "0fe5d29cd1dabc67f9c0e6e1f38f30cff720b157ad426fa5a3a6d532ce52b529",
+      "local_filesystem_sha256": "ac4cdd5835207f436b1ac09ca717b7a7e48e7346457969486abdcb24f6e6b4b2",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P1_20261128/CODEX_RECEIPT.json",
+      "remote_git_blob_sha256": "1ef494bcb52426edb12f072d8531a8de83f6acd43ed50ec937770d31ae1b64ae",
+      "local_git_blob_sha256": "1ef494bcb52426edb12f072d8531a8de83f6acd43ed50ec937770d31ae1b64ae",
+      "local_filesystem_sha256": "8fc771ab9eef5dd59af4c679a5ea1f0a55a926b3e2147f8734276ae12c48bbfb",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P1_20261128/DEVELOPMENT_INDEX_AUDIT.json",
+      "remote_git_blob_sha256": "50a41a4c99ea1e51629177c92652536f12c586e9ee552383c14680ea49edb7f0",
+      "local_git_blob_sha256": "50a41a4c99ea1e51629177c92652536f12c586e9ee552383c14680ea49edb7f0",
+      "local_filesystem_sha256": "b139a33f9a209a18ee6d717d5b33f645694d97d54a9b7724059749e574fb8bd1",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P1_20261128/ENGINEERING_ACCEPTANCE_REPORT.md",
+      "remote_git_blob_sha256": "e99f3e90c3f34be0aa1094c0904c1efab1c71e979460abc5e9f71ff64045b63e",
+      "local_git_blob_sha256": "e99f3e90c3f34be0aa1094c0904c1efab1c71e979460abc5e9f71ff64045b63e",
+      "local_filesystem_sha256": "878064e86893d67dd6de72cc79e75aecfd1c36b712b43d99c392692f80661d13",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P1_20261128/RELEASE_VERIFICATION.json",
+      "remote_git_blob_sha256": "499b3ed2fb383507b5e836e32b636fa1f06f2f673610f46a2bde748f563943e7",
+      "local_git_blob_sha256": "499b3ed2fb383507b5e836e32b636fa1f06f2f673610f46a2bde748f563943e7",
+      "local_filesystem_sha256": "90e2998609e18d8fbdd41a7e259278720cca0e10cd2614be43702cbd284e05ef",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P1_20261128/RUNNER_INTEGRATION.json",
+      "remote_git_blob_sha256": "775160f6f49f6f81bb122d0aa3413477d8324b7b2c47ae94d6389f2e8c0d5210",
+      "local_git_blob_sha256": "775160f6f49f6f81bb122d0aa3413477d8324b7b2c47ae94d6389f2e8c0d5210",
+      "local_filesystem_sha256": "7a4947d29a1f11eead58f03e49a587087fc25353cb8f58001064e520b36376e5",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P1_20261128/RUN_COMMANDS.md",
+      "remote_git_blob_sha256": "b6cb096b8e941627aeae5e3ecb995f61cf8b7a48ae897e217a4d1806f2842e82",
+      "local_git_blob_sha256": "b6cb096b8e941627aeae5e3ecb995f61cf8b7a48ae897e217a4d1806f2842e82",
+      "local_filesystem_sha256": "2faf5824d8265bfa946b96ac552335d56622cddeda9a5ea9eb30544bc1e47400",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P1_20261128/SHA256_MANIFEST.txt",
+      "remote_git_blob_sha256": "02f60813aed108c77679e017950a3f382e5ef9e62a5a428e812a27a385bf4f5d",
+      "local_git_blob_sha256": "02f60813aed108c77679e017950a3f382e5ef9e62a5a428e812a27a385bf4f5d",
+      "local_filesystem_sha256": "6c8f397db30e48d7ec68debb3182f142a1c8c503987fdab96596f2396b3b7c6d",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P1_20261128/SYNTHETIC_BENCHMARK.json",
+      "remote_git_blob_sha256": "ed5178f759b0effae51d0c5f51204bc8966fdd7938b870c770cf16b5efc47fea",
+      "local_git_blob_sha256": "ed5178f759b0effae51d0c5f51204bc8966fdd7938b870c770cf16b5efc47fea",
+      "local_filesystem_sha256": "1cc5dee553a9ed68c258c6950965ea0399108f6316a24f27b0fd84cb30dddc65",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P1_20261128/SYNTHETIC_FIGURE_INPUTS/DEVELOPMENT_PREDICTIONS.npz",
+      "remote_git_blob_sha256": "cb98c54db0323c7b54aef4552bbb1743b28e5638085251698510e36747e4bcfc",
+      "local_git_blob_sha256": "cb98c54db0323c7b54aef4552bbb1743b28e5638085251698510e36747e4bcfc",
+      "local_filesystem_sha256": "cb98c54db0323c7b54aef4552bbb1743b28e5638085251698510e36747e4bcfc",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P1_20261128/SYNTHETIC_FIGURE_INPUTS/EPOCH_LOG.json",
+      "remote_git_blob_sha256": "b44cbcd63e968d2fd5cc3628ea2e3eabe47974ba11f9b14ed6fde630300611c2",
+      "local_git_blob_sha256": "b44cbcd63e968d2fd5cc3628ea2e3eabe47974ba11f9b14ed6fde630300611c2",
+      "local_filesystem_sha256": "b44cbcd63e968d2fd5cc3628ea2e3eabe47974ba11f9b14ed6fde630300611c2",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P1_20261128/SYNTHETIC_FIGURE_INPUTS/FIGURE_MANIFEST.csv",
+      "remote_git_blob_sha256": "403b2daa4e846e659915cbb743636bfc49f6653bb94275b17003f8d4038c212c",
+      "local_git_blob_sha256": "403b2daa4e846e659915cbb743636bfc49f6653bb94275b17003f8d4038c212c",
+      "local_filesystem_sha256": "f5dfc6d9d7f0e1591d7ec524095676140556e456e95d92331afd3b2f33999e26",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P1_20261128/SYNTHETIC_FIGURE_INPUTS/MECHANISM_EVIDENCE.npz",
+      "remote_git_blob_sha256": "b5dfc920d75138c6a9944ae0e624d306e7c7471ee32253a70fb5a6769a8e6fae",
+      "local_git_blob_sha256": "b5dfc920d75138c6a9944ae0e624d306e7c7471ee32253a70fb5a6769a8e6fae",
+      "local_filesystem_sha256": "b5dfc920d75138c6a9944ae0e624d306e7c7471ee32253a70fb5a6769a8e6fae",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P1_20261128/SYNTHETIC_FIGURE_INPUTS/PROTECTION.json",
+      "remote_git_blob_sha256": "859c896cc64f7646bd6952f60133b40ff10b81e33ddf66ccf6d7df897399af6f",
+      "local_git_blob_sha256": "859c896cc64f7646bd6952f60133b40ff10b81e33ddf66ccf6d7df897399af6f",
+      "local_filesystem_sha256": "859c896cc64f7646bd6952f60133b40ff10b81e33ddf66ccf6d7df897399af6f",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P1_20261128/TEST_MATRIX.csv",
+      "remote_git_blob_sha256": "212e1665e4d1e7e47bdd4aeed12fa54407fc90e5e7c803e47ed7a0277ebb28c5",
+      "local_git_blob_sha256": "212e1665e4d1e7e47bdd4aeed12fa54407fc90e5e7c803e47ed7a0277ebb28c5",
+      "local_filesystem_sha256": "b4397c4b988cae4651b5979c57c5d3f99dc974715f95a673f77d19fa2489faee",
+      "status": "PASS"
+    },
+    {
+      "path": "13_reports/wp17_cpa_v1/P1_20261128/TEST_MATRIX.json",
+      "remote_git_blob_sha256": "3f45916c472ed62084f6226d71856d909d3af664d7e008ce768807c011830bde",
+      "local_git_blob_sha256": "3f45916c472ed62084f6226d71856d909d3af664d7e008ce768807c011830bde",
+      "local_filesystem_sha256": "b5f428368b42ccb2c3a97fa08777e03ece90b094fb22e34bbeec8ee4473be933",
+      "status": "PASS"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "remote_git_blob_sha256": "a9fc64fa188b65b19b19481546c2f7d8f3a7542307a69dbf055d29772bc4b316",
+      "local_git_blob_sha256": "a9fc64fa188b65b19b19481546c2f7d8f3a7542307a69dbf055d29772bc4b316",
+      "local_filesystem_sha256": "a9fc64fa188b65b19b19481546c2f7d8f3a7542307a69dbf055d29772bc4b316",
+      "status": "PASS"
+    },
+    {
+      "path": "HANDOFF.md",
+      "remote_git_blob_sha256": "ab89e626e1ff99bfb8826d458fca0d5d452a43d3956968f77631ffbc31006f85",
+      "local_git_blob_sha256": "ab89e626e1ff99bfb8826d458fca0d5d452a43d3956968f77631ffbc31006f85",
+      "local_filesystem_sha256": "ab89e626e1ff99bfb8826d458fca0d5d452a43d3956968f77631ffbc31006f85",
+      "status": "PASS"
+    },
+    {
+      "path": "PROJECT_BINDINGS.md",
+      "remote_git_blob_sha256": "445df17a864fd235db177d448fe3a51c90943d524fa9a6254b6cde51aaee887b",
+      "local_git_blob_sha256": "445df17a864fd235db177d448fe3a51c90943d524fa9a6254b6cde51aaee887b",
+      "local_filesystem_sha256": "b6c88876a0723d8750b27139b5109460835b507c4f96b1ff068b84758b772d96",
+      "status": "PASS"
+    },
+    {
+      "path": "RESEARCH_STATUS.md",
+      "remote_git_blob_sha256": "a53536b0d0e7c1c7ed6487e75545d9cea3886aa56780c9adf804dae3d9c6096a",
+      "local_git_blob_sha256": "a53536b0d0e7c1c7ed6487e75545d9cea3886aa56780c9adf804dae3d9c6096a",
+      "local_filesystem_sha256": "a53536b0d0e7c1c7ed6487e75545d9cea3886aa56780c9adf804dae3d9c6096a",
+      "status": "PASS"
+    }
+  ],
+  "diagnostic_note": "Initial archive comparison differed solely because Windows core.autocrlf=true converted LF to CRLF. Command-scoped core.autocrlf=false/core.eol=lf fixed this; all73 original Git blobs matched byte-for-byte. No scientific file corruption."
+}

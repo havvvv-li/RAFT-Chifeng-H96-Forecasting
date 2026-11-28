@@ -120,5 +120,8 @@
     "13_reports/wp17_cpa_v1/P1_20261128/SYNTHETIC_FIGURE_INPUTS/PROTECTION.json",
     "13_reports/wp17_cpa_v1/P1_20261128/TEST_MATRIX.csv",
     "13_reports/wp17_cpa_v1/P1_20261128/TEST_MATRIX.json"
-  ]
+  ],
+  "verified_core_output_commit": "3e3c710c44dee94015f6f357cdeaf6cebb828220",
+  "remote_core_files_verified": 73,
+  "remote_verification": "REMOTE_VERIFICATION.json"
 }
