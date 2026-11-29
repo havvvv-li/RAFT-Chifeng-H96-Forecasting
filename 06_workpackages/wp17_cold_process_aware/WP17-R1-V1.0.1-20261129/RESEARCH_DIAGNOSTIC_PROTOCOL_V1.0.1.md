@@ -162,7 +162,7 @@ Probe目标不是S_t自身，而是过去温度轨迹描述量。对每个t及H�
 - 低温占比：T<q10的时间点比例；
 - 最大6h降温幅度：窗口内所有相隔24槽的T_(j−24)−T_j正部最大值，再除以Train温度标准差σT；
 - 最大6h回暖幅度：窗口内所有相隔24槽的T_j−T_(j−24)正部最大值，再除以σT。
-H=24时各只有一个完整24槽比较；更长窗口在窗口内部滑动取最大值。共24个历史轨迹目标。q10与σT只能使用Train温度统计。气象原生1h、四槽复制；描述量是15min对齐表示，不宣称存在独立15min气象观测。
+H=24时各只有一个完整24槽比较；更长窗口在窗口内部滑动取最大值。共24个历史轨迹目标。q10与σT严格复用process.fit_statistics基于Train唯一小时样本T[:33024:4]计算的参数，不得在15min窗口重复计权或重新估计。气象原生1h、四槽复制；描述量是15min对齐表示，不宣称存在独立15min气象观测。
 
 拟合与评价：
 - 主分析：两个Seed的C槽Checkpoint；V槽作为次级复核。
@@ -276,7 +276,7 @@ K={1,5,10,20}。D7-WP17与D7-WP14是两个独立的D6扩展，不得同时作为
 Power Pearson保留RAFT原始相似性基准；另行报告水平偏差、Ramp/差分相似性，不能把Pearson高直接等同Value可迁移。天气按实际字段、单位和Train尺度逐字段比较；风向使用已冻结sin/cos；日历按已冻结13维生成规则独立比较。PV仅可使用源文件证实的diffuse_radiation通道，不得称为GHI/DNI或泛称云辐照。
 
 D7-WP17精确定义：
-- 对Query和每个Train候选，均使用WP17 process.py的physical_states及state_window，生成S_seq∈R^(480×8)；480槽由目标起报前96h（384槽）与目标日未来24h（96槽）组成。
+- 对Query和每个Train候选，均使用WP17 process.py的physical_states及state_window，生成S_seq∈R^(480×8)。严格索引为state_window(states,start)=states[start+336:start+816]：前384槽对应start+336…start+719（目标起报前96h），后96槽对应start+720…start+815（目标日未来24h）。Query和候选不得自行调整起点或局部reshape。
 - Query侧未来温度来自96点Oracle-weather；候选侧未来温度来自对应Train Value时段真实天气。两侧使用同一全局15min时间轴、同一q10/q20/μT/σT和同一状态公式。
 - 标准化均值μ_j、标准差σ_j使用D+S C槽Checkpoint的ColdEncoder mean/sd缓冲区；P0核验两个Seed的C/V槽缓冲区彼此一致，并与Train-only process.fit_statistics输出一致。任一不一致则D7-WP17 BLOCKED，不得另拟尺度。
 - 对Query q和候选c，定义逐槽逐通道标准化距离D(q,c)=mean over r=1…480,j=1…8 of (((S_q[r,j]−S_c[r,j])/σ_j)^2)。相似度score_WP17(q,c)=−D(q,c)，越大越相似。8通道等权、480个时间槽等权，不学习通道权重，不做DTW、不做时间平移、不在Val调尺度。
@@ -325,7 +325,7 @@ D7-WP14历史对照：
 
 ### 5.6 检索-only Value评价与负对照
 
-主输出为Top-K等权Value参考；如果原RAFT固定权重规则已核实，追加原规则作为次级结果。评价Wind/PV/Load的MAE、RMSE、NRMSE、R²、日内相关、Ramp MAE/相关、峰谷/幅值；PV另报日照、夜间、过渡和边界。
+Top-K Value主结果固定采用等权均值。归档WP14 retrieval.py虽有τ=0.1的weights辅助函数，但WP14 V1.2正式协议未将该温度冻结为本任务的正式权重规则，因此R1不使用该Softmax权重、不搜索tau，也不将其称为RAFT正式权重。评价Wind/PV/Load的MAE、RMSE、NRMSE、R²、日内相关、Ramp MAE/相关、峰谷/幅值；PV另报日照、夜间、过渡和边界。
 
 比较：
 - 同Query的lag96；
@@ -366,7 +366,7 @@ R1不训练RAFT，不自动启动WP14/WP15/WP16或任何正式Fit。
 
 ## 8. 本轮状态
 
-WP17-R1协议与Codex任务书已由研究者批准制定并归档；真实Checkpoint前向、Train-only检索计算、工程实现和结果图件尚未执行。所有执行需以EXECUTION_AUTHORIZATION_V1.0.json为门禁；Final Test持续SEALED。
+WP17-R1协议与Codex任务书已由研究者批准制定并归档；真实Checkpoint前向、Train-only检索计算、工程实现和结果图件尚未执行。所有执行需以EXECUTION_AUTHORIZATION_V1.0.1.json为门禁；Final Test持续SEALED。
 
 ## 9. V1.0.1修订记录
 

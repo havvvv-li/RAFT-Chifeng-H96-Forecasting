@@ -39,9 +39,9 @@ K={1,5,10,20}。D7-WP17与D7-WP14是两个独立替代扩展；每次只将其�
 
 严格复用07_src/wp17_cpa_v1/process.py的physical_states与state_window。状态通道顺序：T*、I、C24、C48、R24、R72、D、U。
 
-Query和候选均生成480×8状态序列：前384槽为目标起报前96h，后96槽为目标日24h。Query后96槽温度来自Oracle-weather；候选后96槽温度来自其Train Value对应真实天气。15min绝对时间索引连续，不按窗口局部reshape四槽。
+Query和候选均生成480×8状态序列，严格调用process.state_window(states,start)=states[start+336:start+816]：前384槽对应start+336…start+719（目标起报前96h），后96槽对应start+720…start+815（目标日24h）。Query与候选使用相同绝对15min索引语义，不得局部reshape或平移。Query后96槽温度来自Oracle-weather；候选后96槽温度来自其Train Value对应真实天气。15min绝对时间索引连续，不按窗口局部reshape四槽。
 
-标准化参数使用D+S C槽Checkpoint的ColdEncoder mean/sd缓冲区。P0核验两个Seed的C/V缓冲区一致，并与Train-only process.fit_statistics输出一致；不一致即D7-WP17 BLOCKED，不另拟尺度。
+标准化参数使用D+S C槽Checkpoint的ColdEncoder mean/sd缓冲区；q10/q20/μT/σT及状态通道统计严格复用process.fit_statistics基于Train唯一小时温度样本T[:33024:4]及其有效Train状态行计算的参数。P0核验两个Seed的C/V缓冲区一致，并与Train-only process.fit_statistics输出一致；不一致即D7-WP17 BLOCKED，不另拟尺度。
 
 令S_q、S_c为Query与候选状态序列：
 D(q,c)=mean over 480×8 of ((S_q−S_c)/σ_j)^2
