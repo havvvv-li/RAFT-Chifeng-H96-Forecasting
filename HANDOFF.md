@@ -1,3 +1,18 @@
+# 2026-11-29 当前接续事实（覆盖以下历史状态快照）
+
+本轮输入 main `696d2f007442346d0c8e5d9b697bf84f642ccb00`，任务 RAFT-CONTEXT-RESTORE-20261129。已恢复历史H01–H08、WP15-B正式选择和诊断、WP16机制缺口、WP17 V1.0冻结协议、P0/P1及Windows Git preflight修复证据。当前唯一入口：06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md；协议以 PROTOCOL_FREEZE_P0_20261128.json 的 FROZEN 标记为准，候选文件名不代表未冻结。
+
+- P0 A–G PASS，P1 ENGINEERING_READY；此前同步BLOCKED已解决。原失败记录保留。
+- WP17 D/D+S/W各Seed42/3407，共6个新Fit；E0复用，不重训。最新归档状态 ENGINEERING_READY / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO，0/6；本轮不能核验实时本机进程。第一次启动失败早于Fit，为Git子进程WinError2，已针对性修复且七项合成Git测试PASS。
+- 当前有效Release SHA256 `b05c20f59a4197bfa4c0ab57d141879d641d9f21d540c8dbcaef7c964f85ed4a`；旧f73040e2…启动值失效。当前命令见 13_reports/wp17_cpa_v1/GIT_PREFLIGHT_FIX_20261129/RUN_COMMANDS.md。先由研究者status；若0/6且无锁/异常，使用新formal；若有合法中断则resume，不删除原结果。Codex不得代启动。
+- WP15-B V1.2正式基线 E0 / NO_ENHANCEMENT 不变；WP16科学定义缺口保留，暂不推进旧矩阵。RAFT保留后续faithful/cold-aware检索方向，未完成全部R1/R2。
+- 保留正式6 Fit所有V/C/LAST、预测、机制数组、指标和图件。固定C Probe、E0严重度配对、严格路径干预摘要及严重度饱和解释仍待正式运行后获准补证，不重训、不改当前release。未实测提速，不改变预算。Final Test SEALED。
+- 本轮仅档案恢复及文档归档，不新增执行授权、不运行真实模型、不访问Test、不修改冻结协议、源代码、配置或release。
+
+完整日志：04_journal/2026/11/2026-11-29/ChatGPT/RAFT-CONTEXT-RESTORE-WP17-CURRENT-STATUS-20261129.md
+
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-28 · WP17-CPA V1.0
 
 ## 2026-11-28 · WP17-CPA V1.0 P0接续阻断（仓库同步故障，非科研审计失败）

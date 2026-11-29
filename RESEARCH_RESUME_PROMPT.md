@@ -15,3 +15,7 @@
 
 ## 当前归档标准补充（2026-11-27）
 新窗口读取`00_governance/UNIVERSAL_RESEARCH_STANDARD_V2.1_ADOPTION.md`、`00_governance/RESEARCH_DATA_ARCHIVE_AND_CHATGPT_REVIEW_POLICY_V1.1.md`及V1.2工作包。V1.1已SUPERSEDED。Codex按科研问题、关键证据、独立复算和核心成果清晰度验收，不按文件数量验收。Final Test SEALED。
+
+
+## 2026-11-29 当前运行提示
+最新WP17 P0/P1已通过、Git预检修复及新Release已签发；先读HANDOFF最上方当前事实及 04_journal/2026/11/2026-11-29/ChatGPT/RAFT-CONTEXT-RESTORE-WP17-CURRENT-STATUS-20261129.md；正式运行仅研究者手动，Final Test SEALED。
