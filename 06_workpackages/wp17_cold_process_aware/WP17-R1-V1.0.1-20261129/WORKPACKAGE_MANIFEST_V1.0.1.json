@@ -1,0 +1,19 @@
+{
+  "task_id": "WP17-R1-WORKPACKAGE-V1.0.1-20261129",
+  "repository": "havvvv-li/RAFT-Chifeng-H96-Forecasting",
+  "branch": "main",
+  "design_input_commit": "95a0af924d7d25be8a86fb387c3e382dc657418e",
+  "package_root": "06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0.1-20261129/",
+  "protocol": "RESEARCH_DIAGNOSTIC_PROTOCOL_V1.0.1.md",
+  "checkpoint_taskbook": "CHECKPOINT_DIAGNOSTIC_TASKBOOK_V1.0.1.md",
+  "retrieval_taskbook": "TRAIN_ONLY_RETRIEVAL_SUPPORT_TASKBOOK_V1.0.1.md",
+  "codex_prompt": "CODEX_EXECUTION_PROMPT.md",
+  "output_contract": "OUTPUT_AND_ACCEPTANCE_CONTRACT_V1.0.1.md",
+  "figure_contract": "FIGURE_CONTRACT_V1.0.1.md",
+  "authorization": "EXECUTION_AUTHORIZATION_V1.0.1.json",
+  "supersedes": "V1.0 is historical; V1.0.1 is the active R1 execution package",
+  "related_frozen_workpackage": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md",
+  "state": "METHOD_REVISION_APPROVED / PACKAGE_ARCHIVED / EXECUTION_NOT_AUTHORIZED",
+  "no_new_fit": true,
+  "final_test": "SEALED"
+}

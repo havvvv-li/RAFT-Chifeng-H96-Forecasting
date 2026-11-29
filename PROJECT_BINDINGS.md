@@ -1,3 +1,21 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-29 · WP17-R1 V1.0.1 method revision and execution preparation
+
+Input main HEAD: 95a0af924d7d25be8a86fb387c3e382dc657418e
+Current package: 06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0.1-20261129/START_HERE.md
+Decision: METHOD_REVISION_APPROVED / PACKAGE_ARCHIVED / READY_FOR_EXECUTION_AUTHORIZATION / CODEX_EXECUTION_NOT_AUTHORIZED.
+
+V1.0.1 is a separate versioned package; WP17-R1 V1.0 remains a historical reference. The revision freezes three corrections: (1) fixed-Checkpoint Probe uses 32,304 unique Train timestamps and compares T*, S_t, Z_t, S_t+Z_t against 24 past-temperature trajectory descriptors, with five blocked folds and 384-slot embargo; it does not predict S_t from itself. (2) D7-WP17 is the primary 480×8 aligned state-sequence view with a fixed equal-channel standardized MSE score; D7-WP14 preserves the original 20-feature WP14 temperature summary as a separate historical comparator. They are never combined. (3) Codex receives one unified P0→P1→P2→P3 execution contract with source/hash checks, strict path hooks, retrieval lock, leakage tests, outputs and figures.
+
+Verified research assets remain the same: PHYS_V31_DEVELOPMENT.npz, D+S two-Seed C/V Checkpoints and mechanism arrays, six WP17 Fit archives, E0 comparison predictions, WP17/WP15/WP14/WP12 source snapshots and 27 frozen dependency identities. No new Fit or source-data regeneration is required.
+
+This turn authored and archived V1.0.1 only. EXECUTION_AUTHORIZATION_V1.0.1.json keeps Codex execution, P0 source binding, real Checkpoint forward, Probe, retrieval and Value evaluation as NOT_AUTHORIZED. No NPZ/PT loaded, no real model forward, no retrieval, no training, no backward, no optimizer update, no checkpoint selection, no Test payload read. Final Test remains SEALED.
+
+Review: 11_reviews/2026-11-29_WP17_R1_V1.0.1_METHOD_AND_CONSISTENCY_REVIEW.md
+Decision: 05_decisions/2026-11-29_WP17_R1_V1.0.1_METHOD_REVISION.md
+Journal: 04_journal/2026/11/2026-11-29/ChatGPT/WP17-R1-V1.0.1-REVISION-AND-PREPARATION-20261129.md
+
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-29 · WP17-R1 archive sufficiency review
 
 Reviewed HEAD: 19c83cb5bf567c5dc5185ecbc6fdda275f83180e

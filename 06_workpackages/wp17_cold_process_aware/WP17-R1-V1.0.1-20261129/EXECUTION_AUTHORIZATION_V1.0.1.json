@@ -1,0 +1,23 @@
+{
+  "task_id": "WP17-R1.0.1-EXECUTION-AUTHORIZATION-20261129",
+  "design_revision_approval": "APPROVED_BY_RESEARCHER",
+  "package_authoring_and_archive": true,
+  "execution_preparation": "READY_FOR_RESEARCHER_EXECUTION_AUTHORIZATION",
+  "codex_execution": "NOT_AUTHORIZED",
+  "source_asset_binding_audit": "NOT_AUTHORIZED",
+  "synthetic_implementation_and_tests": "NOT_AUTHORIZED",
+  "real_checkpoint_forward": "NOT_AUTHORIZED",
+  "fixed_checkpoint_path_interventions": "NOT_AUTHORIZED",
+  "fixed_checkpoint_train_only_probe": "NOT_AUTHORIZED",
+  "train_only_retrieval_support_audit": "NOT_AUTHORIZED",
+  "query_future_value_evaluation_after_rank_lock": "NOT_AUTHORIZED",
+  "formal_fit": false,
+  "training": false,
+  "backward": false,
+  "optimizer_updates": 0,
+  "checkpoint_selection": false,
+  "model_combination": false,
+  "final_test": "SEALED",
+  "final_test_payload_reads": 0,
+  "note": "研究者本轮批准WP17-R1 V1.0.1方法修订、完整工作包统一和执行准备；未批准真实资产绑定计算、真实Checkpoint前向、Probe、检索或Value评价。只有研究者另行明确授权并更新本文件后Codex方可执行。Codex不得自行修改本文件。"
+}
