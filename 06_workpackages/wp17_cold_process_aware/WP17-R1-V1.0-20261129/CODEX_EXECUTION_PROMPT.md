@@ -32,7 +32,7 @@ Branch：main
 - 不组合D+S+W，不调整WP17 V1.0结构。
 - 不修改WP17 V1.0冻结源码、数据、Checkpoint、Release、Scaler或split。
 - 严格路径关闭必须hook投影输出，不能将Z置零冒充关闭。
-- Probe按每个Train目标时刻唯一Lead0去重，Train-only拟合。
+- Probe按32304个唯一Train目标时刻t=720…33023去重，前段使用对应窗口Lead0，最后95个时刻使用最后合法窗口Lead1…95；每个目标时刻仅一次，Train-only拟合。
 - 检索Key/排序函数不能接收Query未来真实功率；必须通过未来真值扰动单测。
 - 候选库只有Train；Val不入库；Context仅按合法历史使用。
 - 12月13–17是一个Cold过程，18–19为Aux，不是普通天气验证。

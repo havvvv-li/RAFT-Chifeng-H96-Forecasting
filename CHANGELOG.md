@@ -1,3 +1,19 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-29 · WP17-R1 archive sufficiency review
+
+Reviewed HEAD: 19c83cb5bf567c5dc5185ecbc6fdda275f83180e
+Decision: ASSET_SUFFICIENT_WITH_PREFLIGHT_CONDITIONS.
+
+Verified: PHYS_V31_DEVELOPMENT.npz (1,418,565 bytes; P0 receipt: 33,888 rows, Train 33,024 / Context 192 / Val 672); D+S Seed42/3407 C/V checkpoints, development prediction NPZs and full mechanism NPZs; all six WP17 Fit archives; E0 prediction NPZs for both seeds; WP17 source, archived WP15/WP14/WP12 dependencies and 27-entry frozen-source identity receipt. P0 previously verified Python 3.10.18, PyTorch 2.2.2+cu121, CUDA 12.1 and RTX3050 Laptop GPU. No new Fit or source-data regeneration is required.
+
+ChatGPT can inspect source/CSV/JSON and review exported results, but cannot run the real fixed-checkpoint PyTorch forward hooks, 32,304-point Probe or 32,209-candidate retrieval in the same local Windows runtime. Codex is required for computation.
+
+Pre-execution clarifications: (1) reverify the 27 frozen dependencies and absolute D:/codex code/... path; (2) Codex Probe instruction corrected to 32,304 unique target timestamps; (3) add instantaneous 8-channel S_t Ridge control alongside T* and Z, because Z receives the full state sequence; (4) distinguish legacy WP14 D7 (20-feature temperature summary) from WP17 D7 (480x8 state sequence), and freeze the latter's score before execution.
+
+No real forward or retrieval run in this review. No Fit, backward, optimizer update, checkpoint selection or Test access. Final Test SEALED. Execution authorization remains NOT_AUTHORIZED.
+Review: 11_reviews/2026-11-29_WP17_R1_ARCHIVE_SUFFICIENCY_REVIEW.md
+
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-29 · WP17-R1 diagnostic work package
 
 Input main HEAD 47a06a9406cf90b249e9e1166b3ded3a063b53bc. Researcher approved the complete WP17-R1 design and archive: low-temperature state representation, conditional-path dependency, energy-response mismatch, and Train-only historical retrieval support audit for RAFT re-entry.
