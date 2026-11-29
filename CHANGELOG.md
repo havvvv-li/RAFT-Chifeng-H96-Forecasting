@@ -1,3 +1,20 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-29 · WP17-R1 diagnostic work package
+
+Input main HEAD 47a06a9406cf90b249e9e1166b3ded3a063b53bc. Researcher approved the complete WP17-R1 design and archive: low-temperature state representation, conditional-path dependency, energy-response mismatch, and Train-only historical retrieval support audit for RAFT re-entry.
+
+Unique entry: 06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0-20261129/START_HERE.md
+Protocol: 06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0-20261129/RESEARCH_DIAGNOSTIC_PROTOCOL_V1.0.md
+Codex prompt: 06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0-20261129/CODEX_EXECUTION_PROMPT.md
+
+WP17 V1.0 six Fits and E0 remain frozen; no model promoted. R1 will use existing D+S C/V checkpoints and archived predictions/mechanism arrays, strict post-projection Q/FiLM hooks, fixed C Probe, true token-lag diagnostics, daily bias/centered-error decomposition, and Train-only D0–D7 retrieval support audit. The existing zero-Z path is not a strict path-off because the biased Linear layers remain active; R1 corrects this without modifying frozen V1.0 source.
+
+Status: DESIGN_APPROVED / WORKPACKAGE_ARCHIVED / CODEX_EXECUTION_NOT_AUTHORIZED. This turn only authored and archived the package. No real checkpoint forward, no retrieval computation, no real data diagnostic execution, no backward, no Optimizer updates, no new Fit, no checkpoint selection, no model combination. Final Test 2022-12-20–12-31 remains SEALED. EXECUTION_AUTHORIZATION_V1.0.json explicitly leaves all Codex execution and real diagnostic operations NOT_AUTHORIZED; researcher must separately authorize execution.
+
+Decision: 05_decisions/2026-11-29_WP17_R1_DIAGNOSTIC_WORKPACKAGE_APPROVAL.md
+Journal: 04_journal/2026/11/2026-11-29/ChatGPT/WP17-R1-WORKPACKAGE-DESIGN-20261129.md
+
+---
+
 # 档案变更
 
 ## 2026-11-25 · WP-GITHUB-INIT

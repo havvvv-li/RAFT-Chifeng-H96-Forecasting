@@ -1,3 +1,20 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-29 · WP17-R1 diagnostic work package
+
+Input main HEAD 47a06a9406cf90b249e9e1166b3ded3a063b53bc. Researcher approved the complete WP17-R1 design and archive: low-temperature state representation, conditional-path dependency, energy-response mismatch, and Train-only historical retrieval support audit for RAFT re-entry.
+
+Unique entry: 06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0-20261129/START_HERE.md
+Protocol: 06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0-20261129/RESEARCH_DIAGNOSTIC_PROTOCOL_V1.0.md
+Codex prompt: 06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0-20261129/CODEX_EXECUTION_PROMPT.md
+
+WP17 V1.0 six Fits and E0 remain frozen; no model promoted. R1 will use existing D+S C/V checkpoints and archived predictions/mechanism arrays, strict post-projection Q/FiLM hooks, fixed C Probe, true token-lag diagnostics, daily bias/centered-error decomposition, and Train-only D0–D7 retrieval support audit. The existing zero-Z path is not a strict path-off because the biased Linear layers remain active; R1 corrects this without modifying frozen V1.0 source.
+
+Status: DESIGN_APPROVED / WORKPACKAGE_ARCHIVED / CODEX_EXECUTION_NOT_AUTHORIZED. This turn only authored and archived the package. No real checkpoint forward, no retrieval computation, no real data diagnostic execution, no backward, no Optimizer updates, no new Fit, no checkpoint selection, no model combination. Final Test 2022-12-20–12-31 remains SEALED. EXECUTION_AUTHORIZATION_V1.0.json explicitly leaves all Codex execution and real diagnostic operations NOT_AUTHORIZED; researcher must separately authorize execution.
+
+Decision: 05_decisions/2026-11-29_WP17_R1_DIAGNOSTIC_WORKPACKAGE_APPROVAL.md
+Journal: 04_journal/2026/11/2026-11-29/ChatGPT/WP17-R1-WORKPACKAGE-DESIGN-20261129.md
+
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-29 · WP17正式结果独立科研审阅
 
 本轮Input 68e291aff3161f416f347b79a960403268e016b8；WP17六Fit已全部完成并由Codex归档，120 epoch、120840 updates。ChatGPT读取8个原始NPZ、归档指标/日志/机制摘要/两张实际PNG，重新计算日内动态与逐日水平-中心误差。状态 SIX_FITS_COMPLETE / NO_ARM_PROMOTED / POSTFIT_DIAGNOSTICS_RECOMMENDED / NO_NEW_FIT_AUTHORIZED。E0 .108872874；D .113188946；D+S .140908489；W .112565104（C Cold raw 双Seed mean nMSE），只有W3407通过全部12保护且改善；D光伏有增益、负荷退化；DS退化集中12月14日，负荷主要日均水平偏差；W改变损失贡献但收益不稳定。保留E0基准，不自动组合或开启新Fit。E0分层及旧敏感性已由Codex复算；固定C Probe/严格路径关闭/Train支持性诊断尚待研究者明确授权；不重训。RAFT保留后续低温知识检索研究。Final Test SEALED。本轮仅读取已归档结果、数值复算和文档归档，无真实模型计算或Test载荷读取。实际本机进程未核验；旧0/6及RUNNING快照仅为历史。

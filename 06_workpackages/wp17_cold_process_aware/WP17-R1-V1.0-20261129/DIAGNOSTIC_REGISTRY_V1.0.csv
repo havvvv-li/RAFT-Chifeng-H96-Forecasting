@@ -1,0 +1,10 @@
+task_id,stage,task_name,inputs,outputs,real_model_forward,real_data_retrieval,optimizer_updates,new_fit,test_payload_reads,status
+WP17-R1-P0,Binding,Source asset and checkpoint identity audit,HEAD+WP17 V1.0 receipts+release+dev asset, R1_BINDING_RECEIPT.json,0,0,0,0,0,DESIGNED_NOT_EXECUTED
+WP17-R1-P1A,Reproduction,Reproduce frozen D+S C/V predictions,D+S C.pt V.pt+V3.1 dev, CHECKPOINT_REPRODUCTION.csv,1,0,0,0,0,DESIGNED_NOT_EXECUTED
+WP17-R1-P1B,Intervention,Strict Q/F/combined path-off and time misalignment,D+S C/V checkpoints,PATH_INTERVENTION_METRICS.csv;PATH_HOOK_ASSERTIONS.json,1,0,0,0,0,DESIGNED_NOT_EXECUTED
+WP17-R1-P1C,Probe,Fixed checkpoint Train-only state probe,D+S C.pt + Train states,FIXED_C_PROBE.csv;FIXED_PROBE_TIME_INDEX.csv,1,0,0,0,0,DESIGNED_NOT_EXECUTED
+WP17-R1-P1D,Response,State response and 2022-12-14 load mismatch,Archived predictions+dev arrays,STATE_RESPONSE_ERROR_LONG.csv;LOAD_2022-12-14_ROOT_CAUSE.md,0,0,0,0,0,DESIGNED_NOT_EXECUTED
+WP17-R1-P1E,Attention,Actual token lag and path dependency,MECHANISM_EVIDENCE.npz,ATTENTION_LAG_SUMMARY.csv,0,0,0,0,0,DESIGNED_NOT_EXECUTED
+WP17-R1-P2A,Retrieval,Train-only candidate support and D0-D7 ranks,Train KV+7 Val query keys,RETRIEVAL_TOPK_LONG.csv;RETRIEVAL_SUPPORT_SUMMARY.csv,0,1,0,0,0,DESIGNED_NOT_EXECUTED
+WP17-R1-P2B,Value,Locked retrieval-only Value evaluation,Locked Top-K+Val truth after lock,RETRIEVAL_VALUE_METRICS.csv;RETRIEVAL_NEGATIVE_CONTROLS.csv,0,1,0,0,0,DESIGNED_NOT_EXECUTED
+WP17-R1-P3,Review,Independent review and RAFT re-entry gate,All R1 outputs, R1_REPORT.md;RAFT_REENTRY_DECISION.md,0,0,0,0,0,DESIGNED_NOT_EXECUTED
