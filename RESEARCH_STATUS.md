@@ -333,3 +333,9 @@ ChatGPT建议暂不冻结/运行上一轮V0.2六Fit，先将一般动态与低�
 Task ID WP17-GIT-PREFLIGHT-FIX-20261129；输入c3760b8ad75aeebd709a2ea09db14681c1ef5f5e。仅修复verify_release的Git发现与ROOT/工作树/祖先门禁错误分类；优先shutil.which，回退Windows常见位置及当前用户Codex内置Git，以绝对路径调用，不跳过祖先检查。7项合成Git验收PASS。当前ROOT为预期仓库根目录；研究者失败进程PATH未保存，故不伪称已还原该进程环境。模型、数据、矩阵、初始化、E0、选模和训练预算未改变。
 
 重新签发Release SHA256：b05c20f59a4197bfa4c0ab57d141879d641d9f21d540c8dbcaef7c964f85ed4a；旧f73040e2…启动签发值已被取代。完整报告、SHA清单、Windows测试和当前formal/resume/status命令：13_reports/wp17_cpa_v1/GIT_PREFLIGHT_FIX_20261129/。状态ENGINEERING_READY / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO。Codex未运行formal/resume、真实forward/backward、Optimizer更新或Test载荷读取；Final Test SEALED。正式运行仍由研究者本人执行；此前失败在Fit之前，首次启动应使用新formal命令。后续诊断补证仍按既定权限，非本轮修复范围。
+
+## 2026-11-29 16:18 HKT · WP17人工运行进度只读核验
+
+Task WP17-PROGRESS-20261129；Input 398ff8bd9673c9df38ce807a17508b63baf7386a。研究者已亲自启动release b05c20f5…；只读进程6796存在。D-S42 COMPLETE回执存在、20轮；D-S3407 LAST提交11/20轮；DS/W四Fit未开始。累计31/120轮（轮数25.8%，不等同耗时比例），正式总体状态FORMAL_RUNNING / FIT_COMPLETE=NO。D实测均值约153–155秒/轮；以近期D耗时和合成DS/D、W/D速度比例估算剩余约4.12小时，中心完成时间20:26 HKT，另留导出绘图和速度波动余量，建议预留到21:30左右。非保证完成时间，DS/W尚无实测轮时。
+
+监控快照：13_reports/wp17_cpa_v1/PROGRESS_20261129/SNAPSHOT.json。本轮仅读取现有LAST训练元数据、日志和回执；无模型计算、训练更新、formal/resume调用或Test载荷读取。正在运行的10_experiments/WP17-CPA及其12_figures输出保留未跟踪状态，待稳定运行检查点/完成后专门核验归档，不暂存变化中的实验资产；运行源码、配置、Release、Checkpoint均未修改。Final Test SEALED。

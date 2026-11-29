@@ -1,0 +1,74 @@
+{
+  "observed_at": "2026-11-29T16:18:42.211484+08:00",
+  "fits": [
+    {
+      "fit_id": "WP17CPA-V1-D-S42",
+      "arm": "D",
+      "seed": 42,
+      "epoch": 20,
+      "state": "COMPLETE_RECEIPT_PRESENT",
+      "mean_epoch_seconds": 154.98621388499888,
+      "recent_epoch_seconds": 159.8056443599984,
+      "last_commit_time": "2026-11-29T15:47:53.466916+08:00"
+    },
+    {
+      "fit_id": "WP17CPA-V1-D-S3407",
+      "arm": "D",
+      "seed": 3407,
+      "epoch": 11,
+      "state": "INCOMPLETE_CHECKPOINT",
+      "mean_epoch_seconds": 153.2306123272746,
+      "recent_epoch_seconds": 148.99498040000034,
+      "last_commit_time": "2026-11-29T16:16:32.275948+08:00"
+    },
+    {
+      "fit_id": "WP17CPA-V1-DS-S42",
+      "arm": "D+S",
+      "seed": 42,
+      "epoch": 0,
+      "state": "NOT_STARTED",
+      "mean_epoch_seconds": null,
+      "recent_epoch_seconds": null,
+      "last_commit_time": null
+    },
+    {
+      "fit_id": "WP17CPA-V1-DS-S3407",
+      "arm": "D+S",
+      "seed": 3407,
+      "epoch": 0,
+      "state": "NOT_STARTED",
+      "mean_epoch_seconds": null,
+      "recent_epoch_seconds": null,
+      "last_commit_time": null
+    },
+    {
+      "fit_id": "WP17CPA-V1-W-S42",
+      "arm": "W",
+      "seed": 42,
+      "epoch": 0,
+      "state": "NOT_STARTED",
+      "mean_epoch_seconds": null,
+      "recent_epoch_seconds": null,
+      "last_commit_time": null
+    },
+    {
+      "fit_id": "WP17CPA-V1-W-S3407",
+      "arm": "W",
+      "seed": 3407,
+      "epoch": 0,
+      "state": "NOT_STARTED",
+      "mean_epoch_seconds": null,
+      "recent_epoch_seconds": null,
+      "last_commit_time": null
+    }
+  ],
+  "completed_epochs": 31,
+  "planned_epochs": 120,
+  "epoch_fraction": 0.25833333333333336,
+  "estimated_remaining_hours": 4.124663661896916,
+  "estimated_completion_central": "2026-11-29T20:26:11.000667+08:00",
+  "method": "Recent observed D epoch wall time scaled by synthetic DS/D and W/D ratios; current uncommitted epoch counted fully; excludes final export/plot overhead. Planning range central +/-25%, add postprocessing.",
+  "model_execution_by_monitor": 0,
+  "final_test": "SEALED",
+  "live_outputs_uncommitted": "Preserved while campaign running; no experiment files modified or staged"
+}
