@@ -68,10 +68,10 @@
 - optimizer_updates=0、backward_calls=0。
 
 ### Probe
-- 每个Train时间戳只出现一次，共32209条；
+- 每个可由完整L720历史支持的Train目标时间戳只出现一次，共32304条（t=720…33023）；
 - Train-only拟合、Val只评价；
 - T*与Z使用相同Train样本/同一固定Probe方法；
-- Lead0未来扰动不改变Z_t；
+- 所选Lead未来扰动不改变对应Z_t；
 - 不使用ECF/GB。
 
 ### 检索

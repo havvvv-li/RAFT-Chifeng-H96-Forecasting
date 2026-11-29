@@ -61,7 +61,7 @@ BASE、Q_OFF、FILM_OFF、QF_OFF、三类块置换都必须保留完整逐点预
 
 ## 4. 固定C Probe
 
-对两个Seed C.pt（V.pt次级）只调用model.cold(state)。对Train窗口start=0..32208，分Batch构建480×8 state_window，取Z[:,0,:]作为该窗口唯一特征；时间戳为start+720。必须输出32209条唯一时间戳，无重复。
+对两个Seed C.pt（V.pt次级）只调用model.cold(state)。对Train中可由完整L720历史支持的唯一目标时间戳t=720..33023，共32304个时间点，构造不重叠映射：t<=32928时取窗口start=t-720、lead=0；t>32928时取最后合法窗口start=32208、lead=t-32928（1..95）。分Batch构建对应480×8 state_window，取Z[:,lead,:]。必须输出32304条唯一时间戳，无重复；不得将96个重叠Lead重复计数。
 
 Probe目标为对应时间戳的八维物理状态S。标准化统计只在Train计算。固定Ridge alpha=1.0，不调参。输入比较：
 - 当前T*单通道；
@@ -69,7 +69,7 @@ Probe目标为对应时间戳的八维物理状态S。标准化统计只在Train
 
 输出每个状态通道的R²、RMSE、相关和相对T*基准的增益；T*身份通道单列。Val七日仅作描述性评价，Cold-Val和Aux分开。
 
-验证Lead0因果性：扰动Z输出时刻之后的输入状态，Z_t必须不变。Probe只描述状态可读性，不解释为能源响应因果。不得用ECF/GB标签。
+验证所选Lead的因果性：对每个被抽查的目标时刻t，只扰动其后的状态输入，Z_t必须不变。Probe只描述状态可读性，不解释为能源响应因果。不得用ECF/GB标签。
 
 ## 5. 误差与Attention
 
