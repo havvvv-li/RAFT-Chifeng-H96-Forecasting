@@ -1,0 +1,21 @@
+{
+  "status": "SIX_FITS_COMPLETE_AND_HASH_VERIFIED",
+  "fits": 6,
+  "epochs": 120,
+  "updates": 120840,
+  "pointwise_rows": 32256,
+  "input_commit": "60d91a49997eb87455aeda2429d806ade7a6b570",
+  "forward": 0,
+  "backward": 0,
+  "optimizer_updates_by_archive": 0,
+  "test_payload_reads": 0,
+  "excluded": [
+    "CAMPAIGN.lock",
+    "OWNER.json (stale process metadata)"
+  ],
+  "scientific_limits": [
+    "Existing final-epoch online probe is not a fixed C-checkpoint Train-only probe.",
+    "Zero Z with biased projections is not strict path disabling; reverse-time is not random shuffle.",
+    "No new real encoding/inference authorized or performed; future independent scientific diagnostics may require separately authorized calculations, not missing source assets."
+  ]
+}

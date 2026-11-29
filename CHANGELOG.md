@@ -252,3 +252,9 @@ Read input 696d2f007442346d0c8e5d9b697bf84f642ccb00; restored H01–H08, WP15-B 
 Task WP17-PROGRESS-20261129；Input 398ff8bd9673c9df38ce807a17508b63baf7386a。研究者已亲自启动release b05c20f5…；只读进程6796存在。D-S42 COMPLETE回执存在、20轮；D-S3407 LAST提交11/20轮；DS/W四Fit未开始。累计31/120轮（轮数25.8%，不等同耗时比例），正式总体状态FORMAL_RUNNING / FIT_COMPLETE=NO。D实测均值约153–155秒/轮；以近期D耗时和合成DS/D、W/D速度比例估算剩余约4.12小时，中心完成时间20:26 HKT，另留导出绘图和速度波动余量，建议预留到21:30左右。非保证完成时间，DS/W尚无实测轮时。
 
 监控快照：13_reports/wp17_cpa_v1/PROGRESS_20261129/SNAPSHOT.json。本轮仅读取现有LAST训练元数据、日志和回执；无模型计算、训练更新、formal/resume调用或Test载荷读取。正在运行的10_experiments/WP17-CPA及其12_figures输出保留未跟踪状态，待稳定运行检查点/完成后专门核验归档，不暂存变化中的实验资产；运行源码、配置、Release、Checkpoint均未修改。Final Test SEALED。
+
+## 2026-11-29 · WP17六Fit完整结果归档
+
+输入60d91a49997eb87455aeda2429d806ade7a6b570。六Fit各20轮、总120轮/120840次更新及原COMPLETE的输出/图件SHA通过；C/V最早最低选择与保存日志一致。已构建32,256行E0/D/DS/W双Seed双槽全7日三目标逐点CSV，真值/日期/TrainSD/掩码配对通过；独立指标、全模型严重度分层、保存敏感性复算、完整数值资产、C/V/LAST权重和图件均归档。审阅唯一入口：10_experiments/WP17-CPA/V1.0/SPLIT_V3.1/ARCHIVE_REVIEW_20261129/CHATGPT_REVIEW_INDEX.md；含原始资产映射、SHA与复算脚本说明。开发独立NPZ已按原字节归档02_data/wp17_cpa_v1，不涉及年度含Test母本。小权重按普通Git字节保存，运行输出禁止换行转换以保留原完成SHA。锁/陈旧OWNER进程信息不作为科研核心资产提交，保留本机未删除。
+
+状态FIT_COMPLETE=6/6 / RESULTS_ARCHIVED / SCIENTIFIC_REVIEW_REQUIRED。Cold-Val均值E0=.1088728740、D=.1131889458、DS=.1409084889、W=.1125651038；仅W3407通过12项保护，W两Seed方向混合，不能自动晋级或组合。原在线Probe和zero-Z/reverse-time解释限制明确登记，严格固定C编码诊断属于新的另行授权计算，不冒充本轮已完成，也不缺其必要原资产。本轮只核验及对保存输出复算，不训练、不新增真实推理、不改变协议/冻结实现、不访问Final Test。Final Test SEALED。

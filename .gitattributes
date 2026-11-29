@@ -7,3 +7,8 @@
 13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP14_FIT_V10_20261124/V1_1/ORDINARY_V11_LAYER_A_TOPK.csv filter=lfs diff=lfs merge=lfs -text
 13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP14_FIT_V10_20261124/V1_1/V1_1_1/V1_1_2/ORDINARY_LAYER_A_TOPK.csv filter=lfs diff=lfs merge=lfs -text
 13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_A_20261124/RETRIEVAL_MARGIN.csv filter=lfs diff=lfs merge=lfs -text
+10_experiments/WP17-CPA/**/*.pt -filter -diff -merge -text
+10_experiments/WP17-CPA/** -text
+12_figures/wp17_cpa_v1/WP17CPA*/** -text
+12_figures/wp17_cpa_v1/BATCH/** -text
+07_src/wp17_archive/** -text

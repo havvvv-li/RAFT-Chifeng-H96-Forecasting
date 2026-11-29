@@ -1,0 +1,98 @@
+[
+  {
+    "target": "Wind",
+    "metric": "mae",
+    "candidate": 182.90863262238926,
+    "reference": 176.184613213489,
+    "threshold": 184.99384387416345,
+    "passed": true
+  },
+  {
+    "target": "PV",
+    "metric": "mae",
+    "candidate": 51.855238186987556,
+    "reference": 42.69608559794095,
+    "threshold": 44.830889877838,
+    "passed": false
+  },
+  {
+    "target": "Load",
+    "metric": "mae",
+    "candidate": 86.04636015519178,
+    "reference": 73.48196760183949,
+    "threshold": 77.15606598193146,
+    "passed": false
+  },
+  {
+    "target": "Wind",
+    "metric": "rmse",
+    "candidate": 223.22427241916387,
+    "reference": 221.8352002675282,
+    "threshold": 232.9269602809046,
+    "passed": true
+  },
+  {
+    "target": "PV",
+    "metric": "rmse",
+    "candidate": 85.14861984275271,
+    "reference": 68.82564572022673,
+    "threshold": 72.26692800623807,
+    "passed": false
+  },
+  {
+    "target": "Load",
+    "metric": "rmse",
+    "candidate": 113.57182034342692,
+    "reference": 95.86868525024398,
+    "threshold": 100.66211951275619,
+    "passed": false
+  },
+  {
+    "target": "Wind",
+    "metric": "ramp_mae",
+    "candidate": 32.71106037840406,
+    "reference": 33.038877546663365,
+    "threshold": 34.69082142399653,
+    "passed": true
+  },
+  {
+    "target": "PV",
+    "metric": "ramp_mae",
+    "candidate": 10.228239804278221,
+    "reference": 9.154876707489453,
+    "threshold": 9.612620542863926,
+    "passed": false
+  },
+  {
+    "target": "Load",
+    "metric": "ramp_mae",
+    "candidate": 25.879595914956127,
+    "reference": 25.436769334173334,
+    "threshold": 26.708607800882003,
+    "passed": true
+  },
+  {
+    "target": "PV",
+    "metric": "pv_day_mae",
+    "candidate": 118.37046635706068,
+    "reference": 92.5732495639555,
+    "threshold": 97.20191204215328,
+    "passed": false
+  },
+  {
+    "target": "PV",
+    "metric": "pv_day_rmse",
+    "candidate": 138.5045094171399,
+    "reference": 111.2007897416164,
+    "threshold": 116.76082922869723,
+    "passed": false
+  },
+  {
+    "target": "PV",
+    "metric": "pv_day_ramp_mae",
+    "candidate": 20.584078872153455,
+    "reference": 18.431886356736122,
+    "threshold": 19.35348067457293,
+    "passed": false
+  }
+]
