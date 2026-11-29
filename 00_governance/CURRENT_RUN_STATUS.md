@@ -1,3 +1,11 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-29 · WP17正式结果独立科研审阅
+
+本轮Input 68e291aff3161f416f347b79a960403268e016b8；WP17六Fit已全部完成并由Codex归档，120 epoch、120840 updates。ChatGPT读取8个原始NPZ、归档指标/日志/机制摘要/两张实际PNG，重新计算日内动态与逐日水平-中心误差。状态 SIX_FITS_COMPLETE / NO_ARM_PROMOTED / POSTFIT_DIAGNOSTICS_RECOMMENDED / NO_NEW_FIT_AUTHORIZED。E0 .108872874；D .113188946；D+S .140908489；W .112565104（C Cold raw 双Seed mean nMSE），只有W3407通过全部12保护且改善；D光伏有增益、负荷退化；DS退化集中12月14日，负荷主要日均水平偏差；W改变损失贡献但收益不稳定。保留E0基准，不自动组合或开启新Fit。E0分层及旧敏感性已由Codex复算；固定C Probe/严格路径关闭/Train支持性诊断尚待研究者明确授权；不重训。RAFT保留后续低温知识检索研究。Final Test SEALED。本轮仅读取已归档结果、数值复算和文档归档，无真实模型计算或Test载荷读取。实际本机进程未核验；旧0/6及RUNNING快照仅为历史。
+
+详见 11_reviews/2026-11-29_CHATGPT_WP17_V1.0_FORMAL_QUANTITATIVE_REVIEW.md；04_journal/2026/11/2026-11-29/ChatGPT/WP17-V1.0-FORMAL-QUANTITATIVE-REVIEW-20261129.md；11_reviews/WP17_20261129/COLDVAL_DYNAMIC_RECOMPUTED.csv；11_reviews/WP17_20261129/COLDVAL_DAILY_TARGET_NMSE.csv。下方保留历史。
+
+---
+
 # 2026-11-29 当前接续事实（覆盖以下历史状态快照）
 
 本轮输入 main `696d2f007442346d0c8e5d9b697bf84f642ccb00`，任务 RAFT-CONTEXT-RESTORE-20261129。已恢复历史H01–H08、WP15-B正式选择和诊断、WP16机制缺口、WP17 V1.0冻结协议、P0/P1及Windows Git preflight修复证据。当前唯一入口：06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md；协议以 PROTOCOL_FREEZE_P0_20261128.json 的 FROZEN 标记为准，候选文件名不代表未冻结。

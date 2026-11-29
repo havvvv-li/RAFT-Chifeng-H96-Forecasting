@@ -258,3 +258,13 @@ Task WP17-PROGRESS-20261129；Input 398ff8bd9673c9df38ce807a17508b63baf7386a。�
 输入60d91a49997eb87455aeda2429d806ade7a6b570。六Fit各20轮、总120轮/120840次更新及原COMPLETE的输出/图件SHA通过；C/V最早最低选择与保存日志一致。已构建32,256行E0/D/DS/W双Seed双槽全7日三目标逐点CSV，真值/日期/TrainSD/掩码配对通过；独立指标、全模型严重度分层、保存敏感性复算、完整数值资产、C/V/LAST权重和图件均归档。审阅唯一入口：10_experiments/WP17-CPA/V1.0/SPLIT_V3.1/ARCHIVE_REVIEW_20261129/CHATGPT_REVIEW_INDEX.md；含原始资产映射、SHA与复算脚本说明。开发独立NPZ已按原字节归档02_data/wp17_cpa_v1，不涉及年度含Test母本。小权重按普通Git字节保存，运行输出禁止换行转换以保留原完成SHA。锁/陈旧OWNER进程信息不作为科研核心资产提交，保留本机未删除。
 
 状态FIT_COMPLETE=6/6 / RESULTS_ARCHIVED / SCIENTIFIC_REVIEW_REQUIRED。Cold-Val均值E0=.1088728740、D=.1131889458、DS=.1409084889、W=.1125651038；仅W3407通过12项保护，W两Seed方向混合，不能自动晋级或组合。原在线Probe和zero-Z/reverse-time解释限制明确登记，严格固定C编码诊断属于新的另行授权计算，不冒充本轮已完成，也不缺其必要原资产。本轮只核验及对保存输出复算，不训练、不新增真实推理、不改变协议/冻结实现、不访问Final Test。Final Test SEALED。
+
+
+# CURRENT ACTIVE OVERLAY · 2026-11-29 · WP17正式结果独立科研审阅
+
+本轮Input 68e291aff3161f416f347b79a960403268e016b8；WP17六Fit已全部完成并由Codex归档，120 epoch、120840 updates。ChatGPT读取8个原始NPZ、归档指标/日志/机制摘要/两张实际PNG，重新计算日内动态与逐日水平-中心误差。状态 SIX_FITS_COMPLETE / NO_ARM_PROMOTED / POSTFIT_DIAGNOSTICS_RECOMMENDED / NO_NEW_FIT_AUTHORIZED。E0 .108872874；D .113188946；D+S .140908489；W .112565104（C Cold raw 双Seed mean nMSE），只有W3407通过全部12保护且改善；D光伏有增益、负荷退化；DS退化集中12月14日，负荷主要日均水平偏差；W改变损失贡献但收益不稳定。保留E0基准，不自动组合或开启新Fit。E0分层及旧敏感性已由Codex复算；固定C Probe/严格路径关闭/Train支持性诊断尚待研究者明确授权；不重训。RAFT保留后续低温知识检索研究。Final Test SEALED。本轮仅读取已归档结果、数值复算和文档归档，无真实模型计算或Test载荷读取。实际本机进程未核验；旧0/6及RUNNING快照仅为历史。
+
+详见 11_reviews/2026-11-29_CHATGPT_WP17_V1.0_FORMAL_QUANTITATIVE_REVIEW.md；04_journal/2026/11/2026-11-29/ChatGPT/WP17-V1.0-FORMAL-QUANTITATIVE-REVIEW-20261129.md；11_reviews/WP17_20261129/COLDVAL_DYNAMIC_RECOMPUTED.csv；11_reviews/WP17_20261129/COLDVAL_DAILY_TARGET_NMSE.csv。下方保留历史。
+
+---
+
