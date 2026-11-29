@@ -7,7 +7,7 @@
   "files": {
     "07_src/wp17_cpa_v1/audit_p0.py": "080cbe3976a3bafe680197ed8cd5fd6a4a4ec31070674ea6063e1ce7202fa590",
     "07_src/wp17_cpa_v1/build_release.py": "ed114cd27e0cea0ceb470efd2b22a369390b02d0ba9ea7f89bcb012da5e64005",
-    "07_src/wp17_cpa_v1/campaign_wp17.py": "2e7bf255deee3d2986f75205d7f5f96b59da9d2436acc8e2efb16502d3595676",
+    "07_src/wp17_cpa_v1/campaign_wp17.py": "87d61a570be0e824a87527efc2811b9b3096d32acaad49106241a6226abcfdcd",
     "07_src/wp17_cpa_v1/cpa.py": "1539653d5e02e5fa2f2d0e7669627470f622f0a8429212475a6e3f643d46d254",
     "07_src/wp17_cpa_v1/diagnostics.py": "10dd653afa0ebac1ae8bf74ae38424a18ca79cdc6039cd945598d77422a0a785",
     "07_src/wp17_cpa_v1/evaluation.py": "19eb1f73597c3d948f5927af1c5351c58c5633e40957c75d062f679ce0d12258",
@@ -31,7 +31,9 @@
     "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/PROTOCOL_FREEZE_P0_20261128.json": "613bac0ef6f0d2a76aec5c03082c34741a2836f08f03cfb932a6f770aabdf743",
     "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/RAFT_REENTRY_NOTE.md": "3ab02ebded7d5847a4f5576a592a67395e34625022e3fba1fc0b241f6de6f487",
     "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/RESEARCH_EXPERIMENT_PROTOCOL_V1.0_CANDIDATE.md": "9bb582d4d74f62ef0b8426eed07fb085119a68b81fcb2ef836aeeb2c9495be12",
-    "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md": "601815a7c605b916c285e71bed615033469cdf5214782744f08346c591a04793"
+    "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md": "601815a7c605b916c285e71bed615033469cdf5214782744f08346c591a04793",
+    "07_src/wp17_cpa_v1/git_preflight.py": "c924acf5f9f3e4c9112a88bfe785b07a861cf840ed82af8c18de46b71b12f6e2",
+    "09_tests/wp17_cpa_v1/test_git_preflight.py": "084d1b1ee7bfee7fb07ae5bbbdff374ad67cd6de744c5470226553e88785590f"
   },
   "frozen_files": {
     "campaign.py": "11e91902d91472515cc4694f250a289d8b4b1290fa8da40f3766e7942761b9e1",
@@ -151,5 +153,11 @@
   "real_model_forward": 0,
   "real_backward": 0,
   "real_optimizer_updates": 0,
-  "test_payload_reads": 0
+  "test_payload_reads": 0,
+  "launch_preflight_patch": {
+    "input_commit": "c3760b8ad75aeebd709a2ea09db14681c1ef5f5e",
+    "previous_release_sha256": "f73040e2c30b301b4248b9181aa564ae7e70005dc021d27754305d7ad0c83b5d",
+    "tests": "13_reports/wp17_cpa_v1/GIT_PREFLIGHT_FIX_20261129/WINDOWS_SYNTHETIC_TESTS.json",
+    "scope": "Windows Git discovery and strict ancestry only"
+  }
 }

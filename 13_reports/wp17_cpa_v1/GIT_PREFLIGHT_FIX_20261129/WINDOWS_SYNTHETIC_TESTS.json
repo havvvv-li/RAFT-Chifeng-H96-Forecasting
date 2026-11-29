@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "test": "Git on PATH",
+      "status": "PASS"
+    },
+    {
+      "test": "empty PATH absolute fallback",
+      "status": "PASS"
+    },
+    {
+      "test": "Git absent",
+      "status": "PASS",
+      "error": "GIT_EXECUTABLE_MISSING: Git not found on PATH or in supported Windows installation locations."
+    },
+    {
+      "test": "invalid ROOT",
+      "status": "PASS",
+      "error": "INVALID_ROOT: repository working directory does not exist or is not a directory: D:\\codex code\\RAFT-Chifeng-H96-Forecasting\\13_reports\\wp17_cpa_v1\\GIT_PREFLIGHT_FIX_20261129\\wp17_synthetic_git_23l4w84t\\missing"
+    },
+    {
+      "test": "not a Git worktree",
+      "status": "PASS",
+      "error": "INVALID_WORKTREE: ROOT is not a valid Git working tree: D:\\codex code\\RAFT-Chifeng-H96-Forecasting\\13_reports\\wp17_cpa_v1\\GIT_PREFLIGHT_FIX_20261129\\wp17_synthetic_git_23l4w84t\\bare.git; fatal: this operation must be run in a work tree"
+    },
+    {
+      "test": "wrong repository top-level",
+      "status": "PASS",
+      "error": "WRONG_WORKTREE_ROOT: ROOT must be the expected repository top-level directory: D:\\codex code\\RAFT-Chifeng-H96-Forecasting\\13_reports\\wp17_cpa_v1\\GIT_PREFLIGHT_FIX_20261129\\wp17_synthetic_git_23l4w84t\\repo\\sub"
+    },
+    {
+      "test": "non-ancestor input",
+      "status": "PASS",
+      "error": "INPUT_NOT_ANCESTOR: release input commit is not an ancestor of HEAD."
+    }
+  ],
+  "actual_root_diagnostic": {
+    "git_executable": "C:\\Users\\fudih\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\git\\cmd\\git.exe",
+    "root": "D:\\codex code\\RAFT-Chifeng-H96-Forecasting",
+    "input_commit": "c3760b8ad75aeebd709a2ea09db14681c1ef5f5e",
+    "ancestry": "PASS"
+  },
+  "python": "D:\\ProgramData\\anaconda\\envs\\pytorch\\python.exe",
+  "git_version": "git version 2.56.0.windows.4",
+  "real_model_forward": 0,
+  "backward": 0,
+  "optimizer_updates": 0,
+  "formal_or_resume_launches": 0,
+  "test_payload_reads": 0
+}

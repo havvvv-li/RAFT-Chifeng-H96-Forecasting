@@ -28,8 +28,8 @@ def verify_release(expected):
         if sha(FROZEN/name)!=digest:raise ValueError('Frozen input changed: '+name)
     if str(torch.__version__)!=r['environment']['torch'] or str(Path(sys.executable).resolve())!=r['environment']['executable'] or sys.version!=r['environment']['python'] or torch.version.cuda!=r['environment']['cuda']:raise ValueError('Environment fingerprint mismatch')
     if not torch.cuda.is_available() or torch.cuda.get_device_name()!=r['environment']['gpu']:raise ValueError('GPU mismatch')
-    import subprocess
-    subprocess.run(['git','merge-base','--is-ancestor',r['input_commit'],'HEAD'],cwd=ROOT,check=True,capture_output=True)
+    from git_preflight import verify_git_ancestry
+    verify_git_ancestry(ROOT,r['input_commit'])
     registry();return r
 
 class Development:

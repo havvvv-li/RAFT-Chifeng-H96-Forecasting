@@ -1,0 +1,12 @@
+{
+  "task_id": "WP17-GIT-PREFLIGHT-FIX-20261129",
+  "input_commit": "c3760b8ad75aeebd709a2ea09db14681c1ef5f5e",
+  "status": "ENGINEERING_READY / HUMAN_RUN_REQUIRED / FIT_COMPLETE=NO",
+  "old_release_sha256": "f73040e2c30b301b4248b9181aa564ae7e70005dc021d27754305d7ad0c83b5d",
+  "new_release_sha256": "b05c20f59a4197bfa4c0ab57d141879d641d9f21d540c8dbcaef7c964f85ed4a",
+  "real_forward": 0,
+  "backward": 0,
+  "optimizer_updates": 0,
+  "formal_or_resume": 0,
+  "final_test": "SEALED"
+}
