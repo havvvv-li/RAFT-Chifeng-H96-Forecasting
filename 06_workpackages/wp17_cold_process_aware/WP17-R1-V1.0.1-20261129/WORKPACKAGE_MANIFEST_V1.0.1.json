@@ -13,7 +13,17 @@
   "authorization": "EXECUTION_AUTHORIZATION_V1.0.1.json",
   "supersedes": "V1.0 is historical; V1.0.1 is the active R1 execution package",
   "related_frozen_workpackage": "06_workpackages/wp17_cold_process_aware/WP17-CPA-V1.0-20261128/START_HERE.md",
-  "state": "METHOD_REVISION_APPROVED / PACKAGE_ARCHIVED / EXECUTION_NOT_AUTHORIZED",
+  "state": "EXECUTION_AUTHORIZED / CODEX_READY_TO_RUN / NOT_STARTED",
   "no_new_fit": true,
-  "final_test": "SEALED"
+  "final_test": "SEALED",
+  "execution_authorization_status": "AUTHORIZED_BY_RESEARCHER",
+  "authorized_at": "2026-11-29T22:43:00+08:00",
+  "authorization_record": "EXECUTION_AUTHORIZATION_V1.0.1.json",
+  "codex_execution_prompt": "CODEX_EXECUTION_PROMPT.md",
+  "execution_order": [
+    "P0",
+    "P1",
+    "P2",
+    "P3"
+  ]
 }
