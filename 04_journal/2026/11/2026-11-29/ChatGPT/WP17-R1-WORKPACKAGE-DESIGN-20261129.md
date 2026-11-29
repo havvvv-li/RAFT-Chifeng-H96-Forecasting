@@ -10,3 +10,5 @@ Input main HEAD：47a06a9406cf90b249e9e1166b3ded3a063b53bc
 本轮仅制定并提交工作包。未运行真实Checkpoint前向、未运行检索、未读取新数据、未训练、无Optimizer更新、无正式Fit、未访问Test。Final Test SEALED。Codex执行门禁保持NOT_AUTHORIZED，需研究者另行明确批准。
 
 新增工作包：06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0-20261129/START_HERE.md及其协议、两个Codex任务书、输出验收、图件合同、重入门槛、任务注册表、执行授权与Manifest。更新HANDOFF、RESEARCH_STATUS、PROJECT_BINDINGS、CURRENT_RUN_STATUS、CHANGELOG。
+
+Probe时间索引复核补记：最初工作包草案将每个Train窗口仅取Lead0，误将唯一Probe样本数写为32209；复核V3.1完整合法目标时间戳后，修正为t=720…33023共32304个唯一时刻。对t≤32928使用start=t−720、lead=0；最后95个时刻使用最后窗口start=32208、lead=1…95。协议、任务书和验收合同已同步修正；此修正仅完善Probe索引，不涉及模型/数据/训练变更。
