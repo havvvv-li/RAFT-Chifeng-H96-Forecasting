@@ -1,3 +1,23 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-29 22:43 HKT · WP17-R1 V1.0.1 P0–P3 execution authorized
+
+Authorization baseline main HEAD: 543440581c946b8c945e2d02d5ccf96f649cec19
+Authorization commit: 181710fde519c2a32d82a391c9d4123d3c9fc610
+Active package: 06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0.1-20261129/START_HERE.md
+Task ID: WP17-R1.0.1-P0-P3-FORMAL-DIAGNOSTIC-20261129
+Decision: EXECUTION_AUTHORIZED / CODEX_READY_TO_RUN / NOT_STARTED / NO_NEW_FIT / FINAL_TEST_SEALED.
+
+The researcher explicitly authorized Codex to execute P0–P3 in one pass under the frozen V1.0.1 protocol. Authorization is recorded in EXECUTION_AUTHORIZATION_V1.0.1.json. Scope: P0 asset/source/dependency binding; P1 D+S Seed42/3407 C/V inference reproduction, strict external Q/FiLM hooks, fixed-checkpoint Train-only historical-trajectory Ridge Probe, Attention lag, energy-response error decomposition and 2022-12-14 Load evidence; P2 Train-only D0–D6, D7-WP17, D7-WP14, TRAIN_AVAILABLE/HISTORY_DISJOINT, Top-K lock, leakage tests, post-lock Val Value evaluation and negative controls; P3 independent recalculation, scientific figures, report, RAFT re-entry decision and GitHub archive.
+
+Hard limits: WP17 formal new Fit=0; neural network training=0; model parameter updates=0; backward=0; Optimizer updates=0; checkpoint reselection=0; model combination=0; Final Test payload reads=0. Final Test remains SEALED. The protocol's Ridge diagnostic readout fitting is explicitly authorized but is not a WP17 formal Fit and does not update ColdEncoder or any Checkpoint. Val future power may be read only by the independent Value evaluator after RETRIEVAL_QUERY_LOCK and all leakage tests pass.
+
+Codex must execute in the real local Windows research workspace, not merely prepare scripts or return a waiting status. Do not ask the researcher for approval again. Execute P0→P1→P2→P3 in one task; block only the branch whose pre-registered gate fails, continue independent valid branches, and report PASS/BLOCKED/FAILED/NOT_RUN honestly. No P0–P3 computation has yet been performed in the authorization commit; Codex execution is pending.
+
+Codex prompt: 06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0.1-20261129/CODEX_EXECUTION_PROMPT.md
+Authorization decision: 05_decisions/2026-11-29_WP17_R1_V1.0.1_EXECUTION_AUTHORIZATION.md
+Journal: 04_journal/2026/11/2026-11-29/ChatGPT/WP17-R1-V1.0.1-EXECUTION-AUTHORIZATION-20261129.md
+
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-29 · WP17-R1 V1.0.1 method revision and execution preparation
 
 Input main HEAD: 95a0af924d7d25be8a86fb387c3e382dc657418e
