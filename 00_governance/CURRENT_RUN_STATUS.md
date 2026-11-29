@@ -187,3 +187,7 @@ ChatGPT建议暂不冻结/运行上一轮V0.2六Fit，先将一般动态与低�
 
 ## 2026-11-28 · WP17证据保全与效率判断
 本轮核验远端bb043f09a46d05fdb6010f63ccd95f28dbe14d03，未见五项诊断修复新提交；本机实际运行状态未知。建议不改冻结release、不重做P0/P1；先status，研究者本人按既有命令启动/恢复。保留C/V/LAST、E0预测、逐点预测及完整机制数组。正式运行后集中补证任务已登记（固定C槽Train-only Probe、E0分层配对、严格条件路径依赖诊断、未截断低温状态分析、双Seed证据矩阵），独立路径不改原完成回执；待研究者授权执行真实开发编码/推理，无新增Fit。提速收益未测，4.95h纯训练为合成估计，8h为规划，不因猜测修改release。11_reviews/2026-11-28_CHATGPT_WP17_POSTFIT_EVIDENCE_AND_EFFICIENCY_DECISION.md；04_journal/2026/11/2026-11-28/ChatGPT/WP17-EVIDENCE-RETENTION-AND-EFFICIENCY-DECISION-20261128.md。Final Test SEALED。
+
+
+## 2026-11-29 · WP17人工启动前置检查失败
+用户PowerShell截图：status成功，六Fit NOT_STARTED、lock=false、owner=null、Final Test SEALED。formal在campaign_wp17.py verify_release第32行启动git merge-base子进程时WinError2；失败早于OUT.mkdir和任何Fit。远端源码核对表明最可能为git.exe不在Python继承PATH；Codex仍需检查ROOT cwd并修复Git绝对路径发现，保留ancestry门禁。无需resume；不得重试旧formal命令，等待Codex最小修复、Windows合成验收、重算Release SHA并签发新命令。未发生真实训练/预测/更新，Final Test SEALED。详见11_reviews/2026-11-29_CHATGPT_WP17_LAUNCH_PREFLIGHT_FAILURE.md；04_journal/2026/11/2026-11-29/ChatGPT/WP17-LAUNCH-PREFLIGHT-FAILURE-20261129.md。
