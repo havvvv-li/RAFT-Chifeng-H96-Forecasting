@@ -1,3 +1,27 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · Historical retrieval figure work package
+
+Research baseline main HEAD: 0c95087be7f7f5c1593bf525af29d7fc44f82f8b
+Work-package Commit: b530af1cf0a23f77848aec42b75647e6fe16b720
+Journal Commit: 0b1bea76f5103a8fbe0fa3e422e769672f594b4a
+Task ID: RAFT-HISTORICAL-RETRIEVAL-FIGURES-20261130
+
+| Item | Verified status |
+|---|---|
+| Historical evidence sources | WP10 / WP14 Layer A / WP15-A available in main |
+| HRET-F01 Top-20 time-footprint | SUPPORTED NOW; 17,040 WP10 candidate rows; 5 non-overlapping representatives |
+| HRET-F02 D4/D0/Random/mismatch | SUPPORTED NOW; D4 positive retrieval-only evidence for Wind/PV; no D4-Load row |
+| HRET-F03 B1/B2 cold support | SUPPORTED NOW; B2-PV strong; B2-Wind and Load limitations |
+| HRET-F04 Value correlation/dispersion | SUPPORTED NOW; WP10 Multi 9 target-date rows + WP14 daily K20 metrics |
+| Full Query/Top-K raw curves | PENDING local NPZ/LFS asset audit |
+| Codex figure execution | NOT RUN in this ChatGPT session; local Codex state UNKNOWN |
+| New Fit / model training / inference / retrieval recomputation | 0 |
+| Final Test access | 0; SEALED |
+
+The four-figure Codex package is archived at 06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0-20261130/. Read START_HERE.md, FIGURE_SPEC_V1.0.md, DATA_SOURCE_BINDINGS.csv and CODEX_EXECUTION_PROMPT.md. Historical figures do not depend on WP17-R1. WP17-R1 V1.0.1's previous P0–P3 authorization remains independent and is not executed by this task.
+
+Codex workspace_info returned an internal error in this session; do not infer local execution state. The package is ready for the local Codex workspace. Journal: 04_journal/2026/11/2026-11-30/ChatGPT/RAFT-HISTORICAL-RETRIEVAL-FIGURES-WORKPACKAGE-20261130.md
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT historical retrieval figure availability
 
 Input HEAD: 7ca929bbb35bc409ffb852d3abed55e8813da99d
