@@ -54,3 +54,8 @@ Fit=0；training=0；model forward/inference=0；backward=0；optimizer update=0
 ## 7. 下一步
 
 Codex按CODEX_EXECUTION_PROMPT.md在真实Windows本机工作区执行本只读审计。完成后先提交审计结果并等待研究者选择1–2组案例；不得自行开始最终F01–F07绘图。
+
+
+## V1.0.1 执行范围收敛（当前生效）
+
+为避免本轮Codex额外工作量，当前执行以`EXECUTION_SCOPE_REFINEMENT_V1.0.1.md`和更新后的`CODEX_EXECUTION_PROMPT.md`为准。核心顺序调整为WP15-A → WP10 → WP15-B按需；默认跳过WP17。只核验1–2组候选及必要源文件，不做全日期/Seed穷举、全仓库资产扫描、通用脚本/合成测试或全面SHA清单。科研真实性、配对身份和Final Test隔离要求不变。

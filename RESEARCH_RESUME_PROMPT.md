@@ -1,3 +1,21 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT预测曲线候选审计轻量执行接续
+
+Current main baseline: c9357cd4e084b170986c696f284f34f31d37d4a4
+Task ID: RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130
+Active prompt: 06_workpackages/retrospective_retrieval_figures/RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130/CODEX_EXECUTION_PROMPT.md
+Scope refinement: 06_workpackages/retrospective_retrieval_figures/RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130/EXECUTION_SCOPE_REFINEMENT_V1.0.1.md
+
+Execute only the core candidate search:
+1. WP15-A B0 (no retrieval) vs B1/B2 (retrieval), existing pointwise predictions first.
+2. WP10 only if WP15-A has no usable pointwise paired outputs.
+3. WP15-B only as a no-retrieval reference if needed; it is not a retrieval experiment.
+Skip WP17 by default.
+
+Find 1–2 valid candidates and create a concise report/table plus up to two previews. Avoid exhaustive scans, broad governance rereads, generic scripts, synthetic tests, and full source SHA inventories. Verify only the selected source assets. No new forward/inference or predictions; Final Test SEALED. Stop after audit and wait for researcher selection.
+Decision: 05_decisions/2026-11-30_RAFT_CURVE_AUDIT_SCOPE_REFINEMENT_V1.0.1.md
+Journal: 04_journal/2026/11/2026-11-30/ChatGPT/RAFT-CURVE-AUDIT-SCOPE-REFINEMENT-20261130.md
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT预测曲线候选审计接续
 
 Current main input baseline: f146b9bb52d94adb1236b3398688cf544be7365a

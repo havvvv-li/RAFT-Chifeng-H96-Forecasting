@@ -1,3 +1,14 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT曲线候选审计运行状态 V1.0.1
+
+Task ID: RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130
+Input main HEAD: c9357cd4e084b170986c696f284f34f31d37d4a4
+Status: READY_FOR_CODEX / EXECUTION_PENDING.
+Scope: lean core task only; WP15-A → WP10 → WP15-B as needed; WP17 skipped by default.
+Codex audit: NOT_STARTED / NO_RECEIPT.
+Final figure generation: NOT_STARTED / WAITING_FOR_CANDIDATE_SELECTION.
+Fit=0; training=0; forward/inference=0; new prediction=0; retrieval recomputation=0; Top-K reorder=0; Final Test access=0. Final Test SEALED.
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT曲线候选审计运行状态
 
 Task ID: RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130

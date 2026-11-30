@@ -1,3 +1,20 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT曲线候选审计轻量执行范围 V1.0.1
+
+Input main HEAD: c9357cd4e084b170986c696f284f34f31d37d4a4
+Task ID: RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130
+Status: READY_FOR_CODEX / EXECUTION_PENDING.
+Current execution prompt: 06_workpackages/retrospective_retrieval_figures/RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130/CODEX_EXECUTION_PROMPT.md
+Scope refinement: 06_workpackages/retrospective_retrieval_figures/RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130/EXECUTION_SCOPE_REFINEMENT_V1.0.1.md
+
+Researcher requested that Codex focus only on the core deliverable and avoid unnecessary work. The active execution order is now WP15-A → WP10 → WP15-B as needed; WP17 is skipped by default. The core goal is to find 1–2 genuine, identity-clear no-retrieval/retrieval prediction-curve comparisons with actual values.
+
+Do not exhaustively scan all dates/Seeds/models; do not build generic audit frameworks or synthetic tests; do not create a full SHA inventory. Verify only the selected candidate source assets and necessary identities. Keep existing scientific rules: WP15-B E0–E4 are non-retrieval; WP10 branch outputs are not automatically final/no-retrieval predictions; cross-experiment stitching is not a strict paired comparison; local-day improvement must not be described as overall retrieval gain.
+
+Deliver a concise report, compact candidate table, up to two preview plots, and short receipt. No Fit/training/forward/inference/new prediction/retrieval recomputation/Top-K reorder/Final Test access. Final Test SEALED. Stop after candidate audit and wait for researcher selection; do not create final HRET six/seven figures.
+Journal: 04_journal/2026/11/2026-11-30/ChatGPT/RAFT-CURVE-AUDIT-SCOPE-REFINEMENT-20261130.md
+Decision: 05_decisions/2026-11-30_RAFT_CURVE_AUDIT_SCOPE_REFINEMENT_V1.0.1.md
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT预测曲线候选审计 V1.0
 
 Input main HEAD: f146b9bb52d94adb1236b3398688cf544be7365a

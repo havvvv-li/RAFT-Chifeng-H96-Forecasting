@@ -1,3 +1,16 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT曲线候选审计轻量执行 V1.0.1
+
+Task ID: RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130
+Input main HEAD: c9357cd4e084b170986c696f284f34f31d37d4a4
+Status: READY_FOR_CODEX / EXECUTION_PENDING.
+Core goal: find 1–2 real, valid no-retrieval/retrieval forecast curve pairs with actual values.
+Priority: WP15-A first → WP10 second → WP15-B only as needed; WP17 skipped by default.
+Scope: inspect only promising existing pointwise outputs and selected source identities; no exhaustive all-date/Seed scan, no generic framework, no synthetic tests, no full SHA inventory.
+Deliverables: concise audit report, compact candidate table, up to 2 previews, short receipt.
+No Fit/training/forward/new prediction/retrieval recomputation/Top-K reorder/Test access. Final Test SEALED.
+Codex execution: NOT YET STARTED.
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT预测曲线候选审计 V1.0
 
 Task ID: RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130
