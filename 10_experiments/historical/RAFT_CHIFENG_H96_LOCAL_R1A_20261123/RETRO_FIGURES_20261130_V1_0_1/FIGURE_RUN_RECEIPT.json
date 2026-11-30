@@ -1,0 +1,34 @@
+{
+  "task_id": "RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0.1-20261130",
+  "input_commit": "cdf7170c6e5ff04139afa1efaceaed48bc46d64a",
+  "status": "FIGURES_COMPLETE",
+  "figures": 4,
+  "source_sha_pass": true,
+  "selected_ranks": [
+    1,
+    4,
+    5,
+    9,
+    18
+  ],
+  "fit": 0,
+  "training": 0,
+  "forward": 0,
+  "backward": 0,
+  "optimizer_updates": 0,
+  "retrieval_recomputation": 0,
+  "test_access": 0,
+  "final_test": "SEALED",
+  "synthetic_acceptance": "PASS",
+  "png_dpi": 300,
+  "svg_xml_parse": "PASS",
+  "visual_review": "All four inspected; F01 legend positioned above bars",
+  "mandatory_unfinished": [],
+  "optional_trajectory_panels": "N/A accepted fallback; partial Value arrays exist but Query/Key raw mapping unverified",
+  "raw_asset_audit": "RAW_TRAJECTORY_ASSET_AUDIT.md",
+  "negative_evidence_tables": [
+    "FULL_COLDVAL_RETRIEVAL_VIEWS.csv",
+    "FULL_D4_SUPPORT_ALL_TARGETS.csv",
+    "WP15A_INDEPENDENT_SUPPORT.csv"
+  ]
+}

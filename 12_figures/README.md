@@ -23,3 +23,6 @@ HRET-F01–F04 使用 WP10/WP14 Layer A/WP15-A 已归档历史结果；本轮只
 [工作包入口](../06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0.1-20261130/START_HERE.md) · [四图规范](../06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0.1-20261130/FIGURE_SPEC_V1.0.1.md) · [Codex 一次性执行指令](../06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0.1-20261130/CODEX_EXECUTION_PROMPT.md)
 
 V1.0.1 is the active presentation showcase package; V1.0 remains unchanged as historical reference. Main figures prioritize positive PV cases and low-overlap historical candidates; complete dates, targets, controls and negative results remain in the review report. No real figure has yet been generated; Codex execution is pending.
+
+## Historical retrieval best-evidence showcase V1.0.1
+[F01–F04 PNG/SVG](historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/RETRO_FIGURES_20261130_V1_0_1/) · [Report](../13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/RETRO_FIGURES_20261130_V1_0_1/HISTORICAL_RETRIEVAL_FIGURE_REVIEW.md) · [Manifest and receipt](../10_experiments/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/RETRO_FIGURES_20261130_V1_0_1/). Retrieval-only / Oracle-weather retrospective evidence, not end-to-end H96 forecasts.

@@ -1,0 +1,50 @@
+[
+  {
+    "path": "13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP10_20261123/RETRIEVAL_CASES.csv",
+    "expected": "5dff3849f4a941f4e6754ba29ec73efea40b5d5aee290b82e68712c44af8c1c9",
+    "actual": "5dff3849f4a941f4e6754ba29ec73efea40b5d5aee290b82e68712c44af8c1c9",
+    "status": "PASS"
+  },
+  {
+    "path": "13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP12_PRE_WP14_V121_20261124/WP14_LAYER_A/RETRIEVAL_VIEW_RESULTS.csv",
+    "expected": "37af86936c918727bad8fe157b5504df005b29c0b19b959d58416c35d9e2432a",
+    "actual": "37af86936c918727bad8fe157b5504df005b29c0b19b959d58416c35d9e2432a",
+    "status": "PASS"
+  },
+  {
+    "path": "13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP12_PRE_WP14_V121_20261124/WP14_LAYER_A/RETRIEVAL_NEGATIVE_CONTROLS.csv",
+    "expected": "0e2762e2c53336d254888abefbfed89a45f479d78e1793837ef0e005e3c3ca58",
+    "actual": "0e2762e2c53336d254888abefbfed89a45f479d78e1793837ef0e005e3c3ca58",
+    "status": "PASS"
+  },
+  {
+    "path": "13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP12_PRE_WP14_V121_20261124/WP14_LAYER_A/RETRIEVAL_TOPK_CASES.csv",
+    "expected": "04953e40053584231f7bd6b2bad94e4cd0f0046dae0d8ec4e1a3e6b6607df5ea",
+    "actual": "04953e40053584231f7bd6b2bad94e4cd0f0046dae0d8ec4e1a3e6b6607df5ea",
+    "status": "PASS"
+  },
+  {
+    "path": "13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP12_PRE_WP14_V121_20261124/WP14_LAYER_A/RETRIEVAL_SUPPORT_DIVERSITY.csv",
+    "expected": "80ca4b74ee9e35058918beb670fffe32df99cfb8fe62a9ca1f281b961026fee5",
+    "actual": "80ca4b74ee9e35058918beb670fffe32df99cfb8fe62a9ca1f281b961026fee5",
+    "status": "PASS"
+  },
+  {
+    "path": "13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP10_20261123/RETRIEVAL_VALUE_TRACKING.csv",
+    "expected": "ca6eefe104855b1547f687da1790ea813e598b055f3d662551352771a5df5d6a",
+    "actual": "ca6eefe104855b1547f687da1790ea813e598b055f3d662551352771a5df5d6a",
+    "status": "PASS"
+  },
+  {
+    "path": "13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP15_A_20261124/NEIGHBOR_SUPPORT_SUMMARY.csv",
+    "expected": "2913fcd3a260a04465663336f039f361db1d5a861cbf4466493bf982141984d3",
+    "actual": "2913fcd3a260a04465663336f039f361db1d5a861cbf4466493bf982141984d3",
+    "status": "PASS"
+  },
+  {
+    "path": "10_experiments/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/WP12_PRE_WP14_V121_20261124/WP14_LAYER_A/RETRIEVAL_VALUE_METRICS.csv",
+    "expected": "a04084edbab02d8d81eee4abbde3e1b4f393f9c0da1be5e70c19c6e64899d052",
+    "actual": "a04084edbab02d8d81eee4abbde3e1b4f393f9c0da1be5e70c19c6e64899d052",
+    "status": "PASS"
+  }
+]
