@@ -1,3 +1,22 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT retrieval visualization discussion
+
+Project identity: RAFT-Chifeng-H96. PRDFA-CfN is separate and was mentioned by mistake in the prior turn.
+Input HEAD: d98a8926e2e93f1b1dc0ab11280e5caca500234c
+Task ID: RAFT-RETRIEVAL-VISUALIZATION-REVIEW-20261130
+
+| Item | Status |
+|---|---|
+| Active package | WP17-R1 V1.0.1 |
+| P0–P3 authorization | AUTHORIZED |
+| Remote P0–P3 execution receipt at input HEAD | NOT_STARTED / none committed |
+| Local Codex process | UNKNOWN |
+| Similarity-retrieval discussion | COMPLETE; presentation plan archived |
+| Real retrieval computation / figures this turn | NONE |
+| New formal Fit / model update | 0 |
+| Final Test | SEALED |
+
+The R1 P2 audit is Train-only historical retrieval support, not an integrated RAFT predictor. R1-F08–F12 already cover the core evidence chain. See journal 04_journal/2026/11/2026-11-30/ChatGPT/RAFT-RETRIEVAL-VISUALIZATION-REVIEW-20261130.md.
+---
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · PRDFA-CfN / RAFT H96 execution status
 
 Verified input main HEAD: 9044e1b74c87c1b2dd5d0f75730388506cadef3c
