@@ -3,7 +3,7 @@
 Task ID：RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0.1-20261130  
 Repository：havvvv-li/RAFT-Chifeng-H96-Forecasting  
 Branch：main  
-Input Commit：ce0dfe7d4be369f2a43b9098171e2856aca7bb74（V1.0.1 工作包提交）；Evidence baseline：d91d0e8265f462bf70c96ff77cffb4f5e2aa35d1  
+Input Commit：执行时 GitHub main 的实际最新 HEAD（V1.0.1 初始工作包 Commit：ce0dfe7d4be369f2a43b9098171e2856aca7bb74；执行前重新核验，不使用旧 HEAD）。Evidence baseline：d91d0e8265f462bf70c96ff77cffb4f5e2aa35d1  
 Work package：06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0.1-20261130/
 
 ## 一、执行目标
