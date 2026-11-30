@@ -1,3 +1,26 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · New-window context restore
+
+Input main HEAD: 9044e1b74c87c1b2dd5d0f75730388506cadef3c
+Task ID: PRDFA-CFN-CONTEXT-RESTORE-20261130
+Repository: havvvv-li/RAFT-Chifeng-H96-Forecasting (Private) / branch main
+Decision: CONTEXT_RESTORED / WP17-R1-V1.0.1_EXECUTION_AUTHORIZED_BUT_REMOTE_NOT_STARTED / NO_NEW_FIT / FINAL_TEST_SEALED.
+
+This window re-read AGENTS.md, HANDOFF.md, RESEARCH_STATUS.md, RESEARCH_RESUME_PROMPT.md, PROJECT_BINDINGS.md, CURRENT_RUN_STATUS.md, the turn-archive and figure policies, and the full active WP17-R1 V1.0.1 package. Latest verified main HEAD before this turn's archive was 9044e1b74c87c1b2dd5d0f75730388506cadef3c; no later Codex result receipt was present in the remote history.
+
+Current active package: 06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0.1-20261129/START_HERE.md
+Existing execution prompt: 06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0.1-20261129/CODEX_EXECUTION_PROMPT.md
+Existing authorization: 05_decisions/2026-11-29_WP17_R1_V1.0.1_EXECUTION_AUTHORIZATION.md and package EXECUTION_AUTHORIZATION_V1.0.1.json.
+
+WP17-CPA V1.0 six Fits are complete; E0 remains the formal baseline; no arm was promoted. WP17-R1 V1.0.1 is a read-only diagnostic/retrieval-support audit package. It has explicit P0–P3 authorization, but the remote record still says NOT_STARTED and no P0–P3 receipt/results are committed. Codex local process state is unknown and must be checked at execution time.
+
+Hard limits: no new formal Fit, no neural-network training, no backward/Optimizer/model parameter updates, no checkpoint reselection, no model combination, no Final Test payload access. Final Test 2022-12-20–12-31 remains SEALED. Val future power can only be read by the independent Value evaluator after Top-K lock and leakage tests pass.
+
+Next action: Codex executes the already-authorized prompt P0→P1→P2→P3 in the real Windows workspace; do not create a duplicate package or ask again for the existing authorization. Journal: 04_journal/2026/11/2026-11-30/ChatGPT/PRDFA-CFN-CONTEXT-RESTORE-20261130.md.
+
+Scope note: the user refers to the research as PRDFA-CfN, while current repository records identify RAFT-Chifeng-H96 / WP17-CPA / WP17-R1. CPADS V2.2.1/V2.2.2 was not found in current active records or recent commit messages; do not import it as a formal fact until its mapping/path/Commit is established.
+
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-29 22:43 HKT · WP17-R1 V1.0.1 P0–P3 execution authorized
 
 Authorization baseline main HEAD: 543440581c946b8c945e2d02d5ccf96f649cec19
