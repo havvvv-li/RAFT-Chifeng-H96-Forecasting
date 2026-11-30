@@ -1,3 +1,28 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT historical retrieval figure task
+
+Input research baseline main HEAD: 0c95087be7f7f5c1593bf525af29d7fc44f82f8b
+Task ID: RAFT-HISTORICAL-RETRIEVAL-FIGURES-20261130
+Status: WORKPACKAGE_ARCHIVED / READY_FOR_CODEX / FIGURES_PENDING.
+
+The active immediate task is the four historical retrieval figures from WP10/WP14 Layer A/WP15-A. Do not wait for WP17-R1; these existing outputs are sufficient for the four summary figures. Recent WP15-B/WP17-CPA experiments did not use similarity retrieval and must not be described as RAFT retrieval-enhanced predictions.
+
+Verified:
+- WP10 RETRIEVAL_CASES.csv: 17,040 records; Uni-PV 2022-11-28 period=1 Top-20 yields 5 greedy non-overlapping Key windows (ranks 1,4,5,9,18).
+- WP14: NC1=Random, NC2=Key-Value mismatch. D4 retrieval-only value improves Wind/PV vs D0; no D4-Load archived row. No stable end-to-end retrieval gain is established.
+- WP15-A: B1 cold support weight is zero for all targets; B2-PV support improves strongly; B2-Wind/Load limitations remain. B2 changes both scoring and weight geometry.
+- WP10 Multi Value tracking and WP14 daily K20 metrics support the Value consistency/dispersion figure.
+- Full Query/Top-K raw curves still require local NPZ/LFS asset audit; do not assume the ~222.6 MB WP14 LFS object is locally present.
+
+Work package:
+06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0-20261130/START_HERE.md
+06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0-20261130/FIGURE_SPEC_V1.0.md
+06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0-20261130/DATA_SOURCE_BINDINGS.csv
+06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0-20261130/CODEX_EXECUTION_PROMPT.md
+
+Journal: 04_journal/2026/11/2026-11-30/ChatGPT/RAFT-HISTORICAL-RETRIEVAL-FIGURES-WORKPACKAGE-20261130.md
+No new Fit, model forward, retrieval recomputation or Test access in this turn. Codex local process status remains UNKNOWN; the workspace inspection tool returned an internal error. WP17-R1 V1.0.1's existing authorization is separate and unchanged.
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · Historical RAFT retrieval evidence review
 
 Current project: RAFT-Chifeng-H96 extreme-low-temperature Wind/PV/Load H96. PRDFA-CfN is a separate research line.
