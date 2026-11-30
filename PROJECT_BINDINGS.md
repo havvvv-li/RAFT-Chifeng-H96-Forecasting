@@ -1,3 +1,15 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · Project identity correction
+
+The current conversation and this repository concern RAFT-Chifeng-H96 extreme-low-temperature Wind/PV/Load H96 forecasting.
+PRDFA-CfN is a separate research line. The user's earlier mention of PRDFA-CfN in this conversation was a slip and must not be treated as a project mapping request.
+
+Formal repository binding remains:
+- Project: RAFT-Chifeng-H96
+- Active research package: WP17-CPA V1.0 / WP17-R1 V1.0.1
+- Repository: `havvvv-li/RAFT-Chifeng-H96-Forecasting`, private, branch main
+
+Do not merge PRDFA-CfN/CPADS files, status, or conclusions into this repository.
+---
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · Project binding and scope clarification
 
 User's stated topic in this window: PRDFA-CfN extreme-low-temperature Wind/PV/Load H96 forecasting.
