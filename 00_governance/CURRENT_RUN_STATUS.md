@@ -1,3 +1,14 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT曲线候选审计运行状态
+
+Task ID: RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130
+Input main HEAD: f146b9bb52d94adb1236b3398688cf544be7365a
+Package: 06_workpackages/retrospective_retrieval_figures/RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130/
+Status: WORKPACKAGE_ARCHIVED / READY_FOR_CODEX / EXECUTION_PENDING.
+Codex audit: NOT_STARTED / NO_RECEIPT.
+Final figure generation: NOT_STARTED / WAITING_FOR_CANDIDATE_AUDIT_AND_RESEARCHER_SELECTION.
+Fit=0; training=0; forward/inference=0; backward=0; optimizer update=0; new prediction=0; retrieval recomputation=0; Top-K search/reorder=0; Scaler fit=0; Final Test access=0. Final Test SEALED.
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · GITHUB连接与HRET预测曲线候选审计状态
 
 Task ID: GITHUB-CONNECTIVITY-AND-HRET-CURVE-AUDIT-20261130

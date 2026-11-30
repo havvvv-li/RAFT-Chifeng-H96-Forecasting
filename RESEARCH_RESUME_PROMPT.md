@@ -1,3 +1,19 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT预测曲线候选审计接续
+
+Current main input baseline: f146b9bb52d94adb1236b3398688cf544be7365a
+Current task: RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130
+Read package: 06_workpackages/retrospective_retrieval_figures/RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130/START_HERE.md
+Codex prompt: 06_workpackages/retrospective_retrieval_figures/RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130/CODEX_EXECUTION_PROMPT.md
+
+Execute the read-only existing-output audit in this order: WP15-B (all E0–E4 are non-retrieval; use only as no-retrieval curves), WP10 (verify actual final retrieval predictions and whether a valid no-retrieval counterfactual exists; Local branch is not automatically one), then WP15-A (B0 no-retrieval vs B1/B2 retrieval arms; verify local pointwise output arrays before drawing). WP17-CPA is non-retrieval optional background. WP14-FIT V1.1 formal fitting is not authorized.
+
+Deliver CURVE_CANDIDATE_AUDIT.md, CURVE_CANDIDATE_TABLE.csv, AUDIT_RECEIPT.json and up to 1–2 lightweight preview plots. Preserve all registered Seed/date results and negative cases. Researcher selects candidates before final HRET six/seven-figure package is revised and executed.
+
+No Fit, training, model forward/inference, backward, optimizer update, new prediction, retrieval recomputation, Top-K search/reorder, Scaler fit or Final Test access. Final Test SEALED.
+Decision: 05_decisions/2026-11-30_RAFT_CURVE_CANDIDATE_AUDIT_V1.0.md
+Journal: 04_journal/2026/11/2026-11-30/ChatGPT/RAFT-CURVE-CANDIDATE-AUDIT-WORKPACKAGE-ARCHIVE-20261130.md
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · GitHub连接恢复与HRET预测曲线审计接续
 
 Repository: havvvv-li/RAFT-Chifeng-H96-Forecasting (Private), main.

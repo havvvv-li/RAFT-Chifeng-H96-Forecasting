@@ -1,3 +1,22 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT预测曲线候选审计 V1.0
+
+Input main HEAD: f146b9bb52d94adb1236b3398688cf544be7365a
+Task ID: RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130
+Status: WORKPACKAGE_ARCHIVED / DESIGN_FROZEN / READY_FOR_CODEX / EXECUTION_PENDING.
+Package: 06_workpackages/retrospective_retrieval_figures/RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130/START_HERE.md
+Codex prompt: 06_workpackages/retrospective_retrieval_figures/RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130/CODEX_EXECUTION_PROMPT.md
+
+The previously archived HRET audit-first decision is now expanded into a complete read-only Codex work package. Researcher priority is WP15-B first, WP10 second; WP15-A is added as a targeted supplementary source because its archived reports identify B0 as no-retrieval and B1/B2 as retrieval-enabled arms with same-Seed C/Cold-Val paired summaries.
+
+Critical verified correction: WP15-B V1.2 E0–E4 are all non-retrieval arms (no retrieval call, no Key-Value bank/cache). They are valid no-retrieval prediction sources only, not retrieval-on/off pairs. WP10 has archived multi-scale retrieval and local-branch output contracts; local branch is not automatically a no-retrieval counterfactual. WP15-A pointwise prediction-array availability must be checked in the local workspace; metrics alone cannot produce a curve. WP14-FIT V1.1 formal fitting remains unauthorized; WP17-CPA is non-retrieval.
+
+Audit deliverables: CURVE_CANDIDATE_AUDIT.md, CURVE_CANDIDATE_TABLE.csv, AUDIT_RECEIPT.json and up to 1–2 lightweight candidate previews. Cold-Val/PV preferred; retain all registered Seeds/dates and contrary results. No final figure generation until researcher selects cases.
+
+No Fit/training/forward/inference/new prediction/retrieval recomputation/Top-K search or reorder/Scaler fit/Final Test access. Final Test SEALED. Codex has not executed this package in this ChatGPT turn.
+Journal: 04_journal/2026/11/2026-11-30/ChatGPT/RAFT-CURVE-CANDIDATE-AUDIT-WORKPACKAGE-ARCHIVE-20261130.md
+Decision: 05_decisions/2026-11-30_RAFT_CURVE_CANDIDATE_AUDIT_V1.0.md
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · GitHub连接恢复 / HRET预测曲线候选审计先行
 
 Input main HEAD: 906dbd2dd2b52db70de8c16a59ea0c04f9598ed7

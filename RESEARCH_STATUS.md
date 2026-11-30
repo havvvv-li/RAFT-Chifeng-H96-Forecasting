@@ -1,3 +1,18 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT预测曲线候选审计 V1.0
+
+Task ID: RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130
+Input main HEAD: f146b9bb52d94adb1236b3398688cf544be7365a
+Status: WORKPACKAGE_ARCHIVED / READY_FOR_CODEX / EXECUTION_PENDING.
+Priority: WP15-B (non-retrieval curves) → WP10 (retrieval outputs/branch semantics) → WP15-A (B0 vs B1/B2 retrieval arms); WP17-CPA optional non-retrieval background.
+Important: WP15-B E0–E4 all do not use similarity retrieval. WP10 local branch is not automatically a no-retrieval counterfactual. WP15-A pointwise curve assets remain to be checked locally.
+Outputs: CURVE_CANDIDATE_AUDIT.md + CURVE_CANDIDATE_TABLE.csv + Receipt + optional lightweight previews.
+Final HRET 6/7 figures remain pending candidate audit and researcher selection.
+No Fit/training/forward/inference/new prediction/retrieval recomputation/Top-K search or reorder/Scaler fit/Test access. Final Test SEALED.
+Codex execution: NOT YET REPORTED.
+Journal: 04_journal/2026/11/2026-11-30/ChatGPT/RAFT-CURVE-CANDIDATE-AUDIT-WORKPACKAGE-ARCHIVE-20261130.md
+Decision: 05_decisions/2026-11-30_RAFT_CURVE_CANDIDATE_AUDIT_V1.0.md
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · GitHub连接恢复 / HRET曲线候选审计先行
 
 Task ID: GITHUB-CONNECTIVITY-AND-HRET-CURVE-AUDIT-20261130
