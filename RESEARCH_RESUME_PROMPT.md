@@ -1,3 +1,21 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · New-window resume anchor
+
+User's stated research topic: PRDFA-CfN extreme-low-temperature Wind/PV/Load H96 forecasting.
+User-designated sole formal archive: havvvv-li/RAFT-Chifeng-H96-Forecasting, branch main.
+Latest input HEAD for this restore: 9044e1b74c87c1b2dd5d0f75730388506cadef3c.
+
+Read first: AGENTS.md, HANDOFF.md, RESEARCH_STATUS.md, PROJECT_BINDINGS.md, 00_governance/CURRENT_RUN_STATUS.md, the active WP17-R1 V1.0.1 package and the governing turn-archive/figure policies. Use actual current main HEAD, not this historical SHA, when resuming.
+
+Current repository evidence: WP17-CPA V1.0 six Fits complete; E0 remains baseline; WP17-R1 V1.0.1 P0–P3 execution has researcher authorization but no remote execution receipt/results are committed. Codex local process status is unknown. Final Test remains SEALED.
+
+Existing Codex execution prompt:
+06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0.1-20261129/CODEX_EXECUTION_PROMPT.md
+It authorizes P0→P1→P2→P3 diagnostic execution, not new formal Fits, NN training, parameter updates, checkpoint selection, model combination or Test access. Do not ask again for this existing authorization.
+
+Mapping caveat: repository records identify RAFT-Chifeng-H96 / WP17-CPA / WP17-R1. The user's PRDFA-CfN label and CPADS V2.2.1/V2.2.2 summaries have not been mapped to a verified path/Commit in this repository. Do not merge or relabel by assumption.
+
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-29 22:43 HKT · WP17-R1 V1.0.1 P0–P3 execution authorized
 
 Authorization baseline main HEAD: 543440581c946b8c945e2d02d5ccf96f649cec19
