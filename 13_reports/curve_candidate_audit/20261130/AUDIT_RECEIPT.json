@@ -1,0 +1,63 @@
+{
+  "task_id": "RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130",
+  "scope": "V1.0.1 lightweight",
+  "input_commit": "d4efc519f1c066b5bf9171ba65dd2729eb410895",
+  "status": "CANDIDATES_READY / WAITING_FOR_RESEARCHER_SELECTION",
+  "selected_seed": 0,
+  "selected_dates": [
+    "2022-11-28",
+    "2022-11-30"
+  ],
+  "target": "PV",
+  "checkpoint": "C",
+  "source_path": "D:\\codex code\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\WP15_A_20261124\\DEVELOPMENT_FIGURE_SOURCE.npz",
+  "source_sha256": "494c3500881253b14c7cf8fc3bfa50dc76f0366bbf577141df209a7df6f91b4a",
+  "members_read": [
+    "Cold-Val/dates",
+    "Cold-Val/truth",
+    "Cold-Val/B0-s0/C",
+    "Cold-Val/B1-s0/C",
+    "Cold-Val/B2-s0/C"
+  ],
+  "source_shape": [
+    3,
+    96,
+    3
+  ],
+  "projection": "raw physical final prediction; inverse-scaled in archived runner.predict",
+  "checkpoint_epochs": {
+    "B0": 18,
+    "B1": 6,
+    "B2": 6
+  },
+  "previews": [
+    "12_figures/curve_candidate_audit/20261130/CANDIDATE_1.png",
+    "12_figures/curve_candidate_audit/20261130/CANDIDATE_2.png"
+  ],
+  "wp10_wp15b_wp17": "not inspected; WP15-A provides valid pairs",
+  "training": 0,
+  "forward": 0,
+  "new_prediction": 0,
+  "retrieval": 0,
+  "test_access": 0,
+  "final_test": "SEALED",
+  "supporting_sources": [
+    {
+      "path": "D:\\codex code\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\WP15_A_20261124\\CHECKPOINT_SELECTED_EPOCHS.csv",
+      "sha256": "96a7efa9c464c94da180e2bdc973389598e44c933bfc8b3bb0309feca84aaa0e"
+    },
+    {
+      "path": "D:\\codex code\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\WP15_A_20261124\\MODEL_PAIRED_PER_SEED.csv",
+      "sha256": "5b918e329e9ca78f5cd38259cc22ff22a7641020d4a79b86956915af9e5eaf3a"
+    },
+    {
+      "path": "D:\\codex code\\RAFT_CHIFENG_H96_LOCAL_R1A_20261123\\WP15_A_20261124\\FORECAST_SEED_SUMMARY.csv",
+      "sha256": "f871cc0db99e7d307ed431bc3eee2d57db0f48e419de15d5e3694ed0d2894eff"
+    }
+  ],
+  "preview_sha256": {
+    "12_figures/curve_candidate_audit/20261130/CANDIDATE_1.png": "450a4d8fc6273b74b904a23c0f7c8bf76972595726809d0859c12dff4b3104d5",
+    "12_figures/curve_candidate_audit/20261130/CANDIDATE_2.png": "3794a3ee42eff524a757e1e8a3ffdbbec8e3f7c0e5a8e7708128248d4b049c47"
+  },
+  "selected_pointwise_export": "SELECTED_CURVES.csv (192 rows; common truth and three arms, no new predictions)"
+}
