@@ -1,3 +1,15 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET V1.2.0工作包建立状态核对
+
+Input main HEAD: f2ff02694bce7c864e92dbb40e15880316e5106a
+Status: PREVIOUS_REPLY_NOT_ARCHIVED / V1.2.0_NOT_CREATED / CODEX_NOT_AUTHORIZED.
+
+The previous assistant reply supplied only a draft lightweight eight-figure Codex prompt and explicitly stated it had not been written to GitHub. A recursive main tree check confirms there is no V1.2.0 work-package directory. Therefore the previous reply was not archived and HRET V1.2.0 has not yet been created.
+
+Current basis: V1.0.1 F01-F04 figures complete; V1.1.0 F01-F06 design/work package archived, execution pending; integration review f2ff02694bce7c864e92dbb40e15880316e5106a recommends preserving all six mechanism figures and adding WP15-A forecast figures F07/F08. This status note does not itself create V1.2.0 or authorize Codex execution.
+Decision: 05_decisions/2026-11-30_HRET_V1.2.0_PACKAGE_CREATION_STATUS.md
+Journal: 04_journal/2026/11/2026-11-30/ChatGPT/HRET-V1.2.0-PACKAGE-CREATION-STATUS-20261130.md
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET图件任务整合审阅与指令纠正
 
 Input main HEAD: d0115a7c362c5eb5c73ea3b3fe24494c06f59716
