@@ -1,3 +1,18 @@
+# CURRENT ACTIVE OVERLAY · 2026-12-01 · HRET V1.2.0八图集成绘图工作包
+
+Task ID: RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.2.0-20261201
+Input main HEAD: 32a0e64d8a63a44364963990da0a6c218488801d
+Status: WORKPACKAGE_FROZEN / READY_FOR_CODEX / EXECUTION_PENDING.
+
+V1.2.0 work package: `06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.2.0-20261201/`
+F01–F06 fully inherit V1.1.0. F07 adds WP15-A Cold-Val continuous 3-day PV (truth+B0+B2, Seed0/C preferred, all dates 2022-11-28/29/30). F08 adds WP15-A Ordinary-Val continuous 5–7-day predictions only if already-archived pointwise outputs exist; otherwise N/A, no new Forward.
+
+Codex instruction is a lightweight core plotting task. No Fit/training/Forward/new prediction/retrieval recomputation/Top-K reorder/Final Test access/LFS download; no full-repository audit, complex synthetic framework or unrelated cleanup. Cross-Seed examples are non-paired representative cases and must retain source mapping. WP10/WP14 retrieval-only evidence is separate from WP15-A end-to-end prediction curves. Final Test SEALED.
+
+Decision: 05_decisions/2026-12-01_HRET_V1.2.0_EIGHT_FIGURE_PACKAGE_APPROVAL.md
+Journal: 04_journal/2026/12/2026-12-01/ChatGPT/HRET-V1.2.0-EIGHT-FIGURE-PACKAGE-CREATION-20261201.md
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET V1.2.0工作包建立状态核对
 
 Input main HEAD: f2ff02694bce7c864e92dbb40e15880316e5106a
