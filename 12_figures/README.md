@@ -34,3 +34,10 @@ V1.0.1 is the active presentation showcase package; V1.0 remains unchanged as hi
 
 ## Historical retrieval best-evidence showcase V1.0.1
 [F01–F04 PNG/SVG](historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/RETRO_FIGURES_20261130_V1_0_1/) · [Report](../13_reports/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/RETRO_FIGURES_20261130_V1_0_1/HISTORICAL_RETRIEVAL_FIGURE_REVIEW.md) · [Manifest and receipt](../10_experiments/historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/RETRO_FIGURES_20261130_V1_0_1/). Retrieval-only / Oracle-weather retrospective evidence, not end-to-end H96 forecasts.
+
+
+## 2026-12-01 · HRET V1.2.0 · EIGHT-FIGURE PACKAGE · EXECUTION_PENDING
+
+[工作包入口](../06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.2.0-20261201/START_HERE.md) · [八图规范](../06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.2.0-20261201/FIGURE_SPEC_V1.2.0.md) · [Codex轻量执行指令](../06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.2.0-20261201/CODEX_EXECUTION_PROMPT.md)
+
+V1.2.0继承V1.1.0 F01–F06机制证据图，新增WP15-A F07 Cold-Val连续3天及F08 Ordinary-Val连续5–7天预测展示图。当前仅工作包已归档，图件尚未绘制。F07/F08为精选代表性展示，不替代WP15-A全Seed/全日期正式汇总与底层预测档案；完整结果仍以原始归档为准。
