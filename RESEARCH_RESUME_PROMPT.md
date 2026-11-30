@@ -1,3 +1,20 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT retrieval evidence resume
+
+Project: RAFT-Chifeng-H96 extreme-low-temperature Wind/PV/Load H96.
+Input HEAD for this review: 7ca929bbb35bc409ffb852d3abed55e8813da99d.
+Historical retrieval evidence is already archived in WP10/WP11/WP14/WP15-A; recent WP15-B/WP17-CPA cold-process experiments do not use similarity retrieval.
+
+Do not wait for WP17-R1 to visualize historical retrieval experiments. First use:
+- WP10 RETRIEVAL_CASES.csv and RETRIEVAL_VALUE_TRACKING.csv;
+- WP14 Layer A RETRIEVAL_VIEW_RESULTS.csv, RETRIEVAL_NEGATIVE_CONTROLS.csv, RETRIEVAL_SUPPORT_DIVERSITY.csv;
+- WP15-A NEIGHBOR_SUPPORT_SUMMARY.csv, RETRIEVAL_NEIGHBOR_SUPPORT.csv, COLD_CANDIDATE_COVERAGE_AND_CONCENTRATION.csv, RETRIEVAL_MARGINAL_VALUE_REPORT.md, RETRIEVAL_VALUE_TRANSMISSION_REPORT.md.
+
+Prioritize historical candidate time-footprint and non-overlapping representative Top-K subsets (Uni-PV 2022-11-28 supports 5 non-overlapping Key windows), retrieval-only vs NC1/NC2, cold-candidate support heatmap, and Value correlation/dispersion heatmap.
+
+Full Query-Key/Value trajectory overlays require verifying raw arrays/NPZ/LFS assets; do not assume the large WP14 RETRIEVAL_TOPK_CASES LFS pointer has been downloaded locally. Its reported object size is about 222.6 MB.
+
+WP17-R1 V1.0.1 P2 remains necessary only for current Split V3.1 Query retrieval evidence (including 2022-12-14 Load) and the new D7-WP17 sequence-state audit. It is read-only diagnostic work, not a formal Fit.
+---
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT research resume
 
 Current project: RAFT-Chifeng-H96 extreme-low-temperature Wind/PV/Load H96 forecasting. PRDFA-CfN is a separate project and was mentioned by mistake in the prior turn; do not combine the projects.
