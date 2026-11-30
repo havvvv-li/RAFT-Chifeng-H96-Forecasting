@@ -9,3 +9,10 @@
 ## 2026-11-26 · WP15B-V12-RESULTS-ARCHIVE-20261126
 
 [本轮真实图件索引](wp15b_v12/REAL_RESULTS_20261126/README.md)，本机 196 份 PDF，两个 E1 分支轨迹缺项已登记。
+
+
+## 2026-11-30 · Historical RAFT retrieval figures · FIGURES_PENDING
+
+[工作包入口](../06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0-20261130/START_HERE.md) · [四图规范](../06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0-20261130/FIGURE_SPEC_V1.0.md) · [Codex 执行指令](../06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0-20261130/CODEX_EXECUTION_PROMPT.md)
+
+HRET-F01–F04 使用 WP10/WP14 Layer A/WP15-A 已归档历史结果；本轮只完成工作包和数据源绑定，真实图件尚待 Codex 绘制。完整 Query/Top-K 原始曲线需另行核验本机 NPZ/LFS 资产。
