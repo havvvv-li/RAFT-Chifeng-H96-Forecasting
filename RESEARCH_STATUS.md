@@ -1,3 +1,34 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · Historical retrieval figure generation
+
+Project: RAFT-Chifeng-H96 extreme-low-temperature Wind/PV/Load H96.
+Research baseline main HEAD: 0c95087be7f7f5c1593bf525af29d7fc44f82f8b.
+Task ID: RAFT-HISTORICAL-RETRIEVAL-FIGURES-20261130.
+Status: EVIDENCE_VERIFIED / WORKPACKAGE_ARCHIVED / READY_FOR_CODEX / FIGURES_PENDING.
+
+## Current stage
+
+The active immediate task is to produce four figures from existing historical retrieval diagnostics, not to wait for WP17-R1 and not to train a new model.
+
+1. HRET-F01: WP10 Uni-PV Query 2022-11-28 Top-20 Key/Value time footprint; five greedy non-overlapping Key windows.
+2. HRET-F02: WP14 Layer A D4/D0/NC1 Random/NC2 Key-Value mismatch retrieval-only comparison.
+3. HRET-F03: WP15-A B1/B2 cold candidate support, historical date diversity, Value shape correlation and phase error.
+4. HRET-F04: WP10 Multi Top-K Value future correlation/dispersion/Key-score relation plus WP14 daily K20 Value shape metrics.
+
+Verified constraints:
+- WP10 RETRIEVAL_CASES.csv has 17,040 records; Uni-PV/Cold-Val/2022-11-28/period=1 Top-20 yields five non-overlapping candidates (original ranks 1,4,5,9,18).
+- WP14 Layer A has 24,433 Train candidates, 68 Ordinary days, 3 Cold days/one event, 118,164 Top-K rows, 19,441 metric rows and 13,089 support rows. It performed zero Fits, backward calls, optimizer steps and Final Test access.
+- NC1 is Random retrieval; NC2 is Key-Value mismatch.
+- D4 shows retrieval-only improvement for Wind/PV against D0, while Load has no archived D4 row. This is not evidence of stable end-to-end model gain.
+- WP15-A B1 has zero cold-event support across targets; B2 improves PV support but Wind/Load remain weak. B2 changes both scoring and weight geometry.
+- WP10 Multi period=1 provides 9 Cold-Val date-target records. WP14 RETRIEVAL_VALUE_METRICS has K20 retrieval-view daily metrics; do not invent K1/5/10 Value metrics.
+- WP14 RETRIEVAL_TOPK_CASES is a ~222.6 MB LFS object; only its pointer is verified here. Full raw curves require local asset audit.
+
+Work package: 06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0-20261130/
+Journal: 04_journal/2026/11/2026-11-30/ChatGPT/RAFT-HISTORICAL-RETRIEVAL-FIGURES-WORKPACKAGE-20261130.md
+
+No new Fit, model forward, retrieval recomputation or Final Test access occurred. Codex local status is UNKNOWN because the workspace inspection tool failed internally. Next: Codex executes the archived plotting package, submits real PNG/SVG figures, script, tests, manifests, receipts, asset audit and report to main; ChatGPT independently reviews them.
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · Historical retrieval evidence and figure status
 
 Input main HEAD: 7ca929bbb35bc409ffb852d3abed55e8813da99d
