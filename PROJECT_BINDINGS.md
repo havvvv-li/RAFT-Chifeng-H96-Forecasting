@@ -1,3 +1,13 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · Project binding and scope clarification
+
+User's stated topic in this window: PRDFA-CfN extreme-low-temperature Wind/PV/Load H96 forecasting.
+User-designated formal archive: `havvvv-li/RAFT-Chifeng-H96-Forecasting`, Private, main.
+Current repository-bound formal work package: WP17-CPA V1.0 / WP17-R1 V1.0.1 under `06_workpackages/wp17_cold_process_aware/`.
+
+Do not assume CPADS V2.2.1/V2.2.2 context belongs to this repository until a concrete path, commit, or explicit project mapping is supplied and verified. Current active repository files and recent commit messages do not establish that mapping.
+
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-29 22:43 HKT · WP17-R1 V1.0.1 P0–P3 execution authorized
 
 Authorization baseline main HEAD: 543440581c946b8c945e2d02d5ccf96f649cec19
