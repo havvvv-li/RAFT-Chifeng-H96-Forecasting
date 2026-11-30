@@ -16,3 +16,10 @@
 [工作包入口](../06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0-20261130/START_HERE.md) · [四图规范](../06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0-20261130/FIGURE_SPEC_V1.0.md) · [Codex 执行指令](../06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0-20261130/CODEX_EXECUTION_PROMPT.md)
 
 HRET-F01–F04 使用 WP10/WP14 Layer A/WP15-A 已归档历史结果；本轮只完成工作包和数据源绑定，真实图件尚待 Codex 绘制。完整 Query/Top-K 原始曲线需另行核验本机 NPZ/LFS 资产。
+
+
+## 2026-11-30 · HRET V1.0.1 · BEST-EVIDENCE SHOWCASE · FIGURES_PENDING
+
+[工作包入口](../06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0.1-20261130/START_HERE.md) · [四图规范](../06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0.1-20261130/FIGURE_SPEC_V1.0.1.md) · [Codex 一次性执行指令](../06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0.1-20261130/CODEX_EXECUTION_PROMPT.md)
+
+V1.0.1 is the active presentation showcase package; V1.0 remains unchanged as historical reference. Main figures prioritize positive PV cases and low-overlap historical candidates; complete dates, targets, controls and negative results remain in the review report. No real figure has yet been generated; Codex execution is pending.

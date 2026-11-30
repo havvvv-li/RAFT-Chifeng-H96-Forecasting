@@ -1,3 +1,29 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET V1.0.1 best-evidence showcase
+
+Input main HEAD: d91d0e8265f462bf70c96ff77cffb4f5e2aa35d1
+Task ID: RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0.1-20261130
+Status: V1.0.1_WORKPACKAGE_ARCHIVED / READY_FOR_CODEX / CODEX_EXECUTION_NOT_YET_REPORTED / FIGURES_PENDING.
+
+The active immediate task is the four HRET historical retrieval showcase figures. V1.0 remains unchanged as a historical package; V1.0.1 is the current execution package:
+06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0.1-20261130/
+
+The researcher prefers best-evidence showcase figures: prioritize strong real PV cases, clear mechanism response, low-overlap historical candidates, and the best registered Seed/date where such a Seed exists. Current WP10/WP14 retrieval diagnostics have no Seed dimension; do not invent one. All selected cases must retain exact identity and be labelled illustrative/showcase. Complete dates, targets, controls, negative results and missing rows remain in the report/manifest.
+
+Four figures:
+- F01 WP10 Uni-PV Query/Top-K; full [key_start,value_end) rank-first non-overlap selection, expected ranks 1/4/5/9/18; raw curves only if local asset is present and verified.
+- F02 WP14 D4-PV daylight vs D0/NC1/NC2; highlight 11-28, retain all three daily RMSE results.
+- F03 WP14 D4-PV support diversity; all three Cold-Val dates, 11-28 highlighted.
+- F04 WP10 Multi Key–Value transfer quality; PV highlighted, Wind/Load muted as target contrasts.
+
+WP15-A B2-PV is separate evidence, not D4 mechanism. Do not merge it into the four main figures. Recent WP15-B/WP17-CPA forecasts did not use similarity retrieval and must not be represented as retrieval predictions.
+
+The package includes START_HERE.md, FIGURE_SPEC_V1.0.1.md, DATA_SOURCE_BINDINGS.csv, FIGURE_SELECTION_AND_ACCEPTANCE_CONTRACT_V1.0.1.md, CODEX_EXECUTION_PROMPT.md. The original V1.0 files and global SCIENTIFIC_FIGURE_POLICY_V1.0 are not modified.
+
+Drawing scope: archived development-only CSV/JSON, deterministic analysis and plotting, local existence audit of already-present raw assets. No new Fit, training, forward, retrieval recomputation, Top-K search, Final Test access or LFS auto-download. WP17-R1 is independent and is not a prerequisite. Final Test remains SEALED.
+
+Codex has not executed this package in this turn; actual figures remain FIGURES_PENDING. Journal: 04_journal/2026/11/2026-11-30/ChatGPT/HRET-V1.0.1-BEST-EVIDENCE-SHOWCASE-REVISION-20261130.md
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · Continue HRET figure-selection review
 
 Project: RAFT-Chifeng-H96 extreme-low-temperature Wind/PV/Load H96.

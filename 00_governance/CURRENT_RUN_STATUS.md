@@ -1,3 +1,14 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET V1.0.1
+
+Task ID: RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0.1-20261130
+Input main HEAD: d91d0e8265f462bf70c96ff77cffb4f5e2aa35d1
+Status: WORKPACKAGE_ARCHIVED / READY_FOR_CODEX / CODEX_EXECUTION_NOT_YET_REPORTED / FIGURES_PENDING.
+
+V1.0.1 is the active HRET drawing package. V1.0 remains historical and unchanged. Four figures are PV-led best-evidence showcase outputs: F01 Query/low-overlap Top-K; F02 D4-PV daylight retrieval-only value; F03 D4-PV candidate support diversity; F04 WP10 Multi Key–Value target transfer contrast.
+
+Codex drawing has not yet been executed in this turn. No new Fit/training/backward/optimizer update/forward/retrieval recomputation occurred. Final Test access=0; SEALED. WP17-R1 is independent and is not a prerequisite.
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET figure-selection review
 
 Task ID: RAFT-HISTORICAL-RETRIEVAL-FIGURE-SELECTION-REVIEW-20261130
