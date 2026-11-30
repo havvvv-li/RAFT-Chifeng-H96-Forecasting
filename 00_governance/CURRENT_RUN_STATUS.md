@@ -1,3 +1,27 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET figure-selection review
+
+Task ID: RAFT-HISTORICAL-RETRIEVAL-FIGURE-SELECTION-REVIEW-20261130
+Input main HEAD: 5cc4c07c65b7f4e656fd1b278af12987014a574a
+Status: DESIGN_REVIEW_COMPLETE / V1.0.1_REVISION_PROPOSED / WAITING_FOR_RESEARCHER_CONFIRMATION / CODEX_NOT_INSTRUCTED.
+
+This turn rechecked archived WP10/WP14 Layer A/WP15-A evidence and proposed a positive-case-focused, PV-led revision of HRET-F01–F04. The original V1.0 package is unchanged. No drawing or new computation occurred.
+
+| Item | Status |
+|---|---|
+| HRET-F01 | WP10 Top-20 full-footprint non-overlap rule verified; ranks 1/4/5/9/18 |
+| HRET-F02 | D4-PV daylight vs D0/NC1/NC2 supported; Wind not recommended for positive main display; Load D4 absent |
+| HRET-F03 | WP14 D4-PV support diversity supported; WP15-A B1/B2-PV support is separate evidence |
+| HRET-F04 | WP10 Multi Value consistency and WP14 PV daily daylight metrics supported |
+| Raw Query/Top-K curves | Local NPZ/LFS asset availability still requires Codex audit; no auto-download |
+| Codex figure execution | Not instructed by this turn; no result receipt |
+| New Fit / training / forward / retrieval recomputation | 0 |
+| Final Test | SEALED; access 0 |
+
+Review: 11_reviews/2026-11-30_RAFT_HISTORICAL_RETRIEVAL_FIGURE_SELECTION_REVIEW.md
+Decision proposal: 05_decisions/2026-11-30_HRET_FIGURE_SELECTION_REVISION_PROPOSAL.md
+Journal: 04_journal/2026/11/2026-11-30/ChatGPT/RAFT-HISTORICAL-RETRIEVAL-FIGURE-SELECTION-REVIEW-20261130.md
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · Historical retrieval figure work package
 
 Research baseline main HEAD: 0c95087be7f7f5c1593bf525af29d7fc44f82f8b

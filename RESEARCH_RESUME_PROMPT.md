@@ -1,3 +1,18 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · Continue HRET figure-selection review
+
+Project: RAFT-Chifeng-H96 extreme-low-temperature Wind/PV/Load H96.
+Repository: havvvv-li/RAFT-Chifeng-H96-Forecasting, Private, main.
+Input main HEAD: 5cc4c07c65b7f4e656fd1b278af12987014a574a
+Task ID: RAFT-HISTORICAL-RETRIEVAL-FIGURE-SELECTION-REVIEW-20261130
+Current status: V1.0 archived / V1.0.1 revision proposed / user confirmation pending / Codex not instructed / figures pending.
+
+Read 11_reviews/2026-11-30_RAFT_HISTORICAL_RETRIEVAL_FIGURE_SELECTION_REVIEW.md and 05_decisions/2026-11-30_HRET_FIGURE_SELECTION_REVISION_PROPOSAL.md before issuing any Codex task. Original V1.0 work package remains unchanged. Do not execute the original prompt as-is until the user confirms the revised figure selection and a versioned V1.0.1 package/prompt is committed.
+
+The recommended figure focus is D4-PV daylight performance and support diversity, with WP15-A B1/B2-PV shown as a separate experiment, WP10 Multi Value consistency with PV highlighted, and WP10 Top-20 full-footprint non-overlap selection. Full Query/Top-K raw curves may be shown only if the local raw NPZ/LFS asset is already available and identity-verified; do not auto-download the large LFS object or fabricate curves.
+
+No changes to WP10/WP14/WP15-A experimental protocols, source results, split, model, checkpoint or metric definitions. No new Fit, inference, retrieval recomputation or Test access. Final Test remains SEALED. WP17-R1 V1.0.1 authorization remains a separate task and must not be started or awaited by this figure task.
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · Continue historical retrieval figure task
 
 Current project: RAFT-Chifeng-H96 extreme-low-temperature Wind/PV/Load H96 forecasting.

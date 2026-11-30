@@ -1,3 +1,30 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET figure-selection review
+
+Input main HEAD: 5cc4c07c65b7f4e656fd1b278af12987014a574a
+Task ID: RAFT-HISTORICAL-RETRIEVAL-FIGURE-SELECTION-REVIEW-20261130
+Status: CONTEXT_RESTORED / HISTORICAL_EVIDENCE_RECHECKED / FIGURE_REVISION_RECOMMENDED / USER_CONFIRMATION_PENDING / CODEX_NOT_INSTRUCTED / FIGURES_PENDING.
+
+The active task remains the four historical retrieval figures HRET-F01–F04 from WP10/WP14 Layer A/WP15-A. The original V1.0 package is archived and remains unchanged; this turn did not send Codex an execution instruction or generate figures.
+
+Research judgment: a positive, mechanism-supported PV case may be prioritized for the main figures, provided it is labeled illustrative rather than overall performance. Keep complete target/date evidence and negative findings in the review report. D4 and WP15-A B1/B2 are separate experiment definitions.
+
+Key rechecked facts:
+- WP14 D4 = target-specific Power + future Oracle Weather retrieval view.
+- D4-PV Cold-Val daylight aggregate: D0/D4 RMSE 219.6475/179.4824; MAE 191.0743/155.0101; intraday corr 0.8911/0.9307; diff corr 0.7265/0.7470; Ramp MAE 23.4821/19.3681. Random/mismatch are worse.
+- D4-PV support diversity across 11-28/29/30: 8/6/7 reference dates; mean footprint overlap 0.316/0.352/0.368; effective neighbors approximately 20.
+- D4-Wind aggregate RMSE improves but intraday/diff correlation is weak and candidate overlap is about 99.1%; do not force it into the positive main display. Load has no D4 row.
+- WP15-A B2-PV support is strong but is a distinct arm and does not establish end-to-end promotion; WP15-A overall formal B0 remains best.
+- WP10 Multi shows shared Key scores but target-dependent Value future correlation; PV is the clearest positive case.
+- WP14 PV daily RMSE is mixed across the three Cold-Val dates; retain all three days in daily displays.
+- Greedy non-overlap using the full candidate footprint [key_start, value_end) still selects WP10 ranks 1/4/5/9/18.
+
+Recommended V1.0.1 figure revision: F01 full-footprint non-overlap Top-K timeline with optional raw curves only if local NPZ/LFS identity is verified; F02 D4-PV daylight vs D0/NC1/NC2; F03 WP14 D4-PV support diversity plus a separately labeled WP15-A B1/B2-PV panel; F04 WP10 Multi Value consistency plus WP14 PV daily daylight diagnostics.
+
+The global SCIENTIFIC_FIGURE_POLICY_V1.0 and WP10/WP14/WP15-A experimental protocols are not changed. Review: 11_reviews/2026-11-30_RAFT_HISTORICAL_RETRIEVAL_FIGURE_SELECTION_REVIEW.md. Proposal: 05_decisions/2026-11-30_HRET_FIGURE_SELECTION_REVISION_PROPOSAL.md. Journal: 04_journal/2026/11/2026-11-30/ChatGPT/RAFT-HISTORICAL-RETRIEVAL-FIGURE-SELECTION-REVIEW-20261130.md.
+
+No new Fit/training/backward/optimizer update/model forward/retrieval recomputation occurred. Final Test access=0; SEALED. WP17-R1 V1.0.1 P0–P3 authorization remains independent and unchanged; this figure task neither waits for nor starts it.
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT historical retrieval figure task
 
 Input research baseline main HEAD: 0c95087be7f7f5c1593bf525af29d7fc44f82f8b

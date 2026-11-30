@@ -1,3 +1,15 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET figure-selection review
+
+Project: RAFT-Chifeng-H96 extreme-low-temperature Wind/PV/Load H96.
+Input main HEAD: 5cc4c07c65b7f4e656fd1b278af12987014a574a
+Task ID: RAFT-HISTORICAL-RETRIEVAL-FIGURE-SELECTION-REVIEW-20261130
+Status: EVIDENCE_RECHECKED / FIGURE_REVISION_RECOMMENDED / USER_CONFIRMATION_PENDING / CODEX_NOT_INSTRUCTED / FIGURES_PENDING.
+
+The four-figure HRET V1.0 package remains archived and unchanged. The proposed revision prioritizes D4-PV daylight value, D4-PV candidate support diversity, WP15-A B1/B2-PV support as a separately labeled experiment, WP10 Multi Value consistency, and a rank-first non-overlapping WP10 Top-K case. The complete evidence and exact values are in 11_reviews/2026-11-30_RAFT_HISTORICAL_RETRIEVAL_FIGURE_SELECTION_REVIEW.md.
+
+No new Fit, model training, inference, retrieval recomputation or Final Test access occurred. Final Test remains SEALED. Codex drawing instruction has not been sent. The current local Codex process state is not verified by this session.
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · Historical retrieval figure generation
 
 Project: RAFT-Chifeng-H96 extreme-low-temperature Wind/PV/Load H96.
