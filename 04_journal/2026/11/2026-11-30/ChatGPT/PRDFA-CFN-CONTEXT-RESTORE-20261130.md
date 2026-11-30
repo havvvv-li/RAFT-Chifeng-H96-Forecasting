@@ -68,3 +68,7 @@ V1.0.1冻结修订：
 已完成：仓库读取、HEAD核验、研究上下文恢复、活动任务/权限边界审阅、本轮接续日志和状态归档。
 未完成：WP17-R1 P0–P3真实执行（Codex待执行）；本机实时进程状态核验；PRDFA-CfN与WP17-R1/CPADS工作包的映射确认。
 本轮未执行模型前向、Probe、检索、训练、参数更新、预测或Test访问。
+
+
+## 2026-11-30 · V1.0.1 authorization metadata consistency note
+The current V1.0.1 package has a stale pre-authorization status string in the headers of `RESEARCH_DIAGNOSTIC_PROTOCOL_V1.0.1.md`, `CHECKPOINT_DIAGNOSTIC_TASKBOOK_V1.0.1.md`, and `TRAIN_ONLY_RETRIEVAL_SUPPORT_TASKBOOK_V1.0.1.md` (they still display `EXECUTION_NOT_AUTHORIZED`). This is superseded by the later explicit researcher authorization recorded in `EXECUTION_AUTHORIZATION_V1.0.1.json` (`AUTHORIZED_BY_RESEARCHER`, `codex_execution=AUTHORIZED`), `05_decisions/2026-11-29_WP17_R1_V1.0.1_EXECUTION_AUTHORIZATION.md`, the latest `HANDOFF.md`, and `START_HERE.md`. The effective state is P0–P3 EXECUTION_AUTHORIZED; Codex must follow the authorization JSON and unified execution prompt, must not ask again for the same authorization, and must not rewrite the frozen protocol/taskbooks merely to change their historical header labels. This note records the inconsistency; it does not change any experimental boundary.
