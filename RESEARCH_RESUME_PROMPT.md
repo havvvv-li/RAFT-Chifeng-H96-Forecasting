@@ -1,3 +1,20 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT多日预测曲线展示策略审阅
+
+Input main HEAD: 08f5eb2191fa0ae1874367544ae176a19edbf20c
+Task: RAFT-MULTIDAY-FORECAST-CURVE-PRESENTATION-REVIEW-20261130
+Status: PRESENTATION_STRATEGY_RECORDED / NO_NEW_CODEX_TASK_AUTHORIZED.
+
+WP15-A candidate audit remains complete at commit 08f5eb2191fa0ae1874367544ae176a19edbf20c. It found two PV examples (2022-11-28 and 2022-11-30), Seed 0, C slot, B0 vs B2; these are different trained arms' C checkpoints, not same-checkpoint retrieval intervention. Cross-Seed aggregate results do not support stable retrieval gains.
+
+New presentation preference: favor continuous 5–7-day validation windows for smoother overview; allow selecting representative runs across Seeds, and Seed labels may be omitted from the plot face. Preserve all Seed/source identities in captions or internal index/manifest. Prefer same-Seed B0/B2 pairs; if choosing different Seeds for stronger visual contrast, label internally as non-paired representative cases, not strict retrieval effect. Never switch Seeds within a single continuous curve or splice noncontiguous dates into a seemingly natural continuous trajectory.
+
+Frozen Cold-Val is 3 days only; it cannot supply a genuine continuous 5–7-day Cold-Val curve. Suggested next-stage figure plan: (A) continuous 3-day Cold-Val; (B) continuous 5–7-day Ordinary-Val, clearly distinguished. Longer windows improve visual context but do not erase peak/trough errors; consider a residual panel or inset.
+
+This is a recorded proposal only. No new Codex work is authorized yet. No training/Fit/forward/new predictions/retrieval recomputation/Test access. Final Test SEALED.
+Decision: 05_decisions/2026-11-30_RAFT_MULTIDAY_FORECAST_CURVE_PRESENTATION_STRATEGY.md
+Journal: 04_journal/2026/11/2026-11-30/ChatGPT/RAFT-MULTIDAY-FORECAST-CURVE-PRESENTATION-REVIEW-20261130.md
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · 曲线候选筛选完成（V1.0.1轻量）
 
 Task RAFT-CURVE-CANDIDATE-AUDIT-V1.0-20261130；Input d4efc519f1c066b5bf9171ba65dd2729eb410895；状态 CANDIDATES_READY / WAITING_FOR_RESEARCHER_SELECTION。
