@@ -1,3 +1,33 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · Historical RAFT retrieval evidence review
+
+Current project: RAFT-Chifeng-H96 extreme-low-temperature Wind/PV/Load H96. PRDFA-CfN is a separate research line.
+
+Input HEAD for this turn: 7ca929bbb35bc409ffb852d3abed55e8813da99d
+Task ID: RAFT-RETRIEVAL-HISTORICAL-EVIDENCE-AND-FIGURE-AVAILABILITY-20261130
+Journal: 04_journal/2026/11/2026-11-30/ChatGPT/RAFT-RETRIEVAL-HISTORICAL-EVIDENCE-AND-FIGURE-AVAILABILITY-20261130.md
+
+GitHub connector correction: the current session does have the authorized personal GitHub connector; the previous claim that it was unavailable was an assistant invocation error, not a repository permission failure.
+
+Important research correction: historical RAFT retrieval evidence already exists in WP10/WP11/WP14/WP15-A. Recent WP15-B and WP17-CPA model experiments do not use similarity retrieval. WP17-R1 V1.0.1 is a read-only current-Split V3.1 retrieval-support audit, not a formal Fit and not a prerequisite for visualizing historical retrieval results.
+
+Verified historical assets include:
+- WP10 RETRIEVAL_CASES.csv (17,040 records with Query date, mode, rank, Key/Value time windows, npz_key) and RETRIEVAL_VALUE_TRACKING.csv.
+- WP14 Layer A receipt: 24,433 Train candidates, 68 Ordinary days, 3 Cold days/one event, 118,164 Top-K rows, 19,441 metric rows, 13,089 support rows; zero formal fits/backward/optimizer/Test access.
+- WP14 Layer A retrieval-only D4 vs D0 and NC1/NC2 results; D4 improves Wind/PV retrieval-only metrics, while Load remains D0.
+- WP14 support diversity exposes severe overlapping-window concentration, particularly D4 Wind; D4 PV has more distinct dates and lower overlap.
+- WP15-A support audit: B1 Cold-Val has zero cold event weight for all targets; B2 PV has stronger cold candidate support, but Wind/Load remain weak.
+- WP14 formal B0/B1/B2 fit selection: Cold nMSE means B0 no retrieval 0.20989, B1 0.21456, B2 0.22357; no stable end-to-end retrieval gain.
+- Old WP14 D7 continuous cold-state view had no Cold confirmation and did not beat D6 on Ordinary Val for Wind/PV.
+
+Figure availability:
+- Historical candidate time distribution and non-overlapping display subsets can be produced now; Uni-PV 2022-11-28 has 5 greedy non-overlapping Key windows within Top-20.
+- Retrieval-only vs negative controls and support/value summary heatmaps can be produced now.
+- Full Query/Top-K raw trajectory overlays require checking archived raw data/NPZ/LFS payload. WP14 RETRIEVAL_TOPK_CASES is LFS-backed (object size ~222.6 MB); only its pointer was verified by the connector in this turn.
+- Old D7 evidence supports D6-vs-D7 summary comparison, not an eight-channel D7-WP17 contribution heatmap.
+- Current 2022-12-14 Load prediction curve can use WP17 predictions without R1; current 12-14 retrieval support and D7-WP17 require WP17-R1 P2.
+
+Next: create a retrospective figure set from WP10/WP14/WP15-A now; Codex should inspect LFS/raw trajectory assets for full Query-Key/Value plots. Continue WP17-R1 under existing authorization for current Split V3.1 queries; do not wait for R1 to make historical figures.
+---
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT retrieval visualization review
 
 Current project identity: RAFT-Chifeng-H96 extreme-low-temperature Wind/PV/Load H96 forecasting. The user explicitly corrected the prior turn: PRDFA-CfN is a separate research line; its mention was a slip. Do not map PRDFA-CfN or CPADS work packages into this RAFT repository.
