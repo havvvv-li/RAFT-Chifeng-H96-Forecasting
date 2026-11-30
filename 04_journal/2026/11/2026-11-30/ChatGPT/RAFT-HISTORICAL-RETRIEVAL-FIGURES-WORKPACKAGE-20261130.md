@@ -75,3 +75,12 @@ WP17-R1 V1.0.1 原有 P0–P3 诊断授权保持独立，不是四张历史图�
 ## 6. 下一步
 
 Codex 按本工作包执行四张真实图、独立绘图脚本、合成验收、图件清单、回执、审阅报告和原始轨迹资产审计；提交 main 并提供远端 SHA。随后 ChatGPT 独立审阅真实图件及结论，再决定是否进入完整 Query—Top-K 原始曲线的单独绘制任务。
+
+
+## 7. GitHub 远端归档验收补记
+
+- 工作包文件、逐轮日志、HANDOFF、RESEARCH_STATUS、CURRENT_RUN_STATUS、RESEARCH_RESUME_PROMPT 与 12_figures/README.md 均已写入 main。
+- 状态/索引更新后、此补记前核验的 main 最新 Commit：a56aa8fd7e31a8bc3e8a8220fc3a553f349a11c9。
+- 工作包 4 个文件、科研日志和 5 个入口/状态文件均已通过 GitHub 远端回读；对应路径存在且内容非空。
+- DATA_SOURCE_BINDINGS.csv 的 7 条源文件 SHA256 与 HISTORICAL_EVIDENCE_INDEX.csv 逐条一致（7/7）。
+- 远端最终图件尚未产生；HRET-F01–F04 仍为 FIGURES_PENDING。Codex 本地运行状态未知。
