@@ -1,3 +1,29 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · PRDFA-CfN / RAFT H96 context restore
+
+Input main HEAD: 9044e1b74c87c1b2dd5d0f75730388506cadef3c
+Task ID: PRDFA-CFN-CONTEXT-RESTORE-20261130
+Current stage: WP17-R1 V1.0.1 authorized diagnostic execution pending.
+Formal Fit status: WP17-CPA V1.0 six Fits complete; no new Fit authorized or performed in this turn.
+Execution status: P0–P3 authorized / remote NOT_STARTED / Codex local status UNKNOWN.
+Final Test: SEALED (2022-12-20–12-31).
+
+Current baseline: E0 retained; no D/D+S/W arm promoted. C Cold-Val raw nMSE dual-Seed means: E0 0.108872874; D 0.113188946; D+S 0.140908489; W 0.112565104. W-Seed3407 alone passes all 12 guards and improves its C Cold-Val score; this is not sufficient for stable model promotion. D+S degradation is concentrated particularly in 2022-12-14 Load daily-level bias. Do not infer causal cold-weather effects.
+
+Active package: 06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0.1-20261129/
+Codex prompt: 06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0.1-20261129/CODEX_EXECUTION_PROMPT.md
+
+Authorized scope: P0 asset/dependency re-binding; P1 fixed D+S Seed42/3407 C/V checkpoint reproduction, strict Q/FiLM hooks, fixed-checkpoint Train-only historical-trajectory Ridge Probe, Attention lag, response-error decomposition and 2022-12-14 Load evidence; P2 Train-only D0–D6/D7-WP17/D7-WP14 retrieval audit, Top-K lock, leakage tests, post-lock Val Value evaluation and negative controls; P3 independent recalculation, scientific figures, report, RAFT re-entry decision and archive.
+
+V1.0.1 frozen corrections: 32,304 unique Train Probe timestamps; T*, S_t, Z_t, S_t+Z_t inputs; 24 past-temperature trajectory descriptors; five blocked folds and 384-slot embargo; fixed Ridge alpha=1.0. D7-WP17 is a 480×8 state sequence with fixed Train scales; D7-WP14 is a separate legacy 20-feature summary; never combine them in one view. Train-only 32,209 candidate windows; seven Val Queries; Top-K must be locked and leakage-tested before any Val future-truth Value evaluation.
+
+This turn only restored and archived context. No P0–P3 computation, new model forward, Probe, retrieval, training, backward, optimizer update, model update, checkpoint reselection, model combination or Final Test read occurred. Do not infer Codex local process state from absence of remote commits.
+
+Project mapping caveat: repository records currently show RAFT-Chifeng-H96 / WP17-CPA / WP17-R1; this turn's user wording calls it PRDFA-CfN. CPADS V2.2.1/V2.2.2 is not yet evidenced by this repository's active work-package records. Preserve the distinction pending a verified mapping.
+
+Next: Codex runs the existing, already-authorized P0–P3 prompt; no duplicate package and no new Fit.
+
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-29 22:43 HKT · WP17-R1 V1.0.1 P0–P3 execution authorized
 
 Authorization baseline main HEAD: 543440581c946b8c945e2d02d5ccf96f649cec19
