@@ -1,3 +1,21 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · Continue historical retrieval figure task
+
+Current project: RAFT-Chifeng-H96 extreme-low-temperature Wind/PV/Load H96 forecasting.
+Research baseline main HEAD: 0c95087be7f7f5c1593bf525af29d7fc44f82f8b.
+Current immediate task: RAFT-HISTORICAL-RETRIEVAL-FIGURES-20261130.
+Status: WORKPACKAGE_ARCHIVED / READY_FOR_CODEX / FIGURES_PENDING.
+
+Read first: actual latest main HEAD, AGENTS.md, HANDOFF.md, RESEARCH_STATUS.md, PROJECT_BINDINGS.md, 00_governance/CURRENT_RUN_STATUS.md, and:
+06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0-20261130/START_HERE.md
+Then read FIGURE_SPEC_V1.0.md, DATA_SOURCE_BINDINGS.csv and CODEX_EXECUTION_PROMPT.md.
+
+Produce HRET-F01–HRET-F04 using only already archived WP10/WP14 Layer A/WP15-A CSV results. Do not wait for WP17-R1. Do not run training, model inference or retrieval again. Final Test remains SEALED. Full Query/Top-K raw curves are a separate local NPZ/LFS asset audit; the WP14 LFS pointer is about 222.6 MB and its local availability is unknown.
+
+The current ChatGPT session could not inspect the Codex local workspace because workspace_info returned an internal error. This is not evidence that Codex is unavailable or idle. Check the actual local workspace and preserve any in-progress task. Submit all scripts, tests, true figures, manifest, receipts, asset audit, report and updated handoff to main.
+
+Journal: 04_journal/2026/11/2026-11-30/ChatGPT/RAFT-HISTORICAL-RETRIEVAL-FIGURES-WORKPACKAGE-20261130.md
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT retrieval evidence resume
 
 Project: RAFT-Chifeng-H96 extreme-low-temperature Wind/PV/Load H96.
