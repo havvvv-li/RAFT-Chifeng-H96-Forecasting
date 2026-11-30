@@ -1,3 +1,32 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · PRDFA-CfN / RAFT H96 execution status
+
+Verified input main HEAD: 9044e1b74c87c1b2dd5d0f75730388506cadef3c
+Task ID: PRDFA-CFN-CONTEXT-RESTORE-20261130
+
+| Item | Verified status |
+|---|---|
+| Repository | Private; `havvvv-li/RAFT-Chifeng-H96-Forecasting`; main |
+| Active package | WP17-R1 V1.0.1 |
+| WP17-CPA V1.0 six formal Fits | COMPLETE; E0 retained; no arm promoted |
+| WP17-R1 P0–P3 authorization | AUTHORIZED |
+| WP17-R1 P0–P3 remote execution evidence | NOT_STARTED / no receipt committed after authorization |
+| Codex local process | UNKNOWN; not observable from this ChatGPT session |
+| New formal Fit / NN training in this turn | 0 |
+| Backward / optimizer / model updates | 0 |
+| Checkpoint reselection / model combination | 0 |
+| Final Test payload reads | 0; SEALED |
+| New scientific figures/results from this turn | None; no experiment executed |
+
+Existing P0–P3 authorization:
+- 05_decisions/2026-11-29_WP17_R1_V1.0.1_EXECUTION_AUTHORIZATION.md
+- 06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0.1-20261129/EXECUTION_AUTHORIZATION_V1.0.1.json
+
+Next action: Codex executes the existing prompt P0→P1→P2→P3, with fresh runtime checks and all pre-registered gates. This overlay does not create new experimental authorization.
+
+Scope clarification: user describes the current research as PRDFA-CfN, but this repository's formal active package is WP17-R1; CPADS V2.2.1/V2.2.2 status is not yet verified in this repository.
+
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-29 22:43 HKT · WP17-R1 V1.0.1 P0–P3 execution authorized
 
 Authorization baseline main HEAD: 543440581c946b8c945e2d02d5ccf96f649cec19
