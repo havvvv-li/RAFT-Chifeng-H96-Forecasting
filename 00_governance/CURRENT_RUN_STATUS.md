@@ -1,3 +1,27 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT historical retrieval figure availability
+
+Input HEAD: 7ca929bbb35bc409ffb852d3abed55e8813da99d
+Task ID: RAFT-RETRIEVAL-HISTORICAL-EVIDENCE-AND-FIGURE-AVAILABILITY-20261130
+
+| Item | Verified status |
+|---|---|
+| GitHub personal connector | Available and used successfully; previous no-connector claim was an assistant error |
+| Historical RAFT retrieval evidence | Present in WP10/WP11/WP14/WP15-A |
+| Recent WP15-B / WP17-CPA runs | No similarity retrieval used |
+| WP17-R1 V1.0.1 | Authorized read-only P0–P3 diagnostic; not formal Fit |
+| Historical candidate timeline / overlap figures | Supported now |
+| Retrieval-only vs negative-control figure | Supported now |
+| Cold candidate support heatmap | Supported now |
+| Value correlation/dispersion summary | Supported now |
+| Full Query-Key/Value curves | Need local raw/NPZ/LFS asset verification |
+| D7-WP17 8-channel contribution | Needs WP17-R1 P2 |
+| 2022-12-14 retrieval support | Needs WP17-R1 P2 |
+| New training / model update this turn | 0 |
+| Final Test access | 0; SEALED |
+
+Historical results show partial D4 retrieval-only gains for Wind/PV but no stable integrated model gain: WP14 B0/B1/B2 Cold nMSE means 0.20989/0.21456/0.22357. Present mechanism limits honestly.
+See journal: 04_journal/2026/11/2026-11-30/ChatGPT/RAFT-RETRIEVAL-HISTORICAL-EVIDENCE-AND-FIGURE-AVAILABILITY-20261130.md
+---
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT retrieval visualization discussion
 
 Project identity: RAFT-Chifeng-H96. PRDFA-CfN is separate and was mentioned by mistake in the prior turn.
