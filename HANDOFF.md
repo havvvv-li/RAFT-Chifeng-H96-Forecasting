@@ -1,3 +1,18 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT retrieval visualization review
+
+Current project identity: RAFT-Chifeng-H96 extreme-low-temperature Wind/PV/Load H96 forecasting. The user explicitly corrected the prior turn: PRDFA-CfN is a separate research line; its mention was a slip. Do not map PRDFA-CfN or CPADS work packages into this RAFT repository.
+
+Input HEAD for this turn: d98a8926e2e93f1b1dc0ab11280e5caca500234c
+Task ID: RAFT-RETRIEVAL-VISUALIZATION-REVIEW-20261130
+Active package remains WP17-R1 V1.0.1 under 06_workpackages/wp17_cold_process_aware/WP17-R1-V1.0.1-20261129/.
+P0–P3 remains researcher-authorized; remote execution status at this input HEAD remains NOT_STARTED/no Codex result receipt. Local Codex process status is unknown.
+
+Research question reviewed this turn: how to visualize the similarity retrieval mechanism for a research progress presentation. The current P2 is a Train-only historical retrieval-support audit, NOT a trained RAFT model and NOT an end-to-end retrieval-fusion predictor. Do not describe retrieval as already integrated into the forecast model.
+
+The existing figure contract already includes R1-F08 candidate support timeline, R1-F09 Top-K Value consistency, R1-F10 retrieval-only value, R1-F11 Load downward-response support, and R1-F12 RAFT re-entry evidence. Presentation-oriented layouts and interpretation boundaries are archived in 04_journal/2026/11/2026-11-30/ChatGPT/RAFT-RETRIEVAL-VISUALIZATION-REVIEW-20261130.md.
+
+Next: Codex executes already-authorized WP17-R1 P0–P3; then use real retrieval outputs to render R1-F08–F12 and prepare a 4–5 figure progress-report selection. No new Fit, no model updates, no Final Test access.
+---
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · New-window context restore
 
 Input main HEAD: 9044e1b74c87c1b2dd5d0f75730388506cadef3c
