@@ -1,3 +1,23 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · GitHub连接恢复 / HRET预测曲线候选审计先行
+
+Input main HEAD: 906dbd2dd2b52db70de8c16a59ea0c04f9598ed7
+Task ID: GITHUB-CONNECTIVITY-AND-HRET-CURVE-AUDIT-20261130
+GitHub connector: READ_WRITE_VERIFIED; repository permissions include admin/maintain/pull/push.
+Current repository: havvvv-li/RAFT-Chifeng-H96-Forecasting (Private), main.
+Current HRET package: 06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.1.0-20261130/ (archived, not executed).
+
+Researcher raised that endpoint-to-endpoint prediction curves may exist in other archived experiments; do not infer none merely because current HRET data bindings are retrieval-only. Revised next-step recommendation: conduct a read-only audit across WP10/WP14/WP15-A/WP15-B/WP17-CPA for genuine paired with-retrieval/without-retrieval forecast outputs before freezing final 6/7 figures.
+
+Pairing priority: same target/date/origin/H96 timeline/split/Seed/true values/units/scaler, with retrieval as the controlled difference. WP15-B/WP17-CPA are known not to use similarity retrieval; do not mislabel them. WP10 retrieval Value traces are not model forecasts. WP14-FIT V1.1 formal fitting remains unauthorized. WP15-A must be verified from its own frozen protocol and outputs. Cross-experiment/non-paired cases may only be shown as separately identified illustrative cases, not as a causal retrieval ablation.
+
+For progress presentation, a clear PV Cold-Val positive case may be highlighted, but complete registered Seed/date evidence and contrary results must remain traceable in the manifest/report. Preferred academic figure: Actual + no-retrieval forecast + retrieval forecast on identical axes, optionally zoom inset and residual panel; Chinese labels and caption below.
+
+Status: CURVE_CANDIDATE_AUDIT_RECOMMENDED / AWAITING_RESEARCHER_CONFIRMATION / CODEX_NOT_INSTRUCTED. HRET V1.1.0 six-figure design remains a candidate and is not the final frozen package until this audit is resolved. No Fit/training/forward/retrieval recomputation/Top-K reorder/Test access this turn. Final Test SEALED.
+
+Journal: 04_journal/2026/11/2026-11-30/ChatGPT/GITHUB_CONNECTIVITY_AND_HRET_CURVE_AUDIT_DECISION_20261130.md
+Decision: 05_decisions/2026-11-30_HRET_PREDICTION_CURVE_AUDIT_BEFORE_FINAL_FIGURES.md
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET V1.1.0 六图视觉重设计
 
 Input main HEAD: 5ec6cc47c7880a621825100780bca908fb17c76f

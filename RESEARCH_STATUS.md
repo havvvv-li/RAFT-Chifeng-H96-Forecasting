@@ -1,3 +1,16 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · GitHub连接恢复 / HRET曲线候选审计先行
+
+Task ID: GITHUB-CONNECTIVITY-AND-HRET-CURVE-AUDIT-20261130
+Input main HEAD: 906dbd2dd2b52db70de8c16a59ea0c04f9598ed7
+GitHub private repository read/write: VERIFIED (admin/maintain/pull/push permissions).
+HRET V1.1.0: PACKAGE_ARCHIVED / FIGURES_PENDING / EXECUTION_ON_HOLD_PENDING_CURVE_CANDIDATE_AUDIT.
+Next recommended step: read-only repository-wide audit of archived WP10/WP14/WP15-A/WP15-B/WP17-CPA forecast assets for authentic with-retrieval vs without-retrieval paired predictions. No such pair has yet been verified or ruled out.
+Known boundaries: WP15-B/WP17-CPA did not use similarity retrieval; WP10 retrieval Value traces are not model predictions; WP14-FIT V1.1 formal fitting not authorized; WP15-A requires protocol/output verification.
+No Codex task instructed or executed this turn. No Fit/training/forward/retrieval recomputation/Top-K reorder/Test access. Final Test SEALED.
+Journal: 04_journal/2026/11/2026-11-30/ChatGPT/GITHUB_CONNECTIVITY_AND_HRET_CURVE_AUDIT_DECISION_20261130.md
+Decision: 05_decisions/2026-11-30_HRET_PREDICTION_CURVE_AUDIT_BEFORE_FINAL_FIGURES.md
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET V1.1.0 六图视觉重设计
 
 Task ID: RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.1.0-20261130

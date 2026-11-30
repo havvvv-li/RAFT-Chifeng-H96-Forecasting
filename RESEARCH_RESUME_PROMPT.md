@@ -1,3 +1,18 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · GitHub连接恢复与HRET预测曲线审计接续
+
+Repository: havvvv-li/RAFT-Chifeng-H96-Forecasting (Private), main.
+Input main HEAD: 906dbd2dd2b52db70de8c16a59ea0c04f9598ed7
+GitHub personal connection: read/write verified; push permission confirmed.
+Current HRET visual package V1.1.0 remains archived but execution is on hold pending a read-only forecast-candidate audit.
+
+Before final figure generation, inspect existing archived forecast outputs and experiment protocols across WP10, WP14, WP15-A, WP15-B and WP17-CPA. Determine whether genuine with-retrieval/without-retrieval predictions exist. Require same target, date, H96 origin/time axis, split, actual values, units/scaler and preferably same Seed; verify that retrieval is the controlled difference. Do not label WP15-B/WP17-CPA as retrieval, WP10 Value candidates as model forecasts, or WP14-FIT V1.1 engineering/dry-run as formal predictions. WP15-A must be verified directly. Cross-experiment/non-paired examples must be clearly labeled and cannot support a causal retrieval claim.
+
+If a valid pair exists, use a publication-style time-series plot with Actual + No Retrieval + Retrieval, optionally a zoom inset and residual panel. A selected PV showcase is acceptable if the full registered Seed/date evidence and negative cases remain in the audit/manifest. Decide 6 vs 7 figures only after audit. No Fit/training/forward/retrieval recomputation/Top-K reorder/Final Test access. Final Test SEALED.
+
+Decision: 05_decisions/2026-11-30_HRET_PREDICTION_CURVE_AUDIT_BEFORE_FINAL_FIGURES.md
+Journal: 04_journal/2026/11/2026-11-30/ChatGPT/GITHUB_CONNECTIVITY_AND_HRET_CURVE_AUDIT_DECISION_20261130.md
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET V1.1.0 接续入口
 
 Current task: RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.1.0-20261130

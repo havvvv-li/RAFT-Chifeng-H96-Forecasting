@@ -1,3 +1,14 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · GITHUB连接与HRET预测曲线候选审计状态
+
+Task ID: GITHUB-CONNECTIVITY-AND-HRET-CURVE-AUDIT-20261130
+Input main HEAD: 906dbd2dd2b52db70de8c16a59ea0c04f9598ed7
+GitHub read/write: VERIFIED.
+HRET V1.1.0: WORKPACKAGE_ARCHIVED; execution held pending curve-candidate audit.
+Curve candidate audit: RECOMMENDED / NOT YET AUTHORIZED OR EXECUTED.
+Formal Fit=0; training=0; model forward=0; retrieval recomputation=0; Top-K search/reorder=0; Final Test access=0. Final Test SEALED.
+No Codex run or figure generation in this turn.
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET V1.1.0
 
 Task ID: RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.1.0-20261130
