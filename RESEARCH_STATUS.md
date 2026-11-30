@@ -1,3 +1,16 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET V1.1.0 六图视觉重设计
+
+Task ID: RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.1.0-20261130
+Input main HEAD: 5ec6cc47c7880a621825100780bca908fb17c76f
+Status: DESIGN_FROZEN / WORKPACKAGE_ARCHIVED / READY_FOR_CODEX / EXECUTION_PENDING.
+
+V1.0.1 F01–F04已完成，保留原始版本。V1.1.0重新设计F01–F04并新增F05/F06，统一中文图中文字和下方图注，采用时间轴放大、哑铃/点线、热力图、散点、候选Value轨迹和PV/Wind支持结构对照等不同形式。
+
+F05使用本机WP10 RETRIEVED_VALUE_TRAJECTORIES.npz的Uni-PV_2022-11-28_p1成员（20×96×1）；这是历史候选未来Value轨迹，不是端到端模型预测。目标日真实PV曲线只有在完整数据映射通过后叠加。F06使用WP14 D4-PV/Wind 2022-11-28支持结构，LFS只检查已有本地缓存。
+
+WP14-FIT V1.1正式拟合未授权；不得声称当前已有检索增强模型预测曲线。HRET无Seed维度。不得混入WP15-B/WP17-CPA非检索预测。无新Fit/training/forward/retrieval recomputation/Test access；Final Test SEALED。
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET V1.0.1 best-evidence showcase
 
 Input main HEAD: d91d0e8265f462bf70c96ff77cffb4f5e2aa35d1

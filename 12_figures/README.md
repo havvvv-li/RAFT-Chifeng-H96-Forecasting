@@ -1,3 +1,11 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET 六图版本状态
+
+- HRET V1.0.1：F01–F04已完成并归档，历史文件保持不变。
+- HRET V1.1.0：F01–F04中文化与图型重设计，新增F05/F06；工作包已归档，Codex执行待开始。
+- V1.1.0输出目录：historical/RAFT_CHIFENG_H96_LOCAL_R1A_20261123/RETRO_FIGURES_20261130_V1_1_0/
+- F05是历史候选未来Value轨迹，不是端到端模型预测；F06是D4-PV/Wind支持结构对照。
+---
+
 # 科研图件总索引
 遵循 [科研绘图规范](../00_governance/SCIENTIFIC_FIGURE_POLICY_V1.0.md)。图件按实验身份存放，实验目录回链。每批FIGURE_MANIFEST记录图ID、实验/种子/域/Checkpoint、源结果、Commit、脚本与输出状态。已有图保持原路径；缺图按合法已存结果补绘。论文/汇报精选见 [collections](collections/README.md)，不复制大量二进制。
 

@@ -1,3 +1,27 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET V1.1.0 六图视觉重设计
+
+Input main HEAD: 5ec6cc47c7880a621825100780bca908fb17c76f
+Task ID: RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.1.0-20261130
+Status: WORKPACKAGE_ARCHIVED / DESIGN_FROZEN / READY_FOR_CODEX / EXECUTION_PENDING.
+Active package: 06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.1.0-20261130/
+
+HRET V1.0.1 F01–F04 已完成并归档，原图与报告保持不变。当前新任务为V1.1.0：对F01–F04进行中文化和图型重设计，并新增F05候选未来Value轨迹、F06同日PV/Wind支持结构对照。
+
+六图设计：
+- F01：Top-20完整时间足迹双层时间轴＋局部放大；
+- F02：D0/D4/NC1/NC2指标哑铃/点线图＋三日逐日RMSE；
+- F03：D4-PV三日支持结构热力图；
+- F04：WP10 Multi weighted Value相关性/离散度热力图＋Key相似度—未来Value相关性散点；
+- F05：WP10 Uni-PV Top-20历史未来Value轨迹（20×96×1候选数组），不是端到端模型预测；
+- F06：同日D4-PV/D4-Wind候选支持结构对照，LFS仅用本机已有缓存。
+
+关键边界：WP14-FIT V1.1仍为9 FITS FROZEN / FORMAL FITTING NOT AUTHORIZED；不得绘制或声称当前已有检索增强模型端到端预测曲线。WP10本机Value候选数组存在，但Query/Key原始轨迹未认证。真实目标PV曲线仅在目标、时间轴、通道及归一化映射通过时叠加。HRET检索数据无Seed维度。不得混入WP15-B/WP17-CPA非检索预测。
+
+仅绘图与开发域已归档资产审计；Fit/training/forward/retrieval recomputation/Top-K search/Test access均为0；不下载LFS；Final Test SEALED。
+
+V1.1.0工作包、图件规范、数据源绑定、验收合同、Codex指令和ChatGPT日志已归档。Codex尚未执行，六张真实图仍PENDING。
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET V1.0.1 best-evidence showcase
 
 Input main HEAD: d91d0e8265f462bf70c96ff77cffb4f5e2aa35d1

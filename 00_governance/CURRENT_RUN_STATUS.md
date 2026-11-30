@@ -1,3 +1,16 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET V1.1.0
+
+Task ID: RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.1.0-20261130
+Input main HEAD: 5ec6cc47c7880a621825100780bca908fb17c76f
+Status: WORKPACKAGE_ARCHIVED / DESIGN_FROZEN / READY_FOR_CODEX / EXECUTION_PENDING.
+V1.0.1 F01–F04: FIGURES_COMPLETE; preserved unchanged.
+V1.1.0 F01–F06: FIGURES_PENDING; Codex execution not yet reported.
+
+Scope: six historical retrieval figures only. F01–F04 visual redesign; F05 WP10 historical future Value candidate trajectories; F06 WP14 same-day D4-PV/Wind support geometry contrast. Chinese labels and captions below each figure; varied plot forms, not bar-chart-only.
+
+No Fit, training, forward, backward, optimizer update, retrieval recomputation, Top-K search/reorder, LFS auto-download or Final Test access. Final Test SEALED.
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET V1.0.1
 
 Task ID: RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.0.1-20261130

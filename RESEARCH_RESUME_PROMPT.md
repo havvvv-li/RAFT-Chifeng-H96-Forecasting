@@ -1,3 +1,16 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET V1.1.0 接续入口
+
+Current task: RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.1.0-20261130
+Repository: havvvv-li/RAFT-Chifeng-H96-Forecasting (Private), main.
+Input main HEAD: 5ec6cc47c7880a621825100780bca908fb17c76f
+Work package: 06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.1.0-20261130/START_HERE.md
+Codex prompt: 06_workpackages/retrospective_retrieval_figures/RAFT-HISTORICAL-RETRIEVAL-FIGURES-V1.1.0-20261130/CODEX_EXECUTION_PROMPT.md
+
+V1.0.1 F01–F04已完成并保留。当前V1.1.0重新设计四图并新增F05/F06。开始时重新读取实际main HEAD、AGENTS、HANDOFF、RESEARCH_STATUS、CURRENT_RUN_STATUS、PROJECT_BINDINGS、科研绘图政策和V1.1.0工作包。
+
+关键边界：WP14-FIT V1.1正式拟合未授权；F05仅为WP10历史候选未来Value轨迹，不是模型预测；F06为同日D4-PV/Wind支持结构对照。HRET没有Seed维度，不得补造。不得使用WP15-B/WP17-CPA非检索预测充当检索增强结果。无新Fit、训练、模型forward、检索重算、LFS下载或Final Test访问。Final Test SEALED。
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET V1.0.1 best-evidence showcase
 
 Input main HEAD: d91d0e8265f462bf70c96ff77cffb4f5e2aa35d1
