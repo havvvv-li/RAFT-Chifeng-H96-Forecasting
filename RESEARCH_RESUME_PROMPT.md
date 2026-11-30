@@ -1,3 +1,16 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT research resume
+
+Current project: RAFT-Chifeng-H96 extreme-low-temperature Wind/PV/Load H96 forecasting. PRDFA-CfN is a separate project and was mentioned by mistake in the prior turn; do not combine the projects.
+Repository: `havvvv-li/RAFT-Chifeng-H96-Forecasting`, private, main.
+Input HEAD for 2026-11-30 retrieval-visualization discussion: d98a8926e2e93f1b1dc0ab11280e5caca500234c.
+
+Current active package: WP17-R1 V1.0.1. It is already authorized P0–P3 but remote execution receipt/results were not present at the input HEAD. Check latest main and local Codex runtime status before resuming.
+
+The retrieval task is a Train-only historical support audit, not RAFT training and not an integrated retrieval-fusion model. The existing frozen figure contract R1-F08–F12 covers candidate support timeline, Top-K Value consistency, retrieval-only evaluation, Load downward-response support, and RAFT re-entry evidence. Presentation layouts are archived at:
+04_journal/2026/11/2026-11-30/ChatGPT/RAFT-RETRIEVAL-VISUALIZATION-REVIEW-20261130.md
+
+Do not change frozen retrieval definitions, K values, candidate pools, rank fusion, leakage gate, Split V3.1, Checkpoints, or Final Test boundary. Use real P0–P3 outputs to generate actual figures; no fabricated Top-K cases or results.
+---
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · New-window resume anchor
 
 User's stated research topic: PRDFA-CfN extreme-low-temperature Wind/PV/Load H96 forecasting.
