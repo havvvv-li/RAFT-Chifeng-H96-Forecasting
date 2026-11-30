@@ -1,3 +1,31 @@
+# CURRENT ACTIVE OVERLAY · 2026-11-30 · HRET图件任务整合审阅与指令纠正
+
+Input main HEAD: d0115a7c362c5eb5c73ea3b3fe24494c06f59716
+Status: SOURCE_REVIEW_COMPLETE / INTEGRATED_PLAN_PROPOSED / NO_CODEX_EXECUTION_AUTHORIZED.
+
+The prior assistant's six-figure prompt was not committed and did not read/derive from the archived V1.1.0 work package. It incorrectly reassigned F05/F06 to forecast curves, omitting the already-approved mechanism figures.
+
+Historical status:
+- V1.0.1 F01-F04: actual figures complete and archived; do not overwrite.
+- V1.1.0 F01-F06: design/work package archived, execution still pending. Preserve exact meanings:
+  F01 Top-20 dual timeline + zoom;
+  F02 D4-PV retrieval-only dumbbell/dot plot + all three daily RMSE outcomes;
+  F03 D4-PV support heatmap;
+  F04 WP10 Multi Value-correlation and dispersion heatmaps + Key–Value scatter;
+  F05 Top-20 future Value candidate trajectories (not end-to-end prediction);
+  F06 same-day D4-PV/D4-Wind support structure comparison (LFS local only; summary fallback).
+All Chinese, captions below, varied academic chart forms, PNG300dpi+SVG.
+
+Recommended integration: preserve F01-F06 and add:
+- F07 WP15-A Cold-Val true 3-day B0 vs B2 PV prediction curve; use existing saved outputs only, keep all three dates.
+- F08 WP15-A Ordinary-Val true 5–7-day forecast curve, only if archived pointwise outputs exist; no new Forward if absent.
+Prefer same-seed paired arms. Cross-seed representative examples are allowed only as non-paired showcase; keep seed/source mapping internally. Do not splice non-contiguous dates or switch seed within a continuous line. Keep WP10/WP14 mechanism evidence separate from WP15-A end-to-end forecast evidence.
+
+This is an integrated proposal, not a frozen execution task. No new Codex instruction or drawing authorization yet. No training/Fit/forward/new prediction/retrieval recomputation/Test access. Final Test SEALED.
+Decision: 05_decisions/2026-11-30_HRET_FINAL_FIGURE_PACKAGE_INTEGRATION_REVIEW.md
+Journal: 04_journal/2026/11/2026-11-30/ChatGPT/HRET-FIGURE-PACKAGE-INTEGRATION-REVIEW-20261130.md
+---
+
 # CURRENT ACTIVE OVERLAY · 2026-11-30 · RAFT多日预测曲线展示策略审阅
 
 Input main HEAD: 08f5eb2191fa0ae1874367544ae176a19edbf20c
